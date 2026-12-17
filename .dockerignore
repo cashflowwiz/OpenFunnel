@@ -1,0 +1,13 @@
+node_modules
+.next
+.data
+.outbox
+.git
+.env*
+!.env.example
+.extraorbital*
+*.tsbuildinfo
+Dockerfile
+docker-compose.yml
+etude
+.next-*

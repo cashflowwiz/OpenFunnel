@@ -1,0 +1,12 @@
+node_modules
+.next
+.data
+.outbox
+.env*
+!.env.example
+*.tsbuildinfo
+next-env.d.ts
+.extraorbital*
+.vercel
+etude/
+.next-*

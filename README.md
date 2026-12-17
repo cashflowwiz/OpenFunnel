@@ -1,0 +1,636 @@
+# OpenFunnel
+
+An open-source, self-hosted platform to market and sell online: funnels, checkout with order bumps and one-click
+upsells, contacts, email broadcasts and sequences, SMS, automations, affiliates, and a members area for your courses
+and community. One app, one database, your own Stripe or Whop account, no fee added on
+your sales.
+
+**[Launch with EO](https://extraorbital.dev/connect?app_name=openfunnel&resources=neon)** · **[See the page and the screens](https://openfunnel.eo.live)** · **[Try the demo funnel](https://openfunnel.eo.live/f/launch-workshop)**
+
+![The page editor, with a sales page open](site/img/editeur.webp)
+
+**[English](#english)** · **[Français](#français)**
+
+---
+
+## English
+
+### What you get
+
+| Module | What it does |
+| --- | --- |
+| **Funnels** | Pages linked in order: opt-in, sales page, checkout, upsell, downsell, thank you. Drag-and-drop editor with sections, columns, video, countdown, testimonials, questions, pricing; drafts, version history, phone preview; visitors, sign-ups and sales for each step; an offer that closes for each visitor after a set time |
+| **Offers** | One-off prices, subscriptions, payment plans, free trials, setup fees, coupons, sales limit, shipped products; what each offer opens: courses, files, tags, email sequences |
+| **Checkout** | Choice of price, order bumps, discount code, one-click upsell and downsell on the card just used, a single receipt, a page where buyers change their card or end their subscription |
+| **Sales** | Orders, full or partial refunds (access and commissions follow), subscriptions, failed payments, disputes, CSV export |
+| **Contacts** | One record per person with their whole history; tags, custom fields, notes, search, CSV import |
+| **Emails** | Broadcasts to everyone, some tags or the result of a filter, now or later; sequences with delays, sending days and hours; opens, clicks, one-click unsubscribe; emails that stop when the person buys |
+| **SMS** (Twilio) | Broadcasts, messages in sequences and automations, a two-way inbox, STOP and START handled, sending hours by country |
+| **Automations** | A trigger, then emails, texts, tags, waits, conditions, goals, course access, calls to other tools; four templates to start from |
+| **Affiliates** | A link for each affiliate, commission by percentage or amount, on renewals too, held for a set number of days, lowered when you refund; a space where affiliates follow their sales |
+| **Courses** | Courses, sections, lessons, progress, comments, announcements, community with polls and attachments, points and leaderboard, private messages, invitation links |
+| **Members' sales page** | The home page for visitors: title, video, images, member count, the creator, price and button, set in *Courses › Settings › Sales page* |
+| **Webhooks** | Any event sent to another tool, signed, retried for 15 hours |
+
+How the pieces fit: everything a person does (signs up, buys, opens an email, finishes a lesson) is written as an event
+on their record, and sequences, automations, affiliates and webhooks all react to the same events.
+
+Stack: Next.js 16 (App Router), React 19, Postgres. The interface is in English; code and comments are in French.
+
+### 1. Try it on your computer (5 minutes)
+
+Requirements: Node.js 20.9 or later.
+
+```bash
+npm install
+npm run db:seed     # optional: demo data (64 contacts, two funnels, orders, emails, courses)
+npm run dev
+```
+
+Open http://localhost:3210. A built-in database (PGlite, stored in `.data/`) is created on the spot: nothing else to
+install. With the demo data, log in as `admin@example.com`. Without it, the first visit opens the setup (see 2).
+
+Locally nothing is really sent or charged: emails are written as files in `.outbox/` (the login code is in the subject
+line), and the checkout offers test cards.
+
+Then follow the whole path once: open *Funnels › Launch Workshop › View funnel*, buy with the "Accepted" test card,
+answer the upsell, and look at the order, the contact and the receipt.
+
+### 2. First run
+
+The first visit opens `/installation`, in four steps:
+
+1. **Account**: the setup code printed in the terminal (`ABCD-EFGH`), then your name and email. You become the administrator.
+2. **Brand**: name, logo, colour, support email, footer links.
+3. **Content**: two demo courses, or start empty.
+4. **Payment**: connect Stripe or Whop now, or later.
+
+You then land on the dashboard, where *Get started* lists what is left to set. If the code is lost: locally, restart
+`npm run dev`; online, read the server log, or set `SETUP_TOKEN` (8 characters or more) and restart.
+
+### 3. Put it online with ExtraOrbital (recommended)
+
+[ExtraOrbital](https://extraorbital.dev) hosts the site, its Postgres database and its e-mail sending,
+and fills most settings by itself from `.env.example`. **[Launch with EO](https://extraorbital.dev/connect?app_name=openfunnel&resources=neon)** creates the project and its database
+from the browser. Or do it all from a terminal:
+
+```bash
+npx extraorbital add neon          # a Postgres database for the project
+npx extraorbital deploy            # builds and puts the site online, prints its address
+npx extraorbital logs --prod       # the server log: the setup code is there
+```
+
+`npm run deploy` does the same as the second line. Then open the printed address: it starts the first run.
+
+What ExtraOrbital fills for you, at every deploy:
+- `SITE_URL`: the site's address (your own domain once it is live);
+- `REGLAGES_CLE`: a random encryption key, created once and kept;
+- `ADMIN_EMAILS`: the e-mail of the account that deploys;
+- `POSTGRES_URL`: from the `neon` database.
+
+**Your own domain and e-mails.** Login codes must be e-mailed, so the site needs a sending domain:
+
+```bash
+npx extraorbital domains check myacademy        # available names and prices
+npx extraorbital domains buy myacademy.com      # or: domains attach courses.example.com --wait
+npx extraorbital emails                         # sending status
+npx extraorbital deploy                         # once more, so the site picks up the domain
+```
+
+With a domain, `SES_API_URL`, `SES_API_KEY` and `SES_FROM_DOMAIN` are set for you: e-mails leave from
+`connexion@e.myacademy.com` under your brand name, and mail sent to `@myacademy.com` is forwarded to you.
+
+Before deploying, `npx extraorbital deploy --check` lists any variable production would still lack.
+`npx extraorbital deployments` lists versions and `npx extraorbital rollback` goes back one.
+
+### 4. Other hosts
+
+#### Docker (your own server)
+
+```bash
+cp .env.example .env      # fill SITE_URL, REGLAGES_CLE, MAIL_FROM and an email service
+docker compose up -d      # the site on port 3000, with its Postgres database
+docker compose logs app | grep -i installation    # the setup code
+```
+
+Set `POSTGRES_PASSWORD` in your shell or in `.env`. Put a reverse proxy with HTTPS (Caddy, Nginx, Traefik) in front of
+port 3000: login cookies are HTTPS-only.
+
+#### Vercel
+
+1. Create a Postgres database (Neon, Supabase…).
+2. Import the project and set the variables of `.env.example`, replacing every `{…}` template with a real value:
+   `SITE_URL`, `POSTGRES_URL` or `DATABASE_URL`, `REGLAGES_CLE` (`openssl rand -hex 32`), `MAIL_FROM` with
+   `RESEND_API_KEY` or your own SES keys, and `CRON_SECRET`.
+3. Deploy, then read the setup code in the function logs (or set `SETUP_TOKEN` beforehand).
+
+### 5. The background runner
+
+Sequences, scheduled broadcasts, automation waits and subscription follow-ups run as background jobs.
+
+- **A server that stays up** (Docker, `npm start`): the app runs them by itself every 10 seconds. Nothing to set.
+- **ExtraOrbital**: `CRON_SECRET` and the call every minute are set for you at each deploy.
+- **Another host that puts the app to sleep** (Vercel and other serverless hosts): set `CRON_SECRET`, and have a scheduler call
+  `https://your-site/api/cron` every minute with the header `Authorization: Bearer <CRON_SECRET>`. `vercel.json`
+  already asks Vercel for it; check that your plan allows one call per minute.
+
+Without one of them, nothing scheduled leaves.
+
+### 6. Connect your services
+
+#### Stripe (funnels, offers, subscriptions)
+
+1. Developers › API keys: create a **restricted key** with write access to Checkout Sessions, PaymentIntents, Charges and
+   Refunds, Customers, Customer portal, Products, Subscriptions and Invoices, and paste it in *Sales › Payments › Stripe*.
+2. Developers › Webhooks › Add destination: the address shown there (`https://your-site/api/paiements/stripe`), with
+   `checkout.session.completed`, `checkout.session.async_payment_succeeded`, `checkout.session.expired`,
+   `customer.subscription.created`, `customer.subscription.updated`, `customer.subscription.deleted`, `invoice.paid`,
+   `invoice.payment_failed`, `charge.refunded`, `charge.dispute.created`, `charge.dispute.closed`.
+   Paste its signing secret (`whsec_…`).
+3. *Sales › Payments › Settings*: choose Stripe as the payment method, the default currency, and how long a buyer can
+   accept a one-click offer.
+
+Prices live here, not in Stripe: there is nothing to create in your Stripe catalogue. Until Stripe is connected, or with a
+test key, online orders can only be placed by a logged-in administrator, so a test card never opens a free access.
+
+#### Whop (funnels, offers, subscriptions)
+
+Whop can take the payments of your funnels instead of Stripe: order form with bumps, one-click offers, subscriptions,
+payment plans, free trials, card changes and refunds. Buyers pay on your site, in Whop's card form.
+
+1. Developer › API keys: create a company key with the permissions listed in *Sales › Payments › Whop*, and paste it there.
+2. Developer › Webhooks (API v1): the address shown there (`https://your-site/api/paiements/whop`), with the events listed
+   under it. Paste its secret.
+3. *Sales › Payments › Settings*: choose Whop.
+4. Apple Pay and Google Pay: [register your domain at Whop](https://docs.whop.com/payments/apple-pay.md).
+
+Nothing to create in Whop: prices live here. Renewals and payment plans are charged by this app on the saved card, so the
+scheduled tasks of step 5 must run. A key from [sandbox.whop.com](https://sandbox.whop.com) is a test key: only a logged-in
+administrator can order with it. The sandbox does not offer Apple Pay or Google Pay.
+
+#### Email
+
+| Service | Variables |
+| --- | --- |
+| ExtraOrbital | set for you once a domain is attached |
+| Resend | `MAIL_FROM`, `RESEND_API_KEY` |
+| Amazon SES | `MAIL_FROM`, `SES_REGION`, `SES_ACCESS_KEY_ID`, `SES_SECRET_ACCESS_KEY` |
+
+Then fill in *Settings › Sender*: the name and address your emails leave with, and your postal address, which the law
+requires at the bottom of marketing emails. Marketing emails do not leave without it.
+
+#### SMS with Twilio
+
+1. *SMS › Settings › Twilio account*: paste the Account SID and the Auth Token.
+2. *Sender*: your Twilio number, a name, or a Messaging Service.
+3. *Replies*: copy the address into your number's "A message comes in" setting at Twilio, with HTTP POST.
+4. *Sending hours*: marketing texts only leave within these hours, at the recipient's local time.
+
+A contact only receives marketing texts after agreeing to them. In the United States, Twilio also asks you to register
+your brand and campaign (A2P 10DLC) before sending.
+
+#### Payments taken outside your funnels
+
+To open a course when someone pays outside your funnels, with Whop or a Stripe Payment Link:
+
+1. Whop: Developer › Webhooks (API v1), the address `https://your-site/api/paiements/whop`, events `membership.activated`,
+   `membership.updated`, `membership.deactivated`, `payment.succeeded`, `refund.created`, `refund.updated`. Paste its
+   secret in *Courses › Integrations › Payments*. If Whop already takes your funnel payments, it is the same webhook.
+2. In each course, enter the product or plan reference of your payment provider.
+3. To try Whop's checkout on the members' sales page without real money: use an account on sandbox.whop.com and set
+   `WHOP_SANDBOX=1`.
+
+These payments show in *Courses › Outside sales*; funnel orders are in *Sales*.
+
+#### Other tools
+
+*Automations › Webhooks* sends the events you choose to an address. Each call carries the headers `webhook-id`,
+`webhook-timestamp` and `webhook-signature` of the [Standard Webhooks](https://www.standardwebhooks.com) convention.
+
+### 7. Before you take real money
+
+The purchase path, renewals, refunds, disputes, SMS and emails are covered by automated tests, but against **simulated**
+Stripe, Whop, Twilio and email services. Before opening to the public, do one full run on your own accounts: a purchase
+with a Stripe test key or a Whop sandbox key, an upsell, a refund, a subscription and a payment plan (a Stripe test clock shows its last payment),
+one broadcast to yourself, one text and its reply.
+
+Not handled yet: bounces and spam complaints are not read back from the email service (unsubscribe those contacts by
+hand), and there is no tax calculation, calendar or booking.
+
+### 8. Security
+
+- **No password.** Login by a 6-digit code or a link, single use, valid 15 minutes, stored as a hash, with limits on
+  tries. Sessions are stored in the database, in a `__Host-` httpOnly cookie.
+- **The first run is protected** by the setup code, so nobody can claim a fresh site before you.
+- **Payments**: prices, discounts and rights are read again in the database at every order; every webhook is signed and
+  checked on its raw body; a double click or a replayed event never charges twice. Cards never touch your server.
+- **Secrets pasted in the admin** are encrypted (AES-256-GCM) with `REGLAGES_CLE`. Keep that key safe and never change it.
+- Parameterised SQL, Markdown without raw HTML, a nonce-based Content Security Policy, pages that cannot be framed.
+
+### 9. Development
+
+```bash
+npm run typecheck    # TypeScript
+npm test             # tests on an in-memory database
+npm run test:pilote  # the same tests through the real Postgres driver
+npm run db:seed      # demo data
+npm run build        # production build
+```
+
+| Where | What |
+| --- | --- |
+| `src/app/studio` | The admin: one folder per module |
+| `src/app/admin`, `src/app/(membre)` | Course admin, members area |
+| `src/app/f`, `src/app/paiement` | Public funnel pages, payment pages |
+| `src/lib/studio` | The rules of each module; `evenements.ts` is the event journal, `taches.ts` the background jobs |
+| `db/*.sql` | The schema, applied at start-up when it changes; every file can be replayed |
+| `design-system/` | Colours, type, spacing and the rule of each component |
+| `site/` | The presentation page, online at https://openfunnel.eo.live |
+
+Another payment provider: write the object described in `src/lib/studio/ventes/fournisseurs/types.ts`, with `essai.ts`,
+`stripe.ts` and `whop.ts` as models.
+
+### 10. Roadmap
+
+What is there, and what is not yet: **done**, **partly** or **to do**.
+
+**Pages and funnels**
+- Drag-and-drop editor, drafts, version history, phone preview, duplicate a funnel: *Done.*
+- Ready-made funnels for a free guide and for a sale: *Done.* More page templates: *To do.*
+- A/B tests between two versions of a page: *To do.*
+- Evergreen webinars: *To do.*
+- A blog: *To do.*
+- A different domain for each funnel: *To do; the whole app answers on one address.*
+
+**Selling**
+- Order bumps, one-click upsells and downsells, coupons, trials, subscriptions, payment plans: *Done.*
+- Stripe and Whop: *Done.* PayPal: *To do.*
+- Refunds, disputes, failed payments, a page where buyers change their card: *Done.*
+- Sales tax and VAT, invoices in your company's name: *To do.*
+- A box to accept your terms at checkout: *To do.*
+
+**Emails and texts**
+- Broadcasts, sequences, opens and clicks, one-click unsubscribe: *Done.*
+- Two-way SMS through Twilio, STOP and sending hours: *Done.*
+- Bounces and spam complaints read back from the email service: *To do.*
+
+**Contacts and automations**
+- Tags, custom fields, notes, history, CSV import and export: *Done.*
+- Triggers, waits, conditions, goals, calls to other tools, signed webhooks: *Done.*
+- A reminder to people who left the checkout without paying: *To do.*
+- Booking calendar, and sales pipelines: *To do.*
+
+**Courses and community**
+- Courses, progress, comments, community with polls, private messages, leaderboards: *Done.*
+- Quizzes and certificates: *To do.*
+- Lessons released over time: *To do.*
+
+**Affiliates**
+- Links, commissions on sales and renewals, hold period, a space for each affiliate, list of payments to make: *Done.*
+- Paying affiliates automatically: *To do; you pay them, then mark it as paid.*
+
+**The team**
+- Several administrators: *Partly: all with the same rights.*
+- The interface in other languages: *To do.*
+
+**Compared with four paid platforms** (their own pricing pages and help centers, read on 16 and 17 December 2026; ranges go
+from the smallest plan to the largest one)
+
+|  | OpenFunnel | systeme.io | ClickFunnels | SamCart | HighLevel |
+| --- | --- | --- | --- | --- | --- |
+| Price per month | Free; you pay your host | Free, then $17 to $97 | $97 to $297, or $5,997 a year | $79 or $199 | $97 to $497 |
+| Contacts | Unlimited | 2,000 to unlimited | 10,000 to 400,000 | Not stated | Unlimited |
+| Funnels | Unlimited | 3 to unlimited | Unlimited | Unlimited pages | Yes |
+| Order bumps, one-click upsells | Yes | 1 to unlimited | Yes | On the $199 plan | Yes |
+| Emails | The price of your email service | Unlimited | 50,000 to 1.2 million a month | Through your email tool | $0.675 per 1,000 |
+| Texts | Through your Twilio account | Yes | Through your Twilio account | Through other tools | Yes, billed per text |
+| Automations | Unlimited | 1 to unlimited | Yes | Through other tools | Yes |
+| Affiliate program | Yes | Yes | Yes | On the $199 plan | Yes |
+| Courses | Unlimited | 1 to unlimited | 3 to 20 | Yes | Yes |
+| Community | Yes | 1 to unlimited | 3 to 20 | Not listed | Yes |
+| Your data | On your account | On their servers | On their servers | On their servers | On their servers |
+| Source code | Open, MIT licence | Closed | Closed | Closed | Closed |
+| Booking calendar | Not yet | 1 to unlimited | Yes | Not listed | Yes |
+| A/B tests | Not yet | 1 to unlimited | Yes | On the $199 plan | Yes |
+| PayPal | Not yet | Yes | Yes | Yes | Yes |
+
+### Licence
+
+MIT, see [LICENSE](LICENSE). This is an independent project, not affiliated with the services named on this page.
+
+---
+
+## Français
+
+### Ce que vous obtenez
+
+| Module | Ce qu'il fait |
+| --- | --- |
+| **Funnels** | Des pages qui s'enchaînent : inscription, page de vente, bon de commande, upsell, downsell, merci. Éditeur en glisser-déposer avec sections, colonnes, vidéo, compte à rebours, témoignages, questions, prix ; brouillons, historique, aperçu téléphone ; visiteurs, inscrits et ventes de chaque étape ; une offre qui se ferme pour chaque visiteur après un délai |
+| **Offers** | Paiement unique, abonnement, paiement en plusieurs fois, essai gratuit, frais de départ, codes de réduction, nombre de places, produits à expédier ; ce que l'offre ouvre : formations, fichiers, tags, séquences d'e-mails |
+| **Checkout** | Choix du prix, order bumps, code de réduction, upsell et downsell en un clic sur la carte qui vient de servir, un seul reçu, une page où le client change sa carte ou arrête son abonnement |
+| **Sales** | Commandes, remboursements complets ou partiels (accès et commissions suivent), abonnements, paiements refusés, litiges, export CSV |
+| **Contacts** | Une fiche par personne avec toute son histoire ; tags, champs personnalisés, notes, recherche, import CSV |
+| **Emails** | Envois à tous, à des tags ou au résultat d'un filtre, tout de suite ou plus tard ; séquences avec délais, jours et heures d'envoi ; ouvertures, clics, désinscription en un clic ; arrêt quand la personne achète |
+| **SMS** (Twilio) | Envois groupés, messages dans les séquences et les automatisations, boîte de réception, STOP et START gérés, heures d'envoi par pays |
+| **Automations** | Un déclencheur, puis e-mails, SMS, tags, attentes, conditions, objectifs, accès aux formations, appels à d'autres outils ; quatre modèles pour commencer |
+| **Affiliates** | Un lien par affilié, commission en pourcentage ou en montant, aussi sur les renouvellements, gardée un nombre de jours choisi, baissée en cas de remboursement ; un espace où l'affilié suit ses ventes |
+| **Courses** | Formations, sections, leçons, progression, commentaires, annonces, communauté avec sondages et pièces jointes, points et classement, messages privés, liens d'invitation |
+| **Page de vente de l'espace** | L'accueil des visiteurs : titre, vidéo, images, nombre de membres, créateur, prix et bouton, réglée dans *Courses › Settings › Sales page* |
+| **Webhooks** | N'importe quel événement envoyé à un autre outil, signé, réessayé pendant 15 heures |
+
+Comment tout se branche : chaque chose qu'une personne fait (s'inscrire, acheter, ouvrir un e-mail, finir une leçon) s'écrit
+comme un événement sur sa fiche ; les séquences, les automatisations, l'affiliation et les webhooks réagissent aux mêmes
+événements.
+
+Technique : Next.js 16, React 19, Postgres. L'interface est en anglais ; le code et ses commentaires sont en français.
+
+### 1. L'essayer sur son ordinateur (5 minutes)
+
+Il faut Node.js 20.9 ou plus récent.
+
+```bash
+npm install
+npm run db:seed     # facultatif : données de démonstration (64 contacts, deux tunnels, commandes, e-mails, formations)
+npm run dev
+```
+
+Ouvrez http://localhost:3210. Une base intégrée (PGlite, rangée dans `.data/`) se crée toute seule. Avec la démonstration,
+connectez-vous avec `admin@example.com`. Sans elle, la première visite ouvre l'installation (voir 2).
+
+En local, rien n'est vraiment envoyé ni débité : les e-mails s'écrivent dans `.outbox/` (le code de connexion est dans
+l'objet), et le bon de commande propose des cartes d'essai.
+
+Faites ensuite le parcours entier une fois : *Funnels › Launch Workshop › View funnel*, achetez avec la carte d'essai
+« Accepted », répondez à l'upsell, puis regardez la commande, la fiche du contact et le reçu.
+
+### 2. Premier démarrage
+
+La première visite ouvre `/installation`, en quatre étapes :
+
+1. **Compte** : le code d'installation affiché dans le terminal (`ABCD-EFGH`), puis votre nom et votre e-mail. Vous devenez administrateur.
+2. **Marque** : nom, logo, couleur, e-mail de support, liens du pied de page.
+3. **Contenu** : deux formations de démonstration, ou rien.
+4. **Paiement** : brancher Stripe ou Whop tout de suite, ou plus tard.
+
+Vous arrivez ensuite sur le tableau de bord, où *Get started* liste ce qui reste à régler. Code perdu : en local, relancez
+`npm run dev` ; en ligne, relisez le journal du serveur, ou posez `SETUP_TOKEN` (8 caractères ou plus) et redémarrez.
+
+### 3. Mettre en ligne avec ExtraOrbital (recommandé)
+
+[ExtraOrbital](https://extraorbital.dev) héberge le site, sa base Postgres et l'envoi de ses e-mails, et
+remplit seul la plupart des réglages à partir de `.env.example`. **[Launch with EO](https://extraorbital.dev/connect?app_name=openfunnel&resources=neon)** crée le projet et sa base
+depuis le navigateur. Ou tout depuis un terminal :
+
+```bash
+npx extraorbital add neon          # une base Postgres pour le projet
+npx extraorbital deploy            # construit et met en ligne, affiche l'adresse du site
+npx extraorbital logs --prod       # le journal du serveur : le code d'installation s'y trouve
+```
+
+`npm run deploy` fait la même chose que la deuxième ligne. Ouvrez ensuite l'adresse affichée : le premier
+démarrage commence.
+
+Ce qu'ExtraOrbital remplit pour vous, à chaque mise en ligne :
+- `SITE_URL` : l'adresse du site (votre domaine dès qu'il est actif) ;
+- `REGLAGES_CLE` : une clé de chiffrement tirée au hasard une fois, puis gardée ;
+- `ADMIN_EMAILS` : l'e-mail du compte qui déploie ;
+- `POSTGRES_URL` : depuis la base `neon`.
+
+**Votre domaine et vos e-mails.** Les codes de connexion partent par e-mail : le site a besoin d'un
+domaine d'envoi.
+
+```bash
+npx extraorbital domains check monecole          # noms libres et prix
+npx extraorbital domains buy monecole.fr         # ou : domains attach cours.exemple.fr --wait
+npx extraorbital emails                          # état de l'envoi
+npx extraorbital deploy                          # une fois de plus, pour que le site prenne le domaine
+```
+
+Avec un domaine, `SES_API_URL`, `SES_API_KEY` et `SES_FROM_DOMAIN` sont posées pour vous : les e-mails
+partent de `connexion@e.monecole.fr` sous le nom de votre marque, et le courrier écrit à `@monecole.fr`
+vous est renvoyé.
+
+Avant de mettre en ligne, `npx extraorbital deploy --check` liste les variables qui manqueraient.
+`npx extraorbital deployments` liste les versions et `npx extraorbital rollback` revient à la précédente.
+
+### 4. Autres hébergeurs
+
+#### Docker (votre serveur)
+
+```bash
+cp .env.example .env      # remplir SITE_URL, REGLAGES_CLE, MAIL_FROM et un service d'e-mail
+docker compose up -d      # le site sur le port 3000, avec sa base Postgres
+docker compose logs app | grep -i installation    # le code d'installation
+```
+
+Posez `POSTGRES_PASSWORD` dans votre terminal ou dans `.env`. Placez devant le port 3000 un proxy en HTTPS (Caddy, Nginx,
+Traefik) : les cookies de connexion ne passent qu'en HTTPS.
+
+#### Vercel
+
+1. Créez une base Postgres (Neon, Supabase…).
+2. Importez le projet et posez les variables de `.env.example`, en remplaçant chaque modèle `{…}` par une vraie valeur :
+   `SITE_URL`, `POSTGRES_URL` ou `DATABASE_URL`, `REGLAGES_CLE` (`openssl rand -hex 32`), `MAIL_FROM` avec
+   `RESEND_API_KEY` ou vos propres clés SES, et `CRON_SECRET`.
+3. Déployez, puis lisez le code d'installation dans les journaux des fonctions (ou posez `SETUP_TOKEN` avant).
+
+### 5. Les tâches de fond
+
+Les séquences, les envois programmés, les attentes des automatisations et le suivi des abonnements sont des tâches de fond.
+
+- **Un serveur qui reste allumé** (Docker, `npm start`) : l'application les lance seule toutes les 10 secondes. Rien à régler.
+- **ExtraOrbital** : `CRON_SECRET` et l'appel de chaque minute sont posés pour vous à chaque mise en ligne.
+- **Un autre hébergeur qui endort l'application** (Vercel et les autres « serverless ») : posez `CRON_SECRET`, et faites appeler
+  `https://votre-site/api/cron` chaque minute avec l'en-tête `Authorization: Bearer <CRON_SECRET>`. `vercel.json` le
+  demande déjà à Vercel ; vérifiez que votre formule permet un appel par minute.
+
+Sans l'un d'eux, rien de ce qui est programmé ne part.
+
+### 6. Brancher vos services
+
+#### Stripe (tunnels, offres, abonnements)
+
+1. Développeurs › Clés API : créez une **clé restreinte** avec écriture sur Checkout Sessions, PaymentIntents, Charges and
+   Refunds, Customers, Customer portal, Products, Subscriptions et Invoices, et collez-la dans *Sales › Payments › Stripe*.
+2. Développeurs › Webhooks › Ajouter une destination : l'adresse affichée au même endroit
+   (`https://votre-site/api/paiements/stripe`), avec
+   `checkout.session.completed`, `checkout.session.async_payment_succeeded`, `checkout.session.expired`,
+   `customer.subscription.created`, `customer.subscription.updated`, `customer.subscription.deleted`, `invoice.paid`,
+   `invoice.payment_failed`, `charge.refunded`, `charge.dispute.created`, `charge.dispute.closed`.
+   Collez son secret de signature (`whsec_…`).
+3. *Sales › Payments › Settings* : choisissez Stripe comme moyen de paiement, la devise par défaut, et le temps laissé à
+   l'acheteur pour accepter une offre en un clic.
+
+Les prix vivent ici, pas chez Stripe : il n'y a rien à créer dans votre catalogue Stripe. Tant que Stripe n'est pas branché,
+ou avec une clé de test, seul un administrateur connecté peut commander en ligne : une carte d'essai n'ouvre jamais un accès
+gratuit.
+
+#### Whop (tunnels, offres, abonnements)
+
+Whop peut encaisser les paiements de vos tunnels à la place de Stripe : bon de commande et ses bumps, offres en un clic,
+abonnements, paiements en plusieurs fois, essais gratuits, changement de carte et remboursements. L'acheteur paie sur votre
+site, dans le formulaire de carte de Whop.
+
+1. Développeur › Clés API : créez une clé d'entreprise avec les permissions listées dans *Sales › Payments › Whop*, et
+   collez-la au même endroit.
+2. Développeur › Webhooks (API v1) : l'adresse affichée là (`https://votre-site/api/paiements/whop`), avec les événements
+   listés dessous. Collez son secret.
+3. *Sales › Payments › Settings* : choisissez Whop.
+4. Apple Pay et Google Pay : [déclarez votre domaine chez Whop](https://docs.whop.com/payments/apple-pay.md).
+
+Rien à créer chez Whop : les prix vivent ici. Les renouvellements et les paiements en plusieurs fois sont débités par cette
+application sur la carte gardée : les tâches programmées de l'étape 5 doivent donc tourner. Une clé de
+[sandbox.whop.com](https://sandbox.whop.com) est une clé de test : seul un administrateur connecté peut commander avec elle.
+Cet environnement de test ne propose ni Apple Pay ni Google Pay.
+
+#### E-mail
+
+| Service | Variables |
+| --- | --- |
+| ExtraOrbital | posées pour vous dès qu'un domaine est rattaché |
+| Resend | `MAIL_FROM`, `RESEND_API_KEY` |
+| Amazon SES | `MAIL_FROM`, `SES_REGION`, `SES_ACCESS_KEY_ID`, `SES_SECRET_ACCESS_KEY` |
+
+Remplissez ensuite *Settings › Sender* : le nom et l'adresse d'envoi, et votre adresse postale, que la loi demande en bas des
+e-mails de marketing. Sans elle, ces e-mails ne partent pas.
+
+#### SMS avec Twilio
+
+1. *SMS › Settings › Twilio account* : collez l'Account SID et l'Auth Token.
+2. *Sender* : votre numéro Twilio, un nom, ou un Messaging Service.
+3. *Replies* : copiez l'adresse dans le réglage « A message comes in » de votre numéro chez Twilio, en HTTP POST.
+4. *Sending hours* : les SMS de marketing ne partent qu'à ces heures, à l'heure locale du destinataire.
+
+Un contact ne reçoit de SMS de marketing qu'après avoir donné son accord. Aux États-Unis, Twilio demande aussi d'enregistrer
+votre marque et votre campagne (A2P 10DLC) avant d'envoyer.
+
+#### Les paiements pris hors de vos tunnels
+
+Pour ouvrir une formation quand quelqu'un paie hors de vos tunnels, avec Whop ou un lien de paiement Stripe :
+
+1. Whop : Développeur › Webhooks (API v1), l'adresse `https://votre-site/api/paiements/whop`, événements
+   `membership.activated`, `membership.updated`, `membership.deactivated`, `payment.succeeded`, `refund.created`,
+   `refund.updated`. Collez son secret dans *Courses › Integrations › Payments*. Si Whop encaisse déjà vos tunnels, c'est le
+   même webhook.
+2. Dans chaque formation, notez la référence du produit ou du plan chez votre moyen de paiement.
+3. Pour essayer la caisse Whop de la page de vente de l'espace sans argent réel : prenez un compte sur sandbox.whop.com et
+   posez `WHOP_SANDBOX=1`.
+
+Ces paiements se lisent dans *Courses › Outside sales* ; les commandes des tunnels sont dans *Sales*.
+
+#### D'autres outils
+
+*Automations › Webhooks* envoie les événements choisis à une adresse. Chaque appel porte les en-têtes `webhook-id`,
+`webhook-timestamp` et `webhook-signature` de la convention [Standard Webhooks](https://www.standardwebhooks.com).
+
+### 7. Avant d'encaisser pour de vrai
+
+Le parcours d'achat, les renouvellements, les remboursements, les litiges, les SMS et les e-mails sont couverts par des tests
+automatiques, mais face à des services Stripe, Whop, Twilio et e-mail **simulés**. Avant d'ouvrir au public, faites un tour complet
+sur vos comptes : un achat avec une clé de test de Stripe ou de Whop, un upsell, un remboursement, un abonnement et un paiement en
+plusieurs fois (une « test clock » de Stripe montre sa dernière échéance), un envoi à vous-même, un SMS et sa réponse.
+
+Pas encore géré : les e-mails en erreur et les plaintes pour spam ne remontent pas du service d'e-mail (désinscrivez ces contacts
+à la main), et il n'y a ni calcul de TVA, ni agenda, ni prise de rendez-vous.
+
+### 8. Sécurité
+
+- **Pas de mot de passe.** Connexion par code à 6 chiffres ou par lien, à usage unique, valable 15 minutes, gardé par
+  empreinte, avec un nombre d'essais limité. Sessions en base, cookie `__Host-` httpOnly.
+- **Le premier démarrage est protégé** par le code d'installation : personne ne peut prendre un site neuf avant vous.
+- **Paiements** : prix, remises et droits sont relus en base à chaque commande ; chaque webhook est signé et vérifié sur son
+  corps brut ; un double clic ou un événement rejoué ne débite jamais deux fois. Les cartes ne passent jamais par votre serveur.
+- **Les secrets collés dans l'admin** sont chiffrés (AES-256-GCM) avec `REGLAGES_CLE`. Gardez cette clé et ne la changez jamais.
+- Requêtes SQL paramétrées, Markdown sans HTML brut, politique de sécurité du contenu à nonce, pages non encadrables.
+
+### 9. Développement
+
+```bash
+npm run typecheck    # TypeScript
+npm test             # les tests, sur une base en mémoire
+npm run test:pilote  # les mêmes tests, par le vrai pilote Postgres
+npm run db:seed      # données de démonstration
+npm run build        # construction de production
+```
+
+| Où | Quoi |
+| --- | --- |
+| `src/app/studio` | L'administration : un dossier par module |
+| `src/app/admin`, `src/app/(membre)` | Administration des formations, espace membre |
+| `src/app/f`, `src/app/paiement` | Pages publiques des tunnels, pages de paiement |
+| `src/lib/studio` | Les règles de chaque module ; `evenements.ts` est le journal des événements, `taches.ts` les tâches de fond |
+| `db/*.sql` | Le schéma, appliqué au démarrage quand il change ; chaque fichier peut être rejoué |
+| `design-system/` | Couleurs, typographie, espacements et la règle de chaque composant |
+| `site/` | La page de présentation, en ligne sur https://openfunnel.eo.live |
+
+Un autre moyen de paiement : écrivez l'objet décrit dans `src/lib/studio/ventes/fournisseurs/types.ts`, sur le modèle de
+`essai.ts`, `stripe.ts` et `whop.ts`.
+
+### 10. Feuille de route
+
+Ce qui est là, et ce qui n'y est pas encore : **fait**, **en partie** ou **à faire**.
+
+**Pages et tunnels**
+- Éditeur en glisser-déposer, brouillons, historique, aperçu téléphone, tunnel à dupliquer : *Fait.*
+- Tunnels tout prêts pour un guide gratuit et pour une vente : *Fait.* D'autres modèles de pages : *À faire.*
+- Tests A/B entre deux versions d'une page : *À faire.*
+- Webinaires en continu : *À faire.*
+- Un blog : *À faire.*
+- Un domaine différent pour chaque tunnel : *À faire ; toute l'application répond à une seule adresse.*
+
+**Vente**
+- Order bumps, upsells et downsells en un clic, codes de réduction, essais, abonnements, paiements en plusieurs fois : *Fait.*
+- Stripe et Whop : *Fait.* PayPal : *À faire.*
+- Remboursements, litiges, paiements refusés, une page où l'acheteur change sa carte : *Fait.*
+- TVA, factures au nom de votre société : *À faire.*
+- Une case pour accepter vos conditions au bon de commande : *À faire.*
+
+**E-mails et SMS**
+- Envois groupés, séquences, ouvertures et clics, désinscription en un clic : *Fait.*
+- SMS dans les deux sens par Twilio, STOP et heures d'envoi : *Fait.*
+- E-mails en erreur et plaintes pour spam relus chez le service d'e-mail : *À faire.*
+
+**Contacts et automatisations**
+- Tags, champs personnalisés, notes, historique, import et export CSV : *Fait.*
+- Déclencheurs, attentes, conditions, objectifs, appels à d'autres outils, webhooks signés : *Fait.*
+- Une relance à ceux qui quittent le bon de commande sans payer : *À faire.*
+- Agenda de rendez-vous, et suivi des ventes par étapes : *À faire.*
+
+**Formations et communauté**
+- Formations, progression, commentaires, communauté avec sondages, messages privés, classement : *Fait.*
+- Quiz et certificats : *À faire.*
+- Leçons ouvertes au fil du temps : *À faire.*
+
+**Affiliation**
+- Liens, commissions sur les ventes et les renouvellements, délai de garde, un espace par affilié, liste des paiements à faire : *Fait.*
+- Payer les affiliés automatiquement : *À faire ; vous les payez, puis vous le notez.*
+
+**L'équipe**
+- Plusieurs administrateurs : *En partie : tous avec les mêmes droits.*
+- L'interface dans d'autres langues : *À faire.*
+
+**Comparé à quatre plateformes payantes** (leurs propres pages de prix et leurs aides, lues les 16 et 17 décembre 2026 ; les
+écarts vont du plus petit forfait au plus grand)
+
+|  | OpenFunnel | systeme.io | ClickFunnels | SamCart | HighLevel |
+| --- | --- | --- | --- | --- | --- |
+| Prix par mois | Gratuit ; vous payez votre hébergeur | Gratuit, puis 17 à 97 $ | 97 à 297 $, ou 5 997 $ par an | 79 ou 199 $ | 97 à 497 $ |
+| Contacts | Illimité | 2 000 à illimité | 10 000 à 400 000 | Non précisé | Illimité |
+| Tunnels | Illimité | 3 à illimité | Illimité | Pages illimitées | Oui |
+| Order bumps, upsells en un clic | Oui | 1 à illimité | Oui | Dans le forfait à 199 $ | Oui |
+| E-mails | Le prix de votre service d'e-mail | Illimité | 50 000 à 1,2 million par mois | Par votre outil d'e-mail | 0,675 $ les 1 000 |
+| SMS | Par votre compte Twilio | Oui | Par votre compte Twilio | Par d'autres outils | Oui, facturés au SMS |
+| Automatisations | Illimité | 1 à illimité | Oui | Par d'autres outils | Oui |
+| Affiliation | Oui | Oui | Oui | Dans le forfait à 199 $ | Oui |
+| Formations | Illimité | 1 à illimité | 3 à 20 | Oui | Oui |
+| Communauté | Oui | 1 à illimité | 3 à 20 | Non indiqué | Oui |
+| Vos données | Sur votre compte | Sur leurs serveurs | Sur leurs serveurs | Sur leurs serveurs | Sur leurs serveurs |
+| Code source | Ouvert, licence MIT | Fermé | Fermé | Fermé | Fermé |
+| Agenda de rendez-vous | Pas encore | 1 à illimité | Oui | Non indiqué | Oui |
+| Tests A/B | Pas encore | 1 à illimité | Oui | Dans le forfait à 199 $ | Oui |
+| PayPal | Pas encore | Oui | Oui | Oui | Oui |
+
+### Licence
+
+MIT, voir [LICENSE](LICENSE). Projet indépendant, sans lien avec les services nommés sur cette page.
