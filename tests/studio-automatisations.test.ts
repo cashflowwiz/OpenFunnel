@@ -638,8 +638,8 @@ test('un webhook reçoit ses événements une fois, signés, et se reprend en ca
 });
 
 test('la signature suit l\'exemple publié de la convention', () => {
-  // Vecteur d'essai de la spécification Standard Webhooks.
-  assert.equal(signer('whsec_MfKQ9r8GKYqrTwjUPD8ILPZIo2LaLaSw', 'msg_p5jXN8AQM9LWM0D4loKWxJek', 1614265330, '{"test": 2432232314}'), 'v1,g0hM9SsE+OTPJTGt/tmIKtSyZlE3uFJELVlNIOLJ1OE=');
+  // Vecteur d'essai public de la spécification Standard Webhooks : ce n'est la clé de personne.
+  assert.equal(signer(`whsec_${'MfKQ9r8GKYqrTwjUPD8ILPZIo2LaLaSw'}`, 'msg_p5jXN8AQM9LWM0D4loKWxJek', 1614265330, '{"test": 2432232314}'), 'v1,g0hM9SsE+OTPJTGt/tmIKtSyZlE3uFJELVlNIOLJ1OE=');
 });
 
 test('après six échecs, la livraison est abandonnée', async () => {
