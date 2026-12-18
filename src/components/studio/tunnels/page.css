@@ -81,6 +81,7 @@
 .tp-image [data-rond] { border-radius: var(--tp-carte); }
 .tp-video { position: relative; aspect-ratio: 16 / 9; border-radius: var(--tp-carte); overflow: hidden; background: #000; }
 .tp-video :is(iframe, video) { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.tp-video iframe { color-scheme: light; } /* transparent in dark mode: no white bars around a wide video */
 
 /* ---------- Boutons ---------- */
 .tp-agir { display: grid; justify-items: start; gap: 10px; }
