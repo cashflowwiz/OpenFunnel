@@ -62,7 +62,7 @@ Not to build pages. Installing OpenFunnel takes a few commands in a terminal, wh
 
 ### Can I import my pages from another tool?
 
-No. Pages from ClickFunnels, systeme.io or any other builder have to be rebuilt block by block. Your [contacts](/features/contacts), though, come over in a CSV file.
+From systeme.io, yes: OpenFunnel reads your published pages and builds them again with its own blocks, for you to check. [Here is how to move](/compare/systeme-io). Pages from ClickFunnels or any other builder have to be rebuilt block by block, while your [contacts](/features/contacts) come over in a CSV file.
 
 ### How is it different from the ClickFunnels editor?
 

@@ -63,7 +63,7 @@ A locked lesson sends only its title to the browser, never its video or its text
 
 ### Can I move my courses from Teachable, Kajabi or Thinkific?
 
-You can import your students from a CSV file. Courses have to be built again: you paste the link of each video and the text of each lesson. Each comparison explains how: [Teachable](/compare/teachable), [Kajabi](/compare/kajabi), [Thinkific](/compare/thinkific).
+You can import your students from a CSV file. Courses have to be built again: you paste the link of each video and the text of each lesson. Each comparison explains how: [Teachable](/compare/teachable), [Kajabi](/compare/kajabi), [Thinkific](/compare/thinkific). From [systeme.io](/compare/systeme-io), the modules, the lesson titles and the students come over with a key, and you add the videos and the texts.
 
 ### Is there a community too?
 

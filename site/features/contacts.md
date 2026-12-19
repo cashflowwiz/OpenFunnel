@@ -30,7 +30,11 @@ Search by name, email or phone. Filter by tag, or show only customers, people wh
 
 ## Bring your list
 
-1. Export your contacts from your current tool as a CSV file.
+Coming from [systeme.io](/compare/systeme-io)? You don't need a file. Paste the key of your account in *Settings*, then *Connections*, and your contacts come over with their tags, their fields and who unsubscribed. Your courses, products, funnels and emails can come with them.
+
+From any other tool:
+
+1. Export your contacts as a CSV file.
 2. In *Contacts*, open *Import* and choose the file. The first row names the columns: Email, First name, Last name, Phone, Tags, Status, and the names of your own fields.
 3. Add a tag to everyone in the file if you want to find them later.
 

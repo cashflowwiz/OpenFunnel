@@ -173,6 +173,17 @@ the tones differ only by grey strength: the word carries the meaning.
 - On phones every bar stays inside the card: one date in five by day, one in three by week, and the value of a bar
   when it is touched.
 
+## Long task
+
+Work that goes on after the click, such as reading an account to import: one card, 620px wide at most (`reprise-route`), with
+what it is doing, how far it is, and "You can close this page, it keeps going." (or, on a host that sleeps with no scheduler,
+"Keep this page open until it's done.").
+
+- The end isn't known yet: numbers that grow, no bar. It is known: "120 of 340" and a bar (`fill` track, `tint` fill, 6px).
+- The button that stops it is quiet, at the bottom right, and asks to confirm in place.
+- It ends on a report in tabs: what is here, what to check, what stayed behind. Each thing to check says what to do, and links
+  to the place to do it.
+
 ## Empty state
 
 What an empty list shows: one bold line saying what is missing, one sentence saying what to do (`vide`).

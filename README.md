@@ -40,6 +40,7 @@ I owe this industry a huge amount. Making OpenFunnel, and giving it away free to
 | **Courses** | Courses, sections, lessons, progress, comments, announcements, community with polls and attachments, points and leaderboard, private messages, invitation links |
 | **Members' sales page** | The home page for visitors: title, video, images, member count, the creator, price and button, set in *Courses › Settings › Sales page* |
 | **Webhooks** | Any event sent to another tool, signed, retried for 15 hours |
+| **Move from systeme.io** | Paste your account's key: contacts with their tags and fields, courses with their students, products, prices and coupon codes, funnels with their pages, emails and rules come over, after a preview. Nothing changes in systeme.io |
 
 How the pieces fit: everything a person does (signs up, buys, opens an email, finishes a lesson) is written as an event
 on their record, and sequences, automations, affiliates and webhooks all react to the same events.
@@ -144,7 +145,8 @@ port 3000: login cookies are HTTPS-only.
 
 ### 5. The background runner
 
-Sequences, scheduled broadcasts, automation waits and subscription follow-ups run as background jobs.
+Sequences, scheduled broadcasts, automation waits, subscription follow-ups and the import from systeme.io run as background
+jobs.
 
 - **A server that stays up** (Docker, `npm start`): the app runs them by itself every 10 seconds. Nothing to set.
 - **ExtraOrbital**: `CRON_SECRET` and the call every minute are set for you at each deploy.
@@ -152,8 +154,9 @@ Sequences, scheduled broadcasts, automation waits and subscription follow-ups ru
   `https://your-site/api/cron` every minute with the header `Authorization: Bearer <CRON_SECRET>`. `vercel.json`
   already asks Vercel for it, on a paid plan.
 
-Without one of them, nothing scheduled leaves. With courses and community alone and nothing waiting, these calls only look
-at the database once an hour, so a database that sleeps between two visits is left asleep.
+Without one of them, nothing scheduled leaves, and an import only goes on while its page is open. With courses and community
+alone and nothing waiting, these calls only look at the database once an hour, so a database that sleeps between two visits
+is left asleep.
 
 ### 6. Connect your services
 
@@ -221,6 +224,18 @@ To open a course when someone pays outside your funnels, with Whop or a Stripe P
 
 These payments show in *Courses › Outside sales*; funnel orders are in *Sales*.
 
+#### Coming from systeme.io
+
+1. In systeme.io, in your profile settings, create a key under *MCP & API keys*.
+2. *Settings › Connections › systeme.io*: paste it and choose what to bring over. With courses and community alone, it's in
+   *Admin › Integrations › systeme.io*, for your courses and the people who have access to them.
+3. Look at what was found, then confirm. It runs in the background (see 5), at the speed systeme.io allows for your plan.
+
+The key is only used to read. Pages are read at their public address, so they have to be online. Courses and pages arrive
+offline, automations turned off, and importing again adds nothing twice. systeme.io doesn't share the video and the text of
+lessons, and the import leaves out students' progress, past orders, running subscriptions, workflows, community posts, blog
+articles, affiliates and bookings. [What comes over, item by item](https://openfunnel.org/compare/systeme-io).
+
 #### Other tools
 
 *Automations › Webhooks* sends the events you choose to an address. Each call carries the headers `webhook-id`,
@@ -228,10 +243,10 @@ These payments show in *Courses › Outside sales*; funnel orders are in *Sales*
 
 ### 7. Before you take real money
 
-The purchase path, renewals, refunds, disputes, SMS and emails are covered by automated tests, but against **simulated**
-Stripe, Whop, Twilio and email services. Before opening to the public, do one full run on your own accounts: a purchase
-with a Stripe test key or a Whop sandbox key, an upsell, a refund, a subscription and a payment plan (a Stripe test clock shows its last payment),
-one broadcast to yourself, one text and its reply.
+The purchase path, renewals, refunds, disputes, SMS, emails and the import from systeme.io are covered by automated tests, but
+against **simulated** services (Stripe, Whop, Twilio, email, systeme.io). Before opening to the public, do one full run on
+your own accounts: a purchase with a Stripe test key or a Whop sandbox key, an upsell, a refund, a subscription and a payment
+plan (a Stripe test clock shows its last payment), one broadcast to yourself, one text and its reply.
 
 Not handled yet: bounces and spam complaints are not read back from the email service (unsubscribe those contacts by
 hand), and there is no tax calculation, calendar or booking.
@@ -297,6 +312,8 @@ What is there, and what is not yet: **done**, **partly** or **to do**.
 
 **Contacts and automations**
 - Tags, custom fields, notes, history, CSV import and export: *Done.*
+- A systeme.io account brought over with its key: *Done, without the video and the text of lessons, which systeme.io doesn't
+  share.* Accounts from other platforms: *To do; contacts come in by CSV.*
 - Triggers, waits, conditions, goals, calls to other tools, signed webhooks: *Done.*
 - A reminder to people who left the checkout without paying: *To do.*
 - Booking calendar, and sales pipelines: *To do.*
@@ -371,6 +388,7 @@ d'[ExtraOrbital](https://extraorbital.dev) et d'[IDEAS](https://ideas.xyz).
 | **Courses** | Formations, sections, leçons, progression, commentaires, annonces, communauté avec sondages et pièces jointes, points et classement, messages privés, liens d'invitation |
 | **Page de vente de l'espace** | L'accueil des visiteurs : titre, vidéo, images, nombre de membres, créateur, prix et bouton, réglée dans *Courses › Settings › Sales page* |
 | **Webhooks** | N'importe quel événement envoyé à un autre outil, signé, réessayé pendant 15 heures |
+| **Move from systeme.io** | Collez la clé de votre compte : contacts avec leurs tags et leurs champs, formations avec leurs élèves, produits, prix et codes de réduction, tunnels avec leurs pages, e-mails et règles arrivent ici, après un aperçu. Rien ne change chez systeme.io |
 
 Comment tout se branche : chaque chose qu'une personne fait (s'inscrire, acheter, ouvrir un e-mail, finir une leçon) s'écrit
 comme un événement sur sa fiche ; les séquences, les automatisations, l'affiliation et les webhooks réagissent aux mêmes
@@ -481,7 +499,8 @@ Traefik) : les cookies de connexion ne passent qu'en HTTPS.
 
 ### 5. Les tâches de fond
 
-Les séquences, les envois programmés, les attentes des automatisations et le suivi des abonnements sont des tâches de fond.
+Les séquences, les envois programmés, les attentes des automatisations, le suivi des abonnements et la reprise d'un compte
+systeme.io sont des tâches de fond.
 
 - **Un serveur qui reste allumé** (Docker, `npm start`) : l'application les lance seule toutes les 10 secondes. Rien à régler.
 - **ExtraOrbital** : `CRON_SECRET` et l'appel de chaque minute sont posés pour vous à chaque mise en ligne.
@@ -489,8 +508,9 @@ Les séquences, les envois programmés, les attentes des automatisations et le s
   `https://votre-site/api/cron` chaque minute avec l'en-tête `Authorization: Bearer <CRON_SECRET>`. `vercel.json` le
   demande déjà à Vercel, avec une formule payante.
 
-Sans l'un d'eux, rien de ce qui est programmé ne part. Avec les formations et la communauté seules, et quand rien n'attend,
-ces appels ne regardent la base qu'une fois par heure : une base qui s'endort entre deux visites reste endormie.
+Sans l'un d'eux, rien de ce qui est programmé ne part, et une reprise n'avance que tant que sa page est ouverte. Avec les
+formations et la communauté seules, et quand rien n'attend, ces appels ne regardent la base qu'une fois par heure : une base
+qui s'endort entre deux visites reste endormie.
 
 ### 6. Brancher vos services
 
@@ -564,6 +584,20 @@ Pour ouvrir une formation quand quelqu'un paie hors de vos tunnels, avec Whop ou
 
 Ces paiements se lisent dans *Courses › Outside sales* ; les commandes des tunnels sont dans *Sales*.
 
+#### Si vous venez de systeme.io
+
+1. Chez systeme.io, dans les réglages de votre profil, créez une clé sous *MCP & API keys*.
+2. *Settings › Connections › systeme.io* : collez-la et choisissez ce que vous voulez reprendre. Avec les formations et la
+   communauté seules, c'est dans *Admin › Integrations › systeme.io*, pour vos formations et les personnes qui y ont accès.
+3. Regardez ce qui a été trouvé, puis confirmez. Le travail se fait en arrière-plan (voir 5), à la vitesse que systeme.io permet
+   à votre forfait.
+
+La clé ne sert qu'à lire. Les pages se lisent à leur adresse publique : elles doivent être en ligne. Les formations et les pages
+arrivent hors ligne, les automatisations éteintes, et recommencer n'ajoute rien en double. systeme.io ne donne ni la vidéo ni le
+texte des leçons, et la reprise laisse de côté la progression des élèves, les commandes passées, les abonnements en cours, les
+workflows, les messages de la communauté, les articles de blog, les affiliés et les rendez-vous.
+[Ce qui est repris, élément par élément](https://openfunnel.org/compare/systeme-io) (en anglais).
+
 #### D'autres outils
 
 *Automations › Webhooks* envoie les événements choisis à une adresse. Chaque appel porte les en-têtes `webhook-id`,
@@ -571,10 +605,11 @@ Ces paiements se lisent dans *Courses › Outside sales* ; les commandes des tun
 
 ### 7. Avant d'encaisser pour de vrai
 
-Le parcours d'achat, les renouvellements, les remboursements, les litiges, les SMS et les e-mails sont couverts par des tests
-automatiques, mais face à des services Stripe, Whop, Twilio et e-mail **simulés**. Avant d'ouvrir au public, faites un tour complet
-sur vos comptes : un achat avec une clé de test de Stripe ou de Whop, un upsell, un remboursement, un abonnement et un paiement en
-plusieurs fois (une « test clock » de Stripe montre sa dernière échéance), un envoi à vous-même, un SMS et sa réponse.
+Le parcours d'achat, les renouvellements, les remboursements, les litiges, les SMS, les e-mails et la reprise d'un compte
+systeme.io sont couverts par des tests automatiques, mais face à des services **simulés** (Stripe, Whop, Twilio, e-mail,
+systeme.io). Avant d'ouvrir au public, faites un tour complet sur vos comptes : un achat avec une clé de test de Stripe ou de
+Whop, un upsell, un remboursement, un abonnement et un paiement en plusieurs fois (une « test clock » de Stripe montre sa
+dernière échéance), un envoi à vous-même, un SMS et sa réponse.
 
 Pas encore géré : les e-mails en erreur et les plaintes pour spam ne remontent pas du service d'e-mail (désinscrivez ces contacts
 à la main), et il n'y a ni calcul de TVA, ni agenda, ni prise de rendez-vous.
@@ -640,6 +675,8 @@ Ce qui est là, et ce qui n'y est pas encore : **fait**, **en partie** ou **à f
 
 **Contacts et automatisations**
 - Tags, champs personnalisés, notes, historique, import et export CSV : *Fait.*
+- Un compte systeme.io repris avec sa clé : *Fait, sans la vidéo ni le texte des leçons, que systeme.io ne donne pas.* Les comptes
+  d'autres plateformes : *À faire ; les contacts arrivent par CSV.*
 - Déclencheurs, attentes, conditions, objectifs, appels à d'autres outils, webhooks signés : *Fait.*
 - Une relance à ceux qui quittent le bon de commande sans payer : *À faire.*
 - Agenda de rendez-vous, et suivi des ventes par étapes : *À faire.*

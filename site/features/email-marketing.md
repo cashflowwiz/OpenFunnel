@@ -64,7 +64,7 @@ Nobody can promise that. They leave from your own domain through a known service
 
 ### Can I bring my list from Mailchimp, systeme.io or Kajabi?
 
-Yes, with a CSV file. People who had unsubscribed stay unsubscribed if the file says so. The page on [contacts](/features/contacts) lists the columns.
+Yes, with a CSV file. People who had unsubscribed stay unsubscribed if the file says so. The page on [contacts](/features/contacts) lists the columns. From [systeme.io](/compare/systeme-io), you paste a key instead, and your campaigns come over too.
 
 ### Is it cheaper than an all-in-one platform?
 

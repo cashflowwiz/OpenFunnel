@@ -3,7 +3,7 @@ name: systeme.io
 order: 1
 title: systeme.io alternative, open source and free | OpenFunnel
 h1: OpenFunnel vs systeme.io
-description: OpenFunnel and systeme.io side by side: where the free plan stops, the real cost by number of contacts, what each one does better, and how to move.
+description: OpenFunnel and systeme.io side by side: where the free plan stops, the real cost by number of contacts, and how to bring your account over.
 updated: 2026-12-19
 price: $0 to $97
 price_note: A month. Free up to 2,000 contacts and $10,000 of sales in total, then $17, $47 or $97.
@@ -14,6 +14,7 @@ Of the eleven platforms compared on this site, systeme.io is the only one with a
 
 > - **Take OpenFunnel** if you've hit a ceiling, if you want your pages and customers in your own database, or if you plan to change the tool or resell it.
 > - **Stay on systeme.io** if you're starting out with fewer than 5,000 contacts. It's hosted for you, it costs $0 or $17 a month, and it has PayPal, a calendar and webinars.
+> - **You keep most of your work.** Paste a key, and your contacts, courses, products, funnels and emails come over. The video and the text of each lesson don't.
 
 ## OpenFunnel and systeme.io side by side
 
@@ -41,7 +42,7 @@ Of the eleven platforms compared on this site, systeme.io is the only one with a
 | Community | Yes | 1, 5, 20, or no limit |
 | In your hands | | |
 | The code | Yours to change and resell | Closed |
-| Pages and courses | In your own database | Can only be copied to another systeme.io account |
+| Pages and courses | In your own database | On their servers, with no file to download |
 | Not yet in OpenFunnel | | |
 | PayPal | Not yet | Yes |
 | Calendar, A/B tests, blog | Not yet | On every plan |
@@ -94,12 +95,40 @@ So systeme.io costs less up to 5,000 contacts. At 10,000 the two are close, and 
 
 ## How to move from systeme.io
 
-1. **Contacts.** Open *CRM*, then *Contacts*, tick them, and choose *More actions*, then *Export*. Only the owner of the account can do it. The file comes by email and stays there for three days. Check that your tags are in it, then [import it](/features/contacts).
-2. **Orders.** In *Sales*, then *Transactions*, select everything and choose *Export to CSV*. Keep the file for your accounting.
-3. **Students.** In *Assets*, then *Courses*, then *Students*, *Export to CSV* gives their names and their progress.
-4. **Pages, emails and lessons.** There's no file to download, so you rebuild them. Start with the funnel that sells the most.
-5. **Subscriptions.** Look in your Stripe account. The ones you find there can open your course in OpenFunnel from their next payment: enter their Stripe product ID in the course.
-6. **Your plan.** When you cancel, you keep it until the next billing date, then the account goes back to the free plan. If it holds more than the free plan allows, it gets restricted.
+systeme.io lets you create a key for other tools, on every plan. OpenFunnel reads your account with it and builds the same things on your site. It changes nothing in systeme.io.
+
+1. **Create the key** in systeme.io, in your profile settings, under *MCP & API keys*.
+2. **Paste it in OpenFunnel**, in *Settings*, then *Connections*, then *systeme.io*, and choose what to bring over.
+3. **Read what was found**: what comes over, what to check and what stays there. Nothing has been added yet.
+4. **Say yes.** You can close the page while it works. systeme.io limits how fast an account can be read, so a large one takes longer.
+5. **Check, then publish.** The report lists each thing to look at, with a link to it. When you're done, delete the key in systeme.io.
+
+Courses and pages arrive offline, automations arrive turned off, and nobody gets an email. People who unsubscribed stay unsubscribed. Import again on the day you switch: the people who joined in between are added, and nothing comes twice.
+
+### What comes over
+
+| | Comes over | Left for you |
+| --- | --- | --- |
+| Contacts | Name, email, phone, tags, fields, sign-up date, and who unsubscribed | Phone numbers without a country code |
+| Courses | Title, description, image, modules, lesson titles, and the students who have the whole course | The video and the text of each lesson, and the students who have part of a course |
+| Products | Prices, subscriptions, payment plans, trials, coupon codes, and the courses, tags and files they open | Stock, shipping fees and product images |
+| Funnels | Every step and its page, with the order forms and their add-ons | Pop-ups, countdowns and buttons to check, custom code, background images |
+| Emails | Campaigns with their delays and sending hours, and newsletters you haven't sent | The layout of emails made with the visual editor |
+| Automations | Rules, with the triggers and actions that OpenFunnel has too | Workflows |
+
+Each page is read at its public address, so it has to be online. Its text, images, videos, buttons, forms and questions become OpenFunnel blocks, with the colors of your buttons and backgrounds. Fonts and spacing follow OpenFunnel's style.
+
+### What stays at systeme.io
+
+The import leaves these where they are, so plan for them before you close the account.
+
+- **Past orders.** In *Sales*, then *Transactions*, select everything and choose *Export to CSV*. Keep the file for your accounting.
+- **Students' progress.** In *Assets*, then *Courses*, then *Students*, *Export to CSV* gives it to you. In OpenFunnel, everyone starts with no finished lesson.
+- **Running subscriptions.** Look in your Stripe account. The ones you find there can open your course in OpenFunnel from their next payment: enter their Stripe product ID in the course.
+- **Files and videos you uploaded.** Your pages and offers use the copies stored there until you move them. The report lists the files of your courses and products, with a link to download each one.
+- **Community posts, blog articles, affiliates and bookings.**
+
+When you cancel your plan, you keep it until the next billing date, then the account goes back to the free plan. If it holds more than the free plan allows, it gets restricted.
 
 ## Questions
 
@@ -117,8 +146,12 @@ Not to use it. To install it, someone has to run a few commands, or to click [La
 
 ### Can I export my funnels from systeme.io?
 
-Not as a file. A share link copies a funnel into another systeme.io account, and nowhere else.
+Not as a file. A share link copies a funnel into another systeme.io account, and nowhere else. OpenFunnel reads your published pages instead, and builds them again with its own blocks.
+
+### Do my students have to sign up again?
+
+No. The ones who have a whole course find it here with the same email address. They log in with a code sent by email, so there's no password to choose.
 
 ## Sources
 
-systeme.io's own pages, read on December 19, 2026: [prices and limits](https://systeme.io/pricing), [terms, with the cap on sales](https://systeme.io/terms-and-conditions), [what happens past a limit](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted), [exporting contacts](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list), [refunds](https://help.systeme.io/article/259-how-to-refund-a-customer) and [white label](https://systeme.io/white-label). systeme.io is a trademark of its owner, and OpenFunnel isn't connected to it.
+systeme.io's own pages, read on December 19, 2026: [prices and limits](https://systeme.io/pricing), [terms, with the cap on sales](https://systeme.io/terms-and-conditions), [what happens past a limit](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted), [exporting contacts](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list), [refunds](https://help.systeme.io/article/259-how-to-refund-a-customer), [white label](https://systeme.io/white-label) and [what its API shares](https://developer.systeme.io/reference/api). systeme.io is a trademark of its owner, and OpenFunnel isn't connected to it.
