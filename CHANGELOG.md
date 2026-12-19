@@ -17,6 +17,9 @@ Everything published on GitHub, the latest first. OpenFunnel and OpenSkool are t
 ### An import never signs anyone up again
 - A contact file made by another tool is read more widely. People marked as unsubscribed, opted out, bounced or never confirmed stay out of your newsletters, whatever words the tool uses.
 
+### A demo writes to no one
+- A site opened to everyone as a demo never sends a real email or text, even once a domain or a text service is connected. Visitors often type an invented address, or someone else's.
+
 ### Better lesson texts
 - Tables, questions that unfold, and one tab per part when the text has several parts.
 - Changing tab no longer moves the page.
