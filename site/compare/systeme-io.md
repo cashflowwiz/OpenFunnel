@@ -109,7 +109,7 @@ Yes, within the limits above. The systeme.io badge stays on your pages and in yo
 
 ### Is there an open source alternative to systeme.io?
 
-That's what OpenFunnel is for. It has the funnels, the checkout, the emails, the affiliates and the courses in one tool, under the MIT license. It never puts its name on your pages.
+That's what OpenFunnel is for. It has the funnels, the checkout, the emails, the affiliates and the courses in one tool, under the MIT-0 license. It never puts its name on your pages.
 
 ### Do I need to know how to code?
 

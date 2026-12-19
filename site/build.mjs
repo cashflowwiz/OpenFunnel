@@ -20,6 +20,8 @@ const ICI = dirname(fileURLToPath(import.meta.url));
 const SITE = 'https://openfunnel.org';
 const DEPOT = 'https://github.com/cashflowwiz/OpenFunnel';
 const LANCER = 'https://extraorbital.dev/connect?app_name=openfunnel&amp;resources=neon';
+// ExtraOrbital pose son badge de lui-même sur ses adresses en eo.live, pas sur un domaine à soi : ici, c'est la page qui le porte.
+const BADGE = '<script src="https://extraorbital.dev/badge.js?v=1" data-eo-badge data-project="openfunnel" data-kind="production" defer></script>';
 const ONGLETS = ['features', 'screens', 'compare', 'updates', 'mission', 'launch'];
 
 const fautes = [];
@@ -132,11 +134,13 @@ function misesAJour() {
 
 // ── Le bas de page ──────────────────────────────────────────────────────────────────────────────────────────
 const colonne = (titre, liens) => `<nav aria-label="${titre}"><b>${titre}</b><ul>${liens.map(([href, nom]) => `<li><a href="${href}"${href.startsWith('https://') ? DEHORS : ''}>${ech(nom)}</a></li>`).join('')}</ul></nav>`;
+const LOGO_X = '<svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.8 3h3.1l-6.8 7.8L22 21h-6.2l-4.9-6.4L5.3 21H2.2l7.3-8.3L2 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.4 4.7H5.6l11.1 14.5z"/></svg>';
 const pied = () => `<footer class="pied"><div class="in">
-  <div class="qui"><a href="/" class="marque"><i></i>OpenFunnel</a><p>Free and open source. Clone it, change it, sell it, resell it.</p></div>
+  <div class="qui"><a href="/" class="marque"><i></i>OpenFunnel</a><p>Free and open source. Clone it, change it, sell it, resell it. No credit needed.</p><a class="compte" href="https://x.com/GulagGlobal"${DEHORS} aria-label="@GulagGlobal on X">${LOGO_X}@GulagGlobal</a></div>
   ${colonne('Features', fonctions.map((p) => [p.chemin, p.name]))}
   ${colonne('OpenFunnel vs.', comparaisons.map((p) => [p.chemin, p.name]))}
-  ${colonne('Project', [['/#updates', 'Updates'], ['/#mission', 'Mission'], [`/f/launch-workshop`, 'Demo funnel'], [DEPOT, 'GitHub'], [`${DEPOT}/blob/main/LICENSE`, 'License'], ['https://github.com/cashflowwiz/OpenSkool', 'OpenSkool'], [LANCER, 'Launch with EO']])}
+  <div class="pile">${colonne('Project', [['/#updates', 'Updates'], ['/#mission', 'Mission'], ['/f/launch-workshop', 'Demo funnel'], [DEPOT, 'GitHub'], [`${DEPOT}/blob/main/LICENSE`, 'License'], ['https://github.com/cashflowwiz/OpenSkool', 'OpenSkool'], [LANCER, 'Launch with EO']])}
+  ${colonne('Also check out', [['https://whoscale.io', 'Whoscale.io'], ['https://ideas.xyz', 'Ideas.xyz']])}</div>
 </div></footer>`;
 
 // ── Monter les pages ────────────────────────────────────────────────────────────────────────────────────────
@@ -181,6 +185,7 @@ function monter(p, css) {
 <link rel="icon" href="/img/icone.svg" type="image/svg+xml">
 <script type="application/ld+json">${JSON.stringify(donnees).replace(/</g, '\\u003c')}</script>
 <style>${style}${css}</style>
+${BADGE}
 </head>
 <body>${barreDe(p.genre)}<main class="in article ${p.genre}">
 <nav class="fil" aria-label="Breadcrumb"><a href="/#${p.genre}">${famille}</a><span aria-hidden="true">/</span><span>${ech(p.name)}</span></nav>
@@ -214,7 +219,7 @@ const maj = misesAJour();
 const cartes = comparaisons.map((p) => `<a class="rival" href="${p.chemin}"><b>OpenFunnel vs ${ech(p.name)}</b><span>${ech(p.from)}</span></a>`).join('\n      ');
 const poser = (html, repere, contenu) => { if (html.split(repere).length !== 2) faute('index.html', `le repère ${repere} doit y être une fois`); return html.replace(repere, () => contenu); };
 let page = poser(poser(poser(accueil, '<!-- updates -->', maj.html), '<!-- rivals -->', cartes), '<!-- footer -->', pied());
-page = page.replace(/src="img\//g, 'src="/img/');
+page = page.replace(/src="img\//g, 'src="/img/').replace('</head>', `${BADGE}\n</head>`);
 for (const p of fonctions) if (!accueil.includes(`href="${p.chemin}"`)) faute('index.html', `aucune carte ne mène à ${p.chemin}`);
 
 const css = lire('article.css');

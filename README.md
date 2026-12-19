@@ -328,15 +328,15 @@ from the smallest plan to the largest one). One page each, seven more platforms 
 | Courses | Unlimited | 1 to unlimited | 3 to 20 | Yes | Yes |
 | Community | Yes | 1 to unlimited | Yes | Through Circle | Yes |
 | Your data | On your account | On their servers | On their servers | On their servers | On their servers |
-| Source code | Open, MIT license | Closed | Closed | Closed | Closed |
+| Source code | Open, MIT-0 license | Closed | Closed | Closed | Closed |
 | Booking calendar | Not yet | 1 to unlimited | Yes | Through Google Calendar or Calendly | Yes |
 | A/B tests | Not yet | 1 to unlimited | Yes | On the $199 plan | Yes |
 | PayPal | Not yet | Yes | Yes | Yes | Yes |
 
 ### License
 
-MIT, see [LICENSE](LICENSE): use it, clone it, change it, sell it, resell it. Keep the license file in the copies, that's the
-only condition. This is an independent project, not affiliated with the services named on this page.
+MIT-0, see [LICENSE](LICENSE): use it, clone it, change it, sell it, resell it. There are no conditions: you don't even have to
+keep the license file. This is an independent project, not affiliated with the services named on this page.
 
 ---
 
@@ -668,12 +668,12 @@ anglais : https://openfunnel.org/#compare
 | Formations | Illimité | 1 à illimité | 3 à 20 | Oui | Oui |
 | Communauté | Oui | 1 à illimité | Oui | Par Circle | Oui |
 | Vos données | Sur votre compte | Sur leurs serveurs | Sur leurs serveurs | Sur leurs serveurs | Sur leurs serveurs |
-| Code source | Ouvert, licence MIT | Fermé | Fermé | Fermé | Fermé |
+| Code source | Ouvert, licence MIT-0 | Fermé | Fermé | Fermé | Fermé |
 | Agenda de rendez-vous | Pas encore | 1 à illimité | Oui | Par Google Agenda ou Calendly | Oui |
 | Tests A/B | Pas encore | 1 à illimité | Oui | Dans le forfait à 199 $ | Oui |
 | PayPal | Pas encore | Oui | Oui | Oui | Oui |
 
 ### Licence
 
-MIT, voir [LICENSE](LICENSE) : utilisez-le, clonez-le, changez-le, vendez-le, revendez-le. Gardez le fichier de licence dans
-les copies, c'est la seule condition. Projet indépendant, sans lien avec les services nommés sur cette page.
+MIT-0, voir [LICENSE](LICENSE) : utilisez-le, clonez-le, changez-le, vendez-le, revendez-le. Il n'y a aucune condition : pas
+même celle de garder le fichier de licence. Projet indépendant, sans lien avec les services nommés sur cette page.

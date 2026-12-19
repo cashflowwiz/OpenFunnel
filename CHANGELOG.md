@@ -4,6 +4,9 @@ Everything published on GitHub, the latest first. OpenFunnel and OpenSkool are t
 
 ## 2026-12-19
 
+### The license is now MIT-0
+- Use it, clone it, change it, sell it, resell it. You no longer have to keep the license file in your copies.
+
 ### One tool, two starts
 - A new site opens with courses and community alone, or with everything. You change your mind whenever you like in *Settings › Tools*, and nothing is deleted either way.
 - Members are now contacts too, with their email choice and the date they joined.

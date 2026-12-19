@@ -113,6 +113,9 @@ thead th a:hover { text-decoration-color: currentColor; }
 .pied { border-top: .5px solid var(--sep); padding: 56px 0 72px; font-size: 14.5px; }
 .pied .in { display: grid; grid-template-columns: 1.35fr 1.35fr 1fr .8fr; gap: 40px; }
 .pied .qui p { margin-top: 14px; max-width: 230px; color: var(--label-2); text-wrap: pretty; }
+.pied .compte { margin-top: 14px; display: inline-flex; align-items: center; gap: 8px; padding: 5px 0; font-weight: 500; }
+.pied .compte:hover { text-decoration: underline; text-underline-offset: 3px; }
+.pied .pile { display: grid; gap: 36px; align-content: start; }
 .pied nav b { font-weight: 600; }
 .pied ul { margin-top: 12px; list-style: none; }
 .pied li a { display: inline-block; padding: 5px 0; line-height: 1.35; color: var(--label-2); }
@@ -148,6 +151,7 @@ code { overflow-wrap: anywhere; font: 500 14px/1.5 ui-monospace, SFMono-Regular,
   .pied .in { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px 24px; }
   .pied .qui { grid-column: 1 / -1; }
   .pied .qui p { max-width: 420px; }
+  .pied .pile { display: contents; }
   .onglets { display: none; }
   .onglets.bas { display: flex; overflow-x: auto; scrollbar-width: none; padding: 4px 10px 12px; position: sticky; top: 60px; z-index: 9; background: var(--bg); }
 }
@@ -265,7 +269,7 @@ code { overflow-wrap: anywhere; font: 500 14px/1.5 ui-monospace, SFMono-Regular,
           <tr><th>Courses</th><td class="nous">Unlimited</td><td>1 to unlimited</td><td>3 to 20</td><td>Yes</td><td>Yes</td></tr>
           <tr><th>Community</th><td class="nous">Yes</td><td>1 to unlimited</td><td>Yes</td><td>Through Circle</td><td>Yes</td></tr>
           <tr><th>Your data</th><td class="nous">On your account</td><td>On their servers</td><td>On their servers</td><td>On their servers</td><td>On their servers</td></tr>
-          <tr><th>Source code</th><td class="nous">Open, MIT license</td><td>Closed</td><td>Closed</td><td>Closed</td><td>Closed</td></tr>
+          <tr><th>Source code</th><td class="nous">Open, MIT-0 license</td><td>Closed</td><td>Closed</td><td>Closed</td><td>Closed</td></tr>
           <tr class="groupe"><th colspan="6">Not yet in OpenFunnel</th></tr>
           <tr><th>Booking calendar</th><td class="nous">Not yet</td><td>1 to unlimited</td><td>Yes</td><td>Through Google Calendar or Calendly</td><td>Yes</td></tr>
           <tr><th>A/B tests</th><td class="nous">Not yet</td><td>1 to unlimited</td><td>Yes</td><td>On the $199 plan</td><td>Yes</td></tr>

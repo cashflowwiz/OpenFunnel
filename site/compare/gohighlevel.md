@@ -66,7 +66,7 @@ OpenFunnel's side counts $20 for an [ExtraOrbital](https://extraorbital.dev/pric
 - **A tool that stays small.** OpenFunnel does [funnels](/features/sales-funnel-builder), payments, emails, courses and a [community](/features/community). There's no phone system or review manager around them.
 - **Data that doesn't expire.** HighLevel closes your access as soon as you cancel, and deletes the data after 90 days.
 - **Pages you keep.** HighLevel says it has no supported way to export a website.
-- **Reselling without a $497 plan.** The MIT license lets you install OpenFunnel for a client, under your brand, at the price you choose.
+- **Reselling without a $497 plan.** The MIT-0 license lets you install OpenFunnel for a client, under your brand, at the price you choose, with no credit to leave in.
 
 ## What you'd lose
 

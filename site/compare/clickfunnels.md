@@ -92,7 +92,7 @@ Neither takes a share of your sales. ClickFunnels' own payment service, Payments
 
 ### Is there a free, open source alternative to ClickFunnels?
 
-Yes, this one. OpenFunnel has the page editor, the funnels, the [order bumps](/features/checkout-order-bumps), the [one-click upsells](/features/one-click-upsells) and the emails, under the MIT license. You can [try a funnel](/f/launch-workshop) without an account.
+Yes, this one. OpenFunnel has the page editor, the funnels, the [order bumps](/features/checkout-order-bumps), the [one-click upsells](/features/one-click-upsells) and the emails, under the MIT-0 license. You can [try a funnel](/f/launch-workshop) without an account.
 
 ### Does ClickFunnels have a free plan?
 
