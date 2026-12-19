@@ -7,6 +7,7 @@ import FormAdmin from '@/components/FormAdmin';
 import Ajout from '@/components/Ajout';
 import Confirmer from '@/components/Confirmer';
 import ChampType from '@/components/studio/contacts/ChampType';
+import ReglagesOutils from '@/components/ReglagesOutils';
 import { creerChamp, enregistrerExpediteur, modifierChamp, supprimerChamp } from './actions';
 import '../contacts/contacts.css';
 
@@ -23,12 +24,12 @@ const BRANCHEMENTS: [string, string, string][] = [
 export default async function Reglages({ searchParams }: { searchParams: Promise<{ onglet?: string }> }) {
   await exigerAdmin();
   const sp = await searchParams;
-  const onglet = ['fields', 'connections'].includes(sp.onglet ?? '') ? sp.onglet! : 'sender';
+  const onglet = ['fields', 'connections', 'tools'].includes(sp.onglet ?? '') ? sp.onglet! : 'sender';
   const [e, champs] = await Promise.all([lireExpediteur(), champsPersonnalises()]);
   return (
     <>
       <div className="entete-page"><h1 className="titre-page">Settings</h1></div>
-      <Onglets base="/studio/reglages" actif={onglet} onglets={[{ id: 'sender', label: 'Sender' }, { id: 'fields', label: 'Custom fields', compte: champs.length }, { id: 'connections', label: 'Connections' }]} />
+      <Onglets base="/studio/reglages" actif={onglet} onglets={[{ id: 'sender', label: 'Sender' }, { id: 'fields', label: 'Custom fields', compte: champs.length }, { id: 'connections', label: 'Connections' }, { id: 'tools', label: 'Tools' }]} />
       {onglet === 'sender' ? (
         <div className="carte pad" style={{ maxWidth: 620 }}>
           <FormAdmin action={enregistrerExpediteur}>
@@ -57,7 +58,7 @@ export default async function Reglages({ searchParams }: { searchParams: Promise
             ))}</div>
           )}
         </>
-      ) : (
+      ) : onglet === 'tools' ? <ReglagesOutils /> : (
         <div className="admin-liste">{BRANCHEMENTS.map(([t, d, h]) => <div key={h} className="carte admin-item"><div className="t"><b>{t}</b><small>{d}</small></div><Link className="btn sm" href={h}>Open</Link></div>)}</div>
       )}
     </>

@@ -5,7 +5,7 @@ upsells, contacts, email broadcasts and sequences, SMS, automations, affiliates,
 and community. One app, one database, your own Stripe or Whop account, no fee added on
 your sales.
 
-**[Launch with EO](https://extraorbital.dev/connect?app_name=openfunnel&resources=neon)** · **[See the page and the screens](https://openfunnel.eo.live)** · **[Try the demo funnel](https://openfunnel.eo.live/f/launch-workshop)**
+**[Launch with EO](https://extraorbital.dev/connect?app_name=openfunnel&resources=neon)** · **[See the page and the screens](https://openfunnel.org)** · **[Try the demo funnel](https://openfunnel.org/f/launch-workshop)**
 
 ![The page editor, with a sales page open](site/img/editeur.webp)
 
@@ -15,6 +15,15 @@ your sales.
 
 ## English
 
+### Mission
+
+I'm ultra bullish on info products. I think info and coaching are going to explode with AI.
+
+I owe this industry a huge amount. Making OpenFunnel, and giving it away free to everyone, is my way of giving back.
+
+**Arnaud Labossière**, who makes OpenFunnel. Co-founder of [Whoscale](https://whoscale.io), contributor to
+[ExtraOrbital](https://extraorbital.dev) and [IDEAS](https://ideas.xyz).
+
 ### What you get
 
 | Module | What it does |
@@ -23,7 +32,7 @@ your sales.
 | **Offers** | One-off prices, subscriptions, payment plans, free trials, setup fees, coupons, sales limit, shipped products; what each offer opens: courses, files, tags, email sequences |
 | **Checkout** | Choice of price, order bumps, discount code, one-click upsell and downsell on the card just used, a single receipt, a page where buyers change their card or end their subscription |
 | **Sales** | Orders, full or partial refunds (access and commissions follow), subscriptions, failed payments, disputes, CSV export |
-| **Contacts** | One record per person with their whole history; tags, custom fields, notes, search, CSV import |
+| **Contacts** | One record per person, members included, with their whole history; tags, custom fields, notes, search, CSV import |
 | **Emails** | Broadcasts to everyone, some tags or the result of a filter, now or later; sequences with delays, sending days and hours; opens, clicks, one-click unsubscribe; emails that stop when the person buys |
 | **SMS** (Twilio) | Broadcasts, messages in sequences and automations, a two-way inbox, STOP and START handled, sending hours by country |
 | **Automations** | A trigger, then emails, texts, tags, waits, conditions, goals, course access, calls to other tools; four templates to start from |
@@ -34,6 +43,11 @@ your sales.
 
 How the pieces fit: everything a person does (signs up, buys, opens an email, finishes a lesson) is written as an event
 on their record, and sequences, automations, affiliates and webhooks all react to the same events.
+
+**Start with what you need.** At setup, choose *Courses and community* or *Everything*, and change your mind whenever you
+like in *Settings › Tools*. The members area alone has its own, lighter admin; the day you turn everything on, your members
+are added to your contacts. Nothing is deleted either way. [OpenSkool](https://github.com/cashflowwiz/OpenSkool) is this
+same software, set to start with courses and community.
 
 Stack: Next.js 16 (App Router), React 19, Postgres. The interface is in English; code and comments are in French.
 
@@ -62,10 +76,11 @@ The first visit opens `/installation`, in four steps:
 
 1. **Account**: the setup code printed in the terminal (`ABCD-EFGH`), then your name and email. You become the administrator.
 2. **Brand**: name, logo, colour, support email, footer links.
-3. **Content**: two demo courses, or start empty.
+3. **What to start with**: courses and community, or everything; and two sample courses if you want them.
 4. **Payment**: connect Stripe or Whop now, or later.
 
-You then land on the dashboard, where *Get started* lists what is left to set. If the code is lost: locally, restart
+You then land on the dashboard, where *Get started* lists what is left to set (with courses and community alone, on the
+admin of the members area). If the code is lost: locally, restart
 `npm run dev`; online, read the server log, or set `SETUP_TOKEN` (8 characters or more) and restart.
 
 ### 3. Put it online with ExtraOrbital (recommended)
@@ -122,7 +137,8 @@ port 3000: login cookies are HTTPS-only.
 2. Import the project and set the variables of `.env.example`, replacing every `{…}` template with a real value:
    `SITE_URL`, `POSTGRES_URL` or `DATABASE_URL`, `REGLAGES_CLE` (`openssl rand -hex 32`), `MAIL_FROM` with
    `RESEND_API_KEY` or your own SES keys, and `CRON_SECRET`.
-3. Deploy, then read the setup code in the function logs (or set `SETUP_TOKEN` beforehand).
+3. On Vercel's free plan, delete `vercel.json`: it asks for a call every minute (see 5), which that plan refuses.
+4. Deploy, then read the setup code in the function logs (or set `SETUP_TOKEN` beforehand).
 
 ### 5. The background runner
 
@@ -132,9 +148,10 @@ Sequences, scheduled broadcasts, automation waits and subscription follow-ups ru
 - **ExtraOrbital**: `CRON_SECRET` and the call every minute are set for you at each deploy.
 - **Another host that puts the app to sleep** (Vercel and other serverless hosts): set `CRON_SECRET`, and have a scheduler call
   `https://your-site/api/cron` every minute with the header `Authorization: Bearer <CRON_SECRET>`. `vercel.json`
-  already asks Vercel for it; check that your plan allows one call per minute.
+  already asks Vercel for it, on a paid plan.
 
-Without one of them, nothing scheduled leaves.
+Without one of them, nothing scheduled leaves. With courses and community alone and nothing waiting, these calls only look
+at the database once an hour, so a database that sleeps between two visits is left asleep.
 
 ### 6. Connect your services
 
@@ -244,8 +261,9 @@ npm run build        # production build
 | `src/app/f`, `src/app/paiement` | Public funnel pages, payment pages |
 | `src/lib/studio` | The rules of each module; `evenements.ts` is the event journal, `taches.ts` the background jobs |
 | `db/*.sql` | The schema, applied at start-up when it changes; every file can be replayed |
+| `src/lib/edition.ts` | What a new site starts with: everything here, courses and community in OpenSkool. The rest of the code is the same in both repositories; changes are made here |
 | `design-system/` | Colours, type, spacing and the rule of each component |
-| `site/` | The presentation page, online at https://openfunnel.eo.live |
+| `site/` | The presentation page, online at https://openfunnel.org |
 
 Another payment provider: write the object described in `src/lib/studio/ventes/fournisseurs/types.ts`, with `essai.ts`,
 `stripe.ts` and `whop.ts` as models.
@@ -282,6 +300,7 @@ What is there, and what is not yet: **done**, **partly** or **to do**.
 
 **Courses and community**
 - Courses, progress, comments, community with polls, private messages, leaderboards: *Done.*
+- Courses and community alone, everything else turned on later: *Done.*
 - Quizzes and certificates: *To do.*
 - Lessons released over time: *To do.*
 
@@ -322,6 +341,16 @@ MIT, see [LICENSE](LICENSE). This is an independent project, not affiliated with
 
 ## Français
 
+### La mission
+
+Je suis ultra bullish sur l'info. Je pense que l'info et le coaching vont exploser avec l'IA.
+
+Je dois énormément à cette industrie. Fabriquer OpenFunnel et le donner gratuitement à tout le monde, c'est ma manière de
+lui rendre ce qu'elle m'a apporté.
+
+**Arnaud Labossière**, qui fabrique OpenFunnel. Cofondateur de [Whoscale](https://whoscale.io), contributeur
+d'[ExtraOrbital](https://extraorbital.dev) et d'[IDEAS](https://ideas.xyz).
+
 ### Ce que vous obtenez
 
 | Module | Ce qu'il fait |
@@ -330,7 +359,7 @@ MIT, see [LICENSE](LICENSE). This is an independent project, not affiliated with
 | **Offers** | Paiement unique, abonnement, paiement en plusieurs fois, essai gratuit, frais de départ, codes de réduction, nombre de places, produits à expédier ; ce que l'offre ouvre : formations, fichiers, tags, séquences d'e-mails |
 | **Checkout** | Choix du prix, order bumps, code de réduction, upsell et downsell en un clic sur la carte qui vient de servir, un seul reçu, une page où le client change sa carte ou arrête son abonnement |
 | **Sales** | Commandes, remboursements complets ou partiels (accès et commissions suivent), abonnements, paiements refusés, litiges, export CSV |
-| **Contacts** | Une fiche par personne avec toute son histoire ; tags, champs personnalisés, notes, recherche, import CSV |
+| **Contacts** | Une fiche par personne, membres compris, avec toute son histoire ; tags, champs personnalisés, notes, recherche, import CSV |
 | **Emails** | Envois à tous, à des tags ou au résultat d'un filtre, tout de suite ou plus tard ; séquences avec délais, jours et heures d'envoi ; ouvertures, clics, désinscription en un clic ; arrêt quand la personne achète |
 | **SMS** (Twilio) | Envois groupés, messages dans les séquences et les automatisations, boîte de réception, STOP et START gérés, heures d'envoi par pays |
 | **Automations** | Un déclencheur, puis e-mails, SMS, tags, attentes, conditions, objectifs, accès aux formations, appels à d'autres outils ; quatre modèles pour commencer |
@@ -342,6 +371,12 @@ MIT, see [LICENSE](LICENSE). This is an independent project, not affiliated with
 Comment tout se branche : chaque chose qu'une personne fait (s'inscrire, acheter, ouvrir un e-mail, finir une leçon) s'écrit
 comme un événement sur sa fiche ; les séquences, les automatisations, l'affiliation et les webhooks réagissent aux mêmes
 événements.
+
+**Commencez par ce qu'il vous faut.** À l'installation, choisissez *Courses and community* (les formations et la communauté)
+ou *Everything* (tout), et changez d'avis quand vous voulez dans *Settings › Tools*. L'espace membre seul a sa propre
+administration, plus légère ; le jour où vous ouvrez tout, vos membres entrent dans vos contacts. Rien n'est effacé, dans un
+sens comme dans l'autre. [OpenSkool](https://github.com/cashflowwiz/OpenSkool) est ce même logiciel, réglé pour démarrer
+avec les formations et la communauté.
 
 Technique : Next.js 16, React 19, Postgres. L'interface est en anglais ; le code et ses commentaires sont en français.
 
@@ -370,10 +405,11 @@ La première visite ouvre `/installation`, en quatre étapes :
 
 1. **Compte** : le code d'installation affiché dans le terminal (`ABCD-EFGH`), puis votre nom et votre e-mail. Vous devenez administrateur.
 2. **Marque** : nom, logo, couleur, e-mail de support, liens du pied de page.
-3. **Contenu** : deux formations de démonstration, ou rien.
+3. **Point de départ** : les formations et la communauté, ou tout ; et deux formations d'exemple si vous les voulez.
 4. **Paiement** : brancher Stripe ou Whop tout de suite, ou plus tard.
 
-Vous arrivez ensuite sur le tableau de bord, où *Get started* liste ce qui reste à régler. Code perdu : en local, relancez
+Vous arrivez ensuite sur le tableau de bord, où *Get started* liste ce qui reste à régler (avec les formations et la
+communauté seules, sur l'administration de l'espace membre). Code perdu : en local, relancez
 `npm run dev` ; en ligne, relisez le journal du serveur, ou posez `SETUP_TOKEN` (8 caractères ou plus) et redémarrez.
 
 ### 3. Mettre en ligne avec ExtraOrbital (recommandé)
@@ -433,7 +469,8 @@ Traefik) : les cookies de connexion ne passent qu'en HTTPS.
 2. Importez le projet et posez les variables de `.env.example`, en remplaçant chaque modèle `{…}` par une vraie valeur :
    `SITE_URL`, `POSTGRES_URL` ou `DATABASE_URL`, `REGLAGES_CLE` (`openssl rand -hex 32`), `MAIL_FROM` avec
    `RESEND_API_KEY` ou vos propres clés SES, et `CRON_SECRET`.
-3. Déployez, puis lisez le code d'installation dans les journaux des fonctions (ou posez `SETUP_TOKEN` avant).
+3. Avec la formule gratuite de Vercel, supprimez `vercel.json` : il demande un appel par minute (voir 5), qu'elle refuse.
+4. Déployez, puis lisez le code d'installation dans les journaux des fonctions (ou posez `SETUP_TOKEN` avant).
 
 ### 5. Les tâches de fond
 
@@ -443,9 +480,10 @@ Les séquences, les envois programmés, les attentes des automatisations et le s
 - **ExtraOrbital** : `CRON_SECRET` et l'appel de chaque minute sont posés pour vous à chaque mise en ligne.
 - **Un autre hébergeur qui endort l'application** (Vercel et les autres « serverless ») : posez `CRON_SECRET`, et faites appeler
   `https://votre-site/api/cron` chaque minute avec l'en-tête `Authorization: Bearer <CRON_SECRET>`. `vercel.json` le
-  demande déjà à Vercel ; vérifiez que votre formule permet un appel par minute.
+  demande déjà à Vercel, avec une formule payante.
 
-Sans l'un d'eux, rien de ce qui est programmé ne part.
+Sans l'un d'eux, rien de ce qui est programmé ne part. Avec les formations et la communauté seules, et quand rien n'attend,
+ces appels ne regardent la base qu'une fois par heure : une base qui s'endort entre deux visites reste endormie.
 
 ### 6. Brancher vos services
 
@@ -561,8 +599,9 @@ npm run build        # construction de production
 | `src/app/f`, `src/app/paiement` | Pages publiques des tunnels, pages de paiement |
 | `src/lib/studio` | Les règles de chaque module ; `evenements.ts` est le journal des événements, `taches.ts` les tâches de fond |
 | `db/*.sql` | Le schéma, appliqué au démarrage quand il change ; chaque fichier peut être rejoué |
+| `src/lib/edition.ts` | Ce qu'un site neuf ouvre : tout ici, les formations et la communauté dans OpenSkool. Le reste du code est le même dans les deux dépôts ; les changements se font ici |
 | `design-system/` | Couleurs, typographie, espacements et la règle de chaque composant |
-| `site/` | La page de présentation, en ligne sur https://openfunnel.eo.live |
+| `site/` | La page de présentation, en ligne sur https://openfunnel.org |
 
 Un autre moyen de paiement : écrivez l'objet décrit dans `src/lib/studio/ventes/fournisseurs/types.ts`, sur le modèle de
 `essai.ts`, `stripe.ts` et `whop.ts`.
@@ -599,6 +638,7 @@ Ce qui est là, et ce qui n'y est pas encore : **fait**, **en partie** ou **à f
 
 **Formations et communauté**
 - Formations, progression, commentaires, communauté avec sondages, messages privés, classement : *Fait.*
+- Les formations et la communauté seules, le reste ouvert plus tard : *Fait.*
 - Quiz et certificats : *À faire.*
 - Leçons ouvertes au fil du temps : *À faire.*
 

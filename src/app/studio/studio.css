@@ -8,7 +8,8 @@
 .studio-liens a:hover { background: var(--fill-2); color: var(--label); }
 .studio-liens a[aria-current="page"] { background: var(--fill); color: var(--label); }
 .studio-espace { height: 32px; font-size: 13px; padding: 0 12px; }
-.page.studio { max-width: 1320px; }
+/* Sous la barre de l'espace membre, quand il est seul, les pages gardent la largeur de l'espace. */
+.studio-nav ~ .page.studio { max-width: 1320px; }
 @media (max-width: 900px) {
   .studio-nav .logo { display: none; }
   .studio-liens { margin-left: 0; }

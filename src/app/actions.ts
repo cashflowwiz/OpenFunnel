@@ -9,6 +9,7 @@ import { produitsAccessibles } from '@/lib/contenu';
 import { limiter, contientLien } from '@/lib/securite';
 import { notifier } from '@/lib/notifications';
 import { emettre } from '@/lib/studio/evenements';
+import { accueilAdmin } from '@/lib/outils';
 import { lireLiens, lireLieux, lirePhoto } from '@/lib/profil';
 
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
@@ -161,5 +162,5 @@ export async function basculerVueClient(form: FormData): Promise<void> {
   if (allumer) jar.set(COOKIE_VUE_CLIENT, '1', { httpOnly: true, secure: EN_PROD, sameSite: 'lax', path: '/', maxAge: 30 * 86400 });
   else jar.delete(COOKIE_VUE_CLIENT);
   revalidatePath('/', 'layout');
-  redirect(allumer ? '/accueil' : '/studio');
+  redirect(allumer ? '/accueil' : await accueilAdmin());
 }

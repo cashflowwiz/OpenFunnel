@@ -3,14 +3,19 @@
 import { FOURNISSEURS, adresseWebhook } from '@/lib/paiements';
 import { dernierEvenement } from '@/lib/paiements/commandes';
 import { reglagePose } from '@/lib/reglages';
+import { studioOuvert } from '@/lib/outils';
 import { ilYa } from '@/lib/format';
 import FormAdmin from './FormAdmin';
 import Copier from './Copier';
 import { enregistrerFournisseur } from '@/app/admin/actions';
 
-/** `ventes` : les réglages des tunnels, où la clé d'API est nécessaire pour encaisser. */
+/** `ventes` : les réglages des tunnels, où la clé d'API est nécessaire pour encaisser. Quand le site n'ouvre que l'espace
+ *  membre, ce qui ne sert qu'aux tunnels ne s'affiche pas. */
 export default async function ReglagesPaiements({ seul, ventes }: { seul?: string; ventes?: boolean }) {
-  const liste = FOURNISSEURS.filter((f) => !seul || f.id === seul);
+  const studio = await studioOuvert();
+  const liste = FOURNISSEURS.filter((f) => !seul || f.id === seul).map((f) => (studio
+    ? { ...f, evenements: [...f.evenements, ...f.evenementsVentes] }
+    : { ...f, permissions: undefined, reglages: f.reglages.filter((r) => !r.ventes) }));
   const etats = await Promise.all(liste.map(async (f) => ({
     poses: await Promise.all(f.reglages.map((r) => reglagePose(r.nom))),
     dernier: await dernierEvenement(f.id),

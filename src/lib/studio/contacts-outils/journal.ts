@@ -11,7 +11,7 @@ const TABLES: Record<string, [string, string]> = {
 const UUID = /^[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}$/i;
 
 /** D'où vient un contact, en clair : le nom du formulaire ou de la page, sinon la façon dont il est entré. */
-export const direSource = (s: string): string => ({ import: 'Imported file', manual: 'Added by hand', optin: 'Form', checkout: 'Order', sms: 'Incoming SMS' })[s] ?? s;
+export const direSource = (s: string): string => ({ import: 'Imported file', manual: 'Added by hand', member: 'Members area', optin: 'Form', checkout: 'Order', sms: 'Incoming SMS' })[s] ?? s;
 
 export interface LigneJournal { id: number; titre: string; detail: string | null; at: string; note: boolean }
 

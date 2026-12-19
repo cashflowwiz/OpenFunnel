@@ -49,6 +49,15 @@ A form field: the label above (`champ > span`, 13px, 600, `label-2`), the field,
 - Fields stack with 16px between them (`form`); two side by side: `grille-2`, one column on phones.
 - A form that comes back with an error keeps everything typed (`garderSaisie`); it only clears once saved.
 
+## Choice cards
+
+`choix-cartes`: one choice among a few that each need a sentence.
+
+- A radio button, a title in 600 and one sentence in `label-2`, in a card with a `sep` border; the chosen one has a
+  `tint` border. The whole card can be clicked.
+- 220px at least each, side by side when there is room, one under the other on phones.
+- Examples: the goal of a funnel, what a site opens at setup and in its settings.
+
 ## Message
 
 The answer of a form, under or above it: `message ok` (`green-soft`), `message erreur` (`red-soft`), `message info`
@@ -100,6 +109,7 @@ for 20px of padding).
 A course on the home page: a 16:9 cover with the title written on it, the title, a description of two lines at
 most, then progress (`carte produit`).
 
+- A title longer than 16 characters is written smaller on the cover (30px instead of 40px, class `longue`), on balanced lines.
 - With access: a progress bar (`barre`, `fill` track, `tint` fill) and the caption "3 / 8 lessons · 38 %".
 - Without access: a blurred cover with a padlock, and the link "See the program →" (`verrouille`).
 - Not published yet: a "Coming soon" badge.
@@ -119,6 +129,8 @@ title and gallery, then the card, then the text.
 
 - The gallery (`galerie-vente`) shows one view at 16:9, the video first. Thumbnails appear from two items; the one
   shown is ringed. An image is never cropped in the large view: the sides are filled with `fill`.
+- Every embedded player carries `color-scheme: light`: in dark mode, the browser otherwise paints the bars around a
+  video wider than 16:9 in white.
 - Nothing empty: no video, no image, no creator or no price, and the block is gone.
 - One primary action: the button of the card. With a Whop checkout in the page, it leads to it.
 
@@ -147,6 +159,14 @@ background and `on-tint` text, to spot the creator at a glance (`src/components/
 One or two words of state next to a name: `badge` (`fill`), and its tones `violet` (creator, free preview), `vert` (active),
 `orange` (late), `rouge` (gone). A tone means something, never decoration. While the interface is black and white
 the tones differ only by grey strength: the word carries the meaning.
+
+## Chart
+
+`graph`: one value per day, week or month, as bars in `tint`.
+
+- The date is under each bar, its value on top when the bar is pointed at; the last bar always shows its value.
+- On phones every bar stays inside the card: one date in five by day, one in three by week, and the value of a bar
+  when it is touched.
 
 ## Empty state
 

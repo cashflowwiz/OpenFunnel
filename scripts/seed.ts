@@ -7,6 +7,7 @@ import { appliquerCommande } from '../src/lib/paiements/commandes';
 import { creerUtilisateur } from '../src/lib/comptes';
 import { commande } from '../tests/fabrique';
 import { contenuDemo } from '../src/lib/demo';
+import { DEPART } from '../src/lib/edition';
 import { demoStudio } from './demo-studio';
 
 const enLigne = Boolean(process.env.DATABASE_URL || process.env.POSTGRES_URL);
@@ -62,6 +63,9 @@ async function main() {
     await appliquerCommande(o, true);
     i++;
   }
+  // Studio ouvert, ces clients sont aussi des contacts : ils datent de leur premier achat, pas d'aujourd'hui.
+  await q(`update contacts c set created_at = o.le from (select user_id, min(first_paid_at) as le from orders group by user_id) o where o.user_id = c.user_id`);
+  await q(`update events e set at = c.created_at from contacts c where c.id = e.contact_id and e.type = 'contact.created'`);
   // Un membre de démonstration avec de la progression et des commentaires.
   const [camille] = await q<{ id: string }>(`select id from users where email = 'camille@example.com'`);
   const lecons = await q<{ id: string }>(`select l.id from lessons l join products p on p.id = l.product_id where p.slug = 'launch-your-offer' order by (select position from sections s where s.id = l.section_id), l.position limit 3`);
@@ -126,7 +130,7 @@ async function main() {
                a_lu_at = case when a = $2 then now() else now() - interval '10 minutes' end,
                b_lu_at = case when b = $2 then now() else now() - interval '10 minutes' end where id = $1`, [c.id, hugo.id]);
   }
-  await demoStudio();
+  if (DEPART === 'tout') await demoStudio();
   console.log(`Demo ready: ${prenoms.length} fake customers, creator ${admin}.`);
   process.exit(0);
 }

@@ -151,6 +151,30 @@ async function lierCompte(c: Contact): Promise<void> {
   await q(`update contacts set user_id = u.id from users u where contacts.id = $1 and u.email = $2`, [c.id, c.email]);
 }
 
+// ── Les membres de l'espace ─────────────────────────────────────────────────────
+// Un membre est aussi un contact dès que le studio est ouvert (src/lib/outils.ts).
+export const SOURCE_MEMBRE = 'member';
+
+// Ceux qui étaient déjà là entrent tous d'un coup, quand le studio s'ouvre : avec leur date d'arrivée et leur choix pour
+// les e-mails, et sans rien déclencher (ni automatisation ni message), puisqu'ils ne viennent pas d'arriver. Un membre a
+// au moins un achat ou un accès offert : un compte sans accès peut porter une adresse jamais vérifiée.
+export async function reprendreMembres(): Promise<number> {
+  await q(`update contacts c set user_id = u.id from users u where c.user_id is null and c.deleted_at is null and c.email = u.email`);
+  const r = await q(
+    `with neufs as (
+       insert into contacts (email, first_name, last_name, source, user_id, token, email_status, created_at)
+       select u.email,
+         left(coalesce(nullif(trim(u.prenom), ''), nullif(split_part(trim(u.name), ' ', 1), '')), 80),
+         left(coalesce(nullif(trim(u.nom), ''), nullif(trim(substr(trim(u.name), length(split_part(trim(u.name), ' ', 1)) + 1)), '')), 80),
+         $1, u.id, replace(gen_random_uuid()::text || gen_random_uuid()::text, '-', ''),
+         case when u.email_notifications then 'active' else 'unsubscribed' end, u.created_at
+       from users u where not u.is_admin and exists (select 1 from orders o where o.user_id = u.id)
+       on conflict (email) do nothing returning id, created_at)
+     insert into events (contact_id, type, data, at)
+     select id, 'contact.created', jsonb_build_object('source', $1::text), created_at from neufs returning id`, [SOURCE_MEMBRE]);
+  return r.length;
+}
+
 // ── Tags ─────────────────────────────────────────────────────────────────────────────────────────────────────
 export interface Tag { id: string; name: string }
 

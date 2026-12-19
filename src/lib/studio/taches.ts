@@ -8,10 +8,12 @@
 // sa suite : la fin du tour ne touche que la ligne qu'il tient encore (locked_until).
 //
 // Qui exécute : src/instrumentation.ts toutes les 10 secondes sur un serveur qui tourne en continu, la route
-// /api/cron sur un hébergeur sans processus permanent, et après chaque requête qui en a planifié une (bientot()).
+// /api/cron sur un hébergeur sans processus permanent (passage(), ci-dessous), et après chaque requête qui en a planifié
+// une (bientot()).
 import 'server-only';
 import { after } from 'next/server';
-import { q } from '../db';
+import { q, one } from '../db';
+import { studioOuvert } from '../outils';
 
 export type Gestionnaire = (payload: Record<string, unknown>) => Promise<void>;
 type Module = { taches: Record<string, Gestionnaire> };
@@ -31,6 +33,7 @@ const REPRISES_S = [60, 300, 1800, 7200, 43200];
 
 export async function planifier(kind: string, payload: Record<string, unknown> = {}, quand: Date = new Date(), cle?: string): Promise<void> {
   if (!/^[a-z]+\.[a-z_]+$/.test(kind) || !MODULES[kind.split('.')[0]]) throw new Error(`Unknown task: ${kind}`);
+  reveiller();
   if (cle) {
     await q(`insert into jobs (kind, payload, run_at, cle) values ($1, $2, $3, $4)
              on conflict (cle) where done_at is null do update set kind = excluded.kind, payload = excluded.payload, run_at = excluded.run_at,
@@ -47,8 +50,20 @@ export async function annuler(cle: string): Promise<void> {
   await q(`delete from jobs where cle = $1 and done_at is null`, [cle]);
 }
 
-const g = globalThis as unknown as { __tachesTour?: { fin: Promise<Bilan>; limite: number }; __tachesEncore?: boolean };
+const g = globalThis as unknown as { __tachesTour?: { fin: Promise<Bilan>; limite: number }; __tachesEncore?: boolean; __tachesRepos?: number };
 interface Bilan { faites: number; echecs: number }
+
+// Le passage régulier. Quand le site n'ouvre que l'espace membre et que rien n'attend, il ne regarde la base qu'une fois
+// par heure : une base qui s'endort entre deux visites (Neon, par exemple) n'est pas réveillée chaque minute pour rien.
+const REPOS_MS = 3600_000;
+export async function passage(dureeMaxMs?: number): Promise<Bilan> {
+  if (Date.now() < (g.__tachesRepos ?? 0)) return { faites: 0, echecs: 0 };
+  const b = await executerTaches(dureeMaxMs);
+  const calme = !(await studioOuvert()) && !(await one(`select 1 from jobs where done_at is null limit 1`));
+  g.__tachesRepos = calme ? Date.now() + REPOS_MS : 0;
+  return b;
+}
+export function reveiller(): void { g.__tachesRepos = 0; }
 
 // Lance l'exécutant juste après la réponse, quand on est dans une requête ; ailleurs (tâche, script), le tour suivant
 // de l'exécutant s'en charge.

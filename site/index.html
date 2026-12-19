@@ -7,8 +7,8 @@
 <meta name="description" content="OpenFunnel is an open-source platform to market and sell online: funnels with one-click upsells, emails, texts, automations, affiliates and a members area. No monthly plan, no fee added on your sales.">
 <meta property="og:title" content="OpenFunnel">
 <meta property="og:description" content="An open-source platform to market and sell online, on your own account.">
-<meta property="og:image" content="https://openfunnel.eo.live/img/partage.jpg">
-<meta property="og:url" content="https://openfunnel.eo.live">
+<meta property="og:image" content="https://openfunnel.org/img/partage.jpg">
+<meta property="og:url" content="https://openfunnel.org">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <style>
@@ -26,7 +26,7 @@
     --shadow: 0 0 0 .5px rgba(255,255,255,.08); color-scheme: dark; }
 }
 * { box-sizing: border-box; margin: 0; padding: 0; }
-html { background: var(--bg); }
+html { background: var(--bg); scrollbar-gutter: stable; }
 body { color: var(--label); font: 400 16px/1.55 var(--font); -webkit-font-smoothing: antialiased; letter-spacing: -.01em; }
 a { color: inherit; text-decoration: none; }
 .in { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
@@ -80,6 +80,11 @@ tbody tr + tr td, tbody tr + tr th { border-top: .5px solid var(--sep); }
 tbody th { font-weight: 500; }
 td.nous { font-weight: 600; }
 tr.groupe th { padding-top: 26px; font: 700 13px/1 var(--font); text-transform: uppercase; letter-spacing: .06em; color: var(--label-3); }
+.mission { margin-top: 28px; max-width: 680px; font-size: 22px; line-height: 1.5; text-wrap: pretty; }
+.mission p + p { margin-top: 20px; }
+.mission .signature { margin-top: 36px; font-size: 16px; line-height: 1.55; color: var(--label-2); }
+.mission .signature b { display: block; font: 600 17px/1.5 var(--display); letter-spacing: -.015em; color: var(--label); }
+.mission a { color: var(--label); font-weight: 500; text-decoration: underline; text-underline-offset: 3px; }
 .etapes { margin-top: 44px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; counter-reset: e; }
 .etape { background: var(--surface); border-radius: 16px; padding: 24px; box-shadow: var(--shadow); counter-increment: e; position: relative; }
 .ouvrir { position: absolute; top: 24px; right: 24px; width: 30px; height: 30px; border-radius: 999px; display: grid; place-items: center; background: var(--fill); color: var(--label); transition: background .15s, transform .15s; }
@@ -110,6 +115,7 @@ code { overflow-wrap: anywhere; font: 500 14px/1.5 ui-monospace, SFMono-Regular,
   .tete { padding: 40px 0 36px; }
   .apres-ecran { margin-top: 56px; }
   .tete p { font-size: 17px; }
+  .mission { font-size: 19px; }
   .panneau { padding: 40px 0 72px; }
 }
 @media (min-width: 641px) { .onglets.bas { display: none; } }
@@ -123,6 +129,7 @@ code { overflow-wrap: anywhere; font: 500 14px/1.5 ui-monospace, SFMono-Regular,
       <a href="#fonctions" role="tab">Features</a>
       <a href="#ecrans" role="tab">Screens</a>
       <a href="#comparer" role="tab">Compare</a>
+      <a href="#mission" role="tab">Mission</a>
       <a href="#lancer" role="tab">Launch</a>
     </nav>
     <a class="btn petit lancer" data-eo href="https://extraorbital.dev/connect?app_name=openfunnel&amp;resources=neon">Launch with EO</a>
@@ -133,6 +140,7 @@ code { overflow-wrap: anywhere; font: 500 14px/1.5 ui-monospace, SFMono-Regular,
   <a href="#fonctions" role="tab">Features</a>
   <a href="#ecrans" role="tab">Screens</a>
   <a href="#comparer" role="tab">Compare</a>
+  <a href="#mission" role="tab">Mission</a>
   <a href="#lancer" role="tab">Launch</a>
 </nav>
 
@@ -143,7 +151,7 @@ code { overflow-wrap: anywhere; font: 500 14px/1.5 ui-monospace, SFMono-Regular,
     <p>OpenFunnel is an open-source platform to market and sell online: funnels with one-click upsells, emails, texts, automations, affiliates and a members area. No monthly plan, no fee added on your sales.</p>
     <div class="actions">
       <div class="duo"><a class="btn grand" data-eo href="https://extraorbital.dev/connect?app_name=openfunnel&amp;resources=neon">Launch with EO</a><a class="btn grand second" href="https://github.com/cashflowwiz/OpenFunnel"><svg width="20" height="20" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>View on GitHub</a></div>
-      <small>Or <a href="https://openfunnel.eo.live/f/launch-workshop">buy something in the demo funnel</a>, with a test card.</small>
+      <small>Or <a href="https://openfunnel.org/f/launch-workshop">buy something in the demo funnel</a>, with a test card.</small>
     </div>
 </div>
 <div class="ecran"><img src="img/editeur.webp" width="2560" height="1600" alt="The OpenFunnel page editor, with a sales page open"></div>
@@ -162,7 +170,7 @@ code { overflow-wrap: anywhere; font: 500 14px/1.5 ui-monospace, SFMono-Regular,
       <div class="fonction"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg></span><b>SMS</b><p>Texts from your Twilio account, a two-way inbox, STOP handled, and sending hours for each country.</p></div>
       <div class="fonction"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="18" r="3"/><path d="M6 9v6a3 3 0 0 0 3 3h6"/></svg></span><b>Automations</b><p>A trigger, then emails, texts, tags, waits, conditions and goals. Webhooks tell your other tools.</p></div>
       <div class="fonction"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></span><b>Affiliates</b><p>A link and a space for each affiliate. Commissions on sales and renewals, lowered when you refund.</p></div>
-      <div class="fonction"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></span><b>Courses and community</b><p>Lessons, progress, comments, a feed with polls, private messages and leaderboards.</p></div>
+      <div class="fonction"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></span><b>Courses and community</b><p>Lessons, progress, comments, a feed with polls, private messages and leaderboards. Start with this alone if you like.</p></div>
     </div>
   </section>
 
@@ -213,6 +221,15 @@ code { overflow-wrap: anywhere; font: 500 14px/1.5 ui-monospace, SFMono-Regular,
     </div>
   </section>
 
+  <section class="panneau" id="mission" role="tabpanel">
+    <h2>I&rsquo;m ultra bullish on info products.</h2>
+    <div class="mission">
+      <p>I think info and coaching are going to explode with AI.</p>
+      <p>I owe this industry a huge amount. Making OpenFunnel, and giving it away free to everyone, is my way of giving back.</p>
+      <p class="signature"><b>Arnaud Labossière</b>I make OpenFunnel. I&rsquo;m the co-founder of <a href="https://whoscale.io" target="_blank" rel="noopener">Whoscale</a>, and a contributor to <a href="https://extraorbital.dev" target="_blank" rel="noopener">ExtraOrbital</a> and <a href="https://ideas.xyz" target="_blank" rel="noopener">IDEAS</a>.</p>
+    </div>
+  </section>
+
   <section class="panneau" id="lancer" role="tabpanel">
     <h2>Online in a few minutes.</h2>
     <p class="chapo">OpenFunnel is built to run on ExtraOrbital, which hosts the site, its database and its emails.</p>
@@ -230,11 +247,13 @@ code { overflow-wrap: anywhere; font: 500 14px/1.5 ui-monospace, SFMono-Regular,
 
 <script>
 (function () {
-  var ids = ['fonctions', 'ecrans', 'comparer', 'lancer'];
+  var ids = ['fonctions', 'ecrans', 'comparer', 'mission', 'lancer'];
   function montrer(id) {
     if (ids.indexOf(id) < 0) id = 'fonctions';
     ids.forEach(function (x) { document.getElementById(x).classList.toggle('ouvert', x === id); });
     document.querySelectorAll('.onglets a').forEach(function (a) { a.setAttribute('aria-selected', a.getAttribute('href') === '#' + id ? 'true' : 'false'); });
+    var bas = document.querySelector('.onglets.bas'), o = bas.querySelector('[aria-selected="true"]');
+    bas.scrollLeft = o.offsetLeft - (bas.clientWidth - o.offsetWidth) / 2;
   }
   // Un onglet s'ouvre en haut de la page, sans sauter à l'ancre.
   document.addEventListener('click', function (e) {

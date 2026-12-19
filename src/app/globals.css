@@ -177,7 +177,7 @@ html:has(a[role="tab"]) { scrollbar-gutter: stable; }
 .produit:hover { transform: translateY(-2px); }
 .couverture { position: relative; aspect-ratio: 16 / 9; background: var(--cover); overflow: hidden; }
 .couverture img { width: 100%; height: 100%; object-fit: cover; }
-.couverture .lettre { position: absolute; inset: 0; display: grid; place-items: center; color: rgba(255,255,255,.92); font: 700 40px/1 var(--font-display); letter-spacing: -.03em; padding: 0 20px; text-align: center; }
+.couverture .lettre { position: absolute; inset: 0; display: grid; place-items: center; color: rgba(255,255,255,.92); font: 700 40px/1 var(--font-display); letter-spacing: -.03em; padding: 0 20px; text-align: center; text-wrap: balance; }
 /* Le titre reste écrit sur l'image de couverture. */
 .couverture img + .lettre { background: rgba(0,0,0,.30); color: #fff; text-shadow: 0 2px 18px rgba(0,0,0,.6); }
 .produit.verrouille .couverture-img, .produit.verrouille .couverture .lettre { filter: blur(6px) saturate(.7); transform: scale(1.06); }
@@ -361,10 +361,10 @@ table.tableau { width: 100%; border-collapse: collapse; font-size: 14px; }
 .graph { padding: 18px 18px 12px; }
 .graph h3 { font-size: 14px; font-weight: 600; margin-bottom: 14px; }
 .colonnes { display: grid; grid-template-columns: repeat(12, 1fr); gap: 8px; align-items: end; height: 180px; }
-.colonne { display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100%; gap: 6px; }
+.colonne { display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100%; gap: 6px; min-width: 0; }
 .colonne i { display: block; width: 100%; max-width: 36px; border-radius: 4px 4px 0 0; background: var(--tint); min-height: 2px; }
 .colonne:last-child i { background: var(--tint-hover); }
-.colonne span { font-size: 11px; color: var(--label-3); }
+.colonne span { font-size: 11px; color: var(--label-3); white-space: nowrap; }
 .colonne { position: relative; cursor: default; }
 .colonne em { font-style: normal; font-size: 11px; color: var(--label); font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; visibility: hidden; }
 .colonne:hover em, .colonne:last-child em { visibility: visible; }
@@ -473,9 +473,14 @@ table.tableau { width: 100%; border-collapse: collapse; font-size: 14px; }
 .nuancier label:has(input:checked) { box-shadow: 0 0 0 2px var(--label); }
 .nuancier input { position: absolute; opacity: 0; pointer-events: none; }
 .nuancier i { width: 22px; height: 22px; border-radius: 999px; }
-.choix-paiement { display: grid; gap: 10px; }
-.choix-paiement label { display: flex; gap: 10px; align-items: flex-start; padding: 14px 16px; border-radius: 12px; background: var(--fill-3); cursor: pointer; }
-.choix-paiement label:has(input:checked) { box-shadow: 0 0 0 2px var(--label); background: var(--surface); }
+.choix-cartes { border: 0; padding: 0; display: grid; gap: 8px; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); }
+.choix-cartes legend { font-size: 13px; font-weight: 600; color: var(--label-2); margin-bottom: 6px; padding: 0; }
+.choix-cartes label { display: flex; gap: 10px; padding: 12px 14px; border-radius: 12px; border: 1px solid var(--sep); cursor: pointer; }
+.choix-cartes label:has(:checked) { border-color: var(--tint); box-shadow: inset 0 0 0 .5px var(--tint); }
+.choix-cartes label:has(:focus-visible) { outline: 2px solid var(--tint); outline-offset: 2px; }
+.choix-cartes input { margin-top: 3px; width: 16px; height: 16px; accent-color: var(--tint); flex: none; }
+.choix-cartes b { display: block; font-size: 14.5px; font-weight: 600; }
+.choix-cartes small { display: block; font-size: 13px; line-height: 1.4; color: var(--label-2); margin-top: 2px; }
 .logo-img { width: 22px; height: 22px; border-radius: 6px; object-fit: contain; flex: none; }
 
 /* ---------- Pied de page : réseaux sur une ligne, adresse du service client ---------- */
@@ -508,6 +513,14 @@ body:has(> .pied-page) > main { flex: 1 0 auto; width: 100%; }
 .segments a:hover { color: var(--label); }
 .segments a[aria-current="page"] { background: var(--surface); color: var(--label); box-shadow: var(--shadow-1, 0 0 0 .5px rgba(0,0,0,.08)); }
 .colonnes { gap: 4px; }
+/* Sur téléphone, toutes les barres tiennent dans la carte : une date sur cinq par jour, une sur trois par semaine, et le
+   chiffre d'une barre quand on la touche. */
+@media (max-width: 640px) {
+  .colonnes { gap: 2px; }
+  .colonnes.jour .colonne:not(:nth-last-child(5n + 1)) span, .colonnes.semaine .colonne:not(:nth-last-child(3n + 1)) span { visibility: hidden; }
+  .colonne:last-child em { visibility: hidden; }
+  .colonne:hover em { visibility: visible; position: relative; z-index: 1; padding: 0 3px; background: var(--surface); }
+}
 /* Sur téléphone, icônes et mail tiennent toujours sur une seule ligne. */
 @media (max-width: 420px) { .pied-in { flex-wrap: nowrap; gap: 8px; padding: 16px; } .pied-reseaux { gap: 0; } .pied-reseaux a { width: 28px; height: 28px; } .pied-mail { font-size: 13px; white-space: nowrap; } }
 /* Sur téléphone, l'interrupteur « Vue client » garde sa place sans son texte, pour que la cloche et le compte restent visibles. */

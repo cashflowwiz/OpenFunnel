@@ -5,9 +5,9 @@ export async function register() {
   if (process.env.NEXT_RUNTIME !== 'nodejs' || process.env.STUDIO_TACHES === 'off' || process.env.VERCEL || process.env.AWS_LAMBDA_FUNCTION_NAME) return;
   const g = globalThis as unknown as { __ticTaches?: ReturnType<typeof setInterval> };
   if (g.__ticTaches) return;
-  const { executerTaches } = await import('./lib/studio/taches');
+  const { passage } = await import('./lib/studio/taches');
   g.__ticTaches = setInterval(() => {
-    executerTaches().catch((e) => console.error('[taches]', (e as Error).message));
+    passage().catch((e) => console.error('[taches]', (e as Error).message));
   }, 10_000);
   g.__ticTaches.unref?.();
 }

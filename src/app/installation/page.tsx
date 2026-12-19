@@ -1,5 +1,5 @@
-// L'installation d'un site neuf, en quatre étapes : le compte du formateur, sa marque, ses formations de
-// démonstration, puis son moyen de paiement. Toutes les pages y mènent tant qu'elle n'est pas finie.
+// L'installation d'un site neuf, en quatre étapes : le compte du formateur, sa marque, ce que le site ouvre (avec ses
+// formations de démonstration), puis son moyen de paiement. Toutes les pages y mènent tant qu'elle n'est pas finie.
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { redirect } from 'next/navigation';
@@ -8,11 +8,13 @@ import { utilisateurCourant } from '@/lib/auth';
 import { formateurCree, installationFaite } from '@/lib/installation';
 import { marque } from '@/lib/marque';
 import { FOURNISSEURS } from '@/lib/paiements';
+import { accueilAdmin, outils } from '@/lib/outils';
 import Logo from '@/components/Logo';
 import FormAdmin from '@/components/FormAdmin';
 import BoutonEnvoi from '@/components/BoutonEnvoi';
 import Onglets from '@/components/Onglets';
 import ChampsMarque from '@/components/ChampsMarque';
+import ChoixOutils from '@/components/ChoixOutils';
 import ReglagesPaiements from '@/components/ReglagesPaiements';
 import { enregistrerMarque } from '@/app/admin/actions';
 import { creerFormateur, poserContenu, finirInstallation } from './actions';
@@ -23,7 +25,7 @@ const ETAPES = ['compte', 'marque', 'contenu', 'paiement'] as const;
 
 export default async function Installation({ searchParams }: { searchParams: Promise<{ etape?: string; fournisseur?: string }> }) {
   await connection();
-  if (await installationFaite()) redirect('/studio');
+  if (await installationFaite()) redirect(await accueilAdmin());
   const sp = await searchParams;
   const cree = await formateurCree();
   const u = await utilisateurCourant();
@@ -83,10 +85,11 @@ export default async function Installation({ searchParams }: { searchParams: Pro
 
         {etape === 'contenu' ? (
           <>
-            <h1>Your courses</h1>
-            <p className="muted" style={{ marginBottom: 18 }}>Two sample courses show what a course looks like. You can edit or delete them in Courses.</p>
+            <h1>What do you want to start with?</h1>
+            <p className="muted" style={{ marginBottom: 18 }}>You can change this later, in the settings.</p>
             <FormAdmin action={poserContenu} bouton="Continue">
-              <label className="case"><input type="checkbox" name="demo" defaultChecked /><span>Add two demo courses</span></label>
+              <ChoixOutils actuel={await outils()} label="What do you want to start with?" />
+              <label className="case"><input type="checkbox" name="demo" defaultChecked /><span>Add two sample courses, to see what a course looks like</span></label>
             </FormAdmin>
           </>
         ) : null}
@@ -94,7 +97,7 @@ export default async function Installation({ searchParams }: { searchParams: Pro
         {etape === 'paiement' ? (
           <>
             <h1>Your payment provider</h1>
-            <p className="muted" style={{ marginBottom: 18 }}>Each payment creates the buyer's account and sends them their access. You can also set this up later, in Sales.</p>
+            <p className="muted" style={{ marginBottom: 18 }}>Each payment creates the buyer's account and sends them their access. You can also set this up later.</p>
             <Onglets base="/installation" actif={four.id} onglets={FOURNISSEURS.map((f) => ({ id: f.id, label: f.nom }))} param="fournisseur" extra="etape=paiement" />
             <div className="admin-liste"><ReglagesPaiements seul={four.id} /></div>
             <form action={finirInstallation} style={{ marginTop: 22 }}>

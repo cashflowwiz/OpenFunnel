@@ -30,7 +30,7 @@ export default async function Tunnels({ searchParams }: { searchParams: Promise<
           <Ajout label="New funnel">
             <FormReglages action={nouveauTunnel} champs={{}} bouton="Create funnel">
               <label className="champ"><span>Name</span><input className="input" name="name" maxLength={120} required autoFocus /></label>
-              <fieldset className="tn-buts">
+              <fieldset className="choix-cartes">
                 <legend>Goal</legend>
                 {BUTS.map((b, i) => (
                   <label key={b}><input type="radio" name="goal" value={b} defaultChecked={i === 0} /><span><b>{NOMS_BUT[b].nom}</b><small>{NOMS_BUT[b].phrase}</small></span></label>
