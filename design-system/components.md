@@ -66,6 +66,8 @@ A form field: the label above (`champ > span`, 13px, 600, `label-2`), the field,
 The answer of a form, under or above it: `message ok` (`green-soft`), `message erreur` (`red-soft`), `message info`
 (`tint-soft`). One sentence that says what happened and, for an error, what to do.
 
+`message info manque`: what the site still lacks, at the top of the admin, with the one button that fixes it on the right.
+
 ## Tabs
 
 Every page with several sections puts them in tabs at the top: a click shows that tab, and only it; never sections

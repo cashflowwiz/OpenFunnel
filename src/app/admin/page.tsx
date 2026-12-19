@@ -4,6 +4,7 @@ import { q } from '@/lib/db';
 import { chiffres, abonnes, revenus, type Abonne, type Periode } from '@/lib/metriques';
 import { dateCourte, euros, ilYa, initiales, pourcent } from '@/lib/format';
 import { estAdmin, adminEmails, siteUrl } from '@/lib/config';
+import { emailsManquants } from '@/lib/domaine';
 import Onglets from '@/components/Onglets';
 import FormAdmin from '@/components/FormAdmin';
 import BoutonEnvoi from '@/components/BoutonEnvoi';
@@ -48,6 +49,8 @@ const STATUT: Record<Abonne['statut'], [string, string]> = {
 export default async function Admin({ searchParams }: { searchParams: Promise<{ onglet?: string; r?: string; q?: string; periode?: string; serie?: string }> }) {
   await exigerAdmin();
   const [sp, studio] = await Promise.all([searchParams, studioOuvert()]);
+  // Sous le studio, c'est le premier des premiers pas du tableau de bord.
+  const emails = studio ? null : await emailsManquants();
   // Les anciennes adresses (?onglet=paiements…) mènent au réglage correspondant.
   const dans = (l: readonly string[], v?: string) => l.includes(v ?? '');
   const ancien = dans(REGLAGES, sp.onglet) || dans(INTEGRATIONS, sp.onglet) ? (sp.onglet as Reglage) : null;
@@ -66,6 +69,7 @@ export default async function Admin({ searchParams }: { searchParams: Promise<{ 
     <>
       <main className="page studio">
         <div className="entete-page"><h1 className="titre-page">{studio ? 'Courses' : 'Admin'}</h1></div>
+        {emails ? <div className="message info manque"><span>{emails.texte}</span><a className="btn sm" href={emails.href} target="_blank" rel="noopener">{emails.bouton}</a></div> : null}
         <Onglets base="/admin" actif={onglet} onglets={(studio ? ONGLETS.filter((x) => x !== 'chiffres' || horsTunnels || onglet === 'chiffres') : ONGLETS_SEUL).map((x) => ({
           id: x, label: studio && x === 'chiffres' ? 'Outside sales' : LIBELLES[x], compte: x === 'commentaires' ? Number(sansReponse) : undefined,
         }))} />
@@ -537,7 +541,7 @@ async function MarqueReglages({ partie }: { partie: 'identite' | 'seo' }) {
           <div className="champ" style={{ marginBottom: 18 }}>
             <span>Your space URL</span>
             <Copier valeur={siteUrl()} />
-            <small>To change it, connect your own domain at your hosting provider, then redeploy the site. Each course URL is set on its own page (Courses tab).</small>
+            <small>To change it, connect your own domain at your host, then update the site. Each course URL is set on its own page (Courses tab).</small>
           </div>
         ) : null}
         <FormAdmin action={enregistrerMarque}><ChampsMarque m={m} partie={partie} /></FormAdmin>

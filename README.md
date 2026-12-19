@@ -74,14 +74,16 @@ answer the upsell, and look at the order, the contact and the receipt.
 
 The first visit opens `/installation`, in four steps:
 
-1. **Account**: the setup code printed in the terminal (`ABCD-EFGH`), then your name and email. You become the administrator.
+1. **Account**: your email, the setup code printed in the terminal (`ABCD-EFGH`), then your name. You become the administrator.
 2. **Brand**: name, logo, colour, support email, footer links.
 3. **What to start with**: courses and community, or everything; and two sample courses if you want them.
 4. **Payment**: connect Stripe or Whop now, or later.
 
 You then land on the dashboard, where *Get started* lists what is left to set (with courses and community alone, on the
-admin of the members area). If the code is lost: locally, restart
-`npm run dev`; online, read the server log, or set `SETUP_TOKEN` (8 characters or more) and restart.
+admin of the members area).
+
+Keep the setup code: online, it logs you back in until the site has an email service, then it opens nothing. If it is
+lost: locally, restart `npm run dev`; online, read the server log, or set `SETUP_TOKEN` (8 characters or more) and restart.
 
 ### 3. Put it online with ExtraOrbital (recommended)
 
@@ -237,7 +239,8 @@ hand), and there is no tax calculation, calendar or booking.
 ### 8. Security
 
 - **No password.** Login by a 6-digit code or a link, single use, valid 15 minutes, stored as a hash, with limits on
-  tries. Sessions are stored in the database, in a `__Host-` httpOnly cookie.
+  tries. Sessions are stored in the database, in a `__Host-` httpOnly cookie. While a site has no email service, its
+  administrator, and nobody else, logs in with the setup code.
 - **The first run is protected** by the setup code, so nobody can claim a fresh site before you.
 - **Payments**: prices, discounts and rights are read again in the database at every order; every webhook is signed and
   checked on its raw body; a double click or a replayed event never charges twice. Cards never touch your server.
@@ -404,14 +407,17 @@ Faites ensuite le parcours entier une fois : *Funnels › Launch Workshop › Vi
 
 La première visite ouvre `/installation`, en quatre étapes :
 
-1. **Compte** : le code d'installation affiché dans le terminal (`ABCD-EFGH`), puis votre nom et votre e-mail. Vous devenez administrateur.
+1. **Compte** : votre e-mail, le code d'installation affiché dans le terminal (`ABCD-EFGH`), puis votre nom. Vous devenez administrateur.
 2. **Marque** : nom, logo, couleur, e-mail de support, liens du pied de page.
 3. **Point de départ** : les formations et la communauté, ou tout ; et deux formations d'exemple si vous les voulez.
 4. **Paiement** : brancher Stripe ou Whop tout de suite, ou plus tard.
 
 Vous arrivez ensuite sur le tableau de bord, où *Get started* liste ce qui reste à régler (avec les formations et la
-communauté seules, sur l'administration de l'espace membre). Code perdu : en local, relancez
-`npm run dev` ; en ligne, relisez le journal du serveur, ou posez `SETUP_TOKEN` (8 caractères ou plus) et redémarrez.
+communauté seules, sur l'administration de l'espace membre).
+
+Gardez le code d'installation : en ligne, il vous reconnecte tant que le site n'a pas de service d'e-mail, puis il n'ouvre
+plus rien. Code perdu : en local, relancez `npm run dev` ; en ligne, relisez le journal du serveur, ou posez
+`SETUP_TOKEN` (8 caractères ou plus) et redémarrez.
 
 ### 3. Mettre en ligne avec ExtraOrbital (recommandé)
 
@@ -576,7 +582,8 @@ Pas encore géré : les e-mails en erreur et les plaintes pour spam ne remontent
 ### 8. Sécurité
 
 - **Pas de mot de passe.** Connexion par code à 6 chiffres ou par lien, à usage unique, valable 15 minutes, gardé par
-  empreinte, avec un nombre d'essais limité. Sessions en base, cookie `__Host-` httpOnly.
+  empreinte, avec un nombre d'essais limité. Sessions en base, cookie `__Host-` httpOnly. Tant qu'un site n'a pas de service
+  d'e-mail, son administrateur, et lui seul, se connecte avec le code d'installation.
 - **Le premier démarrage est protégé** par le code d'installation : personne ne peut prendre un site neuf avant vous.
 - **Paiements** : prix, remises et droits sont relus en base à chaque commande ; chaque webhook est signé et vérifié sur son
   corps brut ; un double clic ou un événement rejoué ne débite jamais deux fois. Les cartes ne passent jamais par votre serveur.

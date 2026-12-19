@@ -4,6 +4,10 @@ Everything published on GitHub, the latest first. OpenFunnel and OpenSkool are t
 
 ## 2026-12-19
 
+### Log in before your site can send emails
+- The setup code now logs the administrator back in, until the site has an email service. From then on, the code opens nothing.
+- *Get started* begins with your emails: what is missing, and a button to the right place.
+
 ### The license is now MIT-0
 - Use it, clone it, change it, sell it, resell it. You no longer have to keep the license file in your copies.
 
