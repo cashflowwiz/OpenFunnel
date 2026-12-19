@@ -13,8 +13,8 @@ export const EO = 'https://extraorbital.dev';
 const OUTILS = `${EO}/mcp`, AUTORISATION = `${EO}/api/auth`;
 
 export const APPS = {
-  openfunnel: { nom: 'OpenFunnel', depot: 'cashflowwiz/OpenFunnel', page: '/launch', site: 'https://openfunnel.org' },
-  openskool: { nom: 'OpenSkool', depot: 'cashflowwiz/OpenSkool', page: '/launch/openskool', site: 'https://openskool.eo.live' },
+  openfunnel: { nom: 'OpenFunnel', depot: 'cashflowwiz/OpenFunnel', page: '/launch' },
+  openskool: { nom: 'OpenSkool', depot: 'cashflowwiz/OpenSkool', page: '/launch/openskool' },
 } as const;
 export type App = keyof typeof APPS;
 export const estApp = (v: unknown): v is App => typeof v === 'string' && Object.hasOwn(APPS, v);
@@ -45,9 +45,10 @@ export function nomDeProjet(v: unknown): string | null {
 }
 
 // ── L'autorisation (OAuth 2.1 avec PKCE) ─────────────────────────────────────────────────────────────────────────────
-// Le client se décrit à sa propre adresse (Client ID Metadata Document) : rien n'est inscrit d'avance chez ExtraOrbital.
+// Le client se décrit à sa propre adresse (Client ID Metadata Document) : rien n'est inscrit d'avance chez ExtraOrbital,
+// qui refuse une fiche dont une adresse mène à un autre site que le sien.
 export const client = (site: string, app: App) => ({
-  client_id: `${site}/launch/${app}.json`, client_name: APPS[app].nom, client_uri: APPS[app].site, logo_uri: `${site}/img/icone.svg`,
+  client_id: `${site}/launch/${app}.json`, client_name: APPS[app].nom, client_uri: `${site}${APPS[app].page}`, logo_uri: `${site}/img/icone.svg`,
   redirect_uris: [`${site}/launch/callback`], grant_types: ['authorization_code'], response_types: ['code'],
   scope: 'eo:deploy', token_endpoint_auth_method: 'none', application_type: 'web',
 });
