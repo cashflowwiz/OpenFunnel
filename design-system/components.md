@@ -195,6 +195,9 @@ page; OpenFunnel's are put together by `site/build.mjs`.
   prices on a comparison.
 - **Table of an article**: two or three columns, never more, the product first, in 500. Its header stays in view under the
   bar while the table is read. On phones, each row gives its name, then the two answers side by side: nothing to swipe.
+- **Launch page** (`site/launch/`): one narrow column, one card, one screen at a time: the form, the steps (`pas`: done,
+  running, to come), then the address and the setup code, each with its copy button. An error shows under the step that
+  failed, with *Try again*. No script from elsewhere and no badge on it: it shows a code.
 - **Footer** (`pied`), on every page: the name, what the license allows and the maker's X account, then Features,
   OpenFunnel vs., and Project with "Also check out" under it. Two columns under 900px.
 - **ExtraOrbital badge**, on every page, bottom right. The last line of the footer stays clear of it.

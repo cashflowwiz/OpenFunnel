@@ -7,6 +7,7 @@
 //   features/*.md       une page par fonction       → /features/<nom du fichier>
 //   compare/*.md        une page par concurrent     → /compare/<nom du fichier>
 //   article.css         la mise en page de ces deux familles
+//   launch/             la page de lancement        → /launch, et /launch/openskool pour OpenSkool (ses adresses : route.ts)
 //   ../CHANGELOG.md     l'onglet « Updates » de l'accueil
 //
 // Le bas de page et l'onglet « Updates » se posent aux repères <!-- footer --> et <!-- updates --> d'index.html.
@@ -19,6 +20,7 @@ import { Marked } from 'marked';
 const ICI = dirname(fileURLToPath(import.meta.url));
 const SITE = 'https://openfunnel.org';
 const DEPOT = 'https://github.com/cashflowwiz/OpenFunnel';
+const OPENSKOOL = 'https://openskool.eo.live';
 const LANCER = 'https://extraorbital.dev/connect?app_name=openfunnel&amp;resources=neon';
 // ExtraOrbital pose son badge de lui-même sur ses adresses en eo.live, pas sur un domaine à soi : ici, c'est la page qui le porte.
 const BADGE = '<script src="https://extraorbital.dev/badge.js?v=1" data-eo-badge data-project="openfunnel" data-kind="production" defer></script>';
@@ -203,6 +205,33 @@ ${pied()}
 `;
 }
 
+// ── La page de lancement ────────────────────────────────────────────────────────────────────────────────────
+// Sa barre est celle du site, sans le bouton qui y mène. Elle ne porte aucun script d'ailleurs : elle montre un code.
+const copier = /<button type="button" class="copier"[\s\S]*?<\/button>/.exec(accueil)?.[0];
+if (!copier) faute('index.html', 'bouton de copie introuvable');
+function lancement(app, nom) {
+  const chezNous = app === 'openfunnel';
+  const tete = chezNous ? barreDe('launch').replace(/\s*<a class="btn petit lancer"[^>]*>[^<]*<\/a>/, '') : `<header class="barre"><div class="in"><a href="${OPENSKOOL}" class="marque"><i></i>OpenSkool</a></div></header>`;
+  const corps = lire('launch', 'page.html').replace(/\{\{(\w+)\}\}/g, (_, x) => ({ app, nom, copier })[x] ?? faute('launch/page.html', `repère inconnu : ${x}`));
+  return `<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Launch your ${nom} site</title>
+<meta name="description" content="Your own ${nom} site, online in about a minute from your browser. No terminal, nothing to install.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="${SITE}/launch${chezNous ? '' : `/${app}`}">
+<link rel="icon" href="/img/icone.svg" type="image/svg+xml">
+<style>${style}${lire('launch', 'launch.css')}</style>
+<script src="/launch.js"></script>
+</head>
+<body>${tete}${corps}${chezNous ? pied() : ''}
+</body>
+</html>
+`;
+}
+
 // ── Contrôler, puis écrire ──────────────────────────────────────────────────────────────────────────────────
 for (const p of pages) {
   if (p.title && (p.title.length < 30 || p.title.length > 60)) faute(p.ou, `titre de ${p.title.length} signes (30 à 60)`);
@@ -223,10 +252,10 @@ page = page.replace(/src="img\//g, 'src="/img/').replace('</head>', `${BADGE}\n<
 for (const p of fonctions) if (!accueil.includes(`href="${p.chemin}"`)) faute('index.html', `aucune carte ne mène à ${p.chemin}`);
 
 const css = lire('article.css');
-const sorties = [['presentation.html', page], ...pages.map((p) => [`${p.genre}/${p.nom}.html`, monter(p, css)])].map(([ou, html]) => [ou, typographier(ou, html)]);
+const sorties = [['presentation.html', page], ['launch.html', lancement('openfunnel', 'OpenFunnel')], ['launch-openskool.html', lancement('openskool', 'OpenSkool')], ...pages.map((p) => [`${p.genre}/${p.nom}.html`, monter(p, css)])].map(([ou, html]) => [ou, typographier(ou, html)]);
 for (const [ou, html] of sorties) {
   for (const [, balise, href] of html.matchAll(/(<a\b[^>]*?href="([^"]*)"[^>]*>)/g)) {
-    if (/^https?:/.test(href) ? !balise.includes('target="_blank"') && !href.startsWith(SITE) : false) faute(ou, `lien vers l’extérieur sans nouvel onglet : ${href}`);
+    if (/^https?:/.test(href) ? !balise.includes('target="_blank"') && !href.startsWith(SITE) && href !== OPENSKOOL : false) faute(ou, `lien vers l’extérieur sans nouvel onglet : ${href}`);
     const interne = /^\/(features|compare)\/[^#]*/.exec(href)?.[0];
     if (interne && !chemins.has(interne)) faute(ou, `lien mort : ${href}`);
     const onglet = /^\/?#(.+)$/.exec(href)?.[1];
@@ -240,6 +269,7 @@ const SORTIE = process.argv[2];
 if (!SORTIE) { console.error('Usage : node site/build.mjs <dossier de sortie>'); process.exit(1); }
 for (const d of ['features', 'compare']) mkdirSync(join(SORTIE, d), { recursive: true });
 cpSync(join(ICI, 'img'), join(SORTIE, 'img'), { recursive: true });
+cpSync(join(ICI, 'launch', 'launch.js'), join(SORTIE, 'launch.js'));
 for (const [ou, html] of sorties) writeFileSync(join(SORTIE, ou), html);
 const dates = [maj.derniere, ...pages.map((p) => p.updated)].sort();
 writeFileSync(join(SORTIE, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
@@ -247,4 +277,4 @@ writeFileSync(join(SORTIE, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"
 ${[[`${SITE}/`, dates.at(-1)], ...pages.map((p) => [SITE + p.chemin, p.updated])].map(([u, d]) => `<url><loc>${u}</loc><lastmod>${d}</lastmod></url>`).join('\n')}
 </urlset>
 `);
-console.log(`${sorties.length} pages : l’accueil, ${fonctions.length} fonctions, ${comparaisons.length} comparaisons.`);
+console.log(`${sorties.length} pages : l’accueil, le lancement (deux fois), ${fonctions.length} fonctions, ${comparaisons.length} comparaisons.`);
