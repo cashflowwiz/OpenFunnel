@@ -5,7 +5,7 @@ upsells, contacts, email broadcasts and sequences, SMS, automations, affiliates,
 and community. One app, one database, your own Stripe or Whop account, no fee added on
 your sales.
 
-**[Launch with EO](https://extraorbital.dev/connect?app_name=openfunnel&resources=neon)** · **[See the page and the screens](https://openfunnel.org)** · **[Try the demo funnel](https://openfunnel.org/f/launch-workshop)**
+**[Launch with EO](https://extraorbital.dev/connect?app_name=openfunnel&resources=neon)** · **[See the page and the screens](https://openfunnel.org)** · **[Try the demo funnel](https://openfunnel.org/f/launch-workshop)** · **[What's new](CHANGELOG.md)**
 
 ![The page editor, with a sales page open](site/img/editeur.webp)
 
@@ -33,7 +33,7 @@ I owe this industry a huge amount. Making OpenFunnel, and giving it away free to
 | **Checkout** | Choice of price, order bumps, discount code, one-click upsell and downsell on the card just used, a single receipt, a page where buyers change their card or end their subscription |
 | **Sales** | Orders, full or partial refunds (access and commissions follow), subscriptions, failed payments, disputes, CSV export |
 | **Contacts** | One record per person, members included, with their whole history; tags, custom fields, notes, search, CSV import |
-| **Emails** | Broadcasts to everyone, some tags or the result of a filter, now or later; sequences with delays, sending days and hours; opens, clicks, one-click unsubscribe; emails that stop when the person buys |
+| **Emails** | Broadcasts to everyone or to some tags, now or later; sequences with delays, sending days and hours; opens, clicks, one-click unsubscribe; emails that stop when the person buys |
 | **SMS** (Twilio) | Broadcasts, messages in sequences and automations, a two-way inbox, STOP and START handled, sending hours by country |
 | **Automations** | A trigger, then emails, texts, tags, waits, conditions, goals, course access, calls to other tools; four templates to start from |
 | **Affiliates** | A link for each affiliate, commission by percentage or amount, on renewals too, held for a set number of days, lowered when you refund; a space where affiliates follow their sales |
@@ -263,7 +263,7 @@ npm run build        # production build
 | `db/*.sql` | The schema, applied at start-up when it changes; every file can be replayed |
 | `src/lib/edition.ts` | What a new site starts with: everything here, courses and community in OpenSkool. The rest of the code is the same in both repositories; changes are made here |
 | `design-system/` | Colours, type, spacing and the rule of each component |
-| `site/` | The presentation page, online at https://openfunnel.org |
+| `site/` | The public site, online at https://openfunnel.org: the home page, a page per feature (`features/`), a comparison per platform (`compare/`), and `build.mjs`, which puts them together with the updates of `CHANGELOG.md` |
 
 Another payment provider: write the object described in `src/lib/studio/ventes/fournisseurs/types.ts`, with `essai.ts`,
 `stripe.ts` and `whop.ts` as models.
@@ -312,30 +312,31 @@ What is there, and what is not yet: **done**, **partly** or **to do**.
 - Several administrators: *Partly: all with the same rights.*
 - The interface in other languages: *To do.*
 
-**Compared with four paid platforms** (their own pricing pages and help centers, read on 16 and 17 December 2026; ranges go
-from the smallest plan to the largest one)
+**Compared with four paid platforms** (their own pricing pages and help centers, read on December 19, 2026; ranges go
+from the smallest plan to the largest one). One page each, seven more platforms and the sources: https://openfunnel.org/#compare
 
 |  | OpenFunnel | systeme.io | ClickFunnels | SamCart | HighLevel |
 | --- | --- | --- | --- | --- | --- |
 | Price per month | Free; you pay your host | Free, then $17 to $97 | $97 to $297, or $5,997 a year | $79 or $199 | $97 to $497 |
-| Contacts | Unlimited | 2,000 to unlimited | 10,000 to 400,000 | Not stated | Unlimited |
+| Contacts | Unlimited | 2,000 to unlimited | 10,000 to 400,000 | No limit listed | Unlimited |
 | Funnels | Unlimited | 3 to unlimited | Unlimited | Unlimited pages | Yes |
 | Order bumps, one-click upsells | Yes | 1 to unlimited | Yes | On the $199 plan | Yes |
 | Emails | The price of your email service | Unlimited | 50,000 to 1.2 million a month | Through your email tool | $0.675 per 1,000 |
-| Texts | Through your Twilio account | Yes | Through your Twilio account | Through other tools | Yes, billed per text |
+| Texts | Through your Twilio account | Through your Twilio account | Through your Twilio account | Through other tools | Yes, billed per text |
 | Automations | Unlimited | 1 to unlimited | Yes | Through other tools | Yes |
-| Affiliate program | Yes | Yes | Yes | On the $199 plan | Yes |
+| Affiliate program | Yes | Yes | From the $297 plan | On the $199 plan | Yes |
 | Courses | Unlimited | 1 to unlimited | 3 to 20 | Yes | Yes |
-| Community | Yes | 1 to unlimited | 3 to 20 | Not listed | Yes |
+| Community | Yes | 1 to unlimited | Yes | Through Circle | Yes |
 | Your data | On your account | On their servers | On their servers | On their servers | On their servers |
-| Source code | Open, MIT licence | Closed | Closed | Closed | Closed |
-| Booking calendar | Not yet | 1 to unlimited | Yes | Not listed | Yes |
+| Source code | Open, MIT license | Closed | Closed | Closed | Closed |
+| Booking calendar | Not yet | 1 to unlimited | Yes | Through Google Calendar or Calendly | Yes |
 | A/B tests | Not yet | 1 to unlimited | Yes | On the $199 plan | Yes |
 | PayPal | Not yet | Yes | Yes | Yes | Yes |
 
-### Licence
+### License
 
-MIT, see [LICENSE](LICENSE). This is an independent project, not affiliated with the services named on this page.
+MIT, see [LICENSE](LICENSE): use it, clone it, change it, sell it, resell it. Keep the license file in the copies, that's the
+only condition. This is an independent project, not affiliated with the services named on this page.
 
 ---
 
@@ -360,7 +361,7 @@ d'[ExtraOrbital](https://extraorbital.dev) et d'[IDEAS](https://ideas.xyz).
 | **Checkout** | Choix du prix, order bumps, code de réduction, upsell et downsell en un clic sur la carte qui vient de servir, un seul reçu, une page où le client change sa carte ou arrête son abonnement |
 | **Sales** | Commandes, remboursements complets ou partiels (accès et commissions suivent), abonnements, paiements refusés, litiges, export CSV |
 | **Contacts** | Une fiche par personne, membres compris, avec toute son histoire ; tags, champs personnalisés, notes, recherche, import CSV |
-| **Emails** | Envois à tous, à des tags ou au résultat d'un filtre, tout de suite ou plus tard ; séquences avec délais, jours et heures d'envoi ; ouvertures, clics, désinscription en un clic ; arrêt quand la personne achète |
+| **Emails** | Envois à tous ou à des tags, tout de suite ou plus tard ; séquences avec délais, jours et heures d'envoi ; ouvertures, clics, désinscription en un clic ; arrêt quand la personne achète |
 | **SMS** (Twilio) | Envois groupés, messages dans les séquences et les automatisations, boîte de réception, STOP et START gérés, heures d'envoi par pays |
 | **Automations** | Un déclencheur, puis e-mails, SMS, tags, attentes, conditions, objectifs, accès aux formations, appels à d'autres outils ; quatre modèles pour commencer |
 | **Affiliates** | Un lien par affilié, commission en pourcentage ou en montant, aussi sur les renouvellements, gardée un nombre de jours choisi, baissée en cas de remboursement ; un espace où l'affilié suit ses ventes |
@@ -601,7 +602,7 @@ npm run build        # construction de production
 | `db/*.sql` | Le schéma, appliqué au démarrage quand il change ; chaque fichier peut être rejoué |
 | `src/lib/edition.ts` | Ce qu'un site neuf ouvre : tout ici, les formations et la communauté dans OpenSkool. Le reste du code est le même dans les deux dépôts ; les changements se font ici |
 | `design-system/` | Couleurs, typographie, espacements et la règle de chaque composant |
-| `site/` | La page de présentation, en ligne sur https://openfunnel.org |
+| `site/` | Le site public, en ligne sur https://openfunnel.org : l'accueil, une page par fonction (`features/`), une comparaison par plateforme (`compare/`), et `build.mjs`, qui les assemble avec les mises à jour de `CHANGELOG.md` |
 
 Un autre moyen de paiement : écrivez l'objet décrit dans `src/lib/studio/ventes/fournisseurs/types.ts`, sur le modèle de
 `essai.ts`, `stripe.ts` et `whop.ts`.
@@ -650,27 +651,29 @@ Ce qui est là, et ce qui n'y est pas encore : **fait**, **en partie** ou **à f
 - Plusieurs administrateurs : *En partie : tous avec les mêmes droits.*
 - L'interface dans d'autres langues : *À faire.*
 
-**Comparé à quatre plateformes payantes** (leurs propres pages de prix et leurs aides, lues les 16 et 17 décembre 2026 ; les
-écarts vont du plus petit forfait au plus grand)
+**Comparé à quatre plateformes payantes** (leurs propres pages de prix et leurs aides, lues le 19 décembre 2026 ; les
+écarts vont du plus petit forfait au plus grand). Une page pour chacune, sept autres plateformes et les sources, en
+anglais : https://openfunnel.org/#compare
 
 |  | OpenFunnel | systeme.io | ClickFunnels | SamCart | HighLevel |
 | --- | --- | --- | --- | --- | --- |
 | Prix par mois | Gratuit ; vous payez votre hébergeur | Gratuit, puis 17 à 97 $ | 97 à 297 $, ou 5 997 $ par an | 79 ou 199 $ | 97 à 497 $ |
-| Contacts | Illimité | 2 000 à illimité | 10 000 à 400 000 | Non précisé | Illimité |
+| Contacts | Illimité | 2 000 à illimité | 10 000 à 400 000 | Aucune limite indiquée | Illimité |
 | Tunnels | Illimité | 3 à illimité | Illimité | Pages illimitées | Oui |
 | Order bumps, upsells en un clic | Oui | 1 à illimité | Oui | Dans le forfait à 199 $ | Oui |
 | E-mails | Le prix de votre service d'e-mail | Illimité | 50 000 à 1,2 million par mois | Par votre outil d'e-mail | 0,675 $ les 1 000 |
-| SMS | Par votre compte Twilio | Oui | Par votre compte Twilio | Par d'autres outils | Oui, facturés au SMS |
+| SMS | Par votre compte Twilio | Par votre compte Twilio | Par votre compte Twilio | Par d'autres outils | Oui, facturés au SMS |
 | Automatisations | Illimité | 1 à illimité | Oui | Par d'autres outils | Oui |
-| Affiliation | Oui | Oui | Oui | Dans le forfait à 199 $ | Oui |
+| Affiliation | Oui | Oui | Dès le forfait à 297 $ | Dans le forfait à 199 $ | Oui |
 | Formations | Illimité | 1 à illimité | 3 à 20 | Oui | Oui |
-| Communauté | Oui | 1 à illimité | 3 à 20 | Non indiqué | Oui |
+| Communauté | Oui | 1 à illimité | Oui | Par Circle | Oui |
 | Vos données | Sur votre compte | Sur leurs serveurs | Sur leurs serveurs | Sur leurs serveurs | Sur leurs serveurs |
 | Code source | Ouvert, licence MIT | Fermé | Fermé | Fermé | Fermé |
-| Agenda de rendez-vous | Pas encore | 1 à illimité | Oui | Non indiqué | Oui |
+| Agenda de rendez-vous | Pas encore | 1 à illimité | Oui | Par Google Agenda ou Calendly | Oui |
 | Tests A/B | Pas encore | 1 à illimité | Oui | Dans le forfait à 199 $ | Oui |
 | PayPal | Pas encore | Oui | Oui | Oui | Oui |
 
 ### Licence
 
-MIT, voir [LICENSE](LICENSE). Projet indépendant, sans lien avec les services nommés sur cette page.
+MIT, voir [LICENSE](LICENSE) : utilisez-le, clonez-le, changez-le, vendez-le, revendez-le. Gardez le fichier de licence dans
+les copies, c'est la seule condition. Projet indépendant, sans lien avec les services nommés sur cette page.
