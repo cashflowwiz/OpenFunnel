@@ -13,7 +13,7 @@ from: From $179 a month
 Kajabi puts courses, coaching, emails, pages and a community in one subscription. OpenFunnel does most of the same work for free, on your own hosting. Here is where each one wins, with Kajabi's prices and limits read on December 19, 2026.
 
 > - **Take OpenFunnel** if you want no limit on contacts or courses, your own Stripe account without an extra fee, and your data in your own database.
-> - **Stay on Kajabi** if your students need a mobile app, if you sell coaching calls, or if nobody around you can run a few commands.
+> - **Stay on Kajabi** if your students need a mobile app, or if you sell coaching calls.
 
 ## OpenFunnel and Kajabi side by side
 
@@ -75,7 +75,7 @@ Kajabi takes no share of your sales. With its own service, Kajabi Payments, card
 - **A/B tests**, on pages and on emails.
 - **PayPal, and sales tax** worked out at the checkout.
 - **Podcasts, newsletters and a blog.**
-- **Having nothing to install.**
+- **A team that runs it for you.** Your OpenFunnel site is yours: you pay its host, and you press the button that updates it.
 
 ## How to move from Kajabi
 

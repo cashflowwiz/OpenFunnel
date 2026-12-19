@@ -86,7 +86,7 @@ So systeme.io costs less up to 5,000 contacts. At 10,000 the two are close, and 
 
 ## What you'd lose
 
-- **Someone else running it.** systeme.io is hosted, and its support answers seven days a week. With OpenFunnel, you or someone you know installs it and updates it.
+- **Someone else running it.** systeme.io is hosted, and its support answers seven days a week. Your OpenFunnel site is yours: you pay its host, and you press the button that updates it.
 - **PayPal**, and processors such as Razorpay, Flutterwave and Mercado Pago.
 - **The booking calendar, A/B tests and blog**, which it has on every plan.
 - **Recorded webinars**, from $47 a month.
@@ -142,7 +142,7 @@ That's what OpenFunnel is for. It has the funnels, the checkout, the emails, the
 
 ### Do I need to know how to code?
 
-Not to use it. To install it, someone has to run a few commands, or to click [Launch with EO](/#launch) and follow the steps.
+No. [The launch page](/launch) puts your site online from the browser, in about a minute: you type a name and allow access to your ExtraOrbital account. The rest happens on screen too.
 
 ### Can I export my funnels from systeme.io?
 

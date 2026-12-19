@@ -5,7 +5,7 @@ upsells, contacts, email broadcasts and sequences, SMS, automations, affiliates,
 and community. One app, one database, your own Stripe or Whop account, no fee added on
 your sales.
 
-**[Launch with EO](https://extraorbital.dev/connect?app_name=openfunnel&resources=neon)** · **[See the page and the screens](https://openfunnel.org)** · **[Try the demo funnel](https://openfunnel.org/f/launch-workshop)** · **[What's new](CHANGELOG.md)**
+**[Launch with EO](https://openfunnel.org/launch)** · **[See the page and the screens](https://openfunnel.org)** · **[Try the demo funnel](https://openfunnel.org/f/launch-workshop)** · **[What's new](CHANGELOG.md)**
 
 ![The page editor, with a sales page open](site/img/editeur.webp)
 
@@ -75,7 +75,8 @@ answer the upsell, and look at the order, the contact and the receipt.
 
 The first visit opens `/installation`, in four steps:
 
-1. **Account**: your email, the setup code printed in the terminal (`ABCD-EFGH`), then your name. You become the administrator.
+1. **Account**: your email, the setup code (the launch page fills it in; locally, the terminal prints it: `ABCD-EFGH`), then
+   your name. You become the administrator.
 2. **Brand**: name, logo, colour, support email, footer links.
 3. **What to start with**: courses and community, or everything; and two sample courses if you want them.
 4. **Payment**: connect Stripe or Whop now, or later.
@@ -89,8 +90,15 @@ lost: locally, restart `npm run dev`; online, read the server log, or set `SETUP
 ### 3. Put it online with ExtraOrbital (recommended)
 
 [ExtraOrbital](https://extraorbital.dev) hosts the site, its Postgres database and its e-mail sending,
-and fills most settings by itself from `.env.example`. **[Launch with EO](https://extraorbital.dev/connect?app_name=openfunnel&resources=neon)** creates the project and its database
-from the browser. Or do it all from a terminal:
+and fills most settings by itself from `.env.example`.
+
+**From your browser.** Open **[openfunnel.org/launch](https://openfunnel.org/launch)**, name your site and allow access to your
+ExtraOrbital account. About a minute later, the page gives you its address and its setup code, and opens the first run. No
+terminal, nothing to install. The *Update a site* tab puts the latest version on a site launched there: your content, your
+members and your settings stay. The access you give lasts an hour at most, is used for nothing else and is never stored
+([its code](site/launch)). With several teams on ExtraOrbital, the site goes into your default one.
+
+**From a terminal**, in this folder:
 
 ```bash
 npx extraorbital add neon          # a Postgres database for the project
@@ -106,7 +114,9 @@ What ExtraOrbital fills for you, at every deploy:
 - `ADMIN_EMAILS`: the e-mail of the account that deploys;
 - `POSTGRES_URL`: from the `neon` database.
 
-**Your own domain and e-mails.** Login codes must be e-mailed, so the site needs a sending domain:
+**Your own domain and e-mails.** Login codes must be e-mailed, so the site needs a sending domain. In your browser: open
+your project on ExtraOrbital, connect or buy a domain in its *Domains* tab and make it the primary one, then choose
+*Update a site* on the launch page. From a terminal:
 
 ```bash
 npx extraorbital domains check myacademy        # available names and prices
@@ -425,7 +435,8 @@ Faites ensuite le parcours entier une fois : *Funnels › Launch Workshop › Vi
 
 La première visite ouvre `/installation`, en quatre étapes :
 
-1. **Compte** : votre e-mail, le code d'installation affiché dans le terminal (`ABCD-EFGH`), puis votre nom. Vous devenez administrateur.
+1. **Compte** : votre e-mail, le code d'installation (la page de lancement le remplit ; en local, le terminal l'affiche :
+   `ABCD-EFGH`), puis votre nom. Vous devenez administrateur.
 2. **Marque** : nom, logo, couleur, e-mail de support, liens du pied de page.
 3. **Point de départ** : les formations et la communauté, ou tout ; et deux formations d'exemple si vous les voulez.
 4. **Paiement** : brancher Stripe ou Whop tout de suite, ou plus tard.
@@ -440,8 +451,15 @@ plus rien. Code perdu : en local, relancez `npm run dev` ; en ligne, relisez le 
 ### 3. Mettre en ligne avec ExtraOrbital (recommandé)
 
 [ExtraOrbital](https://extraorbital.dev) héberge le site, sa base Postgres et l'envoi de ses e-mails, et
-remplit seul la plupart des réglages à partir de `.env.example`. **[Launch with EO](https://extraorbital.dev/connect?app_name=openfunnel&resources=neon)** crée le projet et sa base
-depuis le navigateur. Ou tout depuis un terminal :
+remplit seul la plupart des réglages à partir de `.env.example`.
+
+**Depuis votre navigateur.** Ouvrez **[openfunnel.org/launch](https://openfunnel.org/launch)**, donnez un nom à votre site et autorisez l'accès à votre
+compte ExtraOrbital. Une minute plus tard environ, la page vous donne son adresse et son code d'installation, et ouvre le
+premier démarrage. Pas de terminal, rien à installer. L'onglet *Update a site* met la dernière version sur un site lancé
+de là : votre contenu, vos membres et vos réglages restent. L'accès donné dure une heure au plus, ne sert à rien d'autre et
+n'est jamais gardé ([son code](site/launch)). Avec plusieurs équipes chez ExtraOrbital, le site va dans celle par défaut.
+
+**Depuis un terminal**, dans ce dossier :
 
 ```bash
 npx extraorbital add neon          # une base Postgres pour le projet
@@ -458,8 +476,9 @@ Ce qu'ExtraOrbital remplit pour vous, à chaque mise en ligne :
 - `ADMIN_EMAILS` : l'e-mail du compte qui déploie ;
 - `POSTGRES_URL` : depuis la base `neon`.
 
-**Votre domaine et vos e-mails.** Les codes de connexion partent par e-mail : le site a besoin d'un
-domaine d'envoi.
+**Votre domaine et vos e-mails.** Les codes de connexion partent par e-mail : le site a besoin d'un domaine d'envoi. Dans
+votre navigateur : ouvrez votre projet chez ExtraOrbital, reliez ou achetez un domaine dans son onglet *Domains* et faites-en
+le domaine principal, puis choisissez *Update a site* sur la page de lancement. Depuis un terminal :
 
 ```bash
 npx extraorbital domains check monecole          # noms libres et prix

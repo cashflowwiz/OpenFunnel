@@ -13,7 +13,7 @@ from: From $79 a month
 SamCart is a checkout, with sales pages and courses around it. OpenFunnel has the checkout too, includes the order bumps and upsells that SamCart keeps for its $199 plan, and sends the emails itself. Prices and limits were read on December 19, 2026.
 
 > - **Take OpenFunnel** if you want bumps, upsells, affiliates, emails and a community in one place, with no plan to climb.
-> - **Stay on SamCart** if you need PayPal, sales tax or A/B tests at the checkout, and want nothing to install.
+> - **Stay on SamCart** if you need PayPal, sales tax or A/B tests at the checkout.
 
 ## OpenFunnel and SamCart side by side
 

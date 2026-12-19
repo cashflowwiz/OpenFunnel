@@ -76,7 +76,7 @@ OpenFunnel's side is what it takes to run it: $20 for an [ExtraOrbital](https://
 
 ## What you'd lose
 
-- **Nothing to install**, with support by chat and email.
+- **Someone else running it**, with support by chat and email.
 - **Quizzes, certificates and lessons released over time.**
 - **Events and webinars**, with a registration page, reminders and the replay.
 - **Sales tax** added at the checkout in the places where you're registered.

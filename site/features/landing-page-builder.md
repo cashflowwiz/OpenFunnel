@@ -58,7 +58,7 @@ Yes. The site runs on your domain, and each page has its own address under it, s
 
 ### Do I need to know how to code?
 
-Not to build pages. Installing OpenFunnel takes a few commands in a terminal, which [the launch steps](/#launch) give you one by one.
+No. You build pages on screen, and [the launch page](/launch) puts your site online from the browser, in about a minute.
 
 ### Can I import my pages from another tool?
 

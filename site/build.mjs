@@ -21,7 +21,7 @@ const ICI = dirname(fileURLToPath(import.meta.url));
 const SITE = 'https://openfunnel.org';
 const DEPOT = 'https://github.com/cashflowwiz/OpenFunnel';
 const OPENSKOOL = 'https://openskool.eo.live';
-const LANCER = 'https://extraorbital.dev/connect?app_name=openfunnel&amp;resources=neon';
+const LANCER = '/launch';
 // ExtraOrbital pose son badge de lui-même sur ses adresses en eo.live, pas sur un domaine à soi : ici, c'est la page qui le porte.
 const BADGE = '<script src="https://extraorbital.dev/badge.js?v=1" data-eo-badge data-project="openfunnel" data-kind="production" defer></script>';
 const ONGLETS = ['features', 'screens', 'compare', 'updates', 'mission', 'launch'];
@@ -83,7 +83,7 @@ function rendre(p) {
       const html = this.parser.parseInline(tokens);
       if (href.startsWith('/')) {
         const [chemin, diese] = href.split('#');
-        if (chemin === '/' ? diese && !ONGLETS.includes(diese) : !chemins.has(chemin) && !chemin.startsWith('/f/')) faute(p.ou, `lien mort : ${href}`);
+        if (chemin === '/' ? diese && !ONGLETS.includes(diese) : !chemins.has(chemin) && chemin !== LANCER && !chemin.startsWith('/f/')) faute(p.ou, `lien mort : ${href}`);
         if (chemin === p.chemin) faute(p.ou, 'un lien mène à sa propre page');
         return `<a href="${ech(href)}">${html}</a>`;
       }
@@ -155,7 +155,7 @@ const prendre = (debut, fin) => {
 const style = prendre('<style>', '</style>');
 const barre = prendre('<body>', '<main');
 const github = /<svg[^>]*>(?:(?!<\/svg>)[\s\S])*<\/svg>(?=View on GitHub)/.exec(accueil)?.[0] ?? '';
-const boutons = (taille) => `<div class="duo"><a class="btn ${taille}" href="${LANCER}"${DEHORS}>Launch with EO</a><a class="btn ${taille} second" href="${DEPOT}"${DEHORS}>${github}View on GitHub</a></div>`;
+const boutons = (taille) => `<div class="duo"><a class="btn ${taille}" href="${LANCER}">Launch with EO</a><a class="btn ${taille} second" href="${DEPOT}"${DEHORS}>${github}View on GitHub</a></div>`;
 
 // Sur ces pages, les onglets de la barre sont des liens vers l'accueil.
 const barreDe = (genre) => barre.replace(/ role="tab(?:list)?"/g, '').replace(/href="#([a-z]+)"/g, (_, x) => `href="/#${x}"${x === genre ? ' aria-current="true"' : ''}`);
@@ -207,8 +207,7 @@ ${pied()}
 
 // ── La page de lancement ────────────────────────────────────────────────────────────────────────────────────
 // Sa barre est celle du site, sans le bouton qui y mène. Elle ne porte aucun script d'ailleurs : elle montre un code.
-const copier = /<button type="button" class="copier"[\s\S]*?<\/button>/.exec(accueil)?.[0];
-if (!copier) faute('index.html', 'bouton de copie introuvable');
+const copier = '<button type="button" class="copier" aria-label="Copy"><svg class="i-copie" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><svg class="i-ok" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></button>';
 function lancement(app, nom) {
   const chezNous = app === 'openfunnel';
   const tete = chezNous ? barreDe('launch').replace(/\s*<a class="btn petit lancer"[^>]*>[^<]*<\/a>/, '') : `<header class="barre"><div class="in"><a href="${OPENSKOOL}" class="marque"><i></i>OpenSkool</a></div></header>`;

@@ -76,11 +76,11 @@ One more fee is easy to miss. Skool keeps 30% of what members pay when it finds 
 - **The mobile app**, and its notifications.
 - **VAT handled for you.** Skool adds it, collects it and pays it.
 - **Video hosting**, included in both plans.
-- **Nothing to set up.** A Skool group is ready in minutes, while OpenFunnel has to be installed.
+- **Nothing to look after.** Skool runs the site for you. An OpenFunnel site is [online in about a minute](/launch), then it's yours: you pay its host, and you press the button that updates it.
 
 ## How to move from Skool
 
-1. **Open your new community first.** [Install OpenFunnel](/#launch), add your courses, and set your price as [an offer](/features/subscriptions-payment-plans).
+1. **Open your new community first.** [Launch OpenFunnel](/launch), add your courses, and set your price as [an offer](/features/subscriptions-payment-plans).
 2. **Emails.** In the *Members* tab, *Export* gives the answers to your membership questions. Skool doesn't say whether every email address is in that file, so check yours before you count on it.
 3. **Courses.** There's no export. Copy the text of each page, and put your original videos on a host such as Vimeo or YouTube.
 4. **Members who have already paid.** Give them an invitation link that opens the access for a set number of days. They join for free until the end of what they paid you.

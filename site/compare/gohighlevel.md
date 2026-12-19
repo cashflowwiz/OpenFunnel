@@ -95,7 +95,7 @@ For one business that sells online, OpenFunnel covers the funnels, the payments,
 
 ### Can I host GoHighLevel myself?
 
-No. It runs on its own servers only. OpenFunnel installs on [ExtraOrbital](/#launch), on Vercel, or on any server with Docker.
+No. It runs on its own servers only. OpenFunnel installs on [ExtraOrbital](/launch) from your browser, on Vercel, or on any server with Docker.
 
 ### Does GoHighLevel have a free plan?
 

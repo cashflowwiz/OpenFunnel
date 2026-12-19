@@ -74,7 +74,7 @@ ThriveCart takes no share of your sales, but a few options have a price: 0.35% t
 - **A/B tests** that keep the winner on their own.
 - **Quizzes, certificates and lessons released over time.**
 - **Affiliates paid automatically** through PayPal.
-- **Templates, and nothing to install.**
+- **Templates**, and a team that runs it all.
 
 ## How to move from ThriveCart
 
