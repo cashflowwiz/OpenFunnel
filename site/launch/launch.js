@@ -2,8 +2,9 @@
 // l'accès donné à ExtraOrbital : il reste dans un cookie qu'aucun script ne peut lire.
 (function () {
   'use strict';
-  // De retour d'ExtraOrbital : le formulaire ne passe pas en éclair avant le suivi.
-  if (location.hash === '#go') document.documentElement.classList.add('suite');
+  // De retour d'ExtraOrbital, ou avec un lancement à montrer : le formulaire ne passe pas en éclair avant lui.
+  var retour = location.hash === '#go';
+  if (retour || (memoire() && location.hash !== '#update')) document.documentElement.classList.add('suite');
 
   var PAS = {
     neuf: [['projet', 'Create the project and its database'], ['code', 'Add the code'], ['construction', 'Build the site'], ['ouverture', 'Open it']],
@@ -14,9 +15,23 @@
   var enRoute = false, ecran = 'debut';
   var el = function (id) { return document.getElementById(id); };
 
+  // Ce qui s'affiche seul quand on revient : un lancement en route ou arrêté, et le code d'un site neuf de cette page.
+  function aMontrer(e) {
+    if (!e.etape || e.choix || (e.erreur && e.erreur.genre)) return false;
+    return e.etape !== 'pret' || Boolean(e.code && e.app === document.querySelector('[name="app"]').value);
+  }
+  function memoire(e) {
+    try {
+      if (!e) return localStorage.getItem('launch') !== null;
+      if (aMontrer(e)) localStorage.setItem('launch', e.app); else localStorage.removeItem('launch');
+    } catch (x) { /* un navigateur qui ne garde rien : le formulaire passe en éclair, sans plus */ }
+    return false;
+  }
+
   function montrer(id) {
     document.documentElement.classList.remove('suite');
     ['debut', 'suivi', 'lequel', 'pret'].forEach(function (x) { el(x).hidden = x !== id; });
+    el('sortie').hidden = id === 'debut' || (id === 'suivi' && el('panne').hidden);
     if (id !== ecran && id !== 'debut') { el(id).querySelector('h1').focus({ preventScroll: true }); scrollTo(0, 0); }
     ecran = id;
   }
@@ -46,6 +61,7 @@
   }
 
   function afficher(e) {
+    memoire(e);
     if (!e.etape || (e.erreur && e.erreur.genre)) {
       if (e.quoi === 'maj') onglet('update');
       if (e.erreur) { alerter(e.erreur.texte); if (e.projet) { el('name').value = e.projet; apercu(); } }
@@ -98,6 +114,7 @@
     var e;
     try { e = await appeler('GET', 'state'); } catch (x) { e = { etape: null }; }
     if (force && e.erreur && !e.erreur.genre) delete e.erreur;
+    if (!force && !retour && !aMontrer(e)) e = { etape: null };
     return avancer(e);
   }
 
