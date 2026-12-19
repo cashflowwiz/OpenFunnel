@@ -11,7 +11,7 @@ import { NextResponse, type NextRequest } from 'next/server';
 import { EN_PROD, siteUrl } from '@/lib/config';
 import { chiffrer, dechiffrer } from '@/lib/reglages';
 import { ipDe, limiter } from '@/lib/securite';
-import { AccesPerdu, accorder, APPS, avancer, client, demander, DUREE, estApp, nomDeProjet, outils, vue, type App, type Lancement } from './lancement';
+import { AccesPerdu, accorder, avancer, client, demander, dit, DUREE, estApp, estLangue, nomDeProjet, outils, pageDe, vue, type App, type Lancement } from './lancement';
 
 export const dynamic = 'force-dynamic';
 export const maxDuration = 120;
@@ -41,7 +41,7 @@ export async function GET(req: NextRequest, { params }: Contexte) {
     if (!l) return vers('/launch#expired');
     const suite = await accorder(siteUrl(), l, req.nextUrl.searchParams);
     await ecrire(suite);
-    return vers(`${APPS[l.app].page}#go`);
+    return vers(`${pageDe(l)}#go`);
   }
   return introuvable();
 }
@@ -54,28 +54,29 @@ export async function POST(req: NextRequest, { params }: Contexte) {
 
   if (quoi === 'start') {
     const f = await req.formData(), app: App = estApp(f.get('app')) ? (f.get('app') as App) : 'openfunnel', sorte = f.get('what') === 'update' ? 'maj' : 'neuf';
-    if (!(await limiter(`launch-start:${ip}`, 20, 600))) return vers(`${APPS[app].page}#wait`);
+    const lang = f.get('lang'), langue = estLangue(lang) ? lang : undefined, page = pageDe({ app, langue });
+    if (!(await limiter(`launch-start:${ip}`, 20, 600))) return vers(`${page}#wait`);
     const projet = nomDeProjet(f.get('name'));
-    if (sorte === 'neuf' && !projet) return vers(`${APPS[app].page}#name`);
+    if (sorte === 'neuf' && !projet) return vers(`${page}#name`);
     // Un accès encore bon sert une deuxième fois (un nom déjà pris, un site à choisir) : rien à autoriser de nouveau.
     const l = await lire();
     if (l?.acces && l.fin && l.fin - Date.now() > 600_000) {
-      await ecrire({ app, quoi: sorte, etape: 'projet', debut: l.debut, projet: projet ?? undefined, acces: l.acces, fin: l.fin });
-      return vers(`${APPS[app].page}#go`);
+      await ecrire({ app, langue, quoi: sorte, etape: 'projet', debut: l.debut, projet: projet ?? undefined, acces: l.acces, fin: l.fin });
+      return vers(`${page}#go`);
     }
-    const d = demander(siteUrl(), app, sorte, sorte === 'neuf' ? projet! : undefined);
+    const d = demander(siteUrl(), app, sorte, sorte === 'neuf' ? projet! : undefined, langue);
     await ecrire(d.l);
     return NextResponse.redirect(d.adresse, 303);
   }
 
   if (quoi === 'step') {
-    if (!(await limiter(`launch-step:${ip}`, 120, 600))) return NextResponse.json({ message: 'Too many attempts. Wait a few minutes, then try again.' }, { status: 429 });
+    if (!(await limiter(`launch-step:${ip}`, 120, 600))) return NextResponse.json({ message: dit('Too many attempts. Wait a few minutes, then try again.') }, { status: 429 });
     const l = await lire();
     if (!l?.acces) return NextResponse.json(vue(l));
     let suite: Lancement;
     try { suite = await avancer(l, outils(l.acces), repond); } catch (e) {
       if (!(e instanceof AccesPerdu)) throw e;
-      suite = { app: l.app, quoi: l.quoi, etape: 'accord', debut: l.debut, erreur: { texte: 'Your access ended. Allow it again.', genre: 'accord' } };
+      suite = { app: l.app, langue: l.langue, quoi: l.quoi, etape: 'accord', debut: l.debut, erreur: { texte: dit('Your access ended. Allow it again.'), genre: 'accord' } };
     }
     await ecrire(suite);
     return NextResponse.json(vue(suite));

@@ -8,6 +8,7 @@
 // L'accès reçu ouvre le compte ExtraOrbital pendant une heure au plus. Il n'est ni gardé ni écrit dans un journal : il voyage
 // chiffré dans un cookie que la page elle-même ne peut pas lire (route.ts), et il en disparaît dès que le site est en ligne.
 import { createHash, randomBytes, randomInt, timingSafeEqual } from 'node:crypto';
+import { enLettresSimples } from '@/lib/lettres';
 
 export const EO = 'https://extraorbital.dev';
 const OUTILS = `${EO}/mcp`, AUTORISATION = `${EO}/api/auth`;
@@ -18,10 +19,14 @@ export const APPS = {
 } as const;
 export type App = keyof typeof APPS;
 export const estApp = (v: unknown): v is App => typeof v === 'string' && Object.hasOwn(APPS, v);
+/** La page de ce lancement, dans sa langue : /launch, /fr/launch. Celle d'OpenSkool n'existe qu'en anglais. */
+export const pageDe = ({ app, langue }: Pick<Lancement, 'app' | 'langue'>) => (langue && app === 'openfunnel' ? `/${langue}/launch` : APPS[app].page);
+export const estLangue = (v: unknown): v is string => typeof v === 'string' && /^[a-z]{2}$/.test(v);
 
 export type Etape = 'accord' | 'projet' | 'code' | 'envoi' | 'construction' | 'ouverture' | 'pret';
 export interface Lancement {
   app: App;
+  langue?: string;
   quoi: 'neuf' | 'maj';
   etape: Etape;
   debut: number;
@@ -32,7 +37,9 @@ export interface Lancement {
   choix?: string[];
   erreur?: Erreur;
 }
-export interface Erreur { texte: string; lien?: string; genre?: 'nom' | 'accord' }
+/** Un texte que la personne lit. La page porte sa traduction (site/pages.mjs les relève ici) ; {…} y attend le mot donné avec. */
+export const dit = (texte: string) => texte;
+export interface Erreur { texte: string; mot?: string; lien?: string; genre?: 'nom' | 'accord' }
 
 export const DUREE = 3600;
 const alea = () => randomBytes(32).toString('base64url');
@@ -40,7 +47,7 @@ const memes = (a: string, b: string) => { const x = createHash('sha256').update(
 
 /** Un nom tapé (« My Academy ») devient un nom de projet (my-academy) ; null s'il n'en reste pas de quoi faire une adresse. */
 export function nomDeProjet(v: unknown): string | null {
-  const n = String(v ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 40).replace(/-+$/, '');
+  const n = enLettresSimples(String(v ?? '')).replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 40).replace(/-+$/, '');
   return /^[a-z0-9][a-z0-9-]{1,38}[a-z0-9]$/.test(n) ? n : null;
 }
 
@@ -53,8 +60,8 @@ export const client = (site: string, app: App) => ({
   scope: 'eo:deploy', token_endpoint_auth_method: 'none', application_type: 'web',
 });
 
-export function demander(site: string, app: App, quoi: Lancement['quoi'], projet?: string): { l: Lancement; adresse: string } {
-  const l: Lancement = { app, quoi, etape: 'accord', debut: Date.now(), etat: alea(), verifieur: alea(), ...(projet ? { projet } : {}) };
+export function demander(site: string, app: App, quoi: Lancement['quoi'], projet?: string, langue?: string): { l: Lancement; adresse: string } {
+  const l: Lancement = { app, quoi, etape: 'accord', debut: Date.now(), etat: alea(), verifieur: alea(), ...(projet ? { projet } : {}), ...(langue ? { langue } : {}) };
   const c = client(site, app);
   return { l, adresse: `${AUTORISATION}/oauth2/authorize?${new URLSearchParams({
     response_type: 'code', client_id: c.client_id, redirect_uri: c.redirect_uris[0], scope: c.scope, state: l.etat!,
@@ -64,15 +71,15 @@ export function demander(site: string, app: App, quoi: Lancement['quoi'], projet
 export async function accorder(site: string, l: Lancement, p: URLSearchParams): Promise<Lancement> {
   const { etat, verifieur, ...reste } = l;
   const non = (texte: string): Lancement => ({ ...reste, erreur: { texte, genre: 'accord' } });
-  if (l.etape !== 'accord' || !etat || !verifieur || !memes(p.get('state') ?? '', etat)) return non('That approval did not come from this page. Start again.');
-  if (p.get('error') === 'access_denied') return non('You didn’t allow access, so nothing was created.');
+  if (l.etape !== 'accord' || !etat || !verifieur || !memes(p.get('state') ?? '', etat)) return non(dit('That approval did not come from this page. Start again.'));
+  if (p.get('error') === 'access_denied') return non(dit('You didn’t allow access, so nothing was created.'));
   const code = p.get('code');
-  if (!code || (p.get('iss') && p.get('iss') !== AUTORISATION)) return non('ExtraOrbital did not confirm the access. Try again.');
+  if (!code || (p.get('iss') && p.get('iss') !== AUTORISATION)) return non(dit('ExtraOrbital did not confirm the access. Try again.'));
   const c = client(site, l.app);
   const r = await fetch(`${AUTORISATION}/oauth2/token`, { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded', Accept: 'application/json' }, signal: AbortSignal.timeout(20_000),
     body: new URLSearchParams({ grant_type: 'authorization_code', code, redirect_uri: c.redirect_uris[0], client_id: c.client_id, code_verifier: verifieur, resource: OUTILS }) }).catch(() => null);
   const j = r?.ok ? ((await r.json().catch(() => null)) as { access_token?: string; expires_in?: number } | null) : null;
-  if (!j?.access_token) return non('ExtraOrbital did not confirm the access. Try again.');
+  if (!j?.access_token) return non(dit('ExtraOrbital did not confirm the access. Try again.'));
   return { ...reste, etape: 'projet', debut: Date.now(), acces: j.access_token, fin: Date.now() + Math.min(Number(j.expires_in) || DUREE, DUREE) * 1000 };
 }
 
@@ -99,7 +106,7 @@ export const outils = (acces: string): Outil => async (nom, args = {}) => {
 function refus(l: Lancement, r: Reponse): Lancement {
   const lien = /https:\/\/extraorbital\.dev\/[^\s"'<>)\]]*/.exec(r.texte)?.[0];
   const texte = r.texte.replace(/^Error:\s*/, '').replace(/https:\/\/\S+/g, '').replace(/\s+/g, ' ').trim().slice(0, 300);
-  return { ...l, erreur: { texte: `ExtraOrbital says: ${texte || 'something went wrong.'}`, ...(lien ? { lien } : {}) } };
+  return { ...l, erreur: { ...(texte ? { texte: dit('ExtraOrbital says: {message}'), mot: texte } : { texte: dit('Something went wrong at ExtraOrbital. Try again.') }), ...(lien ? { lien } : {}) } };
 }
 
 // ── Les étapes ──────────────────────────────────────────────────────────────────────────────────────────────────────
@@ -155,7 +162,7 @@ export async function avancer(avant: Lancement, o: Outil, repond: (adresse: stri
         if (!Array.isArray(s)) return refus(l, s);
         const voulu = s.find((x) => x.projet === projet) ?? (s.length === 1 ? s[0] : null);
         if (voulu) return { ...l, projet: voulu.projet, app: voulu.app, choix: undefined, etape: 'code' };
-        if (!s.length) return { ...l, erreur: { texte: 'No site launched from this page was found in your ExtraOrbital account.', genre: 'accord' } };
+        if (!s.length) return { ...l, erreur: { texte: dit('No site launched from this page was found in your ExtraOrbital account.'), genre: 'accord' } };
         return { ...l, projet: undefined, choix: s.map((x) => x.projet) };
       }
       const [r, qui] = await Promise.all([o('create_project', { name: projet, resources: ['neon'] }), o('whoami').catch(() => null)]);
@@ -165,7 +172,7 @@ export async function avancer(avant: Lancement, o: Outil, repond: (adresse: stri
         // Sa réponse a pu se perdre en route : un projet né depuis l'autorisation, jamais mis en ligne, est celui de ce lancement.
         const p = (await o('get_project', { project: projet })).donnees as Projet | null;
         const ne = Date.parse(p?.previews?.find((v) => v.branch === 'default')?.createdAt ?? '');
-        if (!p || p.production || !(ne >= l.debut)) return { ...l, erreur: { texte: `You already have a project called ${projet}. Pick another name.`, genre: 'nom' } };
+        if (!p || p.production || !(ne >= l.debut)) return { ...l, erreur: { texte: dit('You already have a project called {name}. Pick another name.'), mot: projet, genre: 'nom' } };
         cree = p.projectId;
       }
       const moi = qui?.donnees as { user?: { email?: string } } | null | undefined;
@@ -179,7 +186,7 @@ export async function avancer(avant: Lancement, o: Outil, repond: (adresse: stri
         if (a.refus) return refus(l, a);
         r = await o('Bash', { project: projet, command: verser(l.app), timeout: 100_000 });
       }
-      if (r.refus) return /\[exit \d+\]/.test(r.texte) ? { ...l, erreur: { texte: 'The code could not be fetched from GitHub. Try again.' } } : refus(l, r);
+      if (r.refus) return /\[exit \d+\]/.test(r.texte) ? { ...l, erreur: { texte: dit('The code could not be fetched from GitHub. Try again.') } } : refus(l, r);
       if (l.quoi === 'maj') return { ...l, etape: 'envoi' };
       const code = tirerCode(), v = await o('env_set', { project: projet, set: { SETUP_TOKEN: code } });
       return v.refus ? refus(l, v) : { ...l, code, etape: 'envoi' };
@@ -187,14 +194,14 @@ export async function avancer(avant: Lancement, o: Outil, repond: (adresse: stri
     case 'envoi': {
       const r = await o('deploy', { project: projet, message: message(l.app) }), d = r.donnees as { version?: number; url?: string } | null;
       if (r.refus) return refus(l, r);
-      return d?.version ? { ...l, version: d.version, adresse: d.url, etape: 'construction' } : { ...l, erreur: { texte: 'ExtraOrbital did not start the build. Try again.' } };
+      return d?.version ? { ...l, version: d.version, adresse: d.url, etape: 'construction' } : { ...l, erreur: { texte: dit('ExtraOrbital did not start the build. Try again.') } };
     }
     case 'construction': {
       const r = await o('deployment_status', { project: projet, version: l.version, wait: true }), d = r.donnees as { status?: string; url?: string } | null;
       if (r.refus) return refus(l, r);
       if (d?.status === 'ready') return { ...l, adresse: d.url ?? l.adresse, etape: 'ouverture', essais: 0 };
       // Le bouton « Try again » relance une mise en ligne, pas l'attente de celle qui a échoué.
-      return d?.status === 'failed' ? { ...l, erreur: { texte: 'The build failed on ExtraOrbital. Try again.' }, etape: 'envoi' } : l;
+      return d?.status === 'failed' ? { ...l, erreur: { texte: dit('The build failed on ExtraOrbital. Try again.') }, etape: 'envoi' } : l;
     }
     case 'ouverture': {
       const essais = (l.essais ?? 0) + 1;

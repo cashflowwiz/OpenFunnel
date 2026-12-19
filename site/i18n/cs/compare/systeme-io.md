@@ -1,0 +1,155 @@
+---
+source: 01e09a3ae3
+title: Alternativa k systeme.io, open source a zdarma | OpenFunnel
+h1: OpenFunnel vs. systeme.io
+description: Srovnání OpenFunnelu a systeme.io: kde končí bezplatný tarif, kolik co opravdu stojí podle počtu kontaktů a jak si přenést svůj účet.
+price: 0 až 97 USD
+price_note: Měsíčně. Zdarma do 2 000 kontaktů a prodejů za celkem 10 000 USD, pak 17, 47 nebo 97 USD.
+from: Zdarma, pak 17 až 97 USD měsíčně
+---
+
+Z jedenácti platforem, které na tomto webu srovnáváme, má bezplatný tarif jen systeme.io. Tenhle tarif má ale své stropy: na štítky, trychtýře, kurzy, a dokonce i na prodeje. OpenFunnel žádné nemá a kód je váš. Ceny a limity platí k 19. prosinci 2026.
+
+> - **Zvolte OpenFunnel**, pokud jste narazili na strop, pokud chcete mít stránky a zákazníky ve vlastní databázi, nebo pokud chcete nástroj upravovat či přeprodávat.
+> - **Zůstaňte u systeme.io**, pokud začínáte a máte méně než 5 000 kontaktů. O hosting se nestaráte, platíte 0 nebo 17 USD měsíčně a máte PayPal, kalendář i webináře.
+> - **O většinu práce nepřijdete.** Vložíte klíč a přenesou se vaše kontakty, kurzy, produkty, trychtýře i e-maily. Videa a texty lekcí ne.
+
+## OpenFunnel a systeme.io v přímém srovnání
+
+| | OpenFunnel | systeme.io |
+| --- | --- | --- |
+| Cena a limity | | |
+| Cena | Zdarma, open source | 0, 17, 47 nebo 97 USD měsíčně |
+| Kontakty | Bez limitu | 2 000, 5 000, 10 000, nebo bez limitu za 97 USD |
+| Za kolik můžete prodat | Bez limitu | V bezplatném tarifu celkem za 10 000 USD |
+| Poplatek z prodejů | Žádný | Žádný |
+| Štítky | Bez limitu | 1, 10, 100, nebo bez limitu |
+| Prodej | | |
+| Trychtýře | Bez limitu | 3, 10, 50, nebo bez limitu |
+| Order bumpy a upselly | Až 10 order bumpů v jedné pokladně | Od každého 1, 10, 100, nebo bez limitu |
+| Vrácení peněz | Celé částky i její části | Jen celé částky |
+| Affiliate program | Ano | Ano |
+| Komunikace | | |
+| E-maily | Přes vaši e-mailovou službu, 0,10 USD za 1 000 přes Amazon SES | Bez limitu, v ceně |
+| Sekvence | Bez limitu | 1, 10, 100, nebo bez limitu |
+| Automatizace | Bez limitu | 1 pravidlo, 10, 100, nebo bez limitu |
+| SMS | Přes vlastní účet Twilio | Přes vlastní účet Twilio |
+| Výuka | | |
+| Kurzy | Bez limitu | 1, 5, 20, nebo bez limitu |
+| Studenti | Bez limitu | 500 v bezplatném tarifu, pak bez limitu |
+| Komunita | Ano | 1, 5, 20, nebo bez limitu |
+| Ve vašich rukou | | |
+| Kód | Můžete ho měnit i přeprodávat | Uzavřený |
+| Stránky a kurzy | Ve vaší vlastní databázi | Na jejich serverech, bez souboru ke stažení |
+| V OpenFunnelu zatím chybí | | |
+| PayPal | Zatím ne | Ano |
+| Kalendář, A/B testy, blog | Zatím ne | V každém tarifu |
+| Webináře ze záznamu | Zatím ne | Od 47 USD měsíčně |
+| Evropská DPH | Zatím ne | Připočítává se k digitálním produktům |
+
+## Kde končí bezplatný tarif
+
+Bezplatný tarif systeme.io není časově omezený a nechce po vás kartu. Vejde se do něj:
+
+- 2 000 kontaktů a jeden štítek;
+- tři trychtýře a 15 stránek;
+- jedna e-mailová sekvence a jedno pravidlo automatizace;
+- jeden order bump, jeden upsell a jeden kupón;
+- jeden kurz, nejvýš pro 500 studentů;
+- prodeje za 10 000 USD, počítané za celou dobu existence účtu.
+
+Jakmile dosáhnete 10 000 USD, přestanou platební stránky přijímat nové objednávky, dokud si nevyberete placený tarif. Když překročíte jiný limit, dostanete tři varování. Od čtvrtého dne se zastaví registrační formuláře i platby a studenti své kurzy neotevřou. Placený účet má tři dny a pak se sám přesune do vyššího tarifu.
+
+## Kolik co stojí
+
+| Kontakty | OpenFunnel | systeme.io |
+| --- | --- | --- |
+| 2 000 | Asi 41 USD měsíčně | Zdarma |
+| 5 000 | Asi 42 USD měsíčně | 17 USD měsíčně |
+| 10 000 | Asi 44 USD měsíčně | 47 USD měsíčně |
+| 25 000 | Asi 50 USD měsíčně | 97 USD měsíčně |
+
+U OpenFunnelu počítáme všechno, co je k provozu potřeba: 20 USD za účet [ExtraOrbital](https://extraorbital.dev/pricing), asi 20 USD za databázi, která běží ve dne v noci, a 0,10 USD za 1 000 e-mailů přes Amazon SES, při čtyřech e-mailech měsíčně na kontakt. Na [vlastním serveru](https://www.digitalocean.com/pricing/droplets) první dvě položky nahradí 12 až 24 USD měsíčně. Poplatky za platby kartou se v obou případech platí zvlášť.
+
+Do 5 000 kontaktů tedy vyjde levněji systeme.io. U 10 000 jsou na tom oba podobně a u 25 000 stojí OpenFunnel zhruba polovinu. Na vlastním serveru za 12 USD je OpenFunnel levnější než kterýkoli placený tarif systeme.io.
+
+## Co získáte
+
+- **Žádné stropy.** Vytvořte si tolik štítků, [trychtýřů](/features/sales-funnel-builder), sekvencí, pravidel a kurzů, kolik potřebujete, beze změny tarifu.
+- **Žádný strop na prodeje**, od prvního dolaru po poslední.
+- **Částečné vrácení peněz.** Můžete vrátit jen část objednávky. systeme.io vrací jen celou částku.
+- **Jedna platba za celou objednávku.** [Order bump](/features/checkout-order-bumps) se zaplatí spolu s produktem. U systeme.io se strhává jako samostatná platba.
+- **Všechno máte u sebe.** Stránky, kurzy, objednávky i kontakty jsou ve vaší databázi a účet vám nikdo nemůže omezit.
+- **Právo přeprodávat.** systeme.io nabízí white label, ale se dvěma podmínkami: nesmíte být levnější než oni a nesmíte sahat do kódu. Licence OpenFunnelu nemá ani jednu.
+
+## O co přijdete
+
+- **Provoz, o který se stará někdo jiný.** systeme.io je hostovaná služba a její podpora odpovídá sedm dní v týdnu. Web na OpenFunnelu je váš: hosting si platíte sami a aktualizaci spouštíte tlačítkem.
+- **PayPal** a platební brány jako Razorpay, Flutterwave a Mercado Pago.
+- **Rezervační kalendář, A/B testy a blog**, které jsou v každém tarifu.
+- **Webináře ze záznamu**, od 47 USD měsíčně.
+- **DPH**, která se k digitálním produktům prodaným v Evropě připočítá sama.
+- **Tým, který vás zdarma přestěhuje**, s ročním tarifem nebo s tím za 97 USD.
+
+## Jak přejít ze systeme.io
+
+V systeme.io si v každém tarifu můžete vytvořit klíč pro jiné nástroje. OpenFunnel s ním váš účet načte a totéž vytvoří na vašem webu. V systeme.io přitom nic nezmění.
+
+1. **Vytvořte klíč** v systeme.io, v nastavení profilu pod *MCP & API keys*.
+2. **Vložte ho do OpenFunnelu**, v *Settings*, pak *Connections* a pak *systeme.io*, a vyberte, co chcete přenést.
+3. **Projděte si, co se našlo**: co se přenese, co je potřeba zkontrolovat a co zůstane v systeme.io. V tu chvíli se ještě nic nepřidalo.
+4. **Potvrďte přenos.** Stránku můžete mezitím zavřít. systeme.io omezuje, jak rychle se dá účet číst, takže u velkého to trvá déle.
+5. **Zkontrolujte a zveřejněte.** Souhrn vypíše všechno, na co se máte podívat, vždy i s odkazem. Až skončíte, klíč v systeme.io smažte.
+
+Kurzy a stránky se přenesou nezveřejněné, automatizace vypnuté a nikomu nepřijde žádný e-mail. Kdo se odhlásil, zůstane odhlášený. V den přechodu spusťte import znovu: přidají se lidé, kteří mezitím přibyli, a nic se nepřenese dvakrát.
+
+### Co se přenese
+
+| | Přenese se | Zbývá na vás |
+| --- | --- | --- |
+| Kontakty | Jméno, e-mail, telefon, štítky, vlastní pole, datum registrace a to, kdo se odhlásil | Telefonní čísla bez předvolby země |
+| Kurzy | Název, popis, obrázek, moduly, názvy lekcí a studenti, kteří mají celý kurz | Video a text každé lekce a studenti, kteří mají jen část kurzu |
+| Produkty | Ceny, předplatné, splátky, zkušební doba, slevové kódy a také kurzy, štítky a soubory, které k produktu patří | Skladové zásoby, poplatky za dopravu a obrázky produktů |
+| Trychtýře | Každý krok i se stránkou, objednávkovými formuláři a jejich doplňky | Vyskakovací okna, odpočty a tlačítka ke kontrole, vlastní kód, obrázky na pozadí |
+| E-maily | Kampaně s prodlevami a hodinami odesílání a newslettery, které jste ještě neodeslali | Rozvržení e-mailů z vizuálního editoru |
+| Automatizace | Pravidla se spouštěči a akcemi, které má i OpenFunnel | Workflow |
+
+Každá stránka se čte z veřejné adresy, takže musí být online. Z textů, obrázků, videí, tlačítek, formulářů a otázek se stanou bloky OpenFunnelu a barvy vašich tlačítek a pozadí zůstanou. Písma a mezery se řídí stylem OpenFunnelu.
+
+### Co zůstane v systeme.io
+
+Tohle import nechá tam, kde to je, takže to vyřešte, než účet zavřete.
+
+- **Dřívější objednávky.** V *Sales* a pak *Transactions* vyberte všechno a zvolte *Export to CSV*. Soubor si nechte pro účetnictví.
+- **Postup studentů.** V *Assets*, pak *Courses* a pak *Students* ho získáte přes *Export to CSV*. V OpenFunnelu začínají všichni bez jediné dokončené lekce.
+- **Běžící předplatné.** Podívejte se do svého účtu Stripe. Předplatné, které v něm najdete, může kurz v OpenFunnelu otevřít od příští platby: stačí ke kurzu zadat ID produktu ze Stripe.
+- **Soubory a videa, které jste nahráli.** Dokud je nepřesunete, používají vaše stránky a nabídky kopie uložené v systeme.io. Souhrn vypíše soubory vašich kurzů a produktů, každý s odkazem ke stažení.
+- **Příspěvky v komunitě, články na blogu, affiliate partneři a rezervace.**
+
+Když tarif zrušíte, zůstane vám do nejbližšího data platby a pak účet přejde zpátky na bezplatný tarif. Pokud toho v něm máte víc, než bezplatný tarif dovoluje, bude omezený.
+
+## Časté dotazy
+
+### Je systeme.io opravdu zdarma?
+
+Ano, v rámci limitů popsaných výše. Na vašich stránkách a v e-mailech zůstává odznak systeme.io a zbavíte se ho až s placeným tarifem.
+
+### Existuje open source alternativa k systeme.io?
+
+Právě od toho je OpenFunnel. Má trychtýře, pokladnu, e-maily, affiliate program i kurzy v jednom nástroji, pod licencí MIT-0. Na vaše stránky se nikdy nepodepisuje.
+
+### Musím umět programovat?
+
+Ne. Web spustíte [přímo z prohlížeče](/launch) asi za minutu: zadáte název a povolíte přístup ke svému účtu ExtraOrbital. I všechno ostatní pak vyřídíte na obrazovce.
+
+### Můžu si trychtýře ze systeme.io vyexportovat?
+
+Jako soubor ne. Sdílecí odkaz zkopíruje trychtýř do jiného účtu systeme.io, a nikam jinam. OpenFunnel místo toho načte vaše zveřejněné stránky a poskládá je znovu z vlastních bloků.
+
+### Musí se moji studenti znovu registrovat?
+
+Ne. Kdo má celý kurz, najde ho na vašem novém webu pod stejnou e-mailovou adresou. Přihlašuje se kódem, který mu přijde e-mailem, takže si nemusí vymýšlet žádné heslo.
+
+## Zdroje
+
+Oficiální stránky systeme.io, stav k 19. prosinci 2026: [ceny a limity](https://systeme.io/pricing), [podmínky se stropem na prodeje](https://systeme.io/terms-and-conditions), [co se stane po překročení limitu](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted), [export kontaktů](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list), [vracení peněz](https://help.systeme.io/article/259-how-to-refund-a-customer), [white label](https://systeme.io/white-label) a [co sdílí přes API](https://developer.systeme.io/reference/api). systeme.io je ochranná známka svého vlastníka a OpenFunnel s ním není nijak spojený.

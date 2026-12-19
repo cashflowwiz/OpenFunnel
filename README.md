@@ -291,7 +291,7 @@ npm run build        # production build
 | `db/*.sql` | The schema, applied at start-up when it changes; every file can be replayed |
 | `src/lib/edition.ts` | What a new site starts with: everything here, courses and community in OpenSkool. The rest of the code is the same in both repositories; changes are made here |
 | `design-system/` | Colours, type, spacing and the rule of each component |
-| `site/` | The public site, online at https://openfunnel.org: the home page, a page per feature (`features/`), a comparison per platform (`compare/`), and `build.mjs`, which puts them together with the updates of `CHANGELOG.md` |
+| `site/` | The public site, online at https://openfunnel.org: the home page, a page per feature (`features/`), a comparison per platform (`compare/`), and `build.mjs`, which puts them together with the updates of `CHANGELOG.md`, in twenty languages (`i18n/`). To add or fix a translation, write in `i18n/<language>/`, then run `node site/traductions.mjs <language>`: it lists what is missing, and what does not say the same as the English page |
 
 Another payment provider: write the object described in `src/lib/studio/ventes/fournisseurs/types.ts`, with `essai.ts`,
 `stripe.ts` and `whop.ts` as models.
@@ -663,7 +663,7 @@ npm run build        # construction de production
 | `db/*.sql` | Le schéma, appliqué au démarrage quand il change ; chaque fichier peut être rejoué |
 | `src/lib/edition.ts` | Ce qu'un site neuf ouvre : tout ici, les formations et la communauté dans OpenSkool. Le reste du code est le même dans les deux dépôts ; les changements se font ici |
 | `design-system/` | Couleurs, typographie, espacements et la règle de chaque composant |
-| `site/` | Le site public, en ligne sur https://openfunnel.org : l'accueil, une page par fonction (`features/`), une comparaison par plateforme (`compare/`), et `build.mjs`, qui les assemble avec les mises à jour de `CHANGELOG.md` |
+| `site/` | Le site public, en ligne sur https://openfunnel.org : l'accueil, une page par fonction (`features/`), une comparaison par plateforme (`compare/`), et `build.mjs`, qui les assemble avec les mises à jour de `CHANGELOG.md`, en vingt langues (`i18n/`). Pour ajouter ou corriger une traduction : écrire dans `i18n/<langue>/`, puis `node site/traductions.mjs <langue>`, qui dit ce qui manque et ce qui ne dit pas la même chose que l'anglais |
 
 Un autre moyen de paiement : écrivez l'objet décrit dans `src/lib/studio/ventes/fournisseurs/types.ts`, sur le modèle de
 `essai.ts`, `stripe.ts` et `whop.ts`.
@@ -715,25 +715,25 @@ Ce qui est là, et ce qui n'y est pas encore : **fait**, **en partie** ou **à f
 - L'interface dans d'autres langues : *À faire.*
 
 **Comparé à quatre plateformes payantes** (leurs propres pages de prix et leurs aides, lues le 19 décembre 2026 ; les
-écarts vont du plus petit forfait au plus grand). Une page pour chacune, sept autres plateformes et les sources, en
-anglais : https://openfunnel.org/#compare
+écarts vont de la plus petite formule à la plus grande). Une page pour chacune, sept autres plateformes et les sources :
+https://openfunnel.org/fr#compare
 
 |  | OpenFunnel | systeme.io | ClickFunnels | SamCart | HighLevel |
 | --- | --- | --- | --- | --- | --- |
 | Prix par mois | Gratuit ; vous payez votre hébergeur | Gratuit, puis 17 à 97 $ | 97 à 297 $, ou 5 997 $ par an | 79 ou 199 $ | 97 à 497 $ |
 | Contacts | Illimité | 2 000 à illimité | 10 000 à 400 000 | Aucune limite indiquée | Illimité |
 | Tunnels | Illimité | 3 à illimité | Illimité | Pages illimitées | Oui |
-| Order bumps, upsells en un clic | Oui | 1 à illimité | Oui | Dans le forfait à 199 $ | Oui |
+| Order bumps, upsells en un clic | Oui | 1 à illimité | Oui | Dans la formule à 199 $ | Oui |
 | E-mails | Le prix de votre service d'e-mail | Illimité | 50 000 à 1,2 million par mois | Par votre outil d'e-mail | 0,675 $ les 1 000 |
 | SMS | Par votre compte Twilio | Par votre compte Twilio | Par votre compte Twilio | Par d'autres outils | Oui, facturés au SMS |
 | Automatisations | Illimité | 1 à illimité | Oui | Par d'autres outils | Oui |
-| Affiliation | Oui | Oui | Dès le forfait à 297 $ | Dans le forfait à 199 $ | Oui |
+| Affiliation | Oui | Oui | Dès la formule à 297 $ | Dans la formule à 199 $ | Oui |
 | Formations | Illimité | 1 à illimité | 3 à 20 | Oui | Oui |
 | Communauté | Oui | 1 à illimité | Oui | Par Circle | Oui |
 | Vos données | Sur votre compte | Sur leurs serveurs | Sur leurs serveurs | Sur leurs serveurs | Sur leurs serveurs |
 | Code source | Ouvert, licence MIT-0 | Fermé | Fermé | Fermé | Fermé |
 | Agenda de rendez-vous | Pas encore | 1 à illimité | Oui | Par Google Agenda ou Calendly | Oui |
-| Tests A/B | Pas encore | 1 à illimité | Oui | Dans le forfait à 199 $ | Oui |
+| Tests A/B | Pas encore | 1 à illimité | Oui | Dans la formule à 199 $ | Oui |
 | PayPal | Pas encore | Oui | Oui | Oui | Oui |
 
 ### Licence

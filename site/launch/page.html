@@ -1,60 +1,60 @@
 <main class="in lancement">
   <section id="debut">
-    <h1>Launch your {{nom}} site.</h1>
-    <p class="chapo">It takes about a minute, in your browser. No terminal, nothing to install.</p>
-    <div class="choix" role="tablist" aria-label="What to do">
-      <button type="button" role="tab" id="t-new" aria-controls="new" aria-selected="true">New site</button>
-      <button type="button" role="tab" id="t-update" aria-controls="update" aria-selected="false">Update a site</button>
+    <h1>{{Launch your OpenFunnel site.}}</h1>
+    <p class="chapo">{{It takes about a minute, in your browser. No terminal, nothing to install.}}<!-- english --></p>
+    <div class="choix" role="tablist" aria-label="{{What to do}}">
+      <button type="button" role="tab" id="t-new" aria-controls="new" aria-selected="true">{{New site}}</button>
+      <button type="button" role="tab" id="t-update" aria-controls="update" aria-selected="false">{{Update a site}}</button>
     </div>
     <p class="alerte" id="alerte" role="alert" hidden></p>
     <form class="boite" id="new" role="tabpanel" aria-labelledby="t-new" method="post" action="/launch/start">
-      <input type="hidden" name="app" value="{{app}}">
-      <label for="name">Name your site</label>
+      <input type="hidden" name="app" value="openfunnel"><!-- lang -->
+      <label for="name">{{Name your site}}</label>
       <input class="champ" id="name" name="name" required minlength="3" maxlength="40" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="my-academy" aria-describedby="address">
-      <p class="aide" id="address">Its address will look like <span class="url"><b id="apercu">my-academy</b>.extraorbital-apps.com.</span> You can connect your own domain later.</p>
-      <button class="btn grand">Launch with EO</button>
-      <p class="aide">ExtraOrbital hosts the site and bills you directly: $20 a month for an account, about $20 for a database that works day and night.</p>
-      <p class="aide">It asks you to allow access to your account. This page uses it to create your site, then forgets it.</p>
+      <p class="aide" id="address">{{Its address will look like <span class="url"><b id="apercu">my-academy</b>.extraorbital-apps.com.</span> You can connect your own domain later.}}</p>
+      <button class="btn grand">{{Launch with EO}}</button>
+      <p class="aide">{{ExtraOrbital hosts the site and bills you directly: $20 a month for an account, about $20 for a database that works day and night.}}</p>
+      <p class="aide">{{It asks you to allow access to your account. This page uses it to create your site, then forgets it.}}</p>
     </form>
     <form class="boite" id="update" role="tabpanel" aria-labelledby="t-update" method="post" action="/launch/start" hidden>
-      <input type="hidden" name="app" value="{{app}}"><input type="hidden" name="what" value="update">
-      <p>Puts the latest version on a site you launched from this page. After you connect a domain, it also turns your emails on.</p>
-      <p>Your content, members and settings stay. Changes made to the code itself are replaced.</p>
-      <button class="btn grand">Update my site</button>
-      <p class="aide">ExtraOrbital may ask you to allow access again. This page uses it to find and update your site, then forgets it.</p>
+      <input type="hidden" name="app" value="openfunnel"><!-- lang --><input type="hidden" name="what" value="update">
+      <p>{{Puts the latest version on a site you launched from this page. After you connect a domain, it also turns your emails on.}}</p>
+      <p>{{Your content, members and settings stay. Changes made to the code itself are replaced.}}</p>
+      <button class="btn grand">{{Update my site}}</button>
+      <p class="aide">{{ExtraOrbital may ask you to allow access again. This page uses it to find and update your site, then forgets it.}}</p>
     </form>
   </section>
 
   <section id="suivi" hidden>
     <h1 tabindex="-1" id="suivi-titre"></h1>
-    <p class="chapo">About a minute. Keep this page open.</p>
+    <p class="chapo">{{About a minute. Keep this page open.}}</p>
     <div class="boite">
       <ol class="pas" id="pas"></ol>
       <div id="panne" role="alert" hidden>
         <p id="panne-texte"></p>
-        <div class="duo"><button type="button" class="btn" id="reessayer">Try again</button><a class="btn second" id="panne-lien" target="_blank" rel="noopener" hidden>Open ExtraOrbital</a></div>
+        <div class="duo"><button type="button" class="btn" id="reessayer">{{Try again}}</button><a class="btn second" id="panne-lien" target="_blank" rel="noopener" hidden>{{Open ExtraOrbital}}</a></div>
       </div>
     </div>
   </section>
 
   <section id="lequel" hidden>
-    <h1 tabindex="-1">Which site?</h1>
-    <form class="boite sites" id="sites" method="post" action="/launch/start"><input type="hidden" name="app" value="{{app}}"><input type="hidden" name="what" value="update"></form>
+    <h1 tabindex="-1">{{Which site?}}</h1>
+    <form class="boite sites" id="sites" method="post" action="/launch/start"><input type="hidden" name="app" value="openfunnel"><!-- lang --><input type="hidden" name="what" value="update"></form>
   </section>
 
   <section id="pret" hidden>
     <h1 tabindex="-1" id="pret-titre"></h1>
     <div class="boite">
-      <p class="nomme">Address</p>
-      <div class="cmd"><span class="url" id="adresse"></span>{{copier}}</div>
+      <p class="nomme">{{Address}}</p>
+      <div class="cmd"><span class="url" id="adresse"></span><!-- copy --></div>
       <div id="avec-code">
-        <p class="nomme">Setup code</p>
-        <div class="cmd"><code id="code"></code>{{copier}}</div>
-        <p class="aide">Keep it: it logs you in until your site can send emails.</p>
+        <p class="nomme">{{Setup code}}</p>
+        <div class="cmd"><code id="code"></code><!-- copy --></div>
+        <p class="aide">{{Keep it: it logs you in until your site can send emails.}}</p>
       </div>
       <a class="btn grand" id="ouvrir" target="_blank" rel="noopener"></a>
     </div>
   </section>
 
-  <p class="encore" id="sortie" hidden><button type="button" id="encore">Launch or update another site</button></p>
+  <p class="encore" id="sortie" hidden><button type="button" id="encore">{{Launch or update another site}}</button></p>
 </main>

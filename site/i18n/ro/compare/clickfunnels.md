@@ -1,0 +1,109 @@
+---
+source: 0c601cd302
+title: Alternativă la ClickFunnels, gratuită și open source | OpenFunnel
+h1: OpenFunnel vs ClickFunnels
+description: OpenFunnel și ClickFunnels, față în față: planuri și limite, ce începe abia de la 197 sau 297 $, ce face mai bine fiecare și cum îți muți contactele.
+price: De la 97 $
+price_note: Pe lună, pentru 10.000 de contacte, 50.000 de emailuri și 3 cursuri. 81 $ pe lună dacă plătești pe un an.
+from: De la 97 $ pe lună
+---
+
+ClickFunnels îți închiriază funneluri, un checkout, emailuri și cursuri de la 97 $ pe lună. OpenFunnel ți le dă pe toate patru gratuit, pe găzduirea ta. Comparația se referă la versiunea de azi, numită cândva ClickFunnels 2.0. Prețurile și limitele au fost consultate pe 19 decembrie 2026.
+
+> - **Alege OpenFunnel** dacă vrei funneluri, upsell, emailuri și afiliați fără abonament lunar și pagini care nu se închid când oprești un abonament.
+> - **Rămâi la ClickFunnels** dacă faci teste A/B în fiecare săptămână, primești programări, ai nevoie de PayPal și de taxa pe vânzări sau ții mai multe branduri în același cont.
+
+## OpenFunnel și ClickFunnels, față în față
+
+| | OpenFunnel | ClickFunnels |
+| --- | --- | --- |
+| Preț și limite | | |
+| Preț | Gratuit, open source | 97, 197 sau 297 $ pe lună |
+| Contacte | Fără limită | 10.000, 75.000 sau 150.000 |
+| Emailuri pe lună | Fără limită, prin serviciul tău de email | 50.000, 300.000 sau 750.000 |
+| Cursuri | Fără limită | 3, 6 sau 10 |
+| Echipa ta | Fără limită | 2, 5 sau 10 persoane |
+| Comision din vânzările tale | Niciunul | Niciunul |
+| Vânzare | | |
+| Funneluri | Fără limită | Fără limită, pentru o perioadă limitată |
+| Order bump | Până la 10 per checkout | Da |
+| Upsell și downsell cu un clic | Da | Da |
+| Program de afiliere | Da | De la 297 $ pe lună |
+| Follow-up | | |
+| Emailuri și automatizări | Da | Da |
+| SMS-uri | Cu contul tău Twilio | Cu contul tău Twilio |
+| Webhookuri | Da | De la 197 $ pe lună |
+| Predare | | |
+| Cursuri și comunitate | Da | Da |
+| Ce îți aparține | | |
+| Codul | Al tău, îl poți modifica și revinde | Cod propriu de la 197 $ pe lună |
+| Paginile tale dacă nu mai plătești | Online cât timp le găzduiești | Oprite |
+| Încă nu există în OpenFunnel | | |
+| Teste A/B | Încă nu | O variantă per pagină |
+| Programări | Încă nu | Da |
+| PayPal și taxa pe vânzări | Încă nu | Da |
+| Mai multe site-uri într-un cont | Un site per instalare | 1, 5 sau 10 spații de lucru |
+| API public | Încă nu | De la 197 $ pe lună |
+
+## Cât costă ClickFunnels
+
+Planurile se numesc Launch, Scale și Optimize. Dacă plătești pe un an, ai două luni gratuite: 970, 1.970 sau 2.970 $. Al patrulea, Dominate, se vinde doar pe an, cu 5.997 $. Perioada de probă durează 14 zile, iar după prima plată ai 30 de zile în care îți poți cere banii înapoi.
+
+| Ce îți trebuie | OpenFunnel | ClickFunnels |
+| --- | --- | --- |
+| 10.000 de contacte și 3 cursuri | Circa 44 $ pe lună | 97 $ pe lună |
+| 25.000 de contacte sau webhookuri | Circa 50 $ pe lună | 197 $ pe lună |
+| Un program de afiliere | Circa 44 $ pe lună | 297 $ pe lună |
+
+La OpenFunnel am calculat cât costă să-l ții pornit: 20 $ pentru un cont [ExtraOrbital](https://extraorbital.dev/pricing), circa 20 $ pentru o bază de date care merge zi și noapte și 0,10 $ la 1.000 de emailuri cu Amazon SES, la patru emailuri pe lună pentru fiecare contact. Pe [un server al tău](https://www.digitalocean.com/pricing/droplets), în locul primelor două plătești 12-24 $ pe lună.
+
+Niciunul nu oprește o parte din vânzările tale. Serviciul de plăți ClickFunnels, numit Payments AI, ia 2,9% + 0,30 $ la fiecare plată și încă 0,5% dacă se ocupă și de taxe și de facturare.
+
+## Ce ai câștiga
+
+- **Afiliați fără planul de 297 $.** [Programul de afiliere](/features/affiliate-program) vine la pachet cu restul, cu tot cu comisioanele la reînnoiri.
+- **Niciun contor de urmărit.** Contactele, emailurile, cursurile și membrii echipei nu au limită.
+- **Pagini care rămân online.** Când anulezi ClickFunnels, funnelurile se opresc. Ale tale merg cât timp le găzduiești.
+- **Propriul cont Stripe sau Whop.** ClickFunnels conectează Stripe direct doar dacă ceri asta la suport.
+- **Tot codul**, ca să schimbi un bloc, să conectezi un instrument sau să vinzi propria versiune.
+
+## Ce ai pierde
+
+- **Testele A/B** din funneluri.
+- **Programările**, legate de Google Calendar sau Outlook.
+- **PayPal și taxa pe vânzări** calculată în checkout.
+- **Reminderele pentru coșurile abandonate**, pe care acolo le construiești ca automatizare.
+- **Funnelurile gata făcute, funnelurile de webinar și blogul.**
+- **Mai multe branduri la un loc.** OpenFunnel ține un singur site pe un singur domeniu, deci pentru al doilea brand îți trebuie încă o instalare.
+- **O echipă de suport** și servere de care nu trebuie să ai grijă.
+
+## Cum te muți de pe ClickFunnels
+
+1. **Contactele.** În *Customers*, apoi *Contacts*, bifează-le și alege *Bulk actions*, apoi *Export*. Alege câmpurile, inclusiv etichetele, și ia fișierul din *Customers*, apoi *Exports*. [Importă-l](/features/contacts) așa cum este.
+2. **Comenzile.** În *Orders*, bifează-le, apoi *Bulk actions* și *Export*. Doar proprietarul sau un administrator al spațiului de lucru poate face asta.
+3. **Membrii comunității.** În *Community*, apoi *Members*, același *Bulk actions* îți dă un CSV.
+4. **Funnelurile și cursurile.** Un link de partajare copiază un funnel în alt cont ClickFunnels, niciodată într-un fișier. Fă capturi de ecran la cele mai bune pagini și reconstruiește-le în [editorul de pagini](/features/landing-page-builder).
+5. **Abonamentele.** ClickFunnels nu oprește abonamentele clienților tăi când anulezi. Oprește-le tu mai întâi și trimite-le acelor clienți linkul de abonare de pe site-ul nou.
+6. **Banii tăi.** Dacă folosești Payments AI, retrage-i înainte să anulezi, pentru că după aceea nu te mai poți conecta.
+
+## Întrebări frecvente
+
+### Există o alternativă gratuită și open source la ClickFunnels?
+
+Da, chiar aceasta. OpenFunnel are editorul de pagini, funnelurile, [order bumpurile](/features/checkout-order-bumps), [upsellurile cu un clic](/features/one-click-upsells) și emailurile, sub licența MIT-0. Poți [încerca un funnel](/f/launch-workshop) fără cont.
+
+### ClickFunnels are un plan gratuit?
+
+Nu. Are o perioadă de probă de 14 zile, limitată la 100 de emailuri de marketing pe zi. Un cont pus pe pauză costă 17 $ pe lună, iar cât stă așa, funnelurile lui sunt închise.
+
+### Îmi pot importa paginile din ClickFunnels?
+
+Nu. ClickFunnels nu dă niciun fișier pentru ele, așa că le faci din nou. Un bloc de prețuri sau o numărătoare inversă se pune în câteva secunde, iar textele le poți lipi.
+
+### OpenFunnel este mai ușor de folosit?
+
+Face mai puține lucruri, deci ai mai puțin de învățat. ClickFunnels are mai multe șabloane și mai multe feluri de a testa o pagină. [Demoul](/f/launch-workshop) și [imaginile](/#screens) îți arată cu ce ai lucra.
+
+## Surse
+
+Paginile ClickFunnels, consultate pe 19 decembrie 2026: [prețuri](https://www.clickfunnels.com/pricing), [planuri și limite](https://support.myclickfunnels.com/docs/clickfunnels-pricing), [programul de afiliere](https://support.myclickfunnels.com/docs/affiliate-center-create-your-affiliate-program-in-clickfunnels), [plăți](https://support.myclickfunnels.com/docs/accepting-payments-introduction-to-payments-ai), [exportul contactelor](https://support.myclickfunnels.com/docs/contacts-how-to-export-contacts) și [anularea](https://support.myclickfunnels.com/docs/billing-cancel-a-clickfunnels-account). ClickFunnels este o marcă a proprietarului său, iar OpenFunnel nu are nicio legătură cu ea.

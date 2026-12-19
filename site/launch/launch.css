@@ -35,13 +35,15 @@
 @media (prefers-reduced-motion: reduce) { .pas li.encours i { animation-duration: 4s !important; } }
 #panne { margin-top: 24px; padding-top: 22px; border-top: .5px solid var(--sep); }
 #panne .duo { margin-top: 18px; justify-content: flex-start; }
-.cmd { margin-top: 8px; display: flex; align-items: center; gap: 8px; padding: 10px 8px 10px 14px; border-radius: 10px; background: var(--fill); }
+.cmd { margin-top: 8px; display: flex; align-items: center; gap: 8px; padding-block: 10px; padding-inline: 14px 8px; border-radius: 10px; background: var(--fill); }
 .cmd code { flex: 1; min-width: 0; padding: 2px 0; overflow-wrap: normal; word-break: normal; background: none; font-size: 13.5px; color: var(--label); }
 .copier { flex: none; width: 30px; height: 30px; display: grid; place-items: center; border: 0; border-radius: 8px; background: none; color: var(--label-2); cursor: pointer; }
 .copier:hover { background: var(--fill); color: var(--label); }
 .copier .i-ok, .copier.fait .i-copie { display: none; }
 .copier.fait .i-ok { display: block; color: var(--label); }
 .url { display: inline-block; max-width: 100%; overflow-wrap: anywhere; }
+/* Une adresse et un nom de site se lisent de gauche à droite, en arabe aussi. */
+[dir="rtl"] :is(.url, .champ, .sites .btn) { direction: ltr; unicode-bidi: isolate; }
 .cmd .url { flex: 1; min-width: 0; font-weight: 500; font-size: 15px; letter-spacing: -.015em; }
 #avec-code { margin-top: 24px; }
 .sites { display: grid; gap: 10px; }

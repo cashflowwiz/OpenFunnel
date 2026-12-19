@@ -1,0 +1,155 @@
+---
+source: 01e09a3ae3
+title: Alternative à systeme.io, open source et gratuite | OpenFunnel
+h1: OpenFunnel vs systeme.io
+description: OpenFunnel et systeme.io côte à côte : où s'arrête l'offre gratuite, le vrai coût selon vos contacts, et comment reprendre votre compte.
+price: 0 à 97 $
+price_note: Par mois. Gratuit jusqu'à 2 000 contacts et 10 000 $ de ventes au total, puis 17, 47 ou 97 $.
+from: Gratuit, puis 17 à 97 $ par mois
+---
+
+Des onze plateformes comparées sur ce site, systeme.io est la seule à avoir une offre gratuite. Cette offre a des plafonds : sur vos tags, vos tunnels, vos formations et même vos ventes. OpenFunnel n'en a aucun, et le code est à vous. Les prix et les limites ont été lus le 19 décembre 2026.
+
+> - **Prenez OpenFunnel** si vous avez atteint un plafond, si vous voulez vos pages et vos clients dans votre propre base de données, ou si vous comptez modifier l'outil ou le revendre.
+> - **Restez sur systeme.io** si vous débutez avec moins de 5 000 contacts. Tout est hébergé pour vous, il coûte 0 ou 17 $ par mois, et il a PayPal, un agenda et des webinaires.
+> - **Vous gardez l'essentiel de votre travail.** Collez une clé : vos contacts, formations, produits, tunnels et e-mails suivent. La vidéo et le texte de chaque leçon, non.
+
+## OpenFunnel et systeme.io côte à côte
+
+| | OpenFunnel | systeme.io |
+| --- | --- | --- |
+| Prix et limites | | |
+| Prix | Gratuit, open source | 0, 17, 47 ou 97 $ par mois |
+| Contacts | Sans limite | 2 000, 5 000, 10 000, ou sans limite à 97 $ |
+| Ventes possibles | Sans limite | 10 000 $ au total avec l'offre gratuite |
+| Commission sur vos ventes | Aucune | Aucune |
+| Tags | Sans limite | 1, 10, 100, ou sans limite |
+| Vendre | | |
+| Tunnels | Sans limite | 3, 10, 50, ou sans limite |
+| Order bumps et upsells | Jusqu'à 10 order bumps par page de paiement | 1 de chaque, 10, 100, ou sans limite |
+| Remboursements | Complets ou partiels | Complets seulement |
+| Programme d'affiliation | Oui | Oui |
+| Relancer | | |
+| E-mails | Par votre service d'e-mail, 0,10 $ les 1 000 avec Amazon SES | Sans limite, compris |
+| Séquences | Sans limite | 1, 10, 100, ou sans limite |
+| Automatisations | Sans limite | 1 règle, 10, 100, ou sans limite |
+| SMS | Avec votre propre compte Twilio | Avec votre propre compte Twilio |
+| Enseigner | | |
+| Formations | Sans limite | 1, 5, 20, ou sans limite |
+| Élèves | Sans limite | 500 avec l'offre gratuite, puis sans limite |
+| Communauté | Oui | 1, 5, 20, ou sans limite |
+| Entre vos mains | | |
+| Le code | À vous, pour le changer et le revendre | Fermé |
+| Pages et formations | Dans votre propre base de données | Sur leurs serveurs, sans fichier à télécharger |
+| Pas encore dans OpenFunnel | | |
+| PayPal | Pas encore | Oui |
+| Agenda, tests A/B, blog | Pas encore | Dans toutes les formules |
+| Webinaires enregistrés | Pas encore | À partir de 47 $ par mois |
+| TVA européenne | Pas encore | Ajoutée sur les produits numériques |
+
+## Où s'arrête l'offre gratuite
+
+L'offre gratuite de systeme.io n'a pas de date de fin et ne demande pas de carte. Voici ce qu'elle contient :
+
+- 2 000 contacts, avec un seul tag ;
+- trois tunnels et 15 pages ;
+- une séquence d'e-mails et une règle d'automatisation ;
+- un order bump, un upsell et un code de réduction ;
+- une formation, pour 500 élèves au plus ;
+- 10 000 $ de ventes, comptés sur toute la vie du compte.
+
+À 10 000 $, les pages de paiement refusent toute nouvelle vente jusqu'à ce que vous preniez une formule payante. Au-delà d'une autre limite, vous recevez trois avertissements. Dès le quatrième jour, les formulaires d'inscription et les paiements s'arrêtent, et les élèves ne peuvent plus ouvrir leurs formations. Un compte payant a trois jours, puis passe tout seul à la formule supérieure.
+
+## Ce que chacun coûte
+
+| Contacts | OpenFunnel | systeme.io |
+| --- | --- | --- |
+| 2 000 | Environ 41 $ par mois | Gratuit |
+| 5 000 | Environ 42 $ par mois | 17 $ par mois |
+| 10 000 | Environ 44 $ par mois | 47 $ par mois |
+| 25 000 | Environ 50 $ par mois | 97 $ par mois |
+
+Côté OpenFunnel, tout ce qu'il faut pour tourner est compté : 20 $ pour un compte [ExtraOrbital](https://extraorbital.dev/pricing), environ 20 $ pour une base de données qui travaille jour et nuit, et 0,10 $ les 1 000 e-mails avec Amazon SES, à raison de quatre e-mails par mois et par contact. Sur [votre propre serveur](https://www.digitalocean.com/pricing/droplets), 12 à 24 $ par mois remplacent les deux premiers. Les frais de carte s'ajoutent des deux côtés.
+
+systeme.io coûte donc moins cher jusqu'à 5 000 contacts. À 10 000, les deux se valent, et à 25 000, OpenFunnel coûte environ deux fois moins. Sur votre propre serveur à 12 $, OpenFunnel revient moins cher que n'importe quelle formule payante de systeme.io.
+
+## Ce que vous y gagnez
+
+- **Aucun plafond.** Autant de tags, de [tunnels](/features/sales-funnel-builder), de séquences, de règles et de formations qu'il vous en faut, sans changer de formule.
+- **Aucune limite de ventes**, du premier dollar au dernier.
+- **Les remboursements partiels.** Vous pouvez rendre une partie d'une commande. systeme.io ne fait que des remboursements complets.
+- **Un seul paiement pour toute la commande.** Un [order bump](/features/checkout-order-bumps) se paie avec le produit. Sur systeme.io, il est débité à part.
+- **Votre propre copie de tout.** Pages, formations, commandes et contacts sont dans votre base de données, et personne ne peut restreindre votre compte.
+- **Le droit de le revendre.** systeme.io a une offre en marque blanche, avec deux règles : pas de prix plus bas que le leur, et pas de changement dans le code. La licence d'OpenFunnel n'a ni l'une ni l'autre.
+
+## Ce que vous y perdez
+
+- **Quelqu'un qui s'en occupe pour vous.** systeme.io est hébergé, et son support répond sept jours sur sept. Votre site OpenFunnel est à vous : vous payez son hébergeur, et c'est vous qui appuyez sur le bouton de mise à jour.
+- **PayPal**, et des prestataires de paiement comme Razorpay, Flutterwave et Mercado Pago.
+- **L'agenda de rendez-vous, les tests A/B et le blog**, présents dans toutes ses formules.
+- **Les webinaires enregistrés**, à partir de 47 $ par mois.
+- **La TVA**, ajoutée toute seule sur les produits numériques vendus en Europe.
+- **Une équipe qui fait votre migration gratuitement**, avec une formule annuelle ou celle à 97 $.
+
+## Comment quitter systeme.io
+
+systeme.io vous laisse créer une clé pour d'autres outils, dans toutes ses formules. Avec elle, OpenFunnel lit votre compte et recrée la même chose sur votre site. Il ne change rien dans systeme.io.
+
+1. **Créez la clé** dans systeme.io, dans les réglages de votre profil, sous *MCP & API keys*.
+2. **Collez-la dans OpenFunnel**, dans *Settings*, puis *Connections*, puis *systeme.io*, et choisissez ce que vous voulez reprendre.
+3. **Lisez ce qui a été trouvé** : ce qui arrive, ce qui est à vérifier et ce qui reste là-bas. Rien n'a encore été ajouté.
+4. **Dites oui.** Vous pouvez fermer la page pendant l'import. systeme.io limite la vitesse à laquelle un compte se lit : un gros compte prend plus de temps.
+5. **Vérifiez, puis publiez.** Le compte rendu liste chaque chose à regarder, avec un lien qui y mène. Quand vous avez fini, supprimez la clé dans systeme.io.
+
+Les formations et les pages arrivent hors ligne, les automatisations arrivent éteintes, et personne ne reçoit d'e-mail. Ceux qui s'étaient désinscrits le restent. Relancez l'import le jour où vous changez d'outil : les personnes arrivées entre-temps s'ajoutent, et rien ne vient en double.
+
+### Ce qui arrive
+
+| | Arrive tout seul | Reste à faire |
+| --- | --- | --- |
+| Contacts | Nom, e-mail, téléphone, tags, champs, date d'inscription, et qui s'est désinscrit | Les numéros de téléphone sans indicatif de pays |
+| Formations | Titre, description, image, modules, titres des leçons, et les élèves qui ont la formation entière | La vidéo et le texte de chaque leçon, et les élèves qui n'ont qu'une partie d'une formation |
+| Produits | Prix, abonnements, paiements en plusieurs fois, essais, codes de réduction, et les formations, tags et fichiers qu'ils ouvrent | Le stock, les frais de livraison et les images des produits |
+| Tunnels | Chaque étape et sa page, avec les formulaires de commande et les produits proposés en plus | Les pop-ups, comptes à rebours et boutons à vérifier, le code personnalisé, les images de fond |
+| E-mails | Les campagnes avec leurs délais et leurs heures d'envoi, et les newsletters pas encore envoyées | La mise en page des e-mails faits avec l'éditeur visuel |
+| Automatisations | Les règles, avec les déclencheurs et les actions qu'OpenFunnel a aussi | Les workflows |
+
+Chaque page est lue à son adresse publique : il faut donc qu'elle soit en ligne. Ses textes, images, vidéos, boutons, formulaires et questions deviennent des blocs OpenFunnel, avec les couleurs de vos boutons et de vos fonds. Les polices et les espacements suivent le style d'OpenFunnel.
+
+### Ce qui reste chez systeme.io
+
+L'import laisse tout cela où c'est : pensez-y avant de fermer le compte.
+
+- **Les commandes passées.** Dans *Sales*, puis *Transactions*, sélectionnez tout et choisissez *Export to CSV*. Gardez ce fichier pour votre comptabilité.
+- **La progression des élèves.** Dans *Assets*, puis *Courses*, puis *Students*, *Export to CSV* vous la donne. Dans OpenFunnel, chacun commence sans aucune leçon terminée.
+- **Les abonnements en cours.** Regardez dans votre compte Stripe. Ceux que vous y trouvez peuvent ouvrir votre formation dans OpenFunnel dès leur prochain paiement : entrez l'identifiant de leur produit Stripe dans la formation.
+- **Les fichiers et les vidéos que vous avez déposés.** Vos pages et vos offres se servent des copies gardées là-bas tant que vous ne les déplacez pas. Le compte rendu liste les fichiers de vos formations et de vos produits, avec un lien pour télécharger chacun.
+- **Les messages de la communauté, les articles de blog, les affiliés et les rendez-vous.**
+
+Quand vous résiliez votre formule, vous la gardez jusqu'à la prochaine échéance, puis le compte repasse à l'offre gratuite. S'il contient plus que ce qu'elle permet, il est restreint.
+
+## Questions
+
+### systeme.io est-il vraiment gratuit ?
+
+Oui, dans les limites ci-dessus. Le badge systeme.io reste sur vos pages et dans vos e-mails, et il faut une formule payante pour l'enlever.
+
+### Existe-t-il une alternative open source à systeme.io ?
+
+C'est la raison d'être d'OpenFunnel. Il réunit les tunnels, le paiement, les e-mails, l'affiliation et les formations dans un seul outil, sous licence MIT-0. Il ne met jamais son nom sur vos pages.
+
+### Faut-il savoir coder ?
+
+Non. [La page de lancement](/launch) met votre site en ligne depuis le navigateur, en une minute environ : vous tapez un nom et vous autorisez l'accès à votre compte ExtraOrbital. Le reste se passe aussi à l'écran.
+
+### Est-ce que je peux exporter mes tunnels de systeme.io ?
+
+Pas sous forme de fichier. Un lien de partage copie un tunnel vers un autre compte systeme.io, et nulle part ailleurs. OpenFunnel, lui, lit vos pages publiées et les refait avec ses propres blocs.
+
+### Est-ce que mes élèves doivent se réinscrire ?
+
+Non. Ceux qui ont une formation entière la retrouvent ici avec la même adresse e-mail. Ils se connectent avec un code reçu par e-mail : aucun mot de passe à choisir.
+
+## Sources
+
+Les propres pages de systeme.io, lues le 19 décembre 2026 : [prix et limites](https://systeme.io/pricing), [conditions, avec le plafond de ventes](https://systeme.io/terms-and-conditions), [ce qui se passe au-delà d'une limite](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted), [l'export des contacts](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list), [les remboursements](https://help.systeme.io/article/259-how-to-refund-a-customer), [la marque blanche](https://systeme.io/white-label) et [ce que son API partage](https://developer.systeme.io/reference/api). systeme.io est une marque de son propriétaire, et OpenFunnel n'a aucun lien avec lui.

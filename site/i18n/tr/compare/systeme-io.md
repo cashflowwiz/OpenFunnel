@@ -1,0 +1,155 @@
+---
+source: 01e09a3ae3
+title: systeme.io alternatifi: açık kaynak ve ücretsiz | OpenFunnel
+h1: OpenFunnel ve systeme.io karşılaştırması
+description: OpenFunnel ve systeme.io yan yana: ücretsiz paket nerede bitiyor, kişi sayısına göre gerçek maliyet ne, hesabınızı OpenFunnel'a nasıl taşırsınız.
+price: 0-97 $
+price_note: Aylık. 2.000 kişiye ve toplam 10.000 $ satışa kadar ücretsiz, sonra 17, 47 veya 97 $.
+from: Ücretsiz, sonra ayda 17-97 $
+---
+
+Bu sitede karşılaştırılan on bir platformdan yalnızca systeme.io'nun ücretsiz paketi var. Ama o paketin de sınırları var: etiketlerde, hunilerde, kurslarda, hatta satışlarınızda. OpenFunnel'da bunların hiçbiri yok, kod da sizin. Fiyatlar ve sınırlar 19 Aralık 2026 tarihlidir.
+
+> - **OpenFunnel'ı seçin**: bir sınıra takıldıysanız, sayfalarınız ve müşteri bilgileriniz kendi veritabanınızda dursun istiyorsanız ya da yazılımı değiştirmeyi veya yeniden satmayı düşünüyorsanız.
+> - **systeme.io'da kalın**: yeni başlıyorsanız ve listenizde 5.000'den az kişi varsa. Hosting dahil, ayda 0 ya da 17 $ tutuyor; PayPal, takvim ve webinar da var.
+> - **Yaptıklarınızın çoğu sizinle gelir.** Bir anahtar yapıştırın; kişileriniz, kurslarınız, ürünleriniz, hunileriniz ve e-postalarınız aktarılsın. Derslerin videoları ve metinleri ise aktarılmaz.
+
+## OpenFunnel ve systeme.io yan yana
+
+| | OpenFunnel | systeme.io |
+| --- | --- | --- |
+| Fiyat ve sınırlar | | |
+| Fiyat | Ücretsiz, açık kaynak | Ayda 0, 17, 47 veya 97 $ |
+| Kişi | Sınırsız | 2.000, 5.000, 10.000 ya da 97 $'lık pakette sınırsız |
+| Yapabileceğiniz satış | Sınırsız | Ücretsiz pakette toplam 10.000 $ |
+| Satışlarınızdan kesinti | Yok | Yok |
+| Etiket | Sınırsız | 1, 10, 100 ya da sınırsız |
+| Satış | | |
+| Satış hunisi | Sınırsız | 3, 10, 50 ya da sınırsız |
+| Order bump ve upsell | Ödeme sayfası başına en fazla 10 order bump | Her birinden 1, 10, 100 ya da sınırsız |
+| İade | Tam ya da kısmi | Yalnızca tam |
+| Affiliate programı | Var | Var |
+| Müşteri takibi | | |
+| E-posta | E-posta servisiniz üzerinden, Amazon SES ile 1.000 adedi 0,10 $ | Sınırsız, dahil |
+| E-posta serisi | Sınırsız | 1, 10, 100 ya da sınırsız |
+| Otomasyon | Sınırsız | 1 kural, 10, 100 ya da sınırsız |
+| SMS | Kendi Twilio hesabınızla | Kendi Twilio hesabınızla |
+| Eğitim | | |
+| Kurs | Sınırsız | 1, 5, 20 ya da sınırsız |
+| Öğrenci | Sınırsız | Ücretsiz pakette 500, sonra sınırsız |
+| Topluluk | Var | 1, 5, 20 ya da sınırsız |
+| Kontrol sizde | | |
+| Kod | Sizin, değiştirebilir ve yeniden satabilirsiniz | Kapalı |
+| Sayfalar ve kurslar | Kendi veritabanınızda | Onların sunucularında, indirilecek bir dosya yok |
+| OpenFunnel'da henüz olmayanlar | | |
+| PayPal | Henüz yok | Var |
+| Takvim, A/B testi, blog | Henüz yok | Her pakette |
+| Kayıttan webinar | Henüz yok | Ayda 47 $'dan itibaren |
+| Avrupa KDV'si | Henüz yok | Dijital ürünlere eklenir |
+
+## Ücretsiz paket nerede bitiyor
+
+systeme.io'nun ücretsiz paketi süresiz, kart bilgisi de istemiyor. İçinde şunlar var:
+
+- 2.000 kişi, tek etiketle;
+- üç satış hunisi ve 15 sayfa;
+- bir e-posta serisi ve bir otomasyon kuralı;
+- bir order bump, bir upsell ve bir kupon;
+- bir kurs, en fazla 500 öğrenciyle;
+- hesabın ömrü boyunca toplam 10.000 $ satış.
+
+10.000 $'a ulaşınca ödeme sayfaları, siz ücretli bir paket seçene kadar yeni satış almıyor. Başka bir sınırı aşarsanız üç uyarı geliyor. Dördüncü günden itibaren kayıt formları ve ödemeler duruyor, öğrenciler kurslarını açamıyor. Ücretli bir hesaba üç gün tanınıyor, sonra hesap kendiliğinden bir üst pakete geçiyor.
+
+## Hangisi ne kadar tutuyor
+
+| Kişi | OpenFunnel | systeme.io |
+| --- | --- | --- |
+| 2.000 | Ayda yaklaşık 41 $ | Ücretsiz |
+| 5.000 | Ayda yaklaşık 42 $ | Ayda 17 $ |
+| 10.000 | Ayda yaklaşık 44 $ | Ayda 47 $ |
+| 25.000 | Ayda yaklaşık 50 $ | Ayda 97 $ |
+
+OpenFunnel sütununda, yazılımı çalıştırmak için gereken her şey var: [ExtraOrbital](https://extraorbital.dev/pricing) hesabı için 20 $, gece gündüz çalışan bir veritabanı için yaklaşık 20 $ ve kişi başına ayda dört e-posta üzerinden, Amazon SES'te 1.000 e-posta için 0,10 $. [Kendi sunucunuzda](https://www.digitalocean.com/pricing/droplets) ilk ikisinin yerine ayda 12-24 $ ödersiniz. Kart komisyonu iki tarafta da bunlara ekleniyor.
+
+Yani 5.000 kişiye kadar systeme.io daha ucuz. 10.000 kişide ikisi birbirine yakın, 25.000 kişide OpenFunnel yaklaşık yarı fiyatına. 12 $'lık bir sunucuda kendiniz barındırırsanız OpenFunnel, systeme.io'nun bütün ücretli paketlerinden ucuza geliyor.
+
+## Kazanacaklarınız
+
+- **Sınır yok.** Paket değiştirmeden, ihtiyacınız kadar etiket, [satış hunisi](/features/sales-funnel-builder), e-posta serisi, kural ve kurs oluşturun.
+- **Satışlarınızda üst sınır yok**, ilk dolardan son dolara kadar.
+- **Kısmi iade.** Siparişin bir bölümünü geri ödeyebilirsiniz. systeme.io yalnızca tam iade yapıyor.
+- **Bütün sipariş için tek ödeme.** [Order bump](/features/checkout-order-bumps) ürünle birlikte ödenir. systeme.io'da ise ayrı bir ödeme olarak çekiliyor.
+- **Her şeyin kopyası sizde.** Sayfalar, kurslar, siparişler ve kişiler kendi veritabanınızda durur, hesabınızı kimse kısıtlayamaz.
+- **Yeniden satma hakkı.** systeme.io'nun beyaz etiket (white label) seçeneğinin iki kuralı var: onlardan ucuza satamazsınız, koda da dokunamazsınız. OpenFunnel'ın lisansında ikisi de yok.
+
+## Kaybedecekleriniz
+
+- **Siteyle sizin yerinize ilgilenen birileri.** systeme.io'da hosting dahil, destek ekibi de haftanın yedi günü yanıt veriyor. OpenFunnel siteniz ise sizindir: hosting'i siz ödersiniz, güncelleme butonuna siz basarsınız.
+- **PayPal** ve Razorpay, Flutterwave, Mercado Pago gibi ödeme altyapıları.
+- Orada her pakette olan **randevu takvimi, A/B testleri ve blog**.
+- **Kayıttan webinar**, orada ayda 47 $'dan itibaren.
+- Avrupa'da satılan dijital ürünlere kendiliğinden eklenen **KDV**.
+- **Geçişi sizin için ücretsiz yapan bir ekip**, yıllık paketlerde ya da 97 $'lık pakette.
+
+## systeme.io'dan nasıl geçersiniz
+
+systeme.io, başka araçlar için bir anahtar oluşturmanıza her pakette izin veriyor. OpenFunnel bu anahtarla hesabınızdakileri okur ve aynısını sitenizde kurar. systeme.io tarafında hiçbir şeyi değiştirmez.
+
+1. **Anahtarı oluşturun**: systeme.io'da, profil ayarlarınızdaki *MCP & API keys* bölümünde.
+2. **OpenFunnel'a yapıştırın**: *Settings*, *Connections*, ardından *systeme.io* bölümünü açın ve neleri aktaracağınızı seçin.
+3. **Bulunanları inceleyin**: neler aktarılacak, nelere bakmanız gerekiyor, neler orada kalacak. Buraya kadar sitenize hiçbir şey eklenmez.
+4. **Onaylayın.** Aktarım sürerken sayfayı kapatabilirsiniz. systeme.io bir hesabın ne hızla okunabileceğini sınırlıyor, bu yüzden büyük hesaplar daha uzun sürer.
+5. **Kontrol edin, sonra yayınlayın.** Rapor, bakmanız gereken her şeyi bağlantısıyla birlikte listeler. İşiniz bitince systeme.io'daki anahtarı silin.
+
+Kurslar ve sayfalar yayınlanmamış, otomasyonlar kapalı olarak gelir, kimseye e-posta gitmez. Listeden çıkmış olanlar listenin dışında kalır. Geçiş yapacağınız gün yeniden aktarın: arada katılanlar eklenir, hiçbir şey iki kez gelmez.
+
+### Neler aktarılıyor
+
+| | Aktarılan | Size kalan |
+| --- | --- | --- |
+| Kişiler | Ad, e-posta, telefon, etiketler, alanlar, kayıt tarihi ve kimin listeden çıktığı | Ülke kodu olmayan telefon numaraları |
+| Kurslar | Başlık, açıklama, görsel, modüller, ders başlıkları ve kursun tamamına erişimi olan öğrenciler | Her dersin videosu ve metni, kursun bir kısmına erişimi olan öğrenciler |
+| Ürünler | Fiyatlar, abonelikler, taksitli ödemeler, denemeler, kupon kodları; ürünle birlikte verilen kurslar, etiketler ve dosyalar | Stok, kargo ücretleri ve ürün görselleri |
+| Satış hunileri | Her adım ve sayfası, sipariş formları ve ek ürünleriyle birlikte | Kontrol edilecek pop-up, geri sayım ve butonlar; özel kod, arka plan görselleri |
+| E-postalar | Bekleme süreleri ve gönderim saatleriyle kampanyalar, henüz göndermediğiniz bültenler | Görsel editörle hazırlanan e-postaların düzeni |
+| Otomasyonlar | Tetikleyicisi ve işlemi OpenFunnel'da da bulunan kurallar | İş akışları (workflow) |
+
+Her sayfa herkese açık adresinden okunur, bu yüzden yayında olması gerekir. Metinler, görseller, videolar, butonlar, formlar ve sorular, buton ve arka plan renkleriniz korunarak OpenFunnel bloklarına dönüşür. Yazı tipleri ve boşluklar OpenFunnel'ın stiline uyar.
+
+### systeme.io'da kalanlar
+
+Aktarım bunlara dokunmaz, o yüzden hesabı kapatmadan önce her biri için bir plan yapın.
+
+- **Geçmiş siparişler.** *Sales* altındaki *Transactions* bölümünde hepsini seçin ve *Export to CSV* seçeneğine tıklayın. Dosyayı muhasebeniz için saklayın.
+- **Öğrencilerin ilerlemesi.** *Assets*, *Courses*, ardından *Students* bölümündeki *Export to CSV* bunu size verir. OpenFunnel'da herkes sıfırdan başlar, hiçbir ders bitmiş görünmez.
+- **Süren abonelikler.** Stripe hesabınıza bakın. Orada bulduğunuz abonelikler, bir sonraki ödemelerinden itibaren OpenFunnel'daki kursunuzu açabilir: bunun için Stripe ürün kimliklerini (ID) kursa girin.
+- **Yüklediğiniz dosyalar ve videolar.** Siz taşıyana kadar sayfalarınız ve teklifleriniz orada duran kopyaları kullanır. Rapor, kurslarınızın ve ürünlerinizin dosyalarını indirme bağlantılarıyla birlikte listeler.
+- **Topluluk gönderileri, blog yazıları, satış ortakları ve randevular.**
+
+İptal ettiğiniz paket bir sonraki fatura tarihine kadar sürer, sonra hesap ücretsiz pakete döner. Hesapta ücretsiz paketin izin verdiğinden fazlası varsa hesap kısıtlanır.
+
+## Sık sorulan sorular
+
+### systeme.io gerçekten ücretsiz mi?
+
+Evet, yukarıdaki sınırlar içinde. systeme.io rozeti sayfalarınızda ve e-postalarınızda kalıyor, kaldırmak için ücretli bir paket gerekiyor.
+
+### systeme.io'nun açık kaynak bir alternatifi var mı?
+
+OpenFunnel tam da bunun için var. Satış hunileri, ödeme sayfası, e-postalar, satış ortakları ve kurslar tek araçta, MIT-0 lisansıyla. Sayfalarınıza hiçbir zaman kendi adını koymaz.
+
+### Kod bilmem gerekiyor mu?
+
+Hayır. [Kurulum sayfası](/launch) sitenizi tarayıcıdan, yaklaşık bir dakikada yayına alır: bir ad yazar, ExtraOrbital hesabınıza erişim izni verirsiniz. Gerisini de ekrandan yaparsınız.
+
+### Hunilerimi systeme.io'dan dışa aktarabilir miyim?
+
+Dosya olarak hayır. Paylaşım bağlantısı bir huniyi yalnızca başka bir systeme.io hesabına kopyalar. OpenFunnel ise yayındaki sayfalarınızı okur ve kendi bloklarıyla yeniden kurar.
+
+### Öğrencilerimin yeniden kaydolması gerekiyor mu?
+
+Hayır. Bir kursun tamamına erişimi olanlar, aynı e-posta adresiyle girince kursu burada bulur. E-postayla gelen bir kodla giriş yaparlar, yani şifre belirlemeleri gerekmez.
+
+## Kaynaklar
+
+systeme.io'nun kendi sayfaları, erişim tarihi 19 Aralık 2026: [fiyatlar ve sınırlar](https://systeme.io/pricing), [satış sınırını içeren koşullar](https://systeme.io/terms-and-conditions), [sınır aşılınca ne olduğu](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted), [kişileri dışa aktarma](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list), [iadeler](https://help.systeme.io/article/259-how-to-refund-a-customer), [beyaz etiket](https://systeme.io/white-label) ve [API'sinin paylaştıkları](https://developer.systeme.io/reference/api). systeme.io, sahibinin ticari markasıdır; OpenFunnel'ın onunla bir bağlantısı yoktur.

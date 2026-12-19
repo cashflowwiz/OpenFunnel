@@ -1,0 +1,155 @@
+---
+source: 01e09a3ae3
+title: Alternativă la systeme.io, open source și gratuită | OpenFunnel
+h1: OpenFunnel vs systeme.io
+description: OpenFunnel și systeme.io, față în față: unde se oprește planul gratuit, cât costă de fapt în funcție de contacte și cum îți muți contul.
+price: De la 0 la 97 $
+price_note: Pe lună. Gratuit până la 2.000 de contacte și 10.000 $ din vânzări în total, apoi 17, 47 sau 97 $.
+from: Gratuit, apoi de la 17 la 97 $ pe lună
+---
+
+Dintre cele unsprezece platforme comparate pe acest site, systeme.io este singura cu un plan gratuit. Planul acela are plafoane la etichete, la funneluri, la cursuri și chiar la vânzări. OpenFunnel nu are niciunul, iar codul este al tău. Prețurile și limitele au fost consultate pe 19 decembrie 2026.
+
+> - **Alege OpenFunnel** dacă ai atins un plafon, dacă vrei paginile și clienții în propria bază de date sau dacă ai de gând să modifici programul ori să-l revinzi.
+> - **Rămâi la systeme.io** dacă ești la început și ai sub 5.000 de contacte. Este găzduit de ei, costă 0 sau 17 $ pe lună și are PayPal, calendar și webinare.
+> - **Dacă te muți, păstrezi cea mai mare parte din ce ai construit.** Lipești o cheie, iar contactele, cursurile, produsele, funnelurile și emailurile vin cu tine. Videoclipul și textul fiecărei lecții, nu.
+
+## OpenFunnel și systeme.io, față în față
+
+| | OpenFunnel | systeme.io |
+| --- | --- | --- |
+| Preț și limite | | |
+| Preț | Gratuit, open source | 0, 17, 47 sau 97 $ pe lună |
+| Contacte | Fără limită | 2.000, 5.000, 10.000 sau fără limită la 97 $ |
+| Cât poți vinde | Fără limită | 10.000 $ în total în planul gratuit |
+| Comision din vânzările tale | Niciunul | Niciunul |
+| Etichete | Fără limită | 1, 10, 100 sau fără limită |
+| Vânzare | | |
+| Funneluri | Fără limită | 3, 10, 50 sau fără limită |
+| Order bump și upsell | Până la 10 order bumpuri per checkout | Câte 1 din fiecare, 10, 100 sau fără limită |
+| Rambursări | Integrale sau parțiale | Doar integrale |
+| Program de afiliere | Da | Da |
+| Follow-up | | |
+| Emailuri | Prin serviciul tău de email, 0,10 $ la 1.000 cu Amazon SES | Fără limită, incluse |
+| Secvențe | Fără limită | 1, 10, 100 sau fără limită |
+| Automatizări | Fără limită | 1 regulă, 10, 100 sau fără limită |
+| SMS-uri | Cu contul tău Twilio | Cu contul tău Twilio |
+| Predare | | |
+| Cursuri | Fără limită | 1, 5, 20 sau fără limită |
+| Cursanți | Fără limită | 500 în planul gratuit, apoi fără limită |
+| Comunitate | Da | 1, 5, 20 sau fără limită |
+| Ce îți aparține | | |
+| Codul | Al tău, îl poți modifica și revinde | Închis |
+| Pagini și cursuri | În baza ta de date | Pe serverele lor, fără niciun fișier de descărcat |
+| Încă nu există în OpenFunnel | | |
+| PayPal | Încă nu | Da |
+| Calendar, teste A/B, blog | Încă nu | În toate planurile |
+| Webinare înregistrate | Încă nu | De la 47 $ pe lună |
+| TVA european | Încă nu | Adăugat la produsele digitale |
+
+## Unde se oprește planul gratuit
+
+Planul gratuit de la systeme.io nu expiră și nu cere card. Iată ce cuprinde:
+
+- 2.000 de contacte, cu o singură etichetă;
+- trei funneluri și 15 pagini;
+- o secvență de emailuri și o regulă de automatizare;
+- un order bump, un upsell și un cupon;
+- un curs, pentru cel mult 500 de cursanți;
+- 10.000 $ din vânzări, adunați pe toată durata contului.
+
+La 10.000 $, paginile de plată nu mai acceptă vânzări noi până când alegi un plan plătit. Dacă treci de altă limită, primești trei avertismente. Din a patra zi, formularele de înscriere și plățile se opresc, iar cursanții nu-și mai pot deschide cursurile. Un cont plătit are la dispoziție trei zile, apoi trece singur la planul următor.
+
+## Cât costă fiecare
+
+| Contacte | OpenFunnel | systeme.io |
+| --- | --- | --- |
+| 2.000 | Circa 41 $ pe lună | Gratuit |
+| 5.000 | Circa 42 $ pe lună | 17 $ pe lună |
+| 10.000 | Circa 44 $ pe lună | 47 $ pe lună |
+| 25.000 | Circa 50 $ pe lună | 97 $ pe lună |
+
+La OpenFunnel am luat în calcul tot ce trebuie ca să funcționeze: 20 $ pentru un cont [ExtraOrbital](https://extraorbital.dev/pricing), circa 20 $ pentru o bază de date care merge zi și noapte și 0,10 $ la 1.000 de emailuri cu Amazon SES, la patru emailuri pe lună pentru fiecare contact. Pe [un server al tău](https://www.digitalocean.com/pricing/droplets), în locul primelor două plătești 12-24 $ pe lună. Comisioanele de card se adaugă în ambele cazuri.
+
+Deci systeme.io costă mai puțin până la 5.000 de contacte. La 10.000 prețurile sunt apropiate, iar la 25.000 OpenFunnel costă cam jumătate. Pe un server al tău de 12 $, OpenFunnel costă mai puțin decât oricare dintre planurile plătite systeme.io.
+
+## Ce ai câștiga
+
+- **Niciun plafon.** Faci câte etichete, [funneluri](/features/sales-funnel-builder), secvențe, reguli și cursuri îți trebuie, fără să schimbi planul.
+- **Nicio limită la vânzări**, de la primul dolar până la ultimul.
+- **Rambursări parțiale.** Poți da înapoi doar o parte dintr-o comandă. systeme.io face numai rambursări integrale.
+- **O singură plată pentru toată comanda.** Un [order bump](/features/checkout-order-bumps) se plătește odată cu produsul. La systeme.io se încasează ca plată separată.
+- **Totul rămâne la tine.** Paginile, cursurile, comenzile și contactele sunt în baza ta de date și nimeni nu îți poate restricționa contul.
+- **Dreptul de a-l revinde.** systeme.io are o ofertă white label, cu două reguli: nu poți cere mai puțin decât cer ei și nu te poți atinge de cod. Licența OpenFunnel nu îți impune niciuna dintre ele.
+
+## Ce ai pierde
+
+- **Pe cineva care se ocupă de tot.** systeme.io este găzduit, iar suportul răspunde șapte zile din șapte. Site-ul OpenFunnel este al tău: tu îi plătești găzduirea și tu apeși pe butonul care îl actualizează.
+- **PayPal** și procesatori precum Razorpay, Flutterwave și Mercado Pago.
+- **Calendarul de programări, testele A/B și blogul**, incluse în toate planurile.
+- **Webinarele înregistrate**, de la 47 $ pe lună.
+- **TVA-ul** adăugat automat la produsele digitale vândute în Europa.
+- **O echipă care te mută gratuit**, la un plan anual sau la cel de 97 $.
+
+## Cum te muți de pe systeme.io
+
+systeme.io te lasă să creezi o cheie pentru alte instrumente, în orice plan. Cu ea, OpenFunnel îți citește contul și reface aceleași lucruri pe site-ul tău. În systeme.io nu schimbă nimic.
+
+1. **Creează cheia** în systeme.io, în setările profilului, la *MCP & API keys*.
+2. **Lipește-o în OpenFunnel**, în *Settings*, apoi *Connections*, apoi *systeme.io*, și alege ce vrei să aduci.
+3. **Citește ce a găsit**: ce se importă, ce ai de verificat și ce rămâne acolo. Până aici nu s-a adăugat nimic.
+4. **Confirmă.** Poți închide pagina, importul merge mai departe. systeme.io limitează viteza cu care poate fi citit un cont, așa că la unul mare durează mai mult.
+5. **Verifică, apoi publică.** Raportul îți arată fiecare lucru de verificat, cu un link direct la el. Când ai terminat, șterge cheia din systeme.io.
+
+Cursurile și paginile vin nepublicate, automatizările vin oprite și nimeni nu primește niciun email. Cei dezabonați rămân dezabonați. Mai importă o dată în ziua în care te muți: se adaugă cei înscriși între timp și nimic nu se dublează.
+
+### Ce se importă
+
+| | Se importă | Rămâne în seama ta |
+| --- | --- | --- |
+| Contacte | Numele, emailul, telefonul, etichetele, câmpurile, data înscrierii și cine s-a dezabonat | Numerele de telefon fără prefix de țară |
+| Cursuri | Titlul, descrierea, imaginea, modulele, titlurile lecțiilor și cursanții care au cursul întreg | Videoclipul și textul fiecărei lecții, plus cursanții care au doar o parte din curs |
+| Produse | Prețurile, abonamentele, ratele, perioadele de probă și cupoanele, plus cursurile, etichetele și fișierele legate de ele | Stocul, costurile de livrare și imaginile produselor |
+| Funneluri | Fiecare pas și pagina lui, cu formularele de comandă și order bumpurile lor | Pop-upurile, numărătorile inverse și butoanele de verificat, codul propriu, imaginile de fundal |
+| Emailuri | Campaniile, cu pauzele și orele lor de trimitere, plus newsletterele netrimise | Aspectul emailurilor făcute în editorul vizual |
+| Automatizări | Regulile, cu declanșatoarele și acțiunile pe care le are și OpenFunnel | Workflow-urile |
+
+Fiecare pagină este citită la adresa ei publică, deci trebuie să fie online. Textele, imaginile, videoclipurile, butoanele, formularele și întrebările ei devin blocuri OpenFunnel, cu aceleași culori la butoane și la fundaluri. Fonturile și spațierea urmează stilul OpenFunnel.
+
+### Ce rămâne la systeme.io
+
+Lucrurile de mai jos nu se importă, așa că ocupă-te de ele înainte să închizi contul.
+
+- **Comenzile de până acum.** În *Sales*, apoi *Transactions*, selectează tot și alege *Export to CSV*. Păstrează fișierul pentru contabilitate.
+- **Progresul cursanților.** Îl descarci din *Assets*, apoi *Courses*, apoi *Students*, cu *Export to CSV*. În OpenFunnel, toți încep fără nicio lecție terminată.
+- **Abonamentele active.** Uită-te în contul tău Stripe. Cele pe care le găsești acolo îți pot deschide cursul în OpenFunnel de la următoarea plată: introdu în curs ID-ul produsului din Stripe.
+- **Fișierele și videoclipurile încărcate de tine.** Până le muți, paginile și ofertele tale folosesc copiile rămase acolo. Raportul enumeră fișierele din cursuri și produse, cu câte un link de descărcare pentru fiecare.
+- **Postările din comunitate, articolele de blog, afiliații și programările.**
+
+Când îți anulezi planul, îl mai ai până la următoarea dată de plată, apoi contul revine la planul gratuit. Dacă are mai mult decât permite planul gratuit, este restricționat.
+
+## Întrebări frecvente
+
+### systeme.io chiar este gratuit?
+
+Da, în limitele de mai sus. Sigla systeme.io rămâne pe paginile și în emailurile tale, iar ca s-o scoți îți trebuie un plan plătit.
+
+### Există o alternativă open source la systeme.io?
+
+Exact pentru asta există OpenFunnel. Are funnelurile, checkoutul, emailurile, afiliații și cursurile într-un singur loc, sub licența MIT-0. Nu își pune niciodată numele pe paginile tale.
+
+### Trebuie să știu programare?
+
+Nu. [Pagina de lansare](/launch) îți pune site-ul online direct din browser, în circa un minut: scrii un nume și permiți accesul la contul tău ExtraOrbital. Restul se face tot pe ecran.
+
+### Îmi pot exporta funnelurile din systeme.io?
+
+Nu ca fișier. Un link de partajare copiază un funnel în alt cont systeme.io și nicăieri altundeva. În schimb, OpenFunnel îți citește paginile publicate și le reface cu propriile blocuri.
+
+### Cursanții mei trebuie să se înscrie din nou?
+
+Nu. Cei care au cursul întreg îl regăsesc aici cu aceeași adresă de email. Se conectează cu un cod primit pe email, deci nu trebuie să-și aleagă o parolă.
+
+## Surse
+
+Paginile systeme.io, consultate pe 19 decembrie 2026: [prețuri și limite](https://systeme.io/pricing), [termeni, cu plafonul de vânzări](https://systeme.io/terms-and-conditions), [ce se întâmplă peste limită](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted), [exportul contactelor](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list), [rambursări](https://help.systeme.io/article/259-how-to-refund-a-customer), [white label](https://systeme.io/white-label) și [ce date oferă API-ul lor](https://developer.systeme.io/reference/api). systeme.io este o marcă a proprietarului său, iar OpenFunnel nu are nicio legătură cu ea.
