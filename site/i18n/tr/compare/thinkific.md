@@ -1,5 +1,5 @@
 ---
-source: 5956133125
+source: f45f5e73c5
 title: Thinkific alternatifi: ücretsiz, açık kaynak | OpenFunnel
 h1: OpenFunnel ve Thinkific karşılaştırması
 description: OpenFunnel ve Thinkific yan yana: ayda 109 $'dan başlayan paketler, kendi Stripe hesabınızdaki kesinti, hangisi neyi daha iyi yapıyor, nasıl geçersiniz.
@@ -41,7 +41,7 @@ Thinkific eğitim vermek için yapılmış: kurslar, canlı dersler, sertifika p
 | Quiz | Henüz yok | Var |
 | Canlı ders | Henüz yok | Zoom üzerinden |
 | Ücretli sertifika programı | Henüz yok | Yeni açılan sitelerde |
-| Mobil uygulama | Yok, tarayıcıda çalışır | Dahil ya da kendi markanızla ayda 199 $ |
+| Mobil uygulama | Henüz yok, tarayıcıda çalışır | Dahil ya da kendi markanızla ayda 199 $ |
 | OpenFunnel'da henüz olmayanlar | | |
 | Satış vergisi | Henüz yok | ABD ve Kanada'da sizin yerinize ödenir |
 | PayPal | Henüz yok | Var |

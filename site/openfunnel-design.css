@@ -1,0 +1,27 @@
+/* OpenFunnel's own look, on the structure shared by every design. The values are those of design-system/tokens.json. */
+:host{--police-titre:-apple-system,BlinkMacSystemFont,'SF Pro Display',Inter,system-ui,sans-serif;--police-texte:-apple-system,BlinkMacSystemFont,'SF Pro Text',Inter,system-ui,sans-serif;--police-chiffres:var(--police-texte);
+--fond:#f5f5f7;--scene:#f5f5f7;--surface:#fff;--surface-2:#ececee;--surface-inverse:#111;--texte:#1d1d1f;--texte-discret:#6e6e73;--texte-inverse:#fff;--sur-couleur:#1d1d1f;--sur-action:#fff;--bordure:#e4e4e7;--bordure-champ:#d2d2d7;--ombre-couleur:transparent;--action:#111;--choisi:#f0f0f2;--lien:#1d1d1f;--accent-1:#e4e4e7;--accent-2:#fff;--accent-3:#fff;--accent-4:#e4e4e7;--succes:#111;--trace:#111;--squelette:#e4e4e7;
+--trait:1px;--trait-fin:1px;--icone-trait:1.8;--rayon-s:10px;--rayon-m:12px;--rayon-l:14px;--rayon-xl:18px;--ombre-xs:none;--ombre-s:none;--ombre-m:0 1px 2px rgba(0,0,0,.03),0 8px 24px -10px rgba(0,0,0,.1);--ombre-l:var(--ombre-m);
+--bouton-rayon:999px;--bouton-ombre:none;--saisie-rayon:10px;--bulle-fond:#f0f0f2;--bulle-fond-moi:#111;--titre-l-taille:34px;--titre-l-graisse:700;--titre-l-largeur:100%;--titre-m-graisse:700;--titre-m-largeur:100%;--titre-s-graisse:650;--titre-s-largeur:100%;--titre-xl-largeur:100%;--titre-xl-graisse:700;--chiffre-l-taille:32px}
+@media (prefers-color-scheme:dark){:host(:not([data-theme=clair])){--fond:#000;--scene:#000;--surface:#1c1c1e;--surface-2:#2c2c2e;--surface-inverse:#f5f5f7;--texte:#f5f5f7;--texte-discret:#a1a1a6;--texte-inverse:#000;--sur-couleur:#f5f5f7;--sur-action:#000;--bordure:#2f2f32;--bordure-champ:#48484a;--action:#f5f5f7;--choisi:#2c2c2e;--lien:#f5f5f7;--accent-1:#3a3a3c;--accent-2:#1c1c1e;--accent-3:#1c1c1e;--accent-4:#3a3a3c;--succes:#f5f5f7;--trace:#f5f5f7;--squelette:#3a3a3c;--bulle-fond:#2c2c2e;--bulle-fond-moi:#f5f5f7}}
+.marque{font-stretch:100%;font-weight:700;letter-spacing:-.02em}
+.marque-signe{background:var(--action);border:0;color:transparent;transform:none;box-shadow:none}
+.entete{background:var(--fond)}
+.nav-lien{font-weight:500;color:var(--texte-discret)}
+.nav-lien[aria-current=page]{background:var(--surface-2);color:var(--texte);border-color:transparent}
+.bouton--secondaire{--b-fond:var(--surface-2);border-color:transparent}
+.onglets{gap:22px;border-bottom:1px solid var(--bordure)}
+.onglet{padding:0 2px;border-radius:0;font-weight:500;color:var(--texte-discret)}
+.onglet[aria-selected=true]{background:none;color:var(--texte);font-weight:600;border-color:transparent;box-shadow:inset 0 -2px 0 var(--texte)}
+.segment{border:0;border-radius:999px;background:var(--surface-2);padding:3px;gap:2px}
+.segment button{border:0;border-radius:999px;font-weight:500;color:var(--texte-discret)}
+.segment button[aria-pressed=true]{background:var(--surface);color:var(--texte)}
+.tableau th{background:none;color:var(--texte-discret);font-weight:600;font-size:11px}
+.tuile-libelle{text-transform:none;letter-spacing:0;font-weight:500;font-size:13px;color:var(--texte-discret)}
+.etiquette{background:var(--surface-2);border-color:transparent;font-weight:600}
+.titre-l,.titre-m,.titre-s{letter-spacing:-.025em}
+.lecon-etat,.etape-num{background:var(--surface-2);border:0}
+.msg--moi .msg-bulle{color:var(--sur-action)}
+.choix-carte.est-choisie{background:var(--surface);border-color:var(--texte);box-shadow:inset 0 0 0 1px var(--texte);transform:none}
+.case-boite:checked{background:var(--action) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/18px no-repeat}
+@media (prefers-color-scheme:dark){.case-boite:checked{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E")}}

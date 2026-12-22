@@ -1,5 +1,5 @@
 ---
-source: 1f4a5fa014
+source: 9090a3e755
 title: Alternatif Skool gratis dan open source | OpenFunnel
 h1: OpenFunnel vs Skool
 description: Perbandingan OpenFunnel dan Skool: biaya transaksi 10% dan 2,9%, siapa yang mendatangkan member, kemampuan komunitas masing-masing, dan cara pindah.
@@ -39,7 +39,7 @@ Skool berisi komunitas, kursus, dan kalender, semuanya di website Skool sendiri.
 | Belum ada di OpenFunnel | | |
 | Kalender acara dan live call | Belum | Ya |
 | Direktori publik | Tidak | Ya, dengan imbalan 30% dari yang dibayar member itu |
-| Aplikasi mobile | Tidak, dibuka lewat browser | Ya |
+| Aplikasi mobile | Belum, dibuka lewat browser | Ya |
 | PPN (VAT) | Belum | Ditambahkan ke harga Anda, dipungut, dan disetorkan |
 
 ## Berapa biaya Skool

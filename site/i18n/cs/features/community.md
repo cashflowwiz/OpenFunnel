@@ -1,5 +1,5 @@
 ---
-source: 5d738343b3
+source: 74e7ed8b3b
 slug: online-komunita
 title: Open source platforma pro komunitu ke kurzům | OpenFunnel
 h1: Komunita hned vedle vašich kurzů.
@@ -45,7 +45,7 @@ Kdo ještě není členem, uvidí stránku s vaším videem, obrázky, počtem �
 | Cena | Zdarma, na vašem vlastním hostingu | 9 USD měsíčně a 10 % z prodejů, nebo 99 USD a 2,9 % |
 | Kdo vás najde | Lidé, které přivedete | Navíc i lidé z katalogu Skoolu |
 | Kalendář akcí | Zatím ne | Ano |
-| Mobilní aplikace | Ne, funguje v prohlížeči | Ano |
+| Mobilní aplikace | Zatím ne, funguje v prohlížeči | Ano |
 | E-maily, trychtýře, affiliate program | V ceně | Zčásti, zbytek přes jiné nástroje |
 | Data vašich členů | Ve vaší vlastní databázi | Na serverech Skoolu |
 

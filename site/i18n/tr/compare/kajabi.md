@@ -1,5 +1,5 @@
 ---
-source: 0d08fea0df
+source: 6e31d46c19
 title: Kajabi alternatifi: ücretsiz, açık kaynak | OpenFunnel
 h1: OpenFunnel ve Kajabi karşılaştırması
 description: OpenFunnel ve Kajabi yan yana: kişi sayısına göre fiyatlar, satışlarınızdan yapılan kesintiler, hangisi neyi daha iyi yapıyor ve kurslarınızı nasıl taşırsınız.
@@ -36,7 +36,7 @@ Kajabi kursları, koçluğu, e-postaları, sayfaları ve topluluğu tek bir abon
 | Eğitim | | |
 | Kurslar | Var | Var, quizlerle |
 | Topluluk | Var, puan ve liderlik tablolarıyla | Var, canlı odalarla |
-| Mobil uygulama | Yok, tarayıcıda çalışır | Var |
+| Mobil uygulama | Henüz yok, tarayıcıda çalışır | Var |
 | OpenFunnel'da henüz olmayanlar | | |
 | Koçluk takvimi | Henüz yok | Var |
 | A/B testi | Henüz yok | Sayfalarda ve e-postalarda |

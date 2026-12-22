@@ -5,11 +5,13 @@
 //   node site/traductions.mjs fr               tout ce qui reste à faire ou à corriger en français
 //   node site/traductions.mjs fr --sceller     le même contrôle, puis chaque page juste garde l'empreinte de l'anglais qu'elle
 //                                              traduit : le jour où l'anglais change, elle revient dans ce qui reste à faire.
-//                                              Ses passages refaits, retirer sa ligne « source: », puis sceller à nouveau
+//                                              Ses passages refaits, retirer sa ligne « source: », puis sceller à nouveau.
+//                                              Une page plus ancienne que son anglais n'est pas scellée : elle traduit peut-être
+//                                              celui d'avant
 //   node site/traductions.mjs --phrases        les phrases courtes, en anglais, pour commencer le strings.json d'une langue
 //
 // Sort en erreur si une traduction est fausse. Ce qui n'est pas encore traduit n'est pas une erreur : le site montre l'anglais.
-import { readFileSync, writeFileSync } from 'node:fs';
+import { readFileSync, statSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { Marked } from 'marked';
 import { ANGLAIS } from './langues.mjs';
@@ -108,7 +110,12 @@ for (const L of voulues) {
   erreurs.push(...fautes.filter((f) => f.startsWith(`i18n/${L.code}/`) || f.startsWith(`${L.code}.html`) || f.startsWith(`${L.code}/`)));
   if (options.includes('--sceller') && !erreurs.length) {
     for (const p of justes) {
-      const f = join(ICI, fichierTraduit(L, p)), brut = readFileSync(f, 'utf8').replace(/^source: .*\n/m, '');
+      const f = join(ICI, fichierTraduit(L, p));
+      if (!p.source && statSync(join(ICI, p.anglaise.ou)).mtimeMs > statSync(f).mtimeMs + 60_000) {
+        console.log(`  ! ${p.ou.slice(`i18n/${L.code}/`.length)} : l'anglais a été modifié après cette traduction. Relire ce qui a changé, enregistrer la page, puis sceller`);
+        continue;
+      }
+      const brut = readFileSync(f, 'utf8').replace(/^source: .*\n/m, '');
       writeFileSync(f, brut.replace(/^---\n/, `---\nsource: ${p.empreinte}\n`));
       restes.get(L).delete(`page : ${p.anglaise.ou} (pas encore contrôlée)`);
     }

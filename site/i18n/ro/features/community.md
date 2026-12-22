@@ -1,5 +1,5 @@
 ---
-source: 5d738343b3
+source: 74e7ed8b3b
 slug: comunitate-online
 title: Platformă de comunitate online, open source | OpenFunnel
 h1: O comunitate lângă cursurile tale.
@@ -45,7 +45,7 @@ Vizitatorii care nu sunt membri văd o pagină cu videoclipul tău, imaginile ta
 | Preț | Gratuit, pe găzduirea ta | 9 $ pe lună și 10% din vânzări sau 99 $ și 2,9% |
 | Cine te găsește | Oamenii pe care îi aduci tu | Și cei care răsfoiesc catalogul Skool |
 | Calendar de evenimente | Încă nu | Da |
-| Aplicație mobilă | Nu, merge în browser | Da |
+| Aplicație mobilă | Încă nu, merge în browser | Da |
 | Emailuri, funneluri, afiliați | Incluse | O parte, iar restul prin alte instrumente |
 | Datele membrilor tăi | În baza ta de date | Pe serverele Skool |
 

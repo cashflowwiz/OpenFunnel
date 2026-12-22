@@ -65,6 +65,17 @@ a { color: inherit; text-decoration: none; }
 .tete .actions small a { color: var(--label); font-weight: 500; text-decoration: underline; text-underline-offset: 3px; }
 .ecran { margin: 0 auto; max-width: 1040px; border-radius: 18px; overflow: hidden; box-shadow: var(--shadow); background: var(--surface); }
 .ecran img { display: block; width: 100%; height: auto; }
+/* La largeur d'un écran, en pixels : il se dessine toujours en 1040 × 650, puis se réduit d'autant. */
+@property --largeur { syntax: '<length>'; inherits: true; initial-value: 1040px; }
+.ecran:has(.vivant) { container-type: inline-size; width: 100%; }
+.vivant { display: block; aspect-ratio: 1040 / 650; --largeur: 100cqw; }
+.designs { position: sticky; top: 60px; z-index: 5; margin: 32px -12px 0; padding: 12px; display: flex; flex-wrap: wrap; gap: 6px; background: color-mix(in srgb, var(--bg) 92%, transparent); backdrop-filter: saturate(180%) blur(20px); -webkit-backdrop-filter: saturate(180%) blur(20px); }
+.designs button { flex: none; display: inline-flex; align-items: center; gap: 8px; height: 36px; padding: 0 14px 0 8px; border: 0; border-radius: 999px; background: var(--fill); color: var(--label-2); font: 500 14px/1 var(--font); white-space: nowrap; cursor: pointer; }
+.designs button:hover { color: var(--label); }
+.designs button[aria-pressed="true"] { background: var(--tint); color: var(--on-tint); }
+.designs button:focus-visible { outline: 2px solid var(--label); outline-offset: 2px; }
+.designs i { width: 20px; height: 20px; border-radius: 50%; box-shadow: 0 0 0 1px rgba(128,128,128,.45); }
+.designs + .galerie { margin-top: 24px; }
 .panneau { display: none; scroll-margin-top: 100vh; padding: 72px 0 96px; }
 #features { padding-top: 0; }
 .apres-ecran { margin-top: 96px; }
@@ -93,6 +104,19 @@ a:hover > .va { color: var(--label); transform: translateX(2px); }
 .eo b { display: block; font: 600 20px/1.3 var(--display); letter-spacing: -.015em; }
 .eo b + p { margin-top: 8px; color: var(--label-2); font-size: 15px; text-wrap: pretty; }
 .eo p a { color: var(--label); font-weight: 500; text-decoration: underline; text-underline-offset: 3px; }
+.grille.bientot { margin-top: 96px; }
+/* Les questions commencent au même endroit que la deuxième carte des rangées du dessus. */
+.faq { margin-top: 96px; display: grid; grid-template-columns: calc((100% - 32px) / 3) minmax(0, 1fr); gap: 28px 16px; align-items: start; }
+.bientot h2, .faq h2 { padding-inline-end: 20px; }
+.faq details { background: var(--surface); border-radius: 14px; box-shadow: var(--shadow); }
+.faq details + details { margin-top: 8px; }
+.faq summary { position: relative; padding: 17px 20px; padding-inline-end: 52px; border-radius: 14px; list-style: none; cursor: pointer; font: 600 16.5px/1.4 var(--display); letter-spacing: -.012em; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: ''; position: absolute; top: 23px; inset-inline-end: 23px; width: 8px; height: 8px; border: solid var(--label-3); border-width: 0 2px 2px 0; transform: rotate(45deg); transition: transform .18s; }
+.faq summary:hover::after { border-color: var(--label); }
+.faq [open] summary::after { transform: translateY(4px) rotate(225deg); }
+.faq details p { padding: 0 20px 19px; color: var(--label-2); text-wrap: pretty; }
+.faq details a { color: var(--label); font-weight: 500; text-decoration: underline; text-underline-offset: 3px; }
 .galerie { margin-top: 44px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 20px; }
 .galerie figure { display: flex; flex-direction: column; gap: 12px; }
 .galerie .ecran { max-width: none; border-radius: 14px; }
@@ -166,8 +190,12 @@ code { overflow-wrap: anywhere; font: 500 14px/1.5 ui-monospace, SFMono-Regular,
 @media (max-width: 900px) {
   .grille, .etapes, .rivaux { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .galerie { grid-template-columns: minmax(0, 1fr); }
-  .fonction.large:last-of-type, .fonction.large:not(:first-child) { grid-column: auto; }
-  .jour { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  .designs { flex-wrap: nowrap; overflow-x: auto; margin-inline: -24px; padding-inline: 24px; scrollbar-width: none; }
+  .fonction.large { grid-column: auto; }
+  .bientot h2 { grid-column: 1 / -1; margin-bottom: 12px; }
+  .bientot h2, .faq h2 { padding-inline-end: 0; }
+  .jour, .faq { grid-template-columns: minmax(0, 1fr); }
+  .jour { gap: 14px; }
   .pied .in { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px 24px; }
   .pied .qui { grid-column: 1 / -1; }
   .pied .qui p { max-width: 420px; }
@@ -177,6 +205,7 @@ code { overflow-wrap: anywhere; font: 500 14px/1.5 ui-monospace, SFMono-Regular,
 @media (max-width: 1000px) {
   .onglets { display: none; }
   .onglets.bas { display: flex; overflow-x: auto; scrollbar-width: none; padding: 4px 10px 12px; position: sticky; top: 60px; z-index: 9; background: var(--bg); }
+  .designs { top: 110px; }
 }
 @media (min-width: 1001px) and (max-width: 1120px) {
   .barre .in { gap: 16px; }
@@ -189,13 +218,12 @@ code { overflow-wrap: anywhere; font: 500 14px/1.5 ui-monospace, SFMono-Regular,
   .langue span { display: none; }
   .langues[popover] { inset-inline: 12px; width: auto; }
   .grille, .etapes, .rivaux { grid-template-columns: minmax(0, 1fr); }
-  .fonction.large { grid-column: auto; }
   .rivaux { gap: 10px; }
   .eo { margin-top: 40px; padding: 28px 24px; grid-template-columns: minmax(0, 1fr); gap: 24px; }
   .pied li a { padding: 7px 0; }
   .tableau tbody th { width: 128px; } .tableau th, .tableau td { padding: 12px 14px; }
   .tete { padding: 40px 0 36px; }
-  .apres-ecran { margin-top: 56px; }
+  .apres-ecran, .faq, .grille.bientot { margin-top: 56px; }
   .tete p { font-size: 17px; }
   .mission { font-size: 19px; }
   .panneau { padding: 40px 0 72px; }
@@ -239,7 +267,7 @@ code { overflow-wrap: anywhere; font: 500 14px/1.5 ui-monospace, SFMono-Regular,
       <small>{{Or <a href="https://openfunnel.org/f/launch-workshop">buy something in the demo funnel</a>, with a test card.}}</small>
     </div>
 </div>
-<div class="ecran"><img src="img/editeur.webp" width="2560" height="1600" alt="{{The OpenFunnel page editor, with a sales page open}}"></div>
+<div class="ecran" data-pose="editeur" aria-label="{{The OpenFunnel page editor, with a sales page open}}"></div>
 
     <h2 class="apres-ecran">{{Everything you need to sell online.}}</h2>
     <p class="chapo">{{Build the page, take the payment, follow up by email, and deliver the course. All of it shares one record per person.}}</p>
@@ -255,8 +283,9 @@ code { overflow-wrap: anywhere; font: 500 14px/1.5 ui-monospace, SFMono-Regular,
       <a class="fonction" href="/features/sms-marketing"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg></span><svg class="va" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg><b>{{SMS marketing}}</b><p>{{Texts from your Twilio account, a two-way inbox, STOP handled, and sending hours for each country.}}</p></a>
       <a class="fonction" href="/features/marketing-automation"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="18" r="3"/><path d="M6 9v6a3 3 0 0 0 3 3h6"/></svg></span><svg class="va" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg><b>{{Marketing automation}}</b><p>{{A trigger, then emails, texts, tags, waits, conditions and goals. Webhooks tell your other tools.}}</p></a>
       <a class="fonction" href="/features/affiliate-program"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></span><svg class="va" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg><b>{{Affiliate program}}</b><p>{{A link and a space for each affiliate. Commissions on sales and renewals, lowered when you refund.}}</p></a>
-      <a class="fonction large" href="/features/online-courses"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></span><svg class="va" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg><b>{{Online courses}}</b><p>{{Sections, lessons, videos from nine hosts, progress and comments, for people who paid or whom you invited. Start with this alone if you like.}}</p></a>
+      <a class="fonction" href="/features/online-courses"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></span><svg class="va" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg><b>{{Online courses}}</b><p>{{Sections, lessons, videos from nine hosts, progress and comments, for people who paid or whom you invited. Start with this alone if you like.}}</p></a>
       <a class="fonction" href="/features/community"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 9a2 2 0 0 1-2 2H6l-4 4V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2z"/><path d="M18 9h2a2 2 0 0 1 2 2v11l-4-4h-6a2 2 0 0 1-2-2v-1"/></svg></span><svg class="va" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg><b>{{Community}}</b><p>{{A feed with polls and images, private messages, levels and leaderboards.}}</p></a>
+      <a class="fonction" href="/features/security"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg></span><svg class="va" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg><b>{{Security}}</b><p>{{No card number on your site, no password to steal, encrypted keys, and a database that's yours alone.}}</p></a>
     </div>
 
     <div class="eo">
@@ -265,24 +294,48 @@ code { overflow-wrap: anywhere; font: 500 14px/1.5 ui-monospace, SFMono-Regular,
       <div><b>{{Start with $5, on the house.}}</b><p>{{ExtraOrbital gives every new account $5 of credit, no card needed. A site that runs day and night then costs about $40 a month.}}</p></div>
       <div class="duo"><a class="btn grand" data-eo href="/launch">{{Launch with EO}}</a><a class="btn grand second" href="https://github.com/cashflowwiz/OpenFunnel" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>{{View on GitHub}}</a></div>
     </div>
+
+    <div class="grille bientot">
+      <h2>{{Coming soon}}</h2>
+      <div class="fonction"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4.1 12 6"/><path d="m5.1 8-2.9-.8"/><path d="m6 12-1.9 2"/><path d="M7.2 2.2 8 5.1"/><path d="M9.037 9.69a.498.498 0 0 1 .653-.653l11 4.5a.5.5 0 0 1-.074.949l-4.349 1.041a1 1 0 0 0-.74.739l-1.04 4.35a.5.5 0 0 1-.95.074z"/></svg></span><b>{{Ad conversion tracking}}</b><p>{{Each sign-up and each sale reported to your ad accounts, so you know which ads bring buyers.}}</p></div>
+      <div class="fonction"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="20" x="5" y="2" rx="2"/><path d="M12 18h.01"/></svg></span><b>{{Mobile app for the members area}}</b><p>{{Your courses and your community in an app, on your members' phones. For now, they open in the phone's browser.}}</p></div>
+    </div>
+
+    <div class="faq">
+      <h2>{{Frequently asked questions}}</h2>
+      <div>
+        <details><summary>{{Is it really free?}}</summary><p>{{Yes. There's no paid version, no trial that ends and no fee added on your sales. You pay for what your site runs on: about $40 a month with ExtraOrbital, or $12 to $24 on a server of your own, then $0.10 per 1,000 emails with Amazon SES, and the card fees of Stripe or Whop.}}</p></details>
+        <details><summary>{{Do I need to know how to code?}}</summary><p>{{No. <a href="/launch">The launch page</a> puts your site online from your browser, in about a minute. You then build your pages, your offers, your emails and your courses on screen.}}</p></details>
+        <details><summary>{{Can I use my own domain name?}}</summary><p>{{Yes. In ExtraOrbital, connect the one you already have, or buy one. Your site answers on it, and your emails leave from it.}}</p></details>
+        <details><summary>{{Is my site secure?}}</summary><p>{{Card numbers never reach it, there's no password to steal, and your keys are encrypted. The page about <a href="/features/security">the six levels of security</a> explains each protection, and what stays up to you.}}</p></details>
+        <details><summary>{{Who owns my site and my customers' data?}}</summary><p>{{You do. The site and its database are on your own account, and your contacts and orders download as a CSV file whenever you want.}}</p></details>
+        <details><summary>{{Can I bring my account over from another platform?}}</summary><p>{{From <a href="/compare/systeme-io">systeme.io</a>, yes: paste a key, and your contacts, courses, products, funnels and emails come over. From anywhere else, you import your contacts from a file and build your pages again. Each <a href="#compare">comparison</a> gives the steps.}}</p></details>
+        <details><summary>{{Can I use it for my clients, or sell it?}}</summary><p>{{Yes. Use it, change it, clone it, sell it, for yourself or for your clients. The license asks for nothing in return, not even a mention.}}</p></details>
+        <details><summary>{{What language is the software in?}}</summary><p>{{English only, for now. That includes what your customers see around your own words: the login page, the checkout, the receipts and the members area. Your pages, your emails and your courses are in the language you write them in.}}</p></details>
+        <details><summary>{{What's missing today?}}</summary><p>{{PayPal, sales tax, a booking calendar, A/B tests and evergreen webinars. The <a href="https://github.com/cashflowwiz/OpenFunnel#10-roadmap" target="_blank" rel="noopener">roadmap</a> has the whole list, and the <a href="#updates">updates</a> show what has just come in.}}</p></details>
+        <details><summary>{{How do I get new versions?}}</summary><p>{{Open <a href="/launch#update">the launch page</a> and update your site from there. Your content, your members and your settings stay.}}</p></details>
+        <details><summary>{{Where do I get help?}}</summary><p>{{There's no support line: OpenFunnel is free software. Ask your question <a href="https://github.com/cashflowwiz/OpenFunnel/issues" target="_blank" rel="noopener">on GitHub</a>, where anyone can answer it and read the reply.}}</p></details>
+      </div>
+    </div>
   </section>
 
   <section class="panneau" id="screens" role="tabpanel">
     <h2>{{What you see, and what your customers see.}}</h2>
-    <p class="chapo">{{Light and dark, on a computer and on a phone.}}</p>
+    <p class="chapo">{{The same screens in eighteen designs. OpenFunnel comes with the first one, and the code is yours to restyle.}}</p>
+    <div class="designs" role="group" aria-label="{{Design}}"><!-- designs --></div>
     <div class="galerie">
-      <figure><div class="ecran"><img src="img/tableau.webp" width="2560" height="1600" alt="" loading="lazy"></div><figcaption>{{Dashboard}}<span>{{Revenue, orders, new contacts and subscriptions.}}</span></figcaption></figure>
-      <figure><div class="ecran"><img src="img/tunnel.webp" width="2560" height="1600" alt="" loading="lazy"></div><figcaption>{{A funnel}}<span>{{How many people reach each step, and what it brings in.}}</span></figcaption></figure>
-      <figure><div class="ecran"><img src="img/caisse.webp" width="2560" height="1600" alt="" loading="lazy"></div><figcaption>{{Checkout}}<span>{{Two ways to pay and an order bump.}}</span></figcaption></figure>
-      <figure><div class="ecran"><img src="img/vente.webp" width="2560" height="1600" alt="" loading="lazy"></div><figcaption>{{An order}}<span>{{The workshop, its order bump and the upsell, on one order.}}</span></figcaption></figure>
-      <figure><div class="ecran"><img src="img/contact.webp" width="2560" height="1600" alt="" loading="lazy"></div><figcaption>{{A contact}}<span>{{What they signed up for, what they bought, and when.}}</span></figcaption></figure>
-      <figure><div class="ecran"><img src="img/sequence.webp" width="2560" height="1600" alt="" loading="lazy"></div><figcaption>{{An email sequence}}<span>{{Opens and clicks for every message.}}</span></figcaption></figure>
-      <figure><div class="ecran"><img src="img/automatisation.webp" width="2560" height="1600" alt="" loading="lazy"></div><figcaption>{{An automation}}<span>{{Two paths, depending on who opened the email.}}</span></figcaption></figure>
-      <figure><div class="ecran"><img src="img/sms.webp" width="2560" height="1600" alt="" loading="lazy"></div><figcaption>{{Texts}}<span>{{A conversation with a customer.}}</span></figcaption></figure>
-      <figure><div class="ecran"><img src="img/affilies.webp" width="2560" height="1600" alt="" loading="lazy"></div><figcaption>{{Affiliates}}<span>{{Visits, sales and commissions for each one.}}</span></figcaption></figure>
-      <figure><div class="ecran"><img src="img/formation.webp" width="2560" height="1600" alt="" loading="lazy"></div><figcaption>{{A course}}<span>{{Sections, lessons and progress.}}</span></figcaption></figure>
-      <figure><div class="ecran"><img src="img/communaute.webp" width="2560" height="1600" alt="" loading="lazy"></div><figcaption>{{Community}}<span>{{Posts with images and polls, likes, comments, categories.}}</span></figcaption></figure>
-      <figure><div class="ecran"><img src="img/classement.webp" width="2560" height="1600" alt="" loading="lazy"></div><figcaption>{{Leaderboard}}<span>{{Levels and the most helpful members.}}</span></figcaption></figure>
+      <figure><div class="ecran" data-pose="tableau"></div><figcaption>{{Dashboard}}<span>{{Revenue, orders, new contacts and subscriptions.}}</span></figcaption></figure>
+      <figure><div class="ecran" data-pose="tunnel"></div><figcaption>{{A funnel}}<span>{{How many people reach each step, and what it brings in.}}</span></figcaption></figure>
+      <figure><div class="ecran" data-pose="caisse"></div><figcaption>{{Checkout}}<span>{{Two ways to pay and an order bump.}}</span></figcaption></figure>
+      <figure><div class="ecran" data-pose="vente"></div><figcaption>{{An order}}<span>{{The workshop, its order bump and the upsell, on one order.}}</span></figcaption></figure>
+      <figure><div class="ecran" data-pose="contact"></div><figcaption>{{A contact}}<span>{{What they signed up for, what they bought, and when.}}</span></figcaption></figure>
+      <figure><div class="ecran" data-pose="sequence"></div><figcaption>{{An email sequence}}<span>{{Opens and clicks for every message.}}</span></figcaption></figure>
+      <figure><div class="ecran" data-pose="automatisation"></div><figcaption>{{An automation}}<span>{{Two paths, depending on who opened the email.}}</span></figcaption></figure>
+      <figure><div class="ecran" data-pose="sms"></div><figcaption>{{Texts}}<span>{{A conversation with a customer.}}</span></figcaption></figure>
+      <figure><div class="ecran" data-pose="affilies"></div><figcaption>{{Affiliates}}<span>{{Visits, sales and commissions for each one.}}</span></figcaption></figure>
+      <figure><div class="ecran" data-pose="formation"></div><figcaption>{{A course}}<span>{{Sections, lessons and progress.}}</span></figcaption></figure>
+      <figure><div class="ecran" data-pose="communaute"></div><figcaption>{{Community}}<span>{{Posts with images and polls, likes, comments, categories.}}</span></figcaption></figure>
+      <figure><div class="ecran" data-pose="classement"></div><figcaption>{{Leaderboard}}<span>{{Levels and the most helpful members.}}</span></figcaption></figure>
     </div>
   </section>
 
@@ -374,6 +427,34 @@ code { overflow-wrap: anywhere; font: 500 14px/1.5 ui-monospace, SFMono-Regular,
     history.pushState(null, '', '#' + id);
     montrer(id);
     scrollTo({ top: 0 });
+  });
+  // Un design s'applique à tous les écrans d'un coup, une fois sa feuille et ses polices arrivées. Le dernier choisi l'emporte.
+  var feuilles = {}, voulu = 'openfunnel', vivants = document.querySelectorAll('.vivant');
+  function feuilleDe(b) {
+    var id = b.dataset.design;
+    return feuilles[id] = feuilles[id] || fetch('/designs/' + id + '.css').then(function (r) {
+      if (!r.ok) throw new Error(id);
+      if (b.dataset.polices) { var l = document.createElement('link'); l.rel = 'stylesheet'; l.href = b.dataset.polices; document.head.append(l); }
+      return r.text();
+    }).then(function (css) { var f = new CSSStyleSheet(); f.replaceSync(css); return f; }).catch(function (e) { delete feuilles[id]; throw e; });
+  }
+  document.querySelector('.designs').addEventListener('click', function (e) {
+    var b = e.target.closest('button');
+    if (!b) return;
+    voulu = b.dataset.design;
+    feuilleDe(b).then(function (f) {
+      if (voulu !== b.dataset.design) return;
+      function habiller() {
+        vivants.forEach(function (v) {
+          if (!v.shadowRoot) return;
+          v.shadowRoot.adoptedStyleSheets = [f];
+          v.shadowRoot.querySelectorAll('link').forEach(function (l) { l.remove(); });
+          if ('sombre' in b.dataset) v.dataset.theme = 'sombre'; else delete v.dataset.theme;
+        });
+        b.parentNode.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      }
+      if (document.startViewTransition && !matchMedia('(prefers-reduced-motion: reduce)').matches) document.startViewTransition(habiller); else habiller();
+    }).catch(function () {});
   });
   window.addEventListener('popstate', function () { montrer(location.hash.slice(1)); scrollTo({ top: 0 }); });
   montrer(location.hash.slice(1));

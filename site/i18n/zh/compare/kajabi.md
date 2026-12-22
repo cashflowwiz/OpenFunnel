@@ -1,5 +1,5 @@
 ---
-source: 0d08fea0df
+source: 6e31d46c19
 title: Kajabi 替代品：免费、开源 | OpenFunnel
 h1: OpenFunnel 与 Kajabi 对比
 description: OpenFunnel 与 Kajabi 逐项对比：按联系人数量算的价格、销售抽成、各自的强项，以及怎么把课程搬过来。
@@ -36,7 +36,7 @@ Kajabi 把课程、教练服务、邮件、页面和社群放进一份订阅里�
 | 教学 | | |
 | 课程 | 有 | 有，带测验 |
 | 社群 | 有，带积分和排行榜 | 有，带直播间 |
-| 手机 App | 没有，用浏览器打开 | 有 |
+| 手机 App | 暂无，用浏览器打开 | 有 |
 | OpenFunnel 暂时没有的 | | |
 | 教练预约日历 | 暂无 | 有 |
 | A/B 测试 | 暂无 | 页面和邮件 |

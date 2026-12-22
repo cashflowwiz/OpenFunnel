@@ -44,7 +44,7 @@ GoHighLevel, now called HighLevel, is made for agencies that run many clients fr
 | Calendars and pipelines | Not yet | Yes |
 | A/B tests and webinars | Not yet | Yes |
 | PayPal and sales tax | Not yet | Yes |
-| Mobile app | No, it works in the browser | Yes |
+| Mobile app | Not yet, it works in the browser | Yes |
 
 ## What GoHighLevel costs
 

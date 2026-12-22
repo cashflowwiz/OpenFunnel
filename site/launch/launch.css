@@ -53,3 +53,5 @@
 .encore button:hover { color: var(--label); }
 .suite #debut { visibility: hidden; }
 @media (max-width: 640px) { .lancement { padding-top: 32px; padding-bottom: 72px; } .boite { padding: 22px 18px; } #panne .btn { flex: 1 1 auto; } }
+/* « Website aktualisieren » tient sur une ligne, sur un petit téléphone aussi. */
+@media (max-width: 400px) { .choix button { padding: 0 9px; } }

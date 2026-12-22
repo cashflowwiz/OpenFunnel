@@ -1,5 +1,5 @@
 ---
-source: 0d08fea0df
+source: 6e31d46c19
 title: Alternativa ke Kajabi, zdarma a open source | OpenFunnel
 h1: OpenFunnel vs. Kajabi
 description: Srovnání OpenFunnelu a Kajabi: ceny podle počtu kontaktů, poplatky z prodejů, v čem je kdo lepší a jak si přenést kurzy.
@@ -36,7 +36,7 @@ Kajabi má kurzy, koučink, e-maily, stránky i komunitu v jednom předplatném.
 | Výuka | | |
 | Kurzy | Ano | Ano, s kvízy |
 | Komunita | Ano, s body a žebříčky | Ano, i s živými videohovory |
-| Mobilní aplikace | Ne, funguje v prohlížeči | Ano |
+| Mobilní aplikace | Zatím ne, funguje v prohlížeči | Ano |
 | V OpenFunnelu zatím chybí | | |
 | Koučovací kalendář | Zatím ne | Ano |
 | A/B testy | Zatím ne | Stránky a e-maily |

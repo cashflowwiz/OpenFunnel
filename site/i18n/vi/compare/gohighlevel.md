@@ -1,5 +1,5 @@
 ---
-source: fcecc2beab
+source: 13cdd65ec0
 title: Phần mềm thay thế GoHighLevel miễn phí, mã nguồn mở | OpenFunnel
 h1: So sánh OpenFunnel và GoHighLevel
 description: OpenFunnel và GoHighLevel đặt cạnh nhau: một doanh nghiệp hay nhiều khách hàng, chi phí thật khi tính cả email và SMS, bên nào hơn ở điểm nào, và cách chuyển sang.
@@ -42,7 +42,7 @@ GoHighLevel, nay gọi là HighLevel, được làm cho các agency quản lý n
 | Lịch đặt hẹn và pipeline | Chưa có | Có |
 | A/B test và webinar | Chưa có | Có |
 | PayPal và thuế bán hàng | Chưa có | Có |
-| Ứng dụng di động | Không, chạy trên trình duyệt | Có |
+| Ứng dụng di động | Chưa có, chạy trên trình duyệt | Có |
 
 ## GoHighLevel giá bao nhiêu
 

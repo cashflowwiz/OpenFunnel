@@ -1,5 +1,5 @@
 ---
-source: b57dbddd8e
+source: c8fdb84ced
 title: Alternatif Podia gratis dan open source | OpenFunnel
 h1: OpenFunnel vs Podia
 description: Perbandingan OpenFunnel dan Podia: biaya transaksi 5%, biaya saat daftar email bertambah, siapa yang punya kuis, acara, atau upsell sekali klik, dan cara pindah.
@@ -38,7 +38,7 @@ Podia menyatukan website, toko, kursus, komunitas, dan email dalam satu tool yan
 | Mengajar | | |
 | Kursus | Ya | Ya, dengan kuis dan sertifikat |
 | Komunitas | Ya | Ya, dengan 25 atau 100 ruang, atau tanpa batas |
-| Aplikasi mobile | Tidak, dibuka lewat browser | Tidak |
+| Aplikasi mobile | Belum, dibuka lewat browser | Tidak |
 | Belum ada di OpenFunnel | | |
 | Acara dan webinar | Belum | Ya |
 | Pajak penjualan | Belum | Ditambahkan di wilayah tempat Anda terdaftar |

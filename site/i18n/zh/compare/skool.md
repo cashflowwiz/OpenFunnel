@@ -1,5 +1,5 @@
 ---
-source: 1f4a5fa014
+source: 9090a3e755
 title: Skool 替代品：免费、开源 | OpenFunnel
 h1: OpenFunnel 与 Skool 对比
 description: OpenFunnel 与 Skool 逐项对比：10% 和 2.9% 的抽成、谁给你带来会员、两边的社群各能做什么，以及怎么搬过来。
@@ -39,7 +39,7 @@ Skool 把社群、课程和日历都放在它自己的网站上。OpenFunnel 在
 | OpenFunnel 暂时没有的 | | |
 | 活动日历和直播 | 暂无 | 有 |
 | 公开目录 | 没有 | 有，这些会员付的钱要抽 30% |
-| 手机 App | 没有，用浏览器打开 | 有 |
+| 手机 App | 暂无，用浏览器打开 | 有 |
 | 增值税（VAT） | 暂无 | 加在你的价格上，代收代缴 |
 
 ## Skool 要花多少钱

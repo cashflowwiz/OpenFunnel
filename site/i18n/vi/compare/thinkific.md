@@ -1,5 +1,5 @@
 ---
-source: 5956133125
+source: f45f5e73c5
 title: Phần mềm thay thế Thinkific miễn phí, mã nguồn mở | OpenFunnel
 h1: So sánh OpenFunnel và Thinkific
 description: OpenFunnel và Thinkific đặt cạnh nhau: các gói từ 109 USD mỗi tháng, phí khi dùng tài khoản Stripe của bạn, mỗi bên mạnh ở đâu, và cách chuyển sang.
@@ -41,7 +41,7 @@ Thinkific được làm ra để giảng dạy: khóa học, buổi học live, 
 | Bài trắc nghiệm | Chưa có | Có |
 | Buổi học live | Chưa có | Qua Zoom |
 | Chứng chỉ có thu phí | Chưa có | Trên các website mới hơn |
-| Ứng dụng di động | Không, chạy trên trình duyệt | Đã gồm trong giá, hoặc 199 USD/tháng nếu mang thương hiệu của bạn |
+| Ứng dụng di động | Chưa có, chạy trên trình duyệt | Đã gồm trong giá, hoặc 199 USD/tháng nếu mang thương hiệu của bạn |
 | OpenFunnel chưa có | | |
 | Thuế bán hàng | Chưa có | Nộp thay bạn tại Mỹ và Canada |
 | PayPal | Chưa có | Có |

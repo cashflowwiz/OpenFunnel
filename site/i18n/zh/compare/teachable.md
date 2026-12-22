@@ -1,5 +1,5 @@
 ---
-source: 23846d3124
+source: 75fd2b5e56
 title: Teachable 替代品：免费、开源 | OpenFunnel
 h1: OpenFunnel 与 Teachable 对比
 description: OpenFunnel 与 Teachable 逐项对比：7.5% 的抽成、产品数量的限制、销售税由谁来缴、各自的强项，以及怎么搬家。
@@ -38,7 +38,7 @@ Teachable 替你托管课程、收款，还管销售税。OpenFunnel 免费给�
 | 测验 | 暂无 | 有 |
 | 证书 | 暂无 | 每月 189 美元起 |
 | 社群 | 有 | 不再对新学校开放 |
-| 手机 App | 没有，用浏览器打开 | 有，课时可以离线看 |
+| 手机 App | 暂无，用浏览器打开 | 有，课时可以离线看 |
 | OpenFunnel 暂时没有的 | | |
 | 销售税和增值税（VAT） | 暂无 | 自动计算，代收代缴 |
 | PayPal | 暂无 | 要用自己的 Stripe 账户，只限美元一次性付款 |

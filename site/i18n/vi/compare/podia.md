@@ -1,5 +1,5 @@
 ---
-source: b57dbddd8e
+source: c8fdb84ced
 title: Phần mềm thay thế Podia miễn phí, mã nguồn mở | OpenFunnel
 h1: So sánh OpenFunnel và Podia
 description: OpenFunnel và Podia đặt cạnh nhau: mức phí 5%, chi phí khi danh sách email lớn dần, bên nào có trắc nghiệm, sự kiện hay upsell 1 click, và cách chuyển sang.
@@ -38,7 +38,7 @@ Podia gom website, cửa hàng, khóa học, cộng đồng và email vào một
 | Giảng dạy | | |
 | Khóa học | Có | Có, kèm bài trắc nghiệm và chứng chỉ |
 | Cộng đồng | Có | Có, với 25 hoặc 100 không gian, hoặc không giới hạn |
-| Ứng dụng di động | Không, chạy trên trình duyệt | Không |
+| Ứng dụng di động | Chưa có, chạy trên trình duyệt | Không |
 | OpenFunnel chưa có | | |
 | Sự kiện và webinar | Chưa có | Có |
 | Thuế bán hàng | Chưa có | Được cộng ở những nơi bạn đã đăng ký thuế |

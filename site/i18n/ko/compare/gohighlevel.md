@@ -1,5 +1,5 @@
 ---
-source: fcecc2beab
+source: 13cdd65ec0
 title: GoHighLevel 대안, 무료 오픈소스 | OpenFunnel
 h1: OpenFunnel vs GoHighLevel 비교
 description: OpenFunnel과 GoHighLevel을 나란히 비교합니다. 내 사업 하나와 고객사 여럿 중 어디에 맞는지, 이메일과 문자까지 넣은 실제 비용, 각각의 강점, 옮기는 방법까지.
@@ -42,7 +42,7 @@ from: 월 97달러부터, 사용료 별도
 | 캘린더와 파이프라인 | 아직 없음 | 지원 |
 | A/B 테스트와 웨비나 | 아직 없음 | 지원 |
 | PayPal과 판매세 | 아직 없음 | 지원 |
-| 모바일 앱 | 없음, 브라우저에서 이용 | 지원 |
+| 모바일 앱 | 아직 없음, 브라우저에서 이용 | 지원 |
 
 ## GoHighLevel 요금
 

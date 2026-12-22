@@ -95,7 +95,7 @@ and fills most settings by itself from `.env.example`.
 **From your browser.** Open **[openfunnel.org/launch](https://openfunnel.org/launch)**, name your site and allow access to your
 ExtraOrbital account. About a minute later, the page gives you its address and its setup code, and opens the first run. No
 terminal, nothing to install. The *Update a site* tab puts the latest version on a site launched there: your content, your
-members and your settings stay. The access you give lasts an hour at most, is used for nothing else and is never stored
+members and your settings stay. The access you give lasts an hour at most, is used for nothing else and is never kept
 ([its code](site/launch)). With several teams on ExtraOrbital, the site goes into your default one.
 
 **From a terminal**, in this folder:
@@ -263,9 +263,12 @@ hand), and there is no tax calculation, calendar or booking.
 
 ### 8. Security
 
-- **No password.** Login by a 6-digit code or a link, single use, valid 15 minutes, stored as a hash, with limits on
-  tries. Sessions are stored in the database, in a `__Host-` httpOnly cookie. While a site has no email service, its
-  administrator, and nobody else, logs in with the setup code.
+The same in plain words, with what stays up to you: [six levels of security](https://openfunnel.org/features/security).
+
+- **No password.** Login by a 6-digit code or a link, single use, valid 15 minutes (three days for the link of the
+  welcome email), stored as a hash, with limits on tries and the same answer whether the address has an account or not.
+  Sessions are stored in the database, in a `__Host-` httpOnly cookie. While a site has no email service, its administrator,
+  and nobody else, logs in with the setup code.
 - **The first run is protected** by the setup code, so nobody can claim a fresh site before you.
 - **Payments**: prices, discounts and rights are read again in the database at every order; every webhook is signed and
   checked on its raw body; a double click or a replayed event never charges twice. Cards never touch your server.
@@ -299,6 +302,11 @@ Another payment provider: write the object described in `src/lib/studio/ventes/f
 ### 10. Roadmap
 
 What is there, and what is not yet: **done**, **partly** or **to do**.
+
+**Coming soon**
+- Ad conversion tracking, each sign-up and each sale reported to your ad accounts: *To do; today, the Google, Meta and TikTok
+  tags only count visits.*
+- A mobile app for the members area: *To do; today, courses and community open in the phone's browser.*
 
 **Pages and funnels**
 - Drag-and-drop editor, drafts, version history, phone preview, duplicate a funnel: *Done.*
@@ -340,7 +348,7 @@ What is there, and what is not yet: **done**, **partly** or **to do**.
 
 **The team**
 - Several administrators: *Partly: all with the same rights.*
-- The interface in other languages: *To do.*
+- The interface in other languages, and pages that read from right to left: *To do.*
 
 **Compared with four paid platforms** (their own pricing pages and help centers, read on December 19, 2026; ranges go
 from the smallest plan to the largest one). One page each, seven more platforms and the sources: https://openfunnel.org/#compare
@@ -635,9 +643,12 @@ Pas encore géré : les e-mails en erreur et les plaintes pour spam ne remontent
 
 ### 8. Sécurité
 
-- **Pas de mot de passe.** Connexion par code à 6 chiffres ou par lien, à usage unique, valable 15 minutes, gardé par
-  empreinte, avec un nombre d'essais limité. Sessions en base, cookie `__Host-` httpOnly. Tant qu'un site n'a pas de service
-  d'e-mail, son administrateur, et lui seul, se connecte avec le code d'installation.
+La même chose en mots simples, avec ce qui reste entre vos mains : [six niveaux de sécurité](https://openfunnel.org/fr/fonctions/securite).
+
+- **Pas de mot de passe.** Connexion par code à 6 chiffres ou par lien, à usage unique, valable 15 minutes (trois jours pour le
+  lien de l'e-mail de bienvenue), gardé par empreinte, avec un nombre d'essais limité et la même réponse que l'adresse ait un
+  compte ou non. Sessions en base, cookie `__Host-` httpOnly. Tant qu'un site n'a pas de service d'e-mail, son
+  administrateur, et lui seul, se connecte avec le code d'installation.
 - **Le premier démarrage est protégé** par le code d'installation : personne ne peut prendre un site neuf avant vous.
 - **Paiements** : prix, remises et droits sont relus en base à chaque commande ; chaque webhook est signé et vérifié sur son
   corps brut ; un double clic ou un événement rejoué ne débite jamais deux fois. Les cartes ne passent jamais par votre serveur.
@@ -671,6 +682,12 @@ Un autre moyen de paiement : écrivez l'objet décrit dans `src/lib/studio/vente
 ### 10. Feuille de route
 
 Ce qui est là, et ce qui n'y est pas encore : **fait**, **en partie** ou **à faire**.
+
+**Bientôt**
+- Le suivi des conversions publicitaires, chaque inscription et chaque vente signalée à vos comptes publicitaires : *À faire ;
+  aujourd'hui, les pixels Google, Meta et TikTok ne comptent que les visites.*
+- Une application mobile pour l'espace membre : *À faire ; aujourd'hui, les formations et la communauté s'ouvrent dans le
+  navigateur du téléphone.*
 
 **Pages et tunnels**
 - Éditeur en glisser-déposer, brouillons, historique, aperçu téléphone, tunnel à dupliquer : *Fait.*
@@ -712,7 +729,7 @@ Ce qui est là, et ce qui n'y est pas encore : **fait**, **en partie** ou **à f
 
 **L'équipe**
 - Plusieurs administrateurs : *En partie : tous avec les mêmes droits.*
-- L'interface dans d'autres langues : *À faire.*
+- L'interface dans d'autres langues, et les pages qui se lisent de droite à gauche : *À faire.*
 
 **Comparé à quatre plateformes payantes** (leurs propres pages de prix et leurs aides, lues le 19 décembre 2026 ; les
 écarts vont de la plus petite formule à la plus grande). Une page pour chacune, sept autres plateformes et les sources :

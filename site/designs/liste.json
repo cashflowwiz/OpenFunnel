@@ -1,0 +1,130 @@
+[
+ {
+  "id": "openfunnel",
+  "nom": "OpenFunnel",
+  "fond": "#f5f5f7",
+  "action": "#111111"
+ },
+ {
+  "id": "neo-brutalism",
+  "nom": "Neo-brutalism",
+  "fond": "#FFF6E5",
+  "action": "#FFD000",
+  "polices": "https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Space+Mono:wght@400;700&display=swap"
+ },
+ {
+  "id": "bento",
+  "nom": "Bento",
+  "fond": "#E5E3E1",
+  "action": "#FF6A2A",
+  "polices": "https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap"
+ },
+ {
+  "id": "retro",
+  "nom": "Retro",
+  "fond": "#FAF2DE",
+  "action": "#D3393C",
+  "polices": "https://fonts.googleapis.com/css2?family=Rubik:wght@400..900&display=swap"
+ },
+ {
+  "id": "playful",
+  "nom": "Playful",
+  "fond": "#EBEBEB",
+  "action": "#C6FF3D",
+  "polices": "https://fonts.googleapis.com/css2?family=Lilita+One&family=Source+Sans+3:wght@400..800&display=swap"
+ },
+ {
+  "id": "terminal",
+  "nom": "Terminal",
+  "fond": "#0E0C0B",
+  "action": "#E8903C",
+  "sombre": true,
+  "polices": "https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+ },
+ {
+  "id": "pastel",
+  "nom": "Pastel",
+  "fond": "#F7F4E7",
+  "action": "#273A14",
+  "polices": "https://fonts.googleapis.com/css2?family=Nunito:wght@400..900&display=swap"
+ },
+ {
+  "id": "prestige",
+  "nom": "Prestige",
+  "fond": "#FAF3EB",
+  "action": "#BA3C10",
+  "polices": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Inter:wght@400;500;600&display=swap"
+ },
+ {
+  "id": "tactical",
+  "nom": "Tactical",
+  "fond": "#0B0C0B",
+  "action": "#FE5300",
+  "sombre": true,
+  "polices": "https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&family=IBM+Plex+Mono:wght@400&display=swap"
+ },
+ {
+  "id": "hand-drawn",
+  "nom": "Hand-drawn",
+  "fond": "#FBF8F2",
+  "action": "#5F7C65",
+  "polices": "https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&family=Lato:wght@400;700&family=Neucha&display=swap"
+ },
+ {
+  "id": "finance",
+  "nom": "Finance",
+  "fond": "#F8F6F1",
+  "action": "#074343",
+  "polices": "https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500..800&family=Inter:opsz,wght@14..32,400..700&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@1&display=swap"
+ },
+ {
+  "id": "swiss",
+  "nom": "Swiss",
+  "fond": "#F6F6F6",
+  "action": "#E93A2A",
+  "polices": "https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap"
+ },
+ {
+  "id": "magazine",
+  "nom": "Magazine",
+  "fond": "#FFFFFF",
+  "action": "#0A0A0A",
+  "polices": "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400..800;1,400..800&family=Playfair+Display:ital,wght@0,400;1,400&display=swap"
+ },
+ {
+  "id": "warm",
+  "nom": "Warm",
+  "fond": "#F9F5F0",
+  "action": "#8A3F22",
+  "polices": "https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Instrument+Sans:wght@400..700&display=swap"
+ },
+ {
+  "id": "minimal",
+  "nom": "Minimal",
+  "fond": "#F6F4F0",
+  "action": "#1F1F1F",
+  "polices": "https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300..700&family=IBM+Plex+Mono:wght@500;600&display=swap"
+ },
+ {
+  "id": "monochrome",
+  "nom": "Monochrome",
+  "fond": "#F8F7F3",
+  "action": "#000000",
+  "polices": "https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,400..700;1,14..32,400..700&family=Poppins:wght@200;500;600;700;800&display=swap"
+ },
+ {
+  "id": "newsletter",
+  "nom": "Newsletter",
+  "fond": "#FFFFFF",
+  "action": "#FA6418",
+  "polices": "https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&family=Spectral:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400&display=swap"
+ },
+ {
+  "id": "midnight",
+  "nom": "Midnight",
+  "fond": "#000000",
+  "action": "#E85A00",
+  "sombre": true,
+  "polices": "https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400&family=Michroma&family=IBM+Plex+Mono:wght@400&display=swap"
+ }
+]

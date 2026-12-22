@@ -1,5 +1,5 @@
 ---
-source: 5d738343b3
+source: 74e7ed8b3b
 slug: platforma-dla-spolecznosci
 title: Platforma dla społeczności i kursów, open source | OpenFunnel
 h1: Społeczność tuż obok twoich kursów.
@@ -45,7 +45,7 @@ Kto jeszcze nie należy do społeczności, widzi stronę z twoim filmem, zdjęci
 | Cena | Za darmo, na twoim hostingu | 9 USD miesięcznie i 10% sprzedaży albo 99 USD i 2,9% |
 | Kto cię znajdzie | Osoby, które przyciągniesz | Także ludzie z katalogu Skoola |
 | Kalendarz wydarzeń | Jeszcze nie | Tak |
-| Aplikacja mobilna | Nie, działa w przeglądarce | Tak |
+| Aplikacja mobilna | Jeszcze nie, działa w przeglądarce | Tak |
 | E-maile, lejki, program partnerski | W zestawie | Częściowo, reszta przez inne narzędzia |
 | Dane członków | W twojej własnej bazie danych | Na serwerach Skoola |
 

@@ -2,6 +2,7 @@
 //
 //   index.html                     l'accueil et ses onglets. Son <style> et sa barre servent à toutes les pages.
 //   features/*.md, compare/*.md    une page par fonction, une par concurrent, en anglais
+//   ecrans.mjs, designs/           les écrans du produit, redessinés en HTML, et les designs qui les habillent
 //   article.css                    la mise en page de ces deux familles
 //   launch/                        la page de lancement : /launch, /fr/launch, et /launch/openskool pour OpenSkool
 //   ../CHANGELOG.md                l'onglet « Updates » de l'accueil
@@ -14,6 +15,7 @@ import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { Marked } from 'marked';
+import { choixDesign, ecran } from './ecrans.mjs';
 import { ANGLAIS, LANGUES } from './langues.mjs';
 
 export const ICI = dirname(fileURLToPath(import.meta.url));
@@ -318,7 +320,7 @@ function accueil(L) {
   page = poser(page, '<html lang="en">', html(L));
   page = poser(page, `<link rel="canonical" href="${SITE}/">`, `<link rel="canonical" href="${SITE}${accueilDe(L)}">\n${soeurs('/')}`);
   page = poser(page, `<meta property="og:url" content="${SITE}">`, `<meta property="og:url" content="${SITE}${accueilDe(L)}">\n<meta property="og:locale" content="${L.og}">`);
-  return page.replace(/(src|href)="img\//g, '$1="/img/').replace(/href="(\/(?:features|compare)\/[^"#]+|\/launch)"/g, (_, x) => `href="${adresse(L, x)}"`).replace('</head>', `${BADGE}\n</head>`);
+  return page.replace(/(src|href)="img\//g, '$1="/img/').replace(/href="(\/(?:features|compare)\/[^"#]+|\/launch(?:#update)?)"/g, (_, x) => `href="${adresse(L, x)}"`).replace('</head>', `${BADGE}\n</head>`);
 }
 
 // ── La page de lancement ────────────────────────────────────────────────────────────────────────────────────
@@ -383,15 +385,18 @@ function controlerLiens(ou, html) {
     if (/^https?:/.test(href)) { if (!balise.includes('target="_blank"') && !href.startsWith(SITE) && href !== OPENSKOOL) faute(ou, `lien vers l’extérieur sans nouvel onglet : ${href}`); continue; }
     const [chemin, onglet] = href.split('#');
     if (chemin && !connues.has(chemin) && !chemin.startsWith('/f/')) faute(ou, `lien mort : ${href}`);
-    if (onglet && !ONGLETS.includes(onglet)) faute(ou, `onglet inconnu : ${href}`);
+    if (onglet && !(chemin.endsWith(LANCER) ? onglet === 'update' : ONGLETS.includes(onglet))) faute(ou, `onglet inconnu : ${href}`);
   }
 }
+
+// Les écrans se posent en dernier : ils sont en anglais partout, et leur texte ne suit pas la typographie de la page.
+const poserEcrans = (page) => page.replace(/<div class="ecran" data-pose="(\w+)"(?: aria-label="([^"]*)")?><\/div>/g, (_, nom, alt) => ecran(nom, alt)).replace('<!-- designs -->', choixDesign);
 
 // Toutes les pages : [fichier à écrire, contenu], et le plan du site.
 export function fabriquer(voulues = ouvertes) {
   controler();
   const sorties = [...voulues.flatMap((L) => [[L === ANGLAIS ? 'presentation.html' : `${L.code}.html`, accueil(L), L], [`${lancerDe(L).slice(1)}.html`, lancement(L), L], ...traduites.get(L).map((p) => [`${p.chemin.slice(1)}.html`, monter(p), L])]),
-    ['launch-openskool.html', lancement(ANGLAIS, 'openskool'), ANGLAIS]].map(([ou, page, L]) => [ou, typographier(L, ou, page)]);
+    ['launch-openskool.html', lancement(ANGLAIS, 'openskool'), ANGLAIS]].map(([ou, page, L]) => [ou, poserEcrans(typographier(L, ou, page))]);
   for (const [ou, page] of sorties) controlerLiens(ou, page);
   const date = [derniere, ...anglaises.map((p) => p.updated)].sort().at(-1);
   const plan = voulues.flatMap((L) => [[accueilDe(L), date], ...traduites.get(L).map((p) => [p.chemin, p.updated])]);

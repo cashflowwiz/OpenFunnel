@@ -1,5 +1,5 @@
 ---
-source: 5d738343b3
+source: 74e7ed8b3b
 slug: community-online
 title: Piattaforma community open source per i tuoi corsi | OpenFunnel
 h1: Una community accanto ai tuoi corsi.
@@ -45,7 +45,7 @@ Chi non è membro vede una pagina con il tuo video, le tue immagini, il numero d
 | Prezzo | Gratis, sul tuo hosting | 9 $ al mese più il 10% delle vendite, oppure 99 $ più il 2,9% |
 | Chi ti trova | Le persone che porti tu | Anche chi cerca nella directory di Skool |
 | Calendario eventi | Non ancora | Sì |
-| App mobile | No, funziona nel browser | Sì |
+| App mobile | Non ancora, funziona nel browser | Sì |
 | Email, funnel, affiliati | Compresi | In parte, e il resto con altri strumenti |
 | I dati dei tuoi membri | Nel tuo database | Sui server di Skool |
 

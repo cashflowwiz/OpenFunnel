@@ -1,5 +1,5 @@
 ---
-source: b57dbddd8e
+source: c8fdb84ced
 title: Podia alternatifi: ücretsiz, açık kaynak | OpenFunnel
 h1: OpenFunnel ve Podia karşılaştırması
 description: OpenFunnel ve Podia yan yana: %5 kesinti, büyüyen bir e-posta listesinin maliyeti, quiz, etkinlik ve tek tıkla upsell kimde var, nasıl geçiş yaparsınız.
@@ -38,7 +38,7 @@ Podia; siteyi, mağazayı, kursları, topluluğu ve e-postaları basit bir araç
 | Eğitim | | |
 | Kurslar | Var | Var, quiz ve sertifikayla |
 | Topluluk | Var | Var; 25, 100 ya da sınırsız alanla |
-| Mobil uygulama | Yok, tarayıcıda çalışır | Yok |
+| Mobil uygulama | Henüz yok, tarayıcıda çalışır | Yok |
 | OpenFunnel'da henüz olmayanlar | | |
 | Etkinlik ve webinar | Henüz yok | Var |
 | Satış vergisi | Henüz yok | Vergi kaydınızın olduğu yerlerde eklenir |

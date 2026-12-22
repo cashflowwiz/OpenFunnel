@@ -1,5 +1,5 @@
 ---
-source: 5956133125
+source: f45f5e73c5
 title: Alternativa k Thinkificu, zdarma a open source | OpenFunnel
 h1: OpenFunnel vs. Thinkific
 description: Srovnání OpenFunnelu a Thinkificu: tarify od 109 USD měsíčně, poplatek za vlastní účet Stripe, v čem je kdo lepší a jak přejít.
@@ -41,7 +41,7 @@ Thinkific je dělaný pro výuku: kurzy, živé lekce, certifikace a objednávky
 | Kvízy | Zatím ne | Ano |
 | Živé lekce | Zatím ne | Přes Zoom |
 | Placené certifikace | Zatím ne | Na novějších webech |
-| Mobilní aplikace | Ne, funguje v prohlížeči | V ceně, nebo za 199 USD měsíčně s vaší značkou |
+| Mobilní aplikace | Zatím ne, funguje v prohlížeči | V ceně, nebo za 199 USD měsíčně s vaší značkou |
 | V OpenFunnelu zatím chybí | | |
 | Daň z prodeje | Zatím ne | V USA a Kanadě ji odvede za vás |
 | PayPal | Zatím ne | Ano |

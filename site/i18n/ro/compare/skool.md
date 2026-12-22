@@ -1,5 +1,5 @@
 ---
-source: 1f4a5fa014
+source: 9090a3e755
 title: Alternativă la Skool, gratuită și open source | OpenFunnel
 h1: OpenFunnel vs Skool
 description: OpenFunnel și Skool, față în față: comisioanele de 10% și 2,9%, cine îți aduce membrii, ce poate face fiecare comunitate și cum o muți pe a ta.
@@ -39,7 +39,7 @@ Skool înseamnă o comunitate, cursuri și un calendar, toate pe site-ul lor. Op
 | Încă nu există în OpenFunnel | | |
 | Calendar de evenimente și apeluri live | Încă nu | Da |
 | Catalog public | Nu | Da, pentru 30% din ce plătesc membrii aduși de el |
-| Aplicație mobilă | Nu, merge în browser | Da |
+| Aplicație mobilă | Încă nu, merge în browser | Da |
 | TVA | Încă nu | Adăugat la prețul tău, încasat și plătit de ei |
 
 ## Cât costă Skool

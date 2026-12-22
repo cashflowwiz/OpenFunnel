@@ -40,7 +40,7 @@ Teachable hosts your courses, takes the payment and looks after the sales tax. O
 | Quizzes | Not yet | Yes |
 | Certificates | Not yet | From $189 a month |
 | Community | Yes | Closed to new schools |
-| Mobile app | No, it works in the browser | Yes, with offline lessons |
+| Mobile app | Not yet, it works in the browser | Yes, with offline lessons |
 | Not yet in OpenFunnel | | |
 | Sales tax and VAT | Not yet | Calculated, collected and paid |
 | PayPal | Not yet | With your own Stripe account, for one-time payments in dollars |

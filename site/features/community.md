@@ -47,7 +47,7 @@ Visitors who aren't members see a page with your video, your images, the number 
 | Price | Free, on your own host | $9 a month and 10% of sales, or $99 and 2.9% |
 | Who finds you | The people you bring | Skool's own directory too |
 | Event calendar | Not yet | Yes |
-| Mobile app | No, it works in the browser | Yes |
+| Mobile app | Not yet, it works in the browser | Yes |
 | Emails, funnels, affiliates | Included | Partly, and the rest through other tools |
 | Your members' data | In your own database | On Skool's servers |
 

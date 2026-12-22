@@ -1,5 +1,5 @@
 ---
-source: 23846d3124
+source: 75fd2b5e56
 title: Alternatief voor Teachable, gratis en open source | OpenFunnel
 h1: OpenFunnel vs Teachable
 description: OpenFunnel en Teachable naast elkaar: de 7,5% per verkoop, de productlimiet, wie je omzetbelasting afdraagt, wie waar beter in is en hoe je overstapt.
@@ -38,7 +38,7 @@ Teachable host je cursussen, ontvangt de betalingen en regelt de omzetbelasting.
 | Quizzen | Nog niet | Ja |
 | Certificaten | Nog niet | Vanaf $ 189 per maand |
 | Community | Ja | Gesloten voor nieuwe scholen |
-| Mobiele app | Nee, het werkt in de browser | Ja, met lessen die ook offline werken |
+| Mobiele app | Nog niet, het werkt in de browser | Ja, met lessen die ook offline werken |
 | Nog niet in OpenFunnel | | |
 | Btw en andere omzetbelasting | Nog niet | Berekend, geïnd en afgedragen |
 | PayPal | Nog niet | Met je eigen Stripe-account, voor eenmalige betalingen in dollars |

@@ -1,5 +1,5 @@
 ---
-source: 23846d3124
+source: 75fd2b5e56
 title: Phần mềm thay thế Teachable miễn phí, mã nguồn mở | OpenFunnel
 h1: So sánh OpenFunnel và Teachable
 description: OpenFunnel và Teachable đặt cạnh nhau: mức phí 7,5%, giới hạn sản phẩm, ai nộp thuế bán hàng cho bạn, mỗi bên mạnh ở đâu, và cách chuyển sang.
@@ -38,7 +38,7 @@ Teachable lo hosting cho khóa học, thu tiền và xử lý thuế bán hàng.
 | Bài trắc nghiệm | Chưa có | Có |
 | Chứng chỉ | Chưa có | Từ 189 USD/tháng |
 | Cộng đồng | Có | Không mở cho tài khoản mới |
-| Ứng dụng di động | Không, chạy trên trình duyệt | Có, xem được bài học khi offline |
+| Ứng dụng di động | Chưa có, chạy trên trình duyệt | Có, xem được bài học khi offline |
 | OpenFunnel chưa có | | |
 | Thuế bán hàng và VAT | Chưa có | Teachable tính, thu và nộp |
 | PayPal | Chưa có | Với tài khoản Stripe của bạn, cho khoản trả một lần bằng đô la |

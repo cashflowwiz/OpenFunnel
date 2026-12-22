@@ -1,5 +1,5 @@
 ---
-source: fcecc2beab
+source: 13cdd65ec0
 title: GoHighLevel 替代品：免费、开源 | OpenFunnel
 h1: OpenFunnel 与 GoHighLevel 对比
 description: OpenFunnel 与 GoHighLevel 逐项对比：管自己一家还是管很多客户、算上邮件和短信的真实成本、各自强在哪里，以及怎么搬家。
@@ -42,7 +42,7 @@ GoHighLevel 现在叫 HighLevel，是给代运营公司做的，在一处管理�
 | 日历和销售管道 | 暂无 | 有 |
 | A/B 测试和网络研讨会 | 暂无 | 有 |
 | PayPal 和销售税 | 暂无 | 有 |
-| 手机 App | 没有，用浏览器打开 | 有 |
+| 手机 App | 暂无，用浏览器打开 | 有 |
 
 ## GoHighLevel 要花多少钱
 

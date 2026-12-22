@@ -1,5 +1,5 @@
 ---
-source: fcecc2beab
+source: 13cdd65ec0
 title: Alternatif GoHighLevel gratis dan open source | OpenFunnel
 h1: OpenFunnel vs GoHighLevel
 description: Perbandingan OpenFunnel dan GoHighLevel: satu bisnis atau banyak klien, biaya sebenarnya dengan email dan SMS, siapa unggul di bagian mana, dan cara pindah.
@@ -42,7 +42,7 @@ GoHighLevel, yang sekarang bernama HighLevel, dibuat untuk agensi yang mengelola
 | Kalender dan pipeline | Belum | Ya |
 | A/B testing dan webinar | Belum | Ya |
 | PayPal dan pajak penjualan | Belum | Ya |
-| Aplikasi mobile | Tidak, dibuka lewat browser | Ya |
+| Aplikasi mobile | Belum, dibuka lewat browser | Ya |
 
 ## Berapa biaya GoHighLevel
 

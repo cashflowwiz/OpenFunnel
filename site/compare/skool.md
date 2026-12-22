@@ -41,7 +41,7 @@ Skool is a community, courses and a calendar, all on its own site. OpenFunnel gi
 | Not yet in OpenFunnel | | |
 | Event calendar and live calls | Not yet | Yes |
 | Public directory | No | Yes, for 30% of what those members pay |
-| Mobile app | No, it works in the browser | Yes |
+| Mobile app | Not yet, it works in the browser | Yes |
 | VAT | Not yet | Added to your price, collected and paid |
 
 ## What Skool costs

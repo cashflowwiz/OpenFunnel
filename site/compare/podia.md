@@ -40,7 +40,7 @@ Podia puts a site, a store, courses, a community and emails in one simple tool, 
 | Teaching | | |
 | Courses | Yes | Yes, with quizzes and certificates |
 | Community | Yes | Yes, with 25 or 100 spaces, or no limit |
-| Mobile app | No, it works in the browser | No |
+| Mobile app | Not yet, it works in the browser | No |
 | Not yet in OpenFunnel | | |
 | Events and webinars | Not yet | Yes |
 | Sales tax | Not yet | Added where you're registered |

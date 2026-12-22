@@ -1,5 +1,5 @@
 ---
-source: b57dbddd8e
+source: c8fdb84ced
 title: Alternativa k platformě Podia, zdarma a open source | OpenFunnel
 h1: OpenFunnel vs. Podia
 description: Srovnání platforem OpenFunnel a Podia: poplatek 5 %, cena rostoucího seznamu, kdo má kvízy, akce nebo upselly na jedno kliknutí a jak přejít.
@@ -38,7 +38,7 @@ Podia má web, obchod, kurzy, komunitu a e-maily v jednom jednoduchém nástroji
 | Výuka | | |
 | Kurzy | Ano | Ano, s kvízy a certifikáty |
 | Komunita | Ano | Ano, s 25 nebo 100 prostory, nebo bez limitu |
-| Mobilní aplikace | Ne, funguje v prohlížeči | Ne |
+| Mobilní aplikace | Zatím ne, funguje v prohlížeči | Ne |
 | V OpenFunnelu zatím chybí | | |
 | Akce a webináře | Zatím ne | Ano |
 | Daň z prodeje | Zatím ne | Připočítává se tam, kde jste registrovaní |

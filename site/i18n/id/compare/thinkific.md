@@ -1,5 +1,5 @@
 ---
-source: 5956133125
+source: f45f5e73c5
 title: Alternatif Thinkific gratis dan open source | OpenFunnel
 h1: OpenFunnel vs Thinkific
 description: Perbandingan OpenFunnel dan Thinkific: paket mulai $109 per bulan, biaya tambahan untuk akun Stripe sendiri, kelebihan masing-masing, dan cara pindah.
@@ -41,7 +41,7 @@ Thinkific dibuat untuk mengajar: kursus, kelas live, sertifikasi, dan pesanan un
 | Kuis | Belum | Ya |
 | Kelas live | Belum | Lewat Zoom |
 | Sertifikasi berbayar | Belum | Di website yang lebih baru |
-| Aplikasi mobile | Tidak, dibuka lewat browser | Termasuk, atau $199 per bulan dengan brand Anda |
+| Aplikasi mobile | Belum, dibuka lewat browser | Termasuk, atau $199 per bulan dengan brand Anda |
 | Belum ada di OpenFunnel | | |
 | Pajak penjualan | Belum | Disetorkan untuk Anda di Amerika Serikat dan Kanada |
 | PayPal | Belum | Ya |
@@ -80,7 +80,7 @@ Thinkific tidak mengambil apa pun dari penjualan lewat layanan pembayarannya sen
 
 ## Cara pindah dari Thinkific
 
-1. **Ekspor selagi paket Anda masih aktif.** Ketentuan Thinkific meminta Anda menyimpan cadangan sendiri, dan mengingatkan bahwa mungkin tidak semuanya bisa diekspor. Lakukan semua langkah ini sebelum berhenti berlangganan.
+1. **Ekspor selagi paket Anda masih aktif.** Ketentuan Thinkific meminta Anda menyimpan backup sendiri, dan mengingatkan bahwa mungkin tidak semuanya bisa diekspor. Lakukan semua langkah ini sebelum berhenti berlangganan.
 2. **Peserta.** Di *Users*, daftarnya diekspor sebagai file CSV. Tampilkan dulu kolom yang Anda butuhkan, lalu [impor filenya](/features/contacts).
 3. **Pesanan.** Ada di *Sales*, lalu *Orders*, juga dalam bentuk CSV.
 4. **Video dan file.** Unduh satu per satu, lalu unggah videonya ke layanan seperti Vimeo, Bunny Stream, atau YouTube.

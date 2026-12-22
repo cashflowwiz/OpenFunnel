@@ -1,5 +1,5 @@
 ---
-source: fcecc2beab
+source: 13cdd65ec0
 title: GoHighLevelの代替、無料のオープンソース | OpenFunnel
 h1: OpenFunnelとGoHighLevelの比較
 description: OpenFunnelとGoHighLevelを並べて比較。1つの事業向けか代理店向けか、メールとSMSを含めた実際の費用、それぞれの得意なこと、乗り換えの手順をまとめました。
@@ -42,7 +42,7 @@ GoHighLevel（現在の名称はHighLevel）は、たくさんのクライアン
 | カレンダーとパイプライン | 未対応 | あり |
 | A/Bテストとウェビナー | 未対応 | あり |
 | PayPalと売上税 | 未対応 | あり |
-| スマホアプリ | なし、ブラウザで使えます | あり |
+| スマホアプリ | 未対応、ブラウザで使えます | あり |
 
 ## GoHighLevelの料金
 
