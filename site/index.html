@@ -85,6 +85,14 @@ a.fonction:hover { transform: translateY(-2px); }
 a:hover > .va { color: var(--label); transform: translateX(2px); }
 .fonction b { display: block; font: 600 17px/1.3 var(--display); letter-spacing: -.015em; }
 .fonction p { margin-top: 8px; color: var(--label-2); font-size: 15px; }
+/* L'encadré d'ExtraOrbital : une seule carte, sur les trois colonnes de la grille du dessus. */
+.eo { margin-top: 64px; padding: 40px; background: var(--surface); border-radius: 20px; box-shadow: var(--shadow); display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 40px; }
+.eo .quoi, .eo .duo { grid-column: 1 / -1; }
+.eo .quoi p { margin-top: 14px; max-width: 680px; color: var(--label-2); font-size: 18px; text-wrap: pretty; }
+.eo .duo { justify-content: flex-start; }
+.eo b { display: block; font: 600 20px/1.3 var(--display); letter-spacing: -.015em; }
+.eo b + p { margin-top: 8px; color: var(--label-2); font-size: 15px; text-wrap: pretty; }
+.eo p a { color: var(--label); font-weight: 500; text-decoration: underline; text-underline-offset: 3px; }
 .galerie { margin-top: 44px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 20px; }
 .galerie figure { display: flex; flex-direction: column; gap: 12px; }
 .galerie .ecran { max-width: none; border-radius: 14px; }
@@ -183,6 +191,7 @@ code { overflow-wrap: anywhere; font: 500 14px/1.5 ui-monospace, SFMono-Regular,
   .grille, .etapes, .rivaux { grid-template-columns: minmax(0, 1fr); }
   .fonction.large { grid-column: auto; }
   .rivaux { gap: 10px; }
+  .eo { margin-top: 40px; padding: 28px 24px; grid-template-columns: minmax(0, 1fr); gap: 24px; }
   .pied li a { padding: 7px 0; }
   .tableau tbody th { width: 128px; } .tableau th, .tableau td { padding: 12px 14px; }
   .tete { padding: 40px 0 36px; }
@@ -248,6 +257,13 @@ code { overflow-wrap: anywhere; font: 500 14px/1.5 ui-monospace, SFMono-Regular,
       <a class="fonction" href="/features/affiliate-program"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></span><svg class="va" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg><b>{{Affiliate program}}</b><p>{{A link and a space for each affiliate. Commissions on sales and renewals, lowered when you refund.}}</p></a>
       <a class="fonction large" href="/features/online-courses"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></span><svg class="va" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg><b>{{Online courses}}</b><p>{{Sections, lessons, videos from nine hosts, progress and comments, for people who paid or whom you invited. Start with this alone if you like.}}</p></a>
       <a class="fonction" href="/features/community"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 9a2 2 0 0 1-2 2H6l-4 4V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2z"/><path d="M18 9h2a2 2 0 0 1 2 2v11l-4-4h-6a2 2 0 0 1-2-2v-1"/></svg></span><svg class="va" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg><b>{{Community}}</b><p>{{A feed with polls and images, private messages, levels and leaderboards.}}</p></a>
+    </div>
+
+    <div class="eo">
+      <div class="quoi"><h2>{{What is ExtraOrbital?}}</h2><p>{{<a href="https://extraorbital.dev" target="_blank" rel="noopener">ExtraOrbital</a> puts your site online and keeps it running: hosting, database, domain name and emails, on one account of your own.}}</p></div>
+      <div><b>{{Online in about a minute.}}</b><p>{{Everything is in one place, so there's nothing to connect by hand. Type a name, allow access, and the launch page does the rest.}}</p></div>
+      <div><b>{{Start with $5, on the house.}}</b><p>{{ExtraOrbital gives every new account $5 of credit, no card needed. A site that runs day and night then costs about $40 a month.}}</p></div>
+      <div class="duo"><a class="btn grand" data-eo href="/launch">{{Launch with EO}}</a><a class="btn grand second" href="https://github.com/cashflowwiz/OpenFunnel" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>{{View on GitHub}}</a></div>
     </div>
   </section>
 
