@@ -1,5 +1,5 @@
 ---
-source: 5d738343b3
+source: 74e7ed8b3b
 slug: topluluk-platformu
 title: Kurslar için açık kaynak topluluk platformu | OpenFunnel
 h1: Kurslarınızın yanında bir topluluk.
@@ -45,7 +45,7 @@ Bağlantı, video ya da ek dosya içeren bir üye gönderisi onayınızı bekler
 | Fiyat | Ücretsiz, kendi hosting'inizde | Ayda 9 $ ve satışların %10'u ya da 99 $ ve %2,9 |
 | Sizi kimler bulur | Sizin getirdiğiniz kişiler | Skool'un dizininde gezenler de |
 | Etkinlik takvimi | Henüz yok | Var |
-| Mobil uygulama | Yok, tarayıcıda çalışır | Var |
+| Mobil uygulama | Henüz yok, tarayıcıda çalışır | Var |
 | E-posta, satış hunisi, satış ortakları | Dahil | Kısmen, kalanı başka araçlarla |
 | Üyelerinizin verileri | Kendi veritabanınızda | Skool'un sunucularında |
 

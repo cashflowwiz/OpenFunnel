@@ -1,5 +1,5 @@
 ---
-source: 0d08fea0df
+source: 6e31d46c19
 title: Alternative à Kajabi, gratuite et open source | OpenFunnel
 h1: OpenFunnel vs Kajabi
 description: OpenFunnel et Kajabi côte à côte : prix selon vos contacts, frais sur vos ventes, ce que chacun fait de mieux, et comment déplacer vos formations.
@@ -36,7 +36,7 @@ Kajabi réunit formations, coaching, e-mails, pages et communauté dans un seul 
 | Enseigner | | |
 | Formations | Oui | Oui, avec des quiz |
 | Communauté | Oui, avec points et classement | Oui, avec des salons en direct |
-| Application mobile | Non, tout marche dans le navigateur | Oui |
+| Application mobile | Pas encore, tout marche dans le navigateur | Oui |
 | Pas encore dans OpenFunnel | | |
 | Agenda de coaching | Pas encore | Oui |
 | Tests A/B | Pas encore | Pages et e-mails |

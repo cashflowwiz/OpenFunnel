@@ -1,5 +1,5 @@
 ---
-source: 23846d3124
+source: 75fd2b5e56
 title: Alternativă la Teachable, gratuită și open source | OpenFunnel
 h1: OpenFunnel vs Teachable
 description: OpenFunnel și Teachable, față în față: comisionul de 7,5%, limita de produse, cine îți plătește taxa pe vânzări, ce face mai bine fiecare și cum te muți.
@@ -38,7 +38,7 @@ Teachable îți găzduiește cursurile, încasează plata și se ocupă de taxa 
 | Quizuri | Încă nu | Da |
 | Certificate | Încă nu | De la 189 $ pe lună |
 | Comunitate | Da | Închisă pentru școlile noi |
-| Aplicație mobilă | Nu, merge în browser | Da, cu lecții offline |
+| Aplicație mobilă | Încă nu, merge în browser | Da, cu lecții offline |
 | Încă nu există în OpenFunnel | | |
 | Taxa pe vânzări și TVA | Încă nu | Calculate, încasate și plătite de ei |
 | PayPal | Încă nu | Cu propriul cont Stripe, pentru plăți unice în dolari |

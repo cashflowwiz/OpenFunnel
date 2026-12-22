@@ -1,5 +1,5 @@
 ---
-source: 5d738343b3
+source: 74e7ed8b3b
 slug: communaute-en-ligne
 title: Communauté open source à côté de vos formations | OpenFunnel
 h1: Une communauté à côté de vos formations.
@@ -45,7 +45,7 @@ Les visiteurs qui ne sont pas membres voient une page avec votre vidéo, vos ima
 | Prix | Gratuit, sur votre hébergement | 9 $ par mois et 10 % des ventes, ou 99 $ et 2,9 % |
 | Qui vous trouve | Les gens que vous amenez | Aussi ceux de l'annuaire de Skool |
 | Calendrier d'événements | Pas encore | Oui |
-| Application mobile | Non, tout marche dans le navigateur | Oui |
+| Application mobile | Pas encore, tout marche dans le navigateur | Oui |
 | E-mails, tunnels, affiliés | Compris | En partie, et le reste par d'autres outils |
 | Les données de vos membres | Dans votre propre base de données | Sur les serveurs de Skool |
 

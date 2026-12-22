@@ -43,7 +43,7 @@ Thinkific is made for teaching: courses, live lessons, certifications and orders
 | Quizzes | Not yet | Yes |
 | Live lessons | Not yet | Through Zoom |
 | Paid certifications | Not yet | On newer sites |
-| Mobile app | No, it works in the browser | Included, or $199 a month with your brand |
+| Mobile app | Not yet, it works in the browser | Included, or $199 a month with your brand |
 | Not yet in OpenFunnel | | |
 | Sales tax | Not yet | Paid for you in the United States and Canada |
 | PayPal | Not yet | Yes |

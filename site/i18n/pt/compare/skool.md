@@ -1,5 +1,5 @@
 ---
-source: 1f4a5fa014
+source: 9090a3e755
 title: Alternativa à Skool, grátis e open source | OpenFunnel
 h1: OpenFunnel vs Skool
 description: OpenFunnel e Skool lado a lado: as taxas de 10% e 2,9%, quem traz os membros, o que cada comunidade permite fazer e como migrar a sua.
@@ -39,7 +39,7 @@ A Skool é uma comunidade, com cursos e calendário, tudo no site dela. O OpenFu
 | O que o OpenFunnel ainda não tem | | |
 | Calendário de eventos e encontros ao vivo | Ainda não | Sim |
 | Diretório público | Não | Sim, por 30% do que esses membros pagam |
-| Aplicativo de celular | Não, funciona no navegador | Sim |
+| Aplicativo de celular | Ainda não, funciona no navegador | Sim |
 | IVA | Ainda não | Somado ao seu preço, cobrado e pago |
 
 ## Quanto custa a Skool

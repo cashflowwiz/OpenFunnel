@@ -1,5 +1,5 @@
 ---
-source: 1f4a5fa014
+source: 9090a3e755
 title: Alternatief voor Skool, gratis en open source | OpenFunnel
 h1: OpenFunnel vs Skool
 description: OpenFunnel en Skool naast elkaar: de 10% en 2,9% per verkoop, wie de leden aanbrengt, wat elke community kan en hoe je de jouwe overzet.
@@ -39,7 +39,7 @@ Skool is een community, cursussen en een kalender, allemaal op de site van Skool
 | Nog niet in OpenFunnel | | |
 | Evenementenkalender en live calls | Nog niet | Ja |
 | Openbare gids | Nee | Ja, voor 30% van wat die leden betalen |
-| Mobiele app | Nee, het werkt in de browser | Ja |
+| Mobiele app | Nog niet, het werkt in de browser | Ja |
 | Btw | Nog niet | Komt boven op je prijs, wordt geïnd en afgedragen |
 
 ## Wat Skool kost

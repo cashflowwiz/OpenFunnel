@@ -1,5 +1,5 @@
 ---
-source: 5d738343b3
+source: 74e7ed8b3b
 slug: nen-tang-cong-dong
 title: Nền tảng cộng đồng mã nguồn mở cho khóa học | OpenFunnel
 h1: Cộng đồng ngay bên cạnh khóa học của bạn.
@@ -45,7 +45,7 @@ Khách chưa phải thành viên thấy một trang có video và hình ảnh c�
 | Giá | Miễn phí, trên hosting của bạn | 9 USD/tháng và 10% doanh thu, hoặc 99 USD và 2,9% |
 | Ai tìm thấy bạn | Những người bạn tự kéo về | Có thêm danh mục cộng đồng của Skool |
 | Lịch sự kiện | Chưa có | Có |
-| Ứng dụng di động | Không, chạy trên trình duyệt | Có |
+| Ứng dụng di động | Chưa có, chạy trên trình duyệt | Có |
 | Email, phễu, affiliate | Có sẵn | Một phần, còn lại qua công cụ khác |
 | Dữ liệu thành viên của bạn | Trong cơ sở dữ liệu của bạn | Trên máy chủ của Skool |
 

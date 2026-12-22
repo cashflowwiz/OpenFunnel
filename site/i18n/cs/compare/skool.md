@@ -1,5 +1,5 @@
 ---
-source: 1f4a5fa014
+source: 9090a3e755
 title: Alternativa ke Skoolu, zdarma a open source | OpenFunnel
 h1: OpenFunnel vs. Skool
 description: Srovnání OpenFunnelu a Skoolu: poplatky 10 % a 2,9 %, kdo vám přivede členy, co která komunita umí a jak tu svou přestěhovat.
@@ -39,7 +39,7 @@ Skool je komunita, kurzy a kalendář, všechno na jeho vlastním webu. OpenFunn
 | V OpenFunnelu zatím chybí | | |
 | Kalendář akcí a živé hovory | Zatím ne | Ano |
 | Veřejný katalog | Ne | Ano, za 30 % z toho, co tito členové zaplatí |
-| Mobilní aplikace | Ne, funguje v prohlížeči | Ano |
+| Mobilní aplikace | Zatím ne, funguje v prohlížeči | Ano |
 | DPH | Zatím ne | Připočítá se k vaší ceně, Skool ji vybere a odvede |
 
 ## Kolik stojí Skool

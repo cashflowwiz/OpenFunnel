@@ -1,5 +1,5 @@
 ---
-source: 23846d3124
+source: 75fd2b5e56
 title: Alternativa ao Teachable, grátis e open source | OpenFunnel
 h1: OpenFunnel vs Teachable
 description: OpenFunnel e Teachable lado a lado: a taxa de 7,5%, os limites de produtos, quem paga o imposto sobre vendas, o que cada um faz melhor e como migrar.
@@ -38,7 +38,7 @@ O Teachable hospeda os seus cursos, recebe o pagamento e cuida do imposto sobre 
 | Quizzes | Ainda não | Sim |
 | Certificados | Ainda não | A partir de US$ 189 por mês |
 | Comunidade | Sim | Fechada para escolas novas |
-| Aplicativo de celular | Não, funciona no navegador | Sim, com aulas offline |
+| Aplicativo de celular | Ainda não, funciona no navegador | Sim, com aulas offline |
 | O que o OpenFunnel ainda não tem | | |
 | Imposto sobre vendas e IVA | Ainda não | Calculados, cobrados e pagos |
 | PayPal | Ainda não | Com a sua própria conta da Stripe, para pagamentos únicos em dólar |

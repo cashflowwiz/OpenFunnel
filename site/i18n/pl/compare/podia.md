@@ -1,5 +1,5 @@
 ---
-source: b57dbddd8e
+source: c8fdb84ced
 title: Darmowa alternatywa dla platformy Podia, open source | OpenFunnel
 h1: OpenFunnel vs Podia
 description: OpenFunnel i Podia obok siebie: prowizja 5%, koszt rosnącej listy mailingowej, gdzie znajdziesz quizy, wydarzenia i upselle jednym kliknięciem oraz jak się przenieść.
@@ -38,7 +38,7 @@ Podia łączy stronę, sklep, kursy, społeczność i e-maile w jednym prostym n
 | Nauczanie | | |
 | Kursy | Tak | Tak, z quizami i certyfikatami |
 | Społeczność | Tak | Tak, z 25 lub 100 przestrzeniami albo bez limitu |
-| Aplikacja mobilna | Nie, działa w przeglądarce | Nie |
+| Aplikacja mobilna | Jeszcze nie, działa w przeglądarce | Nie |
 | Czego OpenFunnel jeszcze nie ma | | |
 | Wydarzenia i webinary | Jeszcze nie | Tak |
 | Podatek od sprzedaży | Jeszcze nie | Doliczany tam, gdzie masz rejestrację podatkową |

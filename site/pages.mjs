@@ -320,7 +320,7 @@ function accueil(L) {
   page = poser(page, '<html lang="en">', html(L));
   page = poser(page, `<link rel="canonical" href="${SITE}/">`, `<link rel="canonical" href="${SITE}${accueilDe(L)}">\n${soeurs('/')}`);
   page = poser(page, `<meta property="og:url" content="${SITE}">`, `<meta property="og:url" content="${SITE}${accueilDe(L)}">\n<meta property="og:locale" content="${L.og}">`);
-  return page.replace(/(src|href)="img\//g, '$1="/img/').replace(/href="(\/(?:features|compare)\/[^"#]+|\/launch)"/g, (_, x) => `href="${adresse(L, x)}"`).replace('</head>', `${BADGE}\n</head>`);
+  return page.replace(/(src|href)="img\//g, '$1="/img/').replace(/href="(\/(?:features|compare)\/[^"#]+|\/launch(?:#update)?)"/g, (_, x) => `href="${adresse(L, x)}"`).replace('</head>', `${BADGE}\n</head>`);
 }
 
 // ── La page de lancement ────────────────────────────────────────────────────────────────────────────────────
@@ -385,7 +385,7 @@ function controlerLiens(ou, html) {
     if (/^https?:/.test(href)) { if (!balise.includes('target="_blank"') && !href.startsWith(SITE) && href !== OPENSKOOL) faute(ou, `lien vers l’extérieur sans nouvel onglet : ${href}`); continue; }
     const [chemin, onglet] = href.split('#');
     if (chemin && !connues.has(chemin) && !chemin.startsWith('/f/')) faute(ou, `lien mort : ${href}`);
-    if (onglet && !ONGLETS.includes(onglet)) faute(ou, `onglet inconnu : ${href}`);
+    if (onglet && !(chemin.endsWith(LANCER) ? onglet === 'update' : ONGLETS.includes(onglet))) faute(ou, `onglet inconnu : ${href}`);
   }
 }
 

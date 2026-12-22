@@ -1,5 +1,5 @@
 ---
-source: 23846d3124
+source: 75fd2b5e56
 title: Teachable alternatifi: ücretsiz, açık kaynak | OpenFunnel
 h1: OpenFunnel ve Teachable karşılaştırması
 description: OpenFunnel ve Teachable yan yana: %7,5'lik kesinti, ürün sınırları, satış verginizi kim ödüyor, hangisi neyi daha iyi yapıyor, nasıl geçiş yaparsınız.
@@ -38,7 +38,7 @@ Teachable kurslarınızı barındırıyor, ödemeyi alıyor ve satış vergisiyl
 | Quiz | Henüz yok | Var |
 | Sertifika | Henüz yok | Ayda 189 $'dan itibaren |
 | Topluluk | Var | Yeni okullara kapalı |
-| Mobil uygulama | Yok, tarayıcıda çalışır | Var, çevrimdışı derslerle |
+| Mobil uygulama | Henüz yok, tarayıcıda çalışır | Var, çevrimdışı derslerle |
 | OpenFunnel'da henüz olmayanlar | | |
 | Satış vergisi ve KDV | Henüz yok | Hesaplanır, tahsil edilir ve ödenir |
 | PayPal | Henüz yok | Kendi Stripe hesabınızla, dolarla yapılan tek seferlik ödemelerde |

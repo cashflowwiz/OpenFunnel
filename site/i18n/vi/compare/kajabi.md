@@ -1,5 +1,5 @@
 ---
-source: 0d08fea0df
+source: 6e31d46c19
 title: Phần mềm thay thế Kajabi miễn phí, mã nguồn mở | OpenFunnel
 h1: So sánh OpenFunnel và Kajabi
 description: OpenFunnel và Kajabi đặt cạnh nhau: giá theo số liên hệ, phí trên doanh thu, mỗi bên mạnh ở đâu, và cách chuyển khóa học của bạn sang.
@@ -36,7 +36,7 @@ Kajabi gom khóa học, coaching, email, trang web và cộng đồng vào một
 | Giảng dạy | | |
 | Khóa học | Có | Có, kèm bài trắc nghiệm |
 | Cộng đồng | Có, kèm điểm và bảng xếp hạng | Có, kèm phòng video trực tiếp |
-| Ứng dụng di động | Không, chạy trên trình duyệt | Có |
+| Ứng dụng di động | Chưa có, chạy trên trình duyệt | Có |
 | OpenFunnel chưa có | | |
 | Lịch hẹn coaching | Chưa có | Có |
 | A/B test | Chưa có | Cho trang và email |

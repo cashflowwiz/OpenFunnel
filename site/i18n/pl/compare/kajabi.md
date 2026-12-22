@@ -1,5 +1,5 @@
 ---
-source: 0d08fea0df
+source: 6e31d46c19
 title: Darmowa alternatywa dla Kajabi, open source | OpenFunnel
 h1: OpenFunnel vs Kajabi
 description: OpenFunnel i Kajabi obok siebie: ceny według liczby kontaktów, prowizje od sprzedaży, co każde z nich robi lepiej i jak przenieść swoje kursy.
@@ -36,7 +36,7 @@ Kajabi łączy kursy, coaching, e-maile, strony i społeczność w jednym abonam
 | Nauczanie | | |
 | Kursy | Tak | Tak, z quizami |
 | Społeczność | Tak, z punktami i rankingami | Tak, z pokojami na żywo |
-| Aplikacja mobilna | Nie, działa w przeglądarce | Tak |
+| Aplikacja mobilna | Jeszcze nie, działa w przeglądarce | Tak |
 | Czego OpenFunnel jeszcze nie ma | | |
 | Kalendarz sesji coachingowych | Jeszcze nie | Tak |
 | Testy A/B | Jeszcze nie | Strony i e-maile |

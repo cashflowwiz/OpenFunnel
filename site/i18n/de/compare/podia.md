@@ -1,5 +1,5 @@
 ---
-source: b57dbddd8e
+source: c8fdb84ced
 title: Podia-Alternative: kostenlos und Open Source | OpenFunnel
 h1: OpenFunnel vs. Podia
 description: OpenFunnel und Podia im Vergleich: die Gebühr von 5 %, die Kosten einer wachsenden E-Mail-Liste, wer Quizze, Events oder One-Click-Upsells hat und wie du umziehst.
@@ -38,7 +38,7 @@ Podia vereint Website, Shop, Kurse, Community und E-Mails in einem einfachen Too
 | Unterrichten | | |
 | Kurse | Ja | Ja, mit Quizzen und Zertifikaten |
 | Community | Ja | Ja, mit 25 oder 100 Bereichen, oder ohne Limit |
-| Handy-App | Nein, läuft im Browser | Nein |
+| Handy-App | Noch nicht, läuft im Browser | Nein |
 | Noch nicht in OpenFunnel | | |
 | Events und Webinare | Noch nicht | Ja |
 | Umsatzsteuer | Noch nicht | Wird dort aufgeschlagen, wo du registriert bist |

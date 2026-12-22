@@ -1,5 +1,5 @@
 ---
-source: 5d738343b3
+source: 74e7ed8b3b
 slug: platform-komunitas-online
 title: Platform komunitas open source untuk kursus | OpenFunnel
 h1: Komunitas, satu tempat dengan kursus Anda.
@@ -45,7 +45,7 @@ Pengunjung yang belum menjadi member melihat halaman berisi video dan gambar And
 | Harga | Gratis, di hosting Anda sendiri | $9 per bulan dan 10% dari penjualan, atau $99 dan 2,9% |
 | Siapa yang menemukan Anda | Orang yang Anda datangkan sendiri | Juga orang dari direktori Skool |
 | Kalender acara | Belum | Ya |
-| Aplikasi mobile | Tidak, dibuka lewat browser | Ya |
+| Aplikasi mobile | Belum, dibuka lewat browser | Ya |
 | Email, funnel, afiliasi | Termasuk | Sebagian, sisanya lewat tool lain |
 | Data member Anda | Di database Anda sendiri | Di server Skool |
 

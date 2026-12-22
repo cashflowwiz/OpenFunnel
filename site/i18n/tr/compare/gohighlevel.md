@@ -1,5 +1,5 @@
 ---
-source: fcecc2beab
+source: 13cdd65ec0
 title: GoHighLevel alternatifi: ücretsiz, açık kaynak | OpenFunnel
 h1: OpenFunnel ve GoHighLevel karşılaştırması
 description: OpenFunnel ve GoHighLevel yan yana: tek işletme mi, çok sayıda müşteri mi, e-posta ve SMS ile gerçek maliyet ne, kim nerede önde, nasıl geçiş yaparsınız.
@@ -42,7 +42,7 @@ GoHighLevel, yeni adıyla HighLevel, çok sayıda müşteriyi tek yerden yönete
 | Takvimler ve satış hatları | Henüz yok | Var |
 | A/B testi ve webinar | Henüz yok | Var |
 | PayPal ve satış vergisi | Henüz yok | Var |
-| Mobil uygulama | Yok, tarayıcıda çalışır | Var |
+| Mobil uygulama | Henüz yok, tarayıcıda çalışır | Var |
 
 ## GoHighLevel fiyatları
 

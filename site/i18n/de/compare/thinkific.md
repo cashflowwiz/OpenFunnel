@@ -1,5 +1,5 @@
 ---
-source: 5956133125
+source: f45f5e73c5
 title: Thinkific-Alternative: kostenlos und Open Source | OpenFunnel
 h1: OpenFunnel vs. Thinkific
 description: OpenFunnel und Thinkific im Vergleich: Tarife ab 109 $ im Monat, die Gebühr mit eigenem Stripe-Konto, was jedes Tool besser kann und wie du umziehst.
@@ -41,7 +41,7 @@ Thinkific ist fürs Unterrichten gemacht: Kurse, Live-Unterricht, Zertifizierung
 | Quizze | Noch nicht | Ja |
 | Live-Unterricht | Noch nicht | Über Zoom |
 | Bezahlte Zertifizierungen | Noch nicht | Auf neueren Websites |
-| Handy-App | Nein, läuft im Browser | Inklusive, oder für 199 $ im Monat mit deiner Marke |
+| Handy-App | Noch nicht, läuft im Browser | Inklusive, oder für 199 $ im Monat mit deiner Marke |
 | Noch nicht in OpenFunnel | | |
 | Sales Tax | Noch nicht | Wird in den USA und Kanada für dich abgeführt |
 | PayPal | Noch nicht | Ja |

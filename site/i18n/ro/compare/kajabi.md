@@ -1,5 +1,5 @@
 ---
-source: 0d08fea0df
+source: 6e31d46c19
 title: Alternativă la Kajabi, gratuită și open source | OpenFunnel
 h1: OpenFunnel vs Kajabi
 description: OpenFunnel și Kajabi, față în față: prețuri în funcție de contacte, comisioane din vânzări, ce face mai bine fiecare și cum îți muți cursurile.
@@ -36,7 +36,7 @@ Kajabi adună cursurile, coachingul, emailurile, paginile și o comunitate într
 | Predare | | |
 | Cursuri | Da | Da, cu quizuri |
 | Comunitate | Da, cu puncte și clasamente | Da, cu camere live |
-| Aplicație mobilă | Nu, merge în browser | Da |
+| Aplicație mobilă | Încă nu, merge în browser | Da |
 | Încă nu există în OpenFunnel | | |
 | Calendar pentru coaching | Încă nu | Da |
 | Teste A/B | Încă nu | Pagini și emailuri |

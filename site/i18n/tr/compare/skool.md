@@ -1,5 +1,5 @@
 ---
-source: 1f4a5fa014
+source: 9090a3e755
 title: Skool alternatifi: ücretsiz, açık kaynak | OpenFunnel
 h1: OpenFunnel ve Skool karşılaştırması
 description: OpenFunnel ve Skool yan yana: %10'luk ve %2,9'luk kesintiler, üyeleri kim getiriyor, toplulukta neler yapılabiliyor, kendi topluluğunuzu nasıl taşırsınız.
@@ -39,7 +39,7 @@ Skool; topluluk, kurslar ve takvimden oluşuyor, hepsi Skool'un kendi sitesinde.
 | OpenFunnel'da henüz olmayanlar | | |
 | Etkinlik takvimi ve canlı görüşme | Henüz yok | Var |
 | Herkese açık dizin | Yok | Var, o üyelerin ödediğinin %30'u karşılığında |
-| Mobil uygulama | Yok, tarayıcıda çalışır | Var |
+| Mobil uygulama | Henüz yok, tarayıcıda çalışır | Var |
 | KDV | Henüz yok | Fiyatınıza eklenir, tahsil edilir ve ödenir |
 
 ## Skool fiyatları

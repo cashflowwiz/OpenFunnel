@@ -1,5 +1,5 @@
 ---
-source: 5956133125
+source: f45f5e73c5
 title: Thinkific 替代品：免费、开源 | OpenFunnel
 h1: OpenFunnel 与 Thinkific 对比
 description: OpenFunnel 与 Thinkific 逐项对比：每月 109 美元起的套餐、用自己的 Stripe 账户要加收多少、各自的强项，以及怎么搬家。
@@ -41,7 +41,7 @@ Thinkific 是为教学做的：课程、直播课、认证，还有整个团队�
 | 测验 | 暂无 | 有 |
 | 直播课 | 暂无 | 用 Zoom |
 | 付费认证 | 暂无 | 较新的网站才有 |
-| 手机 App | 没有，用浏览器打开 | 已包含；换成你的品牌每月 199 美元 |
+| 手机 App | 暂无，用浏览器打开 | 已包含；换成你的品牌每月 199 美元 |
 | OpenFunnel 暂时没有的 | | |
 | 销售税 | 暂无 | 美国和加拿大的，替你缴 |
 | PayPal | 暂无 | 有 |

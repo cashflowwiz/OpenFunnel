@@ -1,5 +1,5 @@
 ---
-source: 23846d3124
+source: 75fd2b5e56
 title: Alternatif Teachable gratis dan open source | OpenFunnel
 h1: OpenFunnel vs Teachable
 description: Perbandingan OpenFunnel dan Teachable: biaya transaksi 7,5%, batas jumlah produk, siapa yang menyetor pajak penjualan, kelebihan masing-masing, dan cara pindah.
@@ -38,7 +38,7 @@ Teachable mengurus hosting kursus, pembayaran, dan pajak penjualan Anda. OpenFun
 | Kuis | Belum | Ya |
 | Sertifikat | Belum | Mulai $189 per bulan |
 | Komunitas | Ya | Ditutup untuk akun baru |
-| Aplikasi mobile | Tidak, dibuka lewat browser | Ya, dengan materi offline |
+| Aplikasi mobile | Belum, dibuka lewat browser | Ya, dengan materi offline |
 | Belum ada di OpenFunnel | | |
 | Pajak penjualan dan PPN (VAT) | Belum | Dihitung, dipungut, dan disetorkan |
 | PayPal | Belum | Dengan akun Stripe Anda sendiri, untuk harga sekali bayar dalam dolar |

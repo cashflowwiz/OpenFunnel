@@ -1,5 +1,5 @@
 ---
-source: 5d738343b3
+source: 74e7ed8b3b
 slug: online-community-platform
 title: Communityplatform voor je cursus, open source | OpenFunnel
 h1: Een community naast je cursussen.
@@ -45,7 +45,7 @@ Bezoekers die geen lid zijn, zien een pagina met je video, je afbeeldingen, het 
 | Prijs | Gratis, op je eigen hosting | $ 9 per maand en 10% van je verkopen, of $ 99 en 2,9% |
 | Wie je vindt | De mensen die jij aanbrengt | Ook mensen via de gids van Skool |
 | Evenementenkalender | Nog niet | Ja |
-| Mobiele app | Nee, het werkt in de browser | Ja |
+| Mobiele app | Nog niet, het werkt in de browser | Ja |
 | E-mails, funnels, affiliates | Inbegrepen | Deels, en de rest via andere tools |
 | Gegevens van je leden | In je eigen database | Op de servers van Skool |
 

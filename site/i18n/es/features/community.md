@@ -1,5 +1,5 @@
 ---
-source: 5d738343b3
+source: 74e7ed8b3b
 slug: comunidad-para-cursos
 title: Plataforma de comunidad y cursos, de código abierto | OpenFunnel
 h1: Una comunidad junto a tus cursos.
@@ -45,7 +45,7 @@ Quienes no son miembros ven una página con tu video, tus imágenes, el número 
 | Precio | Gratis, en tu propio hosting | 9 USD al mes y 10 % de las ventas, o 99 USD y 2,9 % |
 | Quién te encuentra | Las personas que tú traes | También el directorio de Skool |
 | Calendario de eventos | Aún no | Sí |
-| App móvil | No, funciona en el navegador | Sí |
+| App móvil | Aún no, funciona en el navegador | Sí |
 | Emails, embudos, afiliados | Incluidos | En parte, y el resto con otras herramientas |
 | Los datos de tus miembros | En tu propia base de datos | En los servidores de Skool |
 

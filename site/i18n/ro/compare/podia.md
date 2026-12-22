@@ -1,5 +1,5 @@
 ---
-source: b57dbddd8e
+source: c8fdb84ced
 title: Alternativă la Podia, gratuită și open source | OpenFunnel
 h1: OpenFunnel vs Podia
 description: OpenFunnel și Podia, față în față: comisionul de 5%, cât costă o listă de email care crește, cine are quizuri, evenimente sau upsell cu un clic și cum te muți.
@@ -38,7 +38,7 @@ Podia adună un site, un magazin, cursuri, o comunitate și emailuri într-un in
 | Predare | | |
 | Cursuri | Da | Da, cu quizuri și certificate |
 | Comunitate | Da | Da, cu 25 de spații, 100 sau fără limită |
-| Aplicație mobilă | Nu, merge în browser | Nu |
+| Aplicație mobilă | Încă nu, merge în browser | Nu |
 | Încă nu există în OpenFunnel | | |
 | Evenimente și webinare | Încă nu | Da |
 | Taxa pe vânzări | Încă nu | Adăugată acolo unde ești înregistrat fiscal |

@@ -1,5 +1,5 @@
 ---
-source: 1f4a5fa014
+source: 9090a3e755
 title: Phần mềm thay thế Skool miễn phí, mã nguồn mở | OpenFunnel
 h1: So sánh OpenFunnel và Skool
 description: OpenFunnel và Skool đặt cạnh nhau: mức phí 10% và 2,9%, ai mang thành viên đến cho bạn, mỗi bên làm được gì cho cộng đồng, và cách chuyển cộng đồng của bạn sang.
@@ -39,7 +39,7 @@ Skool gồm cộng đồng, khóa học và lịch sự kiện, tất cả nằm
 | OpenFunnel chưa có | | |
 | Lịch sự kiện và gọi video trực tiếp | Chưa có | Có |
 | Danh mục cộng đồng công khai | Không | Có, đổi lại 30% số tiền các thành viên đó trả |
-| Ứng dụng di động | Không, chạy trên trình duyệt | Có |
+| Ứng dụng di động | Chưa có, chạy trên trình duyệt | Có |
 | VAT | Chưa có | Cộng vào giá của bạn, Skool thu và nộp |
 
 ## Skool giá bao nhiêu

@@ -1,5 +1,5 @@
 ---
-source: 23846d3124
+source: 75fd2b5e56
 title: Alternativa k Teachable, zdarma a open source | OpenFunnel
 h1: OpenFunnel vs. Teachable
 description: Srovnání OpenFunnelu a Teachable: poplatek 7,5 %, limity produktů, kdo za vás odvádí daně, v čem je kdo lepší a jak přejít.
@@ -38,7 +38,7 @@ Teachable hostuje vaše kurzy, přijme platbu a postará se o daň z prodeje. Op
 | Kvízy | Zatím ne | Ano |
 | Certifikáty | Zatím ne | Od 189 USD měsíčně |
 | Komunita | Ano | Pro nové školy uzavřená |
-| Mobilní aplikace | Ne, funguje v prohlížeči | Ano, s lekcemi i bez internetu |
+| Mobilní aplikace | Zatím ne, funguje v prohlížeči | Ano, s lekcemi i bez internetu |
 | V OpenFunnelu zatím chybí | | |
 | Daň z prodeje a DPH | Zatím ne | Spočítá, vybere a odvede |
 | PayPal | Zatím ne | S vlastním účtem Stripe, u jednorázových plateb v dolarech |

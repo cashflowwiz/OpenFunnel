@@ -132,6 +132,9 @@ test('rien ne ramène à l’anglais, et aucun mot n’est coupé au milieu d’
   assert.ok(jours('fr.html').includes('href="/fr/launch"') && jours('presentation.html').includes('href="/launch"'));
   abimer('CHANGELOG.md', '(https://openfunnel.org/launch)', '(https://openfunnel.org/nowhere)', /lien mort : \/nowhere/);
   abimer('site/index.html', '<a href="/compare/systeme-io">', '<a href="https://openfunnel.org/compare/systeme-io">', /elle ne suit pas la langue/);
+  // Une question de l'accueil ouvre la page de lancement sur son onglet de mise à jour, et sur aucun autre.
+  assert.ok(sortie('fr.html').includes('href="/fr/launch#update"') && sortie('presentation.html').includes('href="/launch#update"'));
+  abimer('site/index.html', 'href="/launch#update"', 'href="/launch#features"', /onglet inconnu : \/launch#features/);
   // En hindi, une voyelle est un signe posé sur sa lettre : le mot composé reste d'un bloc, entier.
   const ou = join(lieu, 'site/i18n/hi/strings.json'), bon = readFileSync(ou, 'utf8');
   writeFileSync(ou, bon.replace(/"Online in about a minute\.": "[^"]+"/, '"Online in about a minute.": "वन-क्लिक"'));

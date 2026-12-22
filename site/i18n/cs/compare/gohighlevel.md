@@ -1,5 +1,5 @@
 ---
-source: fcecc2beab
+source: 13cdd65ec0
 title: Alternativa ke GoHighLevelu, zdarma a open source | OpenFunnel
 h1: OpenFunnel vs. GoHighLevel
 description: Srovnání OpenFunnelu a GoHighLevelu: jedna firma, nebo spousta klientů, skutečná cena s e-maily a SMS, kdo v čem vyhrává a jak přejít.
@@ -42,7 +42,7 @@ GoHighLevel, dnes už HighLevel, je dělaný pro agentury, které z jednoho mís
 | Kalendáře a pipeline | Zatím ne | Ano |
 | A/B testy a webináře | Zatím ne | Ano |
 | PayPal a daň z prodeje | Zatím ne | Ano |
-| Mobilní aplikace | Ne, funguje v prohlížeči | Ano |
+| Mobilní aplikace | Zatím ne, funguje v prohlížeči | Ano |
 
 ## Kolik stojí GoHighLevel
 

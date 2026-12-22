@@ -1,5 +1,5 @@
 ---
-source: b57dbddd8e
+source: c8fdb84ced
 title: Podia 替代品：免费、开源 | OpenFunnel
 h1: OpenFunnel 与 Podia 对比
 description: OpenFunnel 与 Podia 逐项对比：5% 的抽成、邮件名单变长要多花多少钱、谁有测验、活动或一键追加销售，以及怎么搬家。
@@ -38,7 +38,7 @@ Podia 把网站、商店、课程、社群和邮件放进一个简单的工具�
 | 教学 | | |
 | 课程 | 有 | 有，带测验和证书 |
 | 社群 | 有 | 有，25 或 100 个空间，或不限 |
-| 手机 App | 没有，用浏览器打开 | 没有 |
+| 手机 App | 暂无，用浏览器打开 | 没有 |
 | OpenFunnel 暂时没有的 | | |
 | 活动和网络研讨会 | 暂无 | 有 |
 | 销售税 | 暂无 | 在你登记过的地方自动加上 |

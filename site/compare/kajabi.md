@@ -38,7 +38,7 @@ Kajabi puts courses, coaching, emails, pages and a community in one subscription
 | Teaching | | |
 | Courses | Yes | Yes, with quizzes |
 | Community | Yes, with points and leaderboards | Yes, with live rooms |
-| Mobile app | No, it works in the browser | Yes |
+| Mobile app | Not yet, it works in the browser | Yes |
 | Not yet in OpenFunnel | | |
 | Coaching calendar | Not yet | Yes |
 | A/B tests | Not yet | Pages and emails |
