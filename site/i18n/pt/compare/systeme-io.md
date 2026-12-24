@@ -1,5 +1,5 @@
 ---
-source: 01e09a3ae3
+source: f514a751b7
 title: Alternativa à systeme.io, open source e grátis | OpenFunnel
 h1: OpenFunnel vs systeme.io
 description: OpenFunnel e systeme.io lado a lado: até onde vai o plano gratuito, o custo real por número de contatos e como trazer a sua conta para cá.
@@ -114,7 +114,7 @@ Cursos e páginas chegam fora do ar, automações chegam desligadas, e ninguém 
 | E-mails | Campanhas, com os intervalos e os horários de envio, e newsletters que você ainda não enviou | O layout dos e-mails feitos no editor visual |
 | Automações | Regras, com os gatilhos e as ações que o OpenFunnel também tem | Workflows |
 
-Cada página é lida no endereço público dela, então precisa estar no ar. Textos, imagens, vídeos, botões, formulários e perguntas viram blocos do OpenFunnel, com as cores dos seus botões e fundos. As fontes e os espaçamentos seguem o estilo do OpenFunnel.
+Cada página é lida no endereço público dela, então precisa estar no ar. Textos, imagens, vídeos, botões, formulários e perguntas viram blocos do OpenFunnel, na mesma ordem e nas mesmas colunas, no máximo três lado a lado. As imagens mantêm o tamanho, e as seções, a cor de fundo. As fontes, as cores dos textos e as caixas seguem o estilo do OpenFunnel, e todos os botões de uma página têm a mesma cor.
 
 ### O que fica na systeme.io
 

@@ -290,6 +290,13 @@
   "Open <1>the launch page</1> and update your site from there. Your content, your members and your settings stay.": "Ga naar <1>de pagina Starten</1> en werk je site daar bij. Je content, je leden en je instellingen blijven staan.",
   "Where do I get help?": "Waar vind ik hulp?",
   "There's no support line: OpenFunnel is free software. Ask your question <1>on GitHub</1>, where anyone can answer it and read the reply.": "Er is geen klantenservice: OpenFunnel is gratis opensourcesoftware. Stel je vraag <1>op GitHub</1>, waar iedereen kan antwoorden en meelezen.",
+  "Pages from systeme.io look more like the originals": "Pagina's uit systeme.io lijken meer op het origineel",
+  "They keep their columns, their widths and the size of their images. Small tables and numbered lists come over, and a countdown to a date keeps that date.": "Ze houden hun kolommen, hun breedtes en het formaat van hun afbeeldingen. Kleine tabellen en genummerde lijsten komen mee, en een afteltimer naar een datum houdt die datum.",
+  "Try a funnel before you publish it": "Probeer een funnel voordat je hem publiceert",
+  "On a step that isn't published yet, buttons and forms now lead to the next one, as they will for your visitors. Only you can see it.": "In een stap die nog niet gepubliceerd is, leiden knoppen en formulieren nu naar de volgende, zoals straks bij je bezoekers. Alleen jij kunt die stap zien.",
+  "Images and buttons": "Afbeeldingen en knoppen",
+  "On phones, a logo or an icon keeps the size it has on a computer. It used to shrink with the screen.": "Op een telefoon houdt een logo of een icoon het formaat dat het op een computer heeft. Eerst kromp het mee met het scherm.",
+  "A yellow or light blue button keeps its color on a white page. It used to turn black.": "Een gele of lichtblauwe knop houdt zijn kleur op een witte pagina. Eerst werd hij zwart.",
   "Security, explained": "Beveiliging, helder uitgelegd",
   "A page about [the six levels of security](https://openfunnel.org/features/security) that protect a site, and answers to the most common questions at the bottom of the home page.": "Een pagina over [de zes beveiligingslagen](https://openfunnel.org/features/security) die een site beschermen, en onderaan de homepage antwoorden op de meestgestelde vragen.",
   "The login page now answers the same thing for every address, however many codes are tried. After five wrong codes, it used to give away that an address had an account.": "De inlogpagina geeft nu voor elk adres hetzelfde antwoord, hoeveel codes er ook worden geprobeerd. Na vijf foute codes was tot nu toe te zien dat een adres een account had."

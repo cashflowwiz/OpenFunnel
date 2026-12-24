@@ -1,5 +1,5 @@
 ---
-source: 01e09a3ae3
+source: f514a751b7
 title: systeme.io-Alternative: kostenlos und Open Source | OpenFunnel
 h1: OpenFunnel vs. systeme.io
 description: OpenFunnel und systeme.io im Vergleich: wo der kostenlose Tarif endet, was du je nach Kontaktzahl wirklich zahlst und wie du dein Konto mitnimmst.
@@ -114,7 +114,7 @@ Kurse und Seiten kommen offline an, Automationen ausgeschaltet, und niemand beko
 | E-Mails | Kampagnen mit ihren Wartezeiten und Versandzeiten, und Newsletter, die du noch nicht verschickt hast | Das Layout von E-Mails aus dem visuellen Editor |
 | Automationen | Regeln, mit den Auslösern und Aktionen, die es auch in OpenFunnel gibt | Workflows |
 
-Jede Seite wird über ihre öffentliche Adresse ausgelesen, sie muss also online sein. Aus Texten, Bildern, Videos, Buttons, Formularen und Fragen werden Blöcke von OpenFunnel, in den Farben deiner Buttons und Hintergründe. Schriften und Abstände richten sich nach dem Stil von OpenFunnel.
+Jede Seite wird über ihre öffentliche Adresse ausgelesen, sie muss also online sein. Aus Texten, Bildern, Videos, Buttons, Formularen und Fragen werden Blöcke von OpenFunnel, in derselben Reihenfolge und denselben Spalten, höchstens drei nebeneinander. Bilder behalten ihre Größe und Abschnitte ihre Hintergrundfarbe. Schriften, Textfarben und Kästen richten sich nach dem Stil von OpenFunnel, und alle Buttons einer Seite haben dieselbe Farbe.
 
 ### Was bei systeme.io bleibt
 

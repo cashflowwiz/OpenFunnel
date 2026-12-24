@@ -1,5 +1,5 @@
 ---
-source: 01e09a3ae3
+source: f514a751b7
 title: systeme.io alternatifi: açık kaynak ve ücretsiz | OpenFunnel
 h1: OpenFunnel ve systeme.io karşılaştırması
 description: OpenFunnel ve systeme.io yan yana: ücretsiz paket nerede bitiyor, kişi sayısına göre gerçek maliyet ne, hesabınızı OpenFunnel'a nasıl taşırsınız.
@@ -114,7 +114,7 @@ Kurslar ve sayfalar yayınlanmamış, otomasyonlar kapalı olarak gelir, kimseye
 | E-postalar | Bekleme süreleri ve gönderim saatleriyle kampanyalar, henüz göndermediğiniz bültenler | Görsel editörle hazırlanan e-postaların düzeni |
 | Otomasyonlar | Tetikleyicisi ve işlemi OpenFunnel'da da bulunan kurallar | İş akışları (workflow) |
 
-Her sayfa herkese açık adresinden okunur, bu yüzden yayında olması gerekir. Metinler, görseller, videolar, butonlar, formlar ve sorular, buton ve arka plan renkleriniz korunarak OpenFunnel bloklarına dönüşür. Yazı tipleri ve boşluklar OpenFunnel'ın stiline uyar.
+Her sayfa herkese açık adresinden okunur, bu yüzden yayında olması gerekir. Metinler, görseller, videolar, butonlar, formlar ve sorular aynı sırayla ve aynı sütunlarla, yan yana en fazla üç sütun olacak şekilde OpenFunnel bloklarına dönüşür. Görsellerin boyutu ve bölümlerin arka plan rengi korunur. Yazı tipleri, metin renkleri ve kutular OpenFunnel'ın stiline uyar; bir sayfadaki bütün butonlar aynı renkte olur.
 
 ### systeme.io'da kalanlar
 

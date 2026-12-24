@@ -1,5 +1,5 @@
 ---
-source: 01e09a3ae3
+source: f514a751b7
 title: Phần mềm thay thế systeme.io miễn phí, mã nguồn mở | OpenFunnel
 h1: So sánh OpenFunnel và systeme.io
 description: OpenFunnel và systeme.io đặt cạnh nhau: gói miễn phí dừng ở đâu, chi phí thật theo số liên hệ, và cách chuyển cả tài khoản của bạn sang.
@@ -114,7 +114,7 @@ Khóa học và trang chuyển sang ở trạng thái chưa xuất bản, kịch
 | Email | Các chiến dịch, kèm thời gian chờ và khung giờ gửi, và những bản tin bạn chưa gửi | Bố cục của các email làm bằng trình soạn thảo trực quan |
 | Kịch bản tự động | Các quy tắc có sự kiện kích hoạt và hành động mà OpenFunnel cũng có | Workflow |
 
-OpenFunnel đọc từng trang ở địa chỉ công khai, nên trang đó phải đang online. Chữ, hình ảnh, video, nút bấm, form và câu hỏi trên trang trở thành các khối của OpenFunnel, giữ nguyên màu nút bấm và màu nền của bạn. Phông chữ và khoảng cách thì theo kiểu của OpenFunnel.
+OpenFunnel đọc từng trang ở địa chỉ công khai, nên trang đó phải đang online. Chữ, hình ảnh, video, nút bấm, form và câu hỏi trên trang trở thành các khối của OpenFunnel, đúng thứ tự và đúng số cột, tối đa ba cột cạnh nhau. Hình ảnh giữ nguyên kích thước, mỗi phần giữ nguyên màu nền. Phông chữ, màu chữ và khung thì theo kiểu của OpenFunnel, và mọi nút bấm trên một trang có cùng một màu.
 
 ### Những gì ở lại bên systeme.io
 

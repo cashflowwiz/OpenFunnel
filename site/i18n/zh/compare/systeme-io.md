@@ -1,5 +1,5 @@
 ---
-source: 01e09a3ae3
+source: f514a751b7
 title: systeme.io 替代品：开源、免费 | OpenFunnel
 h1: OpenFunnel 与 systeme.io 对比
 description: OpenFunnel 与 systeme.io 逐项对比：免费套餐到哪里为止、按联系人数量算的真实成本，以及怎么把账户搬过来。
@@ -114,7 +114,7 @@ systeme.io 的每个套餐都能创建密钥，供其他工具使用。OpenFunne
 | 邮件 | 邮件序列，连同间隔和发送时段，以及还没发出的群发邮件 | 用可视化编辑器做的邮件排版 |
 | 自动化 | 规则，限 OpenFunnel 也有的触发条件和动作 | 工作流 |
 
-每个页面都通过公开网址读取，所以页面必须在线。文字、图片、视频、按钮、表单和常见问题会变成 OpenFunnel 的区块，按钮和背景的颜色保持原样。字体和间距采用 OpenFunnel 的样式。
+每个页面都通过公开网址读取，所以页面必须在线。文字、图片、视频、按钮、表单和常见问题会变成 OpenFunnel 的区块，顺序和分栏不变，最多三栏并排。图片大小和各部分的背景颜色保持原样。字体、文字颜色和方框采用 OpenFunnel 的样式，同一页面的按钮都是同一种颜色。
 
 ### 哪些会留在 systeme.io
 

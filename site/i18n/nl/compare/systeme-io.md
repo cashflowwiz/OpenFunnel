@@ -1,5 +1,5 @@
 ---
-source: 01e09a3ae3
+source: f514a751b7
 title: Alternatief voor systeme.io, gratis en open source | OpenFunnel
 h1: OpenFunnel vs systeme.io
 description: OpenFunnel en systeme.io naast elkaar: waar het gratis pakket ophoudt, wat het echt kost per aantal contacten en hoe je je account meeneemt.
@@ -114,7 +114,7 @@ Cursussen en pagina's komen offline binnen, automatiseringen staan nog uit, en n
 | E-mails | Campagnes met hun wachttijden en verzendtijden, en nieuwsbrieven die je nog niet hebt verstuurd | De opmaak van e-mails die met de visuele editor zijn gemaakt |
 | Automatiseringen | Regels, met de triggers en acties die OpenFunnel ook heeft | Workflows |
 
-Elke pagina wordt gelezen op het openbare adres, dus die moet online staan. De tekst, afbeeldingen, video's, knoppen, formulieren en vragen worden blokken van OpenFunnel, met de kleuren van je knoppen en achtergronden. De lettertypes en de witruimte volgen de stijl van OpenFunnel.
+Elke pagina wordt gelezen op het openbare adres, dus die moet online staan. De tekst, afbeeldingen, video's, knoppen, formulieren en vragen worden blokken van OpenFunnel, in dezelfde volgorde en dezelfde kolommen, hooguit drie naast elkaar. Afbeeldingen houden hun formaat en secties hun achtergrondkleur. De lettertypes, tekstkleuren en kaders volgen de stijl van OpenFunnel, en alle knoppen op een pagina hebben dezelfde kleur.
 
 ### Wat bij systeme.io blijft
 

@@ -4,7 +4,7 @@ order: 1
 title: systeme.io alternative, open source and free | OpenFunnel
 h1: OpenFunnel vs systeme.io
 description: OpenFunnel and systeme.io side by side: where the free plan stops, the real cost by number of contacts, and how to bring your account over.
-updated: 2026-12-19
+updated: 2026-12-24
 price: $0 to $97
 price_note: A month. Free up to 2,000 contacts and $10,000 of sales in total, then $17, $47 or $97.
 from: Free, then $17 to $97 a month
@@ -116,7 +116,7 @@ Courses and pages arrive offline, automations arrive turned off, and nobody gets
 | Emails | Campaigns with their delays and sending hours, and newsletters you haven't sent | The layout of emails made with the visual editor |
 | Automations | Rules, with the triggers and actions that OpenFunnel has too | Workflows |
 
-Each page is read at its public address, so it has to be online. Its text, images, videos, buttons, forms and questions become OpenFunnel blocks, with the colors of your buttons and backgrounds. Fonts and spacing follow OpenFunnel's style.
+Each page is read at its public address, so it has to be online. Its text, images, videos, buttons, forms and questions become OpenFunnel blocks, in the same order and the same columns, up to three side by side. Images keep their size, and sections their background color. Fonts, text colors and boxes follow OpenFunnel's style, and all the buttons on a page share one color.
 
 ### What stays at systeme.io
 

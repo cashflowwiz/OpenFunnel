@@ -1,5 +1,5 @@
 ---
-source: 01e09a3ae3
+source: f514a751b7
 title: Alternativa k systeme.io, open source a zdarma | OpenFunnel
 h1: OpenFunnel vs. systeme.io
 description: Srovnání OpenFunnelu a systeme.io: kde končí bezplatný tarif, kolik co opravdu stojí podle počtu kontaktů a jak si přenést svůj účet.
@@ -114,7 +114,7 @@ Kurzy a stránky se přenesou nezveřejněné, automatizace vypnuté a nikomu ne
 | E-maily | Kampaně s prodlevami a hodinami odesílání a newslettery, které jste ještě neodeslali | Rozvržení e-mailů z vizuálního editoru |
 | Automatizace | Pravidla se spouštěči a akcemi, které má i OpenFunnel | Workflow |
 
-Každá stránka se čte z veřejné adresy, takže musí být online. Z textů, obrázků, videí, tlačítek, formulářů a otázek se stanou bloky OpenFunnelu a barvy vašich tlačítek a pozadí zůstanou. Písma a mezery se řídí stylem OpenFunnelu.
+Každá stránka se čte z veřejné adresy, takže musí být online. Z textů, obrázků, videí, tlačítek, formulářů a otázek se stanou bloky OpenFunnelu, ve stejném pořadí a ve stejných sloupcích, nejvýše tři vedle sebe. Obrázky si nechají svou velikost a sekce barvu pozadí. Písma, barvy textu a rámečky se řídí stylem OpenFunnelu a všechna tlačítka na stránce mají jednu barvu.
 
 ### Co zůstane v systeme.io
 

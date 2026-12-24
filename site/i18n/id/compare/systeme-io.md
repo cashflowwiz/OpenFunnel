@@ -1,5 +1,5 @@
 ---
-source: 01e09a3ae3
+source: f514a751b7
 title: Alternatif systeme.io open source dan gratis | OpenFunnel
 h1: OpenFunnel vs systeme.io
 description: Perbandingan OpenFunnel dan systeme.io: sampai mana paket gratisnya, biaya sebenarnya menurut jumlah kontak, dan cara memindahkan akun Anda ke OpenFunnel.
@@ -114,7 +114,7 @@ Kursus dan halaman masuk dalam keadaan offline, otomatisasi dalam keadaan nonakt
 | Email | Kampanye beserta jeda dan jam kirimnya, serta newsletter yang belum Anda kirim | Tata letak email yang dibuat dengan editor visual |
 | Otomatisasi | Aturan, dengan pemicu dan aksi yang juga ada di OpenFunnel | Workflow |
 
-Setiap halaman dibaca dari alamat publiknya, jadi halaman itu harus online. Teks, gambar, video, tombol, formulir, dan tanya jawabnya menjadi blok OpenFunnel, dengan warna tombol dan latar yang Anda pakai. Font dan jaraknya mengikuti gaya OpenFunnel.
+Setiap halaman dibaca dari alamat publiknya, jadi halaman itu harus online. Teks, gambar, video, tombol, formulir, dan tanya jawabnya menjadi blok OpenFunnel, dengan urutan dan kolom yang sama, paling banyak tiga kolom berdampingan. Ukuran gambar dan warna latar tiap bagian tetap sama. Font, warna teks, dan kotaknya mengikuti gaya OpenFunnel, dan semua tombol di satu halaman memakai satu warna.
 
 ### Yang tertinggal di systeme.io
 
