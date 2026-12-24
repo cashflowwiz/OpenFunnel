@@ -1,5 +1,5 @@
 ---
-source: 3a2e677b54
+source: 0adbab147d
 title: Alternativă la systeme.io, open source și gratuită | OpenFunnel
 h1: OpenFunnel vs systeme.io
 description: OpenFunnel și systeme.io, față în față: unde se oprește planul gratuit, cât costă de fapt în funcție de contacte și cum îți muți contul.
@@ -37,14 +37,16 @@ Dintre cele unsprezece platforme comparate pe acest site, systeme.io este singur
 | Predare | | |
 | Cursuri | Fără limită | 1, 5, 20 sau fără limită |
 | Cursanți | Fără limită | 500 în planul gratuit, apoi fără limită |
-| Comunitate | Da | 1, 5, 20 sau fără limită |
+| Comunitate | Da, una | 1, 5, 20 sau fără limită |
 | Ce îți aparține | | |
 | Codul | Al tău, îl poți modifica și revinde | Închis |
 | Pagini și cursuri | În baza ta de date | Pe serverele lor, fără niciun fișier de descărcat |
 | Încă nu există în OpenFunnel | | |
 | PayPal | Încă nu | Da |
 | Calendar, teste A/B, blog | Încă nu | În toate planurile |
-| Certificate | Încă nu | Da |
+| Pipeline-uri de vânzări, helpdesk | Încă nu | În toate planurile |
+| Stoc și costuri de livrare | Încă nu | În toate planurile |
+| Quizuri și certificate | Încă nu | Da |
 | Webinare înregistrate | Încă nu | De la 47 $ pe lună |
 | TVA european | Încă nu | Adăugat la produsele digitale |
 | Ecrane în alte limbi | Încă nu | Da, pe site, curs și cursant |
@@ -88,9 +90,10 @@ Deci systeme.io costă mai puțin până la 5.000 de contacte. La 10.000 prețur
 
 - **Pe cineva care se ocupă de tot.** systeme.io este găzduit, iar suportul răspunde șapte zile din șapte. Site-ul OpenFunnel este al tău: tu îi plătești găzduirea și tu apeși pe butonul care îl actualizează.
 - **PayPal** și procesatori precum Razorpay, Flutterwave și Mercado Pago.
-- **Calendarul de programări, testele A/B și blogul**, incluse în toate planurile.
+- **Calendarul de programări, testele A/B, blogul, pipeline-urile de vânzări și helpdeskul**, incluse în toate planurile.
 - **Webinarele înregistrate**, de la 47 $ pe lună.
-- **Certificatele și lecțiile deblocate treptat.**
+- **Quizurile, temele, certificatele și lecțiile deblocate treptat.**
+- **Stocul și costurile de livrare**, dacă trimiți ceva prin curier.
 - **Alegerea paginii principale.** În OpenFunnel, domeniul tău deschide deocamdată zona de membri sau pagina ei de vânzare. Dacă aduci pagina care se deschidea acolo la systeme.io, se va deschide din nou acolo.
 - **Ecranele în alte limbi.** În OpenFunnel, ce văd clienții în jurul textelor tale este deocamdată în engleză: pagina de conectare, checkoutul, confirmările de plată și zona de membri.
 - **TVA-ul** adăugat automat la produsele digitale vândute în Europa.
@@ -114,11 +117,14 @@ Cursurile și paginile vin nepublicate, automatizările vin oprite și nimeni nu
 | | Se importă | Rămâne în seama ta |
 | --- | --- | --- |
 | Contacte | Numele, emailul, telefonul, etichetele, câmpurile, data înscrierii și cine s-a dezabonat | Numerele de telefon fără prefix de țară |
-| Cursuri | Titlul, descrierea, imaginea, modulele, titlurile lecțiilor și cursanții care au cursul întreg | Videoclipul și textul fiecărei lecții, cursanții care au doar o parte din curs, certificatele și reminderele pentru cursanți |
+| Cursuri | Titlul, descrierea, imaginea, modulele, titlurile lecțiilor și cursanții care au cursul întreg | Videoclipul și textul fiecărei lecții, cursanții care au doar o parte din curs, quizurile, temele, certificatele și reminderele pentru cursanți |
+| Comunități | Numele, imaginea și membrii | Subiectele, postările și comentariile |
 | Produse | Prețurile, abonamentele, ratele, perioadele de probă și cupoanele, plus cursurile, etichetele și fișierele legate de ele | Stocul, costurile de livrare, imaginile produselor și emailurile de confirmare |
-| Funneluri | Fiecare pas și pagina lui, cu formularele de comandă și order bumpurile lor | Pop-upurile, numărătorile inverse și butoanele de verificat, codul propriu, imaginile de fundal |
+| Funneluri | Fiecare pas și pagina lui, cu formularele de comandă și order bumpurile lor | Pop-upurile, numărătorile inverse și butoanele de verificat, codul propriu, imaginile de fundal, testele A/B |
 | Emailuri | Campaniile, cu pauzele și orele lor de trimitere, plus newsletterele netrimise | Aspectul emailurilor făcute în editorul vizual, numele și adresa expeditorului și data newsletterelor programate |
 | Automatizări | Regulile, cu declanșatoarele și acțiunile pe care le are și OpenFunnel | Workflow-urile |
+
+OpenFunnel are o singură comunitate, iar orice curs o deschide. De aceea, fiecare dintre comunitățile tale vine ca un curs fără lecții, care îi lasă pe membrii ei să intre.
 
 Fiecare pagină este citită la adresa ei publică, deci trebuie să fie online. Textele, imaginile, videoclipurile, butoanele, formularele și întrebările ei devin blocuri OpenFunnel, în aceeași ordine și pe aceleași coloane, cel mult trei alăturate. Imaginile își păstrează dimensiunea, iar secțiunile culoarea de fundal. Fonturile, culorile textului și chenarele urmează stilul OpenFunnel, iar toate butoanele unei pagini au aceeași culoare.
 
@@ -130,8 +136,9 @@ Lucrurile de mai jos nu se importă, așa că ocupă-te de ele înainte să înc
 - **Progresul cursanților.** Îl descarci din *Assets*, apoi *Courses*, apoi *Students*, cu *Export to CSV*. În OpenFunnel, toți încep fără nicio lecție terminată.
 - **Abonamentele active.** Uită-te în contul tău Stripe. Cele pe care le găsești acolo îți pot deschide cursul în OpenFunnel de la următoarea plată: introdu în curs ID-ul produsului din Stripe.
 - **Fișierele și videoclipurile încărcate de tine.** Până le muți, paginile și ofertele tale folosesc copiile rămase acolo. Raportul enumeră fișierele din cursuri și produse, cu câte un link de descărcare pentru fiecare.
+- **Site-urile și paginile link in bio.** systeme.io dă acces doar la paginile funnelurilor tale. Refă-le pe celelalte într-un funnel.
 - **Conexiunile cu alte instrumente**, cum ar fi Zapier. Configurează-le din nou în OpenFunnel.
-- **Postările din comunitate, comentariile la lecții, articolele de blog, afiliații, programările și statisticile.**
+- **Postările din comunitate, comentariile la lecții, articolele de blog, afiliații, programările, pipeline-urile de vânzări, mesajele din helpdesk și statisticile.**
 
 Când îți anulezi planul, îl mai ai până la următoarea dată de plată, apoi contul revine la planul gratuit. Dacă are mai mult decât permite planul gratuit, este restricționat.
 
@@ -159,4 +166,4 @@ Nu. Cei care au cursul întreg îl regăsesc aici cu aceeași adresă de email. 
 
 ## Surse
 
-Paginile systeme.io, consultate pe 19 și 24 decembrie 2026: [prețuri și limite](https://systeme.io/pricing), [termeni, cu plafonul de vânzări](https://systeme.io/terms-and-conditions), [ce se întâmplă peste limită](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted), [exportul contactelor](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list), [rambursări](https://help.systeme.io/article/259-how-to-refund-a-customer), [certificate](https://help.systeme.io/article/3031-how-to-provide-your-students-with-a-certificate-of-completion), [lecții deblocate treptat](https://help.systeme.io/article/301-what-is-the-difference-between-full-drip-content-access-and-partial-access-type), [setările unui curs](https://help.systeme.io/article/275-how-to-manage-your-course-settings-and-theme), [limbi](https://help.systeme.io/article/4526-how-to-create-a-website), [pagina principală](https://help.systeme.io/article/143-how-to-define-a-blog-or-a-page-created-with-systeme-io), [white label](https://systeme.io/white-label) și [ce date oferă API-ul lor](https://developer.systeme.io/reference/api). systeme.io este o marcă a proprietarului său, iar OpenFunnel nu are nicio legătură cu ea.
+Paginile systeme.io, consultate pe 19 și 24 decembrie 2026: [prețuri și limite](https://systeme.io/pricing), [termeni, cu plafonul de vânzări](https://systeme.io/terms-and-conditions), [ce se întâmplă peste limită](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted), [exportul contactelor](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list), [rambursări](https://help.systeme.io/article/259-how-to-refund-a-customer), [certificate](https://help.systeme.io/article/3031-how-to-provide-your-students-with-a-certificate-of-completion), [lecții deblocate treptat](https://help.systeme.io/article/301-what-is-the-difference-between-full-drip-content-access-and-partial-access-type), [setările unui curs](https://help.systeme.io/article/275-how-to-manage-your-course-settings-and-theme), [quizuri](https://help.systeme.io/article/1717-create-a-quiz), [teme](https://help.systeme.io/article/10578-how-to-create-an-assignment-for-a-course-lecture), [comunități](https://help.systeme.io/article/1935-how-to-create-a-community), [pipeline-uri de vânzări](https://help.systeme.io/article/3900-how-to-create-a-pipeline), [costuri de livrare](https://help.systeme.io/article/3756-how-to-add-shipping-costs-to-the-sale-of-a-physical-product), [limbi](https://help.systeme.io/article/4526-how-to-create-a-website), [pagina principală](https://help.systeme.io/article/143-how-to-define-a-blog-or-a-page-created-with-systeme-io), [white label](https://systeme.io/white-label) și [ce date oferă API-ul lor](https://developer.systeme.io/reference/api). systeme.io este o marcă a proprietarului său, iar OpenFunnel nu are nicio legătură cu ea.

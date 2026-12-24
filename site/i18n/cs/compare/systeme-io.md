@@ -1,5 +1,5 @@
 ---
-source: 3a2e677b54
+source: 0adbab147d
 title: Alternativa k systeme.io, open source a zdarma | OpenFunnel
 h1: OpenFunnel vs. systeme.io
 description: Srovnání OpenFunnelu a systeme.io: kde končí bezplatný tarif, kolik co opravdu stojí podle počtu kontaktů a jak si přenést svůj účet.
@@ -37,14 +37,16 @@ Z jedenácti platforem, které na tomto webu srovnáváme, má bezplatný tarif 
 | Výuka | | |
 | Kurzy | Bez limitu | 1, 5, 20, nebo bez limitu |
 | Studenti | Bez limitu | 500 v bezplatném tarifu, pak bez limitu |
-| Komunita | Ano | 1, 5, 20, nebo bez limitu |
+| Komunita | Ano, jedna | 1, 5, 20, nebo bez limitu |
 | Ve vašich rukou | | |
 | Kód | Můžete ho měnit i přeprodávat | Uzavřený |
 | Stránky a kurzy | Ve vaší vlastní databázi | Na jejich serverech, bez souboru ke stažení |
 | V OpenFunnelu zatím chybí | | |
 | PayPal | Zatím ne | Ano |
 | Kalendář, A/B testy, blog | Zatím ne | V každém tarifu |
-| Certifikáty | Zatím ne | Ano |
+| Obchodní pipeline, helpdesk | Zatím ne | V každém tarifu |
+| Skladové zásoby a poplatky za dopravu | Zatím ne | V každém tarifu |
+| Kvízy a certifikáty | Zatím ne | Ano |
 | Webináře ze záznamu | Zatím ne | Od 47 USD měsíčně |
 | Evropská DPH | Zatím ne | Připočítává se k digitálním produktům |
 | Rozhraní v jiných jazycích | Zatím ne | Ano, podle webu, kurzu i studenta |
@@ -88,9 +90,10 @@ Do 5 000 kontaktů tedy vyjde levněji systeme.io. U 10 000 jsou na tom oba podo
 
 - **Provoz, o který se stará někdo jiný.** systeme.io je hostovaná služba a její podpora odpovídá sedm dní v týdnu. Web na OpenFunnelu je váš: hosting si platíte sami a aktualizaci spouštíte tlačítkem.
 - **PayPal** a platební brány jako Razorpay, Flutterwave a Mercado Pago.
-- **Rezervační kalendář, A/B testy a blog**, které jsou v každém tarifu.
+- **Rezervační kalendář, A/B testy, blog, obchodní pipeline a helpdesk**, které jsou v každém tarifu.
 - **Webináře ze záznamu**, od 47 USD měsíčně.
-- **Certifikáty a postupné uvolňování lekcí.**
+- **Kvízy, úkoly, certifikáty a postupné uvolňování lekcí.**
+- **Skladové zásoby a poplatky za dopravu**, pokud něco posíláte poštou.
 - **Volba úvodní stránky.** V OpenFunnelu vaše doména zatím otevírá členskou sekci nebo její prodejní stránku. Když přenesete stránku, která se tam otevírala v systeme.io, bude se tam otevírat znovu.
 - **Rozhraní v jiných jazycích.** V OpenFunnelu je to, co zákazníci vidí kolem vašich textů, zatím v angličtině: přihlašovací stránka, pokladna, potvrzení o platbě a členská sekce.
 - **DPH**, která se k digitálním produktům prodaným v Evropě připočítá sama.
@@ -114,11 +117,14 @@ Kurzy a stránky se přenesou nezveřejněné, automatizace vypnuté a nikomu ne
 | | Přenese se | Zbývá na vás |
 | --- | --- | --- |
 | Kontakty | Jméno, e-mail, telefon, štítky, vlastní pole, datum registrace a to, kdo se odhlásil | Telefonní čísla bez předvolby země |
-| Kurzy | Název, popis, obrázek, moduly, názvy lekcí a studenti, kteří mají celý kurz | Video a text každé lekce, studenti, kteří mají jen část kurzu, certifikáty a připomínky studentům |
+| Kurzy | Název, popis, obrázek, moduly, názvy lekcí a studenti, kteří mají celý kurz | Video a text každé lekce, studenti, kteří mají jen část kurzu, kvízy, úkoly, certifikáty a připomínky studentům |
+| Komunity | Název, obrázek a členové | Témata, příspěvky a komentáře |
 | Produkty | Ceny, předplatné, splátky, zkušební doba, slevové kódy a také kurzy, štítky a soubory, které k produktu patří | Skladové zásoby, poplatky za dopravu, obrázky produktů a potvrzovací e-maily |
-| Trychtýře | Každý krok i se stránkou, objednávkovými formuláři a jejich doplňky | Vyskakovací okna, odpočty a tlačítka ke kontrole, vlastní kód, obrázky na pozadí |
+| Trychtýře | Každý krok i se stránkou, objednávkovými formuláři a jejich doplňky | Vyskakovací okna, odpočty a tlačítka ke kontrole, vlastní kód, obrázky na pozadí, A/B testy |
 | E-maily | Kampaně s prodlevami a hodinami odesílání a newslettery, které jste ještě neodeslali | Rozvržení e-mailů z vizuálního editoru, jméno a adresa odesílatele a datum naplánovaných newsletterů |
 | Automatizace | Pravidla se spouštěči a akcemi, které má i OpenFunnel | Workflow |
+
+OpenFunnel má jednu komunitu a otevře ji kterýkoli kurz. Každá z vašich komunit se proto přenese jako kurz bez lekcí, který její členy pustí dovnitř.
 
 Každá stránka se čte z veřejné adresy, takže musí být online. Z textů, obrázků, videí, tlačítek, formulářů a otázek se stanou bloky OpenFunnelu, ve stejném pořadí a ve stejných sloupcích, nejvýše tři vedle sebe. Obrázky si nechají svou velikost a sekce barvu pozadí. Písma, barvy textu a rámečky se řídí stylem OpenFunnelu a všechna tlačítka na stránce mají jednu barvu.
 
@@ -130,8 +136,9 @@ Tohle import nechá tam, kde to je, takže to vyřešte, než účet zavřete.
 - **Postup studentů.** V *Assets*, pak *Courses* a pak *Students* ho získáte přes *Export to CSV*. V OpenFunnelu začínají všichni bez jediné dokončené lekce.
 - **Běžící předplatné.** Podívejte se do svého účtu Stripe. Předplatné, které v něm najdete, může kurz v OpenFunnelu otevřít od příští platby: stačí ke kurzu zadat ID produktu ze Stripe.
 - **Soubory a videa, které jste nahráli.** Dokud je nepřesunete, používají vaše stránky a nabídky kopie uložené v systeme.io. Souhrn vypíše soubory vašich kurzů a produktů, každý s odkazem ke stažení.
+- **Weby a stránky link in bio.** systeme.io zpřístupňuje jen stránky vašich trychtýřů. Ostatní vytvořte znovu v trychtýři.
 - **Propojení s dalšími nástroji**, třeba se Zapierem. V OpenFunnelu je nastavte znovu.
-- **Příspěvky v komunitě, komentáře u lekcí, články na blogu, affiliate partneři, rezervace a statistiky.**
+- **Příspěvky v komunitě, komentáře u lekcí, články na blogu, affiliate partneři, rezervace, obchodní pipeline, zprávy z helpdesku a statistiky.**
 
 Když tarif zrušíte, zůstane vám do nejbližšího data platby a pak účet přejde zpátky na bezplatný tarif. Pokud toho v něm máte víc, než bezplatný tarif dovoluje, bude omezený.
 
@@ -159,4 +166,4 @@ Ne. Kdo má celý kurz, najde ho na vašem novém webu pod stejnou e-mailovou ad
 
 ## Zdroje
 
-Oficiální stránky systeme.io, stav k 19. a 24. prosinci 2026: [ceny a limity](https://systeme.io/pricing), [podmínky se stropem na prodeje](https://systeme.io/terms-and-conditions), [co se stane po překročení limitu](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted), [export kontaktů](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list), [vracení peněz](https://help.systeme.io/article/259-how-to-refund-a-customer), [certifikáty](https://help.systeme.io/article/3031-how-to-provide-your-students-with-a-certificate-of-completion), [postupné uvolňování lekcí](https://help.systeme.io/article/301-what-is-the-difference-between-full-drip-content-access-and-partial-access-type), [nastavení kurzu](https://help.systeme.io/article/275-how-to-manage-your-course-settings-and-theme), [jazyky](https://help.systeme.io/article/4526-how-to-create-a-website), [úvodní stránka](https://help.systeme.io/article/143-how-to-define-a-blog-or-a-page-created-with-systeme-io), [white label](https://systeme.io/white-label) a [co sdílí přes API](https://developer.systeme.io/reference/api). systeme.io je ochranná známka svého vlastníka a OpenFunnel s ním není nijak spojený.
+Oficiální stránky systeme.io, stav k 19. a 24. prosinci 2026: [ceny a limity](https://systeme.io/pricing), [podmínky se stropem na prodeje](https://systeme.io/terms-and-conditions), [co se stane po překročení limitu](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted), [export kontaktů](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list), [vracení peněz](https://help.systeme.io/article/259-how-to-refund-a-customer), [certifikáty](https://help.systeme.io/article/3031-how-to-provide-your-students-with-a-certificate-of-completion), [postupné uvolňování lekcí](https://help.systeme.io/article/301-what-is-the-difference-between-full-drip-content-access-and-partial-access-type), [nastavení kurzu](https://help.systeme.io/article/275-how-to-manage-your-course-settings-and-theme), [kvízy](https://help.systeme.io/article/1717-create-a-quiz), [úkoly](https://help.systeme.io/article/10578-how-to-create-an-assignment-for-a-course-lecture), [komunity](https://help.systeme.io/article/1935-how-to-create-a-community), [obchodní pipeline](https://help.systeme.io/article/3900-how-to-create-a-pipeline), [poplatky za dopravu](https://help.systeme.io/article/3756-how-to-add-shipping-costs-to-the-sale-of-a-physical-product), [jazyky](https://help.systeme.io/article/4526-how-to-create-a-website), [úvodní stránka](https://help.systeme.io/article/143-how-to-define-a-blog-or-a-page-created-with-systeme-io), [white label](https://systeme.io/white-label) a [co sdílí přes API](https://developer.systeme.io/reference/api). systeme.io je ochranná známka svého vlastníka a OpenFunnel s ním není nijak spojený.

@@ -1,5 +1,5 @@
 ---
-source: 59895e7a79
+source: 2de05a3a5b
 slug: topluluk-platformu
 title: Kurslar için açık kaynak topluluk platformu | OpenFunnel
 h1: Kurslarınızın yanında bir topluluk.
@@ -74,4 +74,4 @@ Evet, [OpenSkool](https://github.com/cashflowwiz/OpenSkool). Aynı yazılım, ya
 
 ### Üyelerimi Skool ya da Circle'dan getirebilir miyim?
 
-Adlarını ve e-postalarını CSV dosyasından içe aktarıp onlara davet bağlantısı gönderebilirsiniz. Gönderiler ve yorumlar eski platformda kalır.
+Adlarını ve e-postalarını CSV dosyasından içe aktarıp onlara davet bağlantısı gönderebilirsiniz. [systeme.io'dan](/compare/systeme-io) gelirken dosya yerine bir anahtar yapıştırırsınız, üyeler de aynı e-posta adresiyle girer. Gönderiler ve yorumlar eski platformda kalır.

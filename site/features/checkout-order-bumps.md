@@ -46,6 +46,7 @@ Buyers see your [one-click upsell](/features/one-click-upsells) if you have one,
 - **PayPal.**
 - **Sales tax and VAT**, or invoices in your company's name.
 - **A box to accept your terms** before paying.
+- **Stock and shipping fees.** The checkout asks for the address, and the price you set has to cover the shipping.
 - **A reminder** to people who typed their email and left.
 - **Screens in other languages.** What your customers see around your own words is in English for now.
 

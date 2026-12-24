@@ -76,4 +76,4 @@ Yes, [OpenSkool](https://github.com/cashflowwiz/OpenSkool). It's the same softwa
 
 ### Can I bring my members from Skool or Circle?
 
-You can import their names and emails from a CSV file, then send them an invitation link. Posts and comments stay on the old platform.
+You can import their names and emails from a CSV file, then send them an invitation link. From [systeme.io](/compare/systeme-io), you paste a key instead, and they get in with the same email address. Posts and comments stay on the old platform.

@@ -1,5 +1,5 @@
 ---
-source: 3a2e677b54
+source: 0adbab147d
 title: systeme.ioの代替、無料のオープンソース | OpenFunnel
 h1: OpenFunnelとsysteme.ioの比較
 description: OpenFunnelとsysteme.ioを並べて比較。無料プランの上限、コンタクト数ごとの実際の費用、アカウントを引き継ぐ方法をまとめました。
@@ -37,14 +37,16 @@ from: 無料、有料プランは月額17〜97ドル
 | 講座の運営 | | |
 | 講座 | 無制限 | 1個、5個、20個、または無制限 |
 | 受講生 | 無制限 | 無料プランは500人、ほかは無制限 |
-| コミュニティ | あり | 1個、5個、20個、または無制限 |
+| コミュニティ | あり、1つ | 1個、5個、20個、または無制限 |
 | 自分の手元に残るもの | | |
 | コード | 改変も再販も自由 | 非公開 |
 | ページと講座 | 自分のデータベース | systeme.ioのサーバー。ファイルでのダウンロードは不可 |
 | OpenFunnelにまだない機能 | | |
 | PayPal | 未対応 | あり |
 | カレンダー、A/Bテスト、ブログ | 未対応 | 全プランにあり |
-| 修了証 | 未対応 | あり |
+| 営業パイプライン、ヘルプデスク | 未対応 | 全プランにあり |
+| 在庫管理と送料 | 未対応 | 全プランにあり |
+| 小テストと修了証 | 未対応 | あり |
 | 録画ウェビナー | 未対応 | 月額47ドルから |
 | 欧州のVAT（付加価値税） | 未対応 | デジタル商品に加算 |
 | 英語以外の画面表示 | 未対応 | あり（サイト、講座、受講生ごと） |
@@ -88,9 +90,10 @@ OpenFunnelの金額には、動かすのに必要なものをすべて入れて�
 
 - **運用を任せられること**。systeme.ioはサーバーの管理がいらず、サポートは週7日対応しています。OpenFunnelでは、サイトは自分のもの。サーバー代を払うのも、更新のボタンを押すのも自分です。
 - **PayPal**と、Razorpay、Flutterwave、Mercado Pagoなどの決済サービス。
-- **予約カレンダー、A/Bテスト、ブログ**。systeme.ioでは全プランで使えます。
+- **予約カレンダー、A/Bテスト、ブログ、営業パイプライン、ヘルプデスク**。systeme.ioでは全プランで使えます。
 - **録画ウェビナー**。月額47ドルから使えます。
-- **修了証、レッスンの段階公開**
+- **小テスト、課題、修了証、レッスンの段階公開**
+- **在庫管理と送料の設定**。商品を郵送する場合に関わります。
 - **トップページの選択**。OpenFunnelでは今のところ、自分のドメインを開くと会員サイトか、その販売ページが表示されます。systeme.ioでそこに表示されていたページを引き継ぐと、再びそのページが表示されます。
 - **英語以外の画面表示**。OpenFunnelでは今のところ、お客様が見る画面のうち、自分で書いた文章以外は英語です。ログインページ、決済ページ、購入明細、会員サイトがそうです。
 - **VAT**の自動計算。欧州で売るデジタル商品に加算されます。
@@ -114,11 +117,14 @@ systeme.ioでは、どのプランでも、ほかのツールと連携するた�
 | | 引き継がれるもの | 自分で対応するもの |
 | --- | --- | --- |
 | コンタクト | 名前、メールアドレス、電話番号、タグ、項目、登録日、配信停止の状態 | 国番号のない電話番号 |
-| 講座 | タイトル、説明、画像、モジュール、レッスンのタイトル、講座全体を受けられる受講生 | 各レッスンの動画と文章、講座の一部だけを受けられる受講生、修了証、受講生へのリマインド |
+| 講座 | タイトル、説明、画像、モジュール、レッスンのタイトル、講座全体を受けられる受講生 | 各レッスンの動画と文章、講座の一部だけを受けられる受講生、小テスト、課題、修了証、受講生へのリマインド |
+| コミュニティ | 名前、画像、メンバー | トピック、投稿、コメント |
 | 商品 | 価格、サブスク、分割払い、トライアル、クーポンコード、購入者に付与する講座、タグ、ファイル | 在庫数、送料、商品画像、確認メール |
-| ファネル | すべてのステップとそのページ、注文フォームとその追加商品 | ポップアップ、カウントダウンとボタンの確認、カスタムコード、背景画像 |
+| ファネル | すべてのステップとそのページ、注文フォームとその追加商品 | ポップアップ、カウントダウンとボタンの確認、カスタムコード、背景画像、A/Bテスト |
 | メール | キャンペーンとその間隔や送信時間、まだ送っていないメルマガ | ビジュアルエディターで作ったメールのレイアウト、差出人の名前とアドレス、予約したメルマガの送信日 |
 | 自動化 | OpenFunnelにもあるトリガーとアクションを使ったルール | ワークフロー |
+
+OpenFunnelのコミュニティは1つで、どの講座からでも入れます。そのため、これまでのコミュニティはそれぞれ、レッスンのない講座として引き継がれます。メンバーはその講座からコミュニティに入れます。
 
 ページは公開URLから読み取るので、公開中のものが対象です。文章、画像、動画、ボタン、フォーム、よくある質問は、同じ順番、同じ段組み（横に最大3列）のまま、OpenFunnelのブロックになります。画像の大きさとセクションの背景色はそのままです。フォント、文字の色、囲みはOpenFunnelのデザインに変わり、1つのページのボタンはすべて同じ色になります。
 
@@ -130,8 +136,9 @@ systeme.ioでは、どのプランでも、ほかのツールと連携するた�
 - **受講生の進捗**。*Assets*、*Courses*、*Students*と進み、*Export to CSV*を選ぶと書き出せます。OpenFunnelでは、全員がレッスンを1つも終えていない状態から始まります。
 - **続いているサブスク**。自分のStripeアカウントを確認します。OpenFunnelの講座にStripeの商品IDを入力しておくと、そこにあるサブスクのお客様は、次回の支払いからその講座を受けられます。
 - **アップロードしたファイルと動画**。自分で移すまで、ページとオファーはsysteme.ioに保管されたものを使い続けます。講座と商品のファイルは、ダウンロード用のリンク付きでレポートに載ります。
+- **Webサイトとリンクインバイオのページ**。systeme.ioから読み取れるのは、ファネルのページだけです。ほかのページは、ファネルの中で作り直してください。
 - **Zapierなど、ほかのツールとの連携**。OpenFunnelでもう一度設定します。
-- **コミュニティの投稿、レッスンへのコメント、ブログの記事、アフィリエイター、予約、統計**
+- **コミュニティの投稿、レッスンへのコメント、ブログの記事、アフィリエイター、予約、営業パイプライン、ヘルプデスクのメッセージ、統計**
 
 プランを解約しても、次の請求日までは使えます。そのあとは無料プランに戻り、無料プランの上限を超えているアカウントは制限されます。
 
@@ -159,4 +166,4 @@ systeme.ioでは、どのプランでも、ほかのツールと連携するた�
 
 ## 出典
 
-systeme.ioの公式ページを、2026年12月19日と24日に確認しました。[料金と上限](https://systeme.io/pricing)、[売上の上限を含む利用規約](https://systeme.io/terms-and-conditions)、[上限を超えた場合](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted)、[コンタクトの書き出し](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list)、[返金](https://help.systeme.io/article/259-how-to-refund-a-customer)、[修了証](https://help.systeme.io/article/3031-how-to-provide-your-students-with-a-certificate-of-completion)、[レッスンの段階公開](https://help.systeme.io/article/301-what-is-the-difference-between-full-drip-content-access-and-partial-access-type)、[講座の設定](https://help.systeme.io/article/275-how-to-manage-your-course-settings-and-theme)、[対応言語](https://help.systeme.io/article/4526-how-to-create-a-website)、[トップページ](https://help.systeme.io/article/143-how-to-define-a-blog-or-a-page-created-with-systeme-io)、[ホワイトラベル](https://systeme.io/white-label)、[APIで取得できるデータ](https://developer.systeme.io/reference/api)。systeme.ioは権利者の商標です。OpenFunnelとは関係ありません。
+systeme.ioの公式ページを、2026年12月19日と24日に確認しました。[料金と上限](https://systeme.io/pricing)、[売上の上限を含む利用規約](https://systeme.io/terms-and-conditions)、[上限を超えた場合](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted)、[コンタクトの書き出し](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list)、[返金](https://help.systeme.io/article/259-how-to-refund-a-customer)、[修了証](https://help.systeme.io/article/3031-how-to-provide-your-students-with-a-certificate-of-completion)、[レッスンの段階公開](https://help.systeme.io/article/301-what-is-the-difference-between-full-drip-content-access-and-partial-access-type)、[講座の設定](https://help.systeme.io/article/275-how-to-manage-your-course-settings-and-theme)、[小テスト](https://help.systeme.io/article/1717-create-a-quiz)、[課題](https://help.systeme.io/article/10578-how-to-create-an-assignment-for-a-course-lecture)、[コミュニティ](https://help.systeme.io/article/1935-how-to-create-a-community)、[営業パイプライン](https://help.systeme.io/article/3900-how-to-create-a-pipeline)、[送料](https://help.systeme.io/article/3756-how-to-add-shipping-costs-to-the-sale-of-a-physical-product)、[対応言語](https://help.systeme.io/article/4526-how-to-create-a-website)、[トップページ](https://help.systeme.io/article/143-how-to-define-a-blog-or-a-page-created-with-systeme-io)、[ホワイトラベル](https://systeme.io/white-label)、[APIで取得できるデータ](https://developer.systeme.io/reference/api)。systeme.ioは権利者の商標です。OpenFunnelとは関係ありません。

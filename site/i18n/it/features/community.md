@@ -1,5 +1,5 @@
 ---
-source: 59895e7a79
+source: 2de05a3a5b
 slug: community-online
 title: Piattaforma community open source per i tuoi corsi | OpenFunnel
 h1: Una community accanto ai tuoi corsi.
@@ -74,4 +74,4 @@ Sì, [OpenSkool](https://github.com/cashflowwiz/OpenSkool). È lo stesso softwar
 
 ### Posso portare i miei membri da Skool o da Circle?
 
-Puoi importare nomi ed email da un file CSV, poi mandare a tutti un link di invito. Post e commenti restano sulla vecchia piattaforma.
+Puoi importare nomi ed email da un file CSV, poi mandare a tutti un link di invito. Da [systeme.io](/compare/systeme-io), invece, incolli una chiave, ed entrano con la stessa email. Post e commenti restano sulla vecchia piattaforma.

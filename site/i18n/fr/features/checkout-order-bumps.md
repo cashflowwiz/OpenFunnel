@@ -1,5 +1,5 @@
 ---
-source: ad4f76d299
+source: bec7cfa397
 slug: page-de-paiement-order-bump
 title: Page de paiement avec order bump, open source | OpenFunnel
 h1: Une page de paiement avec order bumps.
@@ -44,6 +44,7 @@ L'acheteur voit votre [upsell en un clic](/features/one-click-upsells) si vous e
 - **PayPal.**
 - **La TVA et les taxes de vente**, ni les factures au nom de votre entreprise.
 - **Une case pour accepter vos conditions** avant de payer.
+- **Le stock et les frais de livraison.** La page de paiement demande l'adresse, et votre prix doit couvrir l'envoi.
 - **Une relance** à ceux qui ont tapé leur e-mail et sont partis.
 - **Des écrans dans d'autres langues.** Ce que vos clients voient autour de vos textes est en anglais pour l'instant.
 

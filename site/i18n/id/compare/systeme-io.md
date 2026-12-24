@@ -1,5 +1,5 @@
 ---
-source: 3a2e677b54
+source: 0adbab147d
 title: Alternatif systeme.io open source dan gratis | OpenFunnel
 h1: OpenFunnel vs systeme.io
 description: Perbandingan OpenFunnel dan systeme.io: sampai mana paket gratisnya, biaya sebenarnya menurut jumlah kontak, dan cara memindahkan akun Anda ke OpenFunnel.
@@ -37,14 +37,16 @@ Dari sebelas platform yang dibandingkan di website ini, hanya systeme.io yang pu
 | Mengajar | | |
 | Kursus | Tanpa batas | 1, 5, 20, atau tanpa batas |
 | Peserta | Tanpa batas | 500 di paket gratis, tanpa batas di paket lain |
-| Komunitas | Ya | 1, 5, 20, atau tanpa batas |
+| Komunitas | Ya, satu | 1, 5, 20, atau tanpa batas |
 | Kepemilikan | | |
 | Kode | Bebas Anda ubah dan jual lagi | Tertutup |
 | Halaman dan kursus | Di database Anda sendiri | Di server mereka, tanpa file yang bisa diunduh |
 | Belum ada di OpenFunnel | | |
 | PayPal | Belum | Ya |
 | Kalender, A/B testing, blog | Belum | Di semua paket |
-| Sertifikat | Belum | Ya |
+| Sales pipeline, helpdesk | Belum | Di semua paket |
+| Stok dan ongkos kirim | Belum | Di semua paket |
+| Kuis dan sertifikat | Belum | Ya |
 | Webinar rekaman | Belum | Mulai $47 per bulan |
 | PPN Eropa (VAT) | Belum | Ditambahkan untuk produk digital |
 | Tampilan dalam bahasa lain | Belum | Ya, per situs, kursus, dan peserta |
@@ -88,9 +90,10 @@ Jadi, sampai 5.000 kontak, systeme.io lebih murah. Di 10.000 kontak selisihnya t
 
 - **Semuanya diurus orang lain.** Di systeme.io, hosting sudah termasuk dan tim support-nya menjawab tujuh hari seminggu. Website OpenFunnel adalah milik Anda: Anda yang membayar hosting-nya, dan Anda yang menekan tombol untuk memperbaruinya.
 - **PayPal**, dan payment gateway seperti Razorpay, Flutterwave, dan Mercado Pago.
-- **Kalender booking, A/B testing, dan blog**, yang ada di semua paketnya.
+- **Kalender booking, A/B testing, blog, sales pipeline, dan helpdesk**, yang ada di semua paketnya.
 - **Webinar rekaman**, mulai $47 per bulan.
-- **Sertifikat, dan materi yang terbuka bertahap.**
+- **Kuis, tugas, sertifikat, dan materi yang terbuka bertahap.**
+- **Stok dan ongkos kirim**, kalau ada barang yang dikirim.
 - **Memilih halaman utama sendiri.** Di OpenFunnel, domain Anda untuk saat ini membuka member area atau halaman penjualannya. Jika Anda memindahkan halaman yang dulu terbuka di domain itu di systeme.io, halaman itu terbuka lagi di sana.
 - **Tampilan dalam bahasa lain.** Di OpenFunnel, tulisan bawaan yang dilihat pelanggan Anda untuk saat ini berbahasa Inggris: di halaman login, checkout, bukti pembayaran, dan member area.
 - **PPN (VAT)** yang otomatis ditambahkan untuk produk digital yang dijual di Eropa.
@@ -114,11 +117,14 @@ Kursus dan halaman masuk dalam keadaan offline, otomatisasi dalam keadaan nonakt
 | | Ikut pindah | Anda urus sendiri |
 | --- | --- | --- |
 | Kontak | Nama, email, nomor HP, tag, kolom, tanggal pendaftaran, dan siapa yang sudah unsubscribe | Nomor HP tanpa kode negara |
-| Kursus | Judul, deskripsi, gambar, modul, judul materi, dan peserta yang punya akses ke seluruh kursus | Video dan teks setiap materi, peserta yang hanya punya akses ke sebagian kursus, sertifikat, dan pengingat untuk peserta |
+| Kursus | Judul, deskripsi, gambar, modul, judul materi, dan peserta yang punya akses ke seluruh kursus | Video dan teks setiap materi, peserta yang hanya punya akses ke sebagian kursus, kuis, tugas, sertifikat, dan pengingat untuk peserta |
+| Komunitas | Nama, gambar, dan anggota | Topik, postingan, dan komentar |
 | Produk | Harga, langganan, cicilan, uji coba, kode kupon, serta kursus, tag, dan file yang menyertainya | Stok, ongkos kirim, gambar produk, dan email konfirmasi |
-| Funnel | Setiap tahap beserta halamannya, formulir pemesanan, dan produk tambahannya | Pop-up, hitung mundur, dan tombol yang perlu dicek, serta kode kustom dan gambar latar |
+| Funnel | Setiap tahap beserta halamannya, formulir pemesanan, dan produk tambahannya | Pop-up, hitung mundur, dan tombol yang perlu dicek, serta kode kustom, gambar latar, dan A/B testing |
 | Email | Kampanye beserta jeda dan jam kirimnya, serta newsletter yang belum Anda kirim | Tata letak email yang dibuat dengan editor visual, nama dan alamat pengirim, serta tanggal newsletter yang sudah dijadwalkan |
 | Otomatisasi | Aturan, dengan pemicu dan aksi yang juga ada di OpenFunnel | Workflow |
+
+OpenFunnel punya satu komunitas, dan kursus apa pun membuka aksesnya. Karena itu, setiap komunitas Anda pindah sebagai kursus tanpa materi, supaya anggotanya bisa masuk.
 
 Setiap halaman dibaca dari alamat publiknya, jadi halaman itu harus online. Teks, gambar, video, tombol, formulir, dan tanya jawabnya menjadi blok OpenFunnel, dengan urutan dan kolom yang sama, paling banyak tiga kolom berdampingan. Ukuran gambar dan warna latar tiap bagian tetap sama. Font, warna teks, dan kotaknya mengikuti gaya OpenFunnel, dan semua tombol di satu halaman memakai satu warna.
 
@@ -130,8 +136,9 @@ Hal-hal berikut tidak ikut diimpor, jadi urus dulu sebelum Anda menutup akunnya.
 - **Progres peserta.** Di *Assets*, lalu *Courses*, lalu *Students*, datanya bisa diambil dengan *Export to CSV*. Di OpenFunnel, semua peserta mulai lagi dari awal, tanpa materi yang tercatat selesai.
 - **Langganan yang masih berjalan.** Cek akun Stripe Anda. Langganan yang ada di sana bisa membuka kursus Anda di OpenFunnel mulai pembayaran berikutnya: masukkan ID produk Stripe-nya di kursus itu.
 - **File dan video yang Anda unggah.** Halaman dan penawaran Anda tetap memakai salinan yang tersimpan di sana sampai Anda memindahkannya. Laporannya mencantumkan file dari kursus dan produk Anda, masing-masing dengan link untuk mengunduhnya.
+- **Website dan halaman link in bio.** systeme.io hanya memberi akses ke halaman funnel Anda. Buat ulang halaman lainnya di dalam funnel.
 - **Koneksi ke tool lain**, misalnya Zapier. Atur ulang di OpenFunnel.
-- **Postingan komunitas, komentar materi, artikel blog, afiliator, booking, dan statistik.**
+- **Postingan komunitas, komentar materi, artikel blog, afiliator, booking, sales pipeline, pesan helpdesk, dan statistik.**
 
 Kalau Anda berhenti berlangganan, paketnya tetap aktif sampai tanggal tagihan berikutnya, lalu akun kembali ke paket gratis. Kalau isinya melebihi batas paket gratis, akunnya dibatasi.
 
@@ -159,4 +166,4 @@ Tidak. Peserta yang punya akses ke seluruh kursus langsung menemukannya di sini 
 
 ## Sumber
 
-Halaman resmi systeme.io, dicek pada 19 dan 24 Desember 2026: [harga dan batasan](https://systeme.io/pricing), [ketentuan, termasuk batas penjualan](https://systeme.io/terms-and-conditions), [yang terjadi kalau batas terlewati](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted), [ekspor kontak](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list), [refund](https://help.systeme.io/article/259-how-to-refund-a-customer), [sertifikat](https://help.systeme.io/article/3031-how-to-provide-your-students-with-a-certificate-of-completion), [materi yang terbuka bertahap](https://help.systeme.io/article/301-what-is-the-difference-between-full-drip-content-access-and-partial-access-type), [pengaturan kursus](https://help.systeme.io/article/275-how-to-manage-your-course-settings-and-theme), [bahasa](https://help.systeme.io/article/4526-how-to-create-a-website), [halaman utama](https://help.systeme.io/article/143-how-to-define-a-blog-or-a-page-created-with-systeme-io), [white label](https://systeme.io/white-label), dan [data yang dibagikan API-nya](https://developer.systeme.io/reference/api). systeme.io adalah merek dagang milik pemiliknya, dan OpenFunnel tidak berafiliasi dengannya.
+Halaman resmi systeme.io, dicek pada 19 dan 24 Desember 2026: [harga dan batasan](https://systeme.io/pricing), [ketentuan, termasuk batas penjualan](https://systeme.io/terms-and-conditions), [yang terjadi kalau batas terlewati](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted), [ekspor kontak](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list), [refund](https://help.systeme.io/article/259-how-to-refund-a-customer), [sertifikat](https://help.systeme.io/article/3031-how-to-provide-your-students-with-a-certificate-of-completion), [materi yang terbuka bertahap](https://help.systeme.io/article/301-what-is-the-difference-between-full-drip-content-access-and-partial-access-type), [pengaturan kursus](https://help.systeme.io/article/275-how-to-manage-your-course-settings-and-theme), [kuis](https://help.systeme.io/article/1717-create-a-quiz), [tugas](https://help.systeme.io/article/10578-how-to-create-an-assignment-for-a-course-lecture), [komunitas](https://help.systeme.io/article/1935-how-to-create-a-community), [sales pipeline](https://help.systeme.io/article/3900-how-to-create-a-pipeline), [ongkos kirim](https://help.systeme.io/article/3756-how-to-add-shipping-costs-to-the-sale-of-a-physical-product), [bahasa](https://help.systeme.io/article/4526-how-to-create-a-website), [halaman utama](https://help.systeme.io/article/143-how-to-define-a-blog-or-a-page-created-with-systeme-io), [white label](https://systeme.io/white-label), dan [data yang dibagikan API-nya](https://developer.systeme.io/reference/api). systeme.io adalah merek dagang milik pemiliknya, dan OpenFunnel tidak berafiliasi dengannya.

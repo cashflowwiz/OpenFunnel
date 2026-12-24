@@ -1,5 +1,5 @@
 ---
-source: ad4f76d299
+source: bec7cfa397
 slug: checkout-order-bump
 title: Checkout con order bump, gratis e open source | OpenFunnel
 h1: Un checkout con gli order bump.
@@ -44,6 +44,7 @@ Chi ha comprato vede il tuo [upsell in un clic](/features/one-click-upsells), se
 - **PayPal.**
 - **IVA e imposte sulle vendite**, o fatture a nome della tua azienda.
 - **Una casella per accettare le tue condizioni** prima di pagare.
+- **Scorte e spese di spedizione.** Il checkout chiede l'indirizzo, e il tuo prezzo deve coprire la spedizione.
 - **Un promemoria** a chi ha scritto la sua email e se n'è andato.
 - **Schermate in altre lingue.** Quello che i tuoi clienti vedono intorno ai tuoi testi per ora è in inglese.
 

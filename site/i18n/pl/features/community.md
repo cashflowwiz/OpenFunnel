@@ -1,5 +1,5 @@
 ---
-source: 59895e7a79
+source: 2de05a3a5b
 slug: platforma-dla-spolecznosci
 title: Platforma dla społeczności i kursów, open source | OpenFunnel
 h1: Społeczność tuż obok twoich kursów.
@@ -74,4 +74,4 @@ Tak, [OpenSkool](https://github.com/cashflowwiz/OpenSkool). To ten sam program, 
 
 ### Czy mogę przenieść ludzi ze Skoola albo z Circle?
 
-Imiona i adresy e-mail zaimportujesz z pliku CSV, a potem wyślesz tym osobom link z zaproszeniem. Posty i komentarze zostają na starej platformie.
+Imiona i adresy e-mail zaimportujesz z pliku CSV, a potem wyślesz tym osobom link z zaproszeniem. Z [systeme.io](/compare/systeme-io) zamiast pliku wystarczy klucz, a członkowie wchodzą z tym samym adresem e-mail. Posty i komentarze zostają na starej platformie.
