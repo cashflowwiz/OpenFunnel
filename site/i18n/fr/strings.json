@@ -351,5 +351,6 @@
   "When you lose a dispute on one payment of a subscription, the subscription now ends. Before, your customer lost access and was still charged.": "Quand vous perdez un litige sur un paiement d'abonnement, l'abonnement s'arrête maintenant. Avant, le client perdait l'accès et restait débité.",
   "If you've lost one before, find that customer in *Sales*, then *Subscriptions*, and end what's still running.": "Si vous en avez déjà perdu un, cherchez ce client dans *Sales*, puis *Subscriptions*, et arrêtez ce qui court encore.",
   "While a dispute is open, the order now says that access is closed and that the subscription still runs.": "Tant qu'un litige est ouvert, la commande dit maintenant que l'accès est fermé et que l'abonnement court encore.",
-  "The box where you delete a course now tells you to end its subscriptions first.": "L'encadré où vous supprimez une formation vous dit maintenant d'arrêter d'abord ses abonnements."
+  "The box where you delete a course now tells you to end its subscriptions first.": "L'encadré où vous supprimez une formation vous dit maintenant d'arrêter d'abord ses abonnements.",
+  "Removing a product that opens every course, or the access an invitation link gave, now asks you first and says who loses it.": "Retirer un produit qui ouvre toutes les formations, ou les accès donnés par un lien d'invitation, demande maintenant confirmation et dit qui les perd."
 }

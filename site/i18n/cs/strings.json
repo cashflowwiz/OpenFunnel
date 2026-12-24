@@ -351,5 +351,6 @@
   "When you lose a dispute on one payment of a subscription, the subscription now ends. Before, your customer lost access and was still charged.": "Když prohrajete spor o jednu z plateb předplatného, předplatné teď skončí. Dřív zákazník přišel o přístup, ale peníze se mu strhávaly dál.",
   "If you've lost one before, find that customer in *Sales*, then *Subscriptions*, and end what's still running.": "Pokud jste už nějaký spor prohráli, najděte toho zákazníka v *Sales*, pak *Subscriptions*, a ukončete, co ještě běží.",
   "While a dispute is open, the order now says that access is closed and that the subscription still runs.": "Dokud spor trvá, objednávka teď ukazuje, že přístup je zavřený a předplatné běží dál.",
-  "The box where you delete a course now tells you to end its subscriptions first.": "Tam, kde mažete kurz, teď stojí, že máte nejdřív ukončit jeho předplatná."
+  "The box where you delete a course now tells you to end its subscriptions first.": "Tam, kde mažete kurz, teď stojí, že máte nejdřív ukončit jeho předplatná.",
+  "Removing a product that opens every course, or the access an invitation link gave, now asks you first and says who loses it.": "Když odeberete produkt, který otevírá všechny kurzy, nebo přístup z odkazu s pozvánkou, stránka se teď nejdřív zeptá a řekne, kdo o něj přijde."
 }

@@ -351,5 +351,6 @@
   "When you lose a dispute on one payment of a subscription, the subscription now ends. Before, your customer lost access and was still charged.": "サブスクの支払いに対するチャージバックが認められると、サブスクも終了するようになりました。以前は、お客様のアクセス権がなくなったあとも課金が続いていました。",
   "If you've lost one before, find that customer in *Sales*, then *Subscriptions*, and end what's still running.": "以前に認められたことがあるなら、*Sales*の*Subscriptions*でそのお客様を探し、まだ続いているものを終了してください。",
   "While a dispute is open, the order now says that access is closed and that the subscription still runs.": "チャージバックの結果が出るまで、注文には、アクセス権が停止中でサブスクは継続中であることが表示されるようになりました。",
-  "The box where you delete a course now tells you to end its subscriptions first.": "講座を削除する欄に、先にサブスクを終了するよう案内が表示されるようになりました。"
+  "The box where you delete a course now tells you to end its subscriptions first.": "講座を削除する欄に、先にサブスクを終了するよう案内が表示されるようになりました。",
+  "Removing a product that opens every course, or the access an invitation link gave, now asks you first and says who loses it.": "すべての講座を開く商品や、招待リンクで渡したアクセス権を取り消すとき、先に確認が表示され、誰がアクセスできなくなるかがわかるようになりました。"
 }

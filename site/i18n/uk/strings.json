@@ -351,5 +351,6 @@
   "When you lose a dispute on one payment of a subscription, the subscription now ends. Before, your customer lost access and was still charged.": "Якщо ви програли спір щодо одного з платежів за підписку, підписка тепер зупиняється. Раніше покупець втрачав доступ, а гроші далі списувалися.",
   "If you've lost one before, find that customer in *Sales*, then *Subscriptions*, and end what's still running.": "Якщо ви вже програвали спір, знайдіть цього покупця в *Sales*, потім *Subscriptions*, і зупиніть те, що ще діє.",
   "While a dispute is open, the order now says that access is closed and that the subscription still runs.": "Поки спір триває, у замовленні тепер зазначено, що доступ закрито, а підписка діє далі.",
-  "The box where you delete a course now tells you to end its subscriptions first.": "Там, де ви видаляєте курс, тепер сказано, що спершу треба зупинити його підписки."
+  "The box where you delete a course now tells you to end its subscriptions first.": "Там, де ви видаляєте курс, тепер сказано, що спершу треба зупинити його підписки.",
+  "Removing a product that opens every course, or the access an invitation link gave, now asks you first and says who loses it.": "Коли ви прибираєте продукт, що відкриває всі курси, або доступ за посиланням-запрошенням, сторінка тепер спершу питає і каже, хто його втратить."
 }
