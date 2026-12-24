@@ -1,5 +1,5 @@
 ---
-source: 94c937908a
+source: b855825291
 title: بديل ClickFunnels مجاني ومفتوح المصدر | OpenFunnel
 h1: مقارنة بين OpenFunnel وClickFunnels
 description: مقارنة بين OpenFunnel وClickFunnels: الباقات والحدود، وما يبدأ من 197 أو 297 دولارًا، وما يتفوق فيه كل منهما، وكيف تنقل جهات اتصالك.
@@ -44,7 +44,7 @@ from: ابتداءً من 97 دولارًا شهريًا
 | PayPal وضريبة المبيعات | ليس بعد | نعم |
 | عدة مواقع في حساب واحد | موقع واحد لكل تثبيت | 1 أو 5 أو 10 مساحات عمل |
 | واجهة برمجية عامة (API) | ليس بعد | ابتداءً من 197 دولارًا شهريًا |
-| واجهة بلغات أخرى | ليس بعد | صفحة الدفع، إن أعدت كتابة نصوصها |
+| واجهة بلغات أخرى | ليس بعد | اليابانية؛ وصفحة الدفع، إن أعدت كتابة نصوصها |
 
 ## كم تكلّف ClickFunnels
 
@@ -76,7 +76,7 @@ from: ابتداءً من 97 دولارًا شهريًا
 - **تذكيرات السلة المتروكة**، وتبنيها هناك في شكل أتمتة.
 - **أقماع المبيعات الجاهزة، وأقماع الندوات الإلكترونية، والمدونة.**
 - **عدة علامات تجارية في مكان واحد.** يدير OpenFunnel موقعًا واحدًا على نطاق واحد، فتحتاج العلامة الثانية إلى تثبيت ثانٍ.
-- **صفحة الدفع بلغات أخرى.** في OpenFunnel، ما يراه عملاؤك حول نصوصك بالإنجليزية في الوقت الحالي: صفحة تسجيل الدخول، وصفحة الدفع، والإيصالات، ومنطقة الأعضاء.
+- **واجهة بلغات أخرى.** في OpenFunnel، ما يراه عملاؤك حول نصوصك بالإنجليزية في الوقت الحالي: صفحة تسجيل الدخول، وصفحة الدفع، والإيصالات، ومنطقة الأعضاء.
 - **فريق دعم** وخوادم لا تشغل بالك بها.
 
 ## كيف تنتقل من ClickFunnels
@@ -108,4 +108,4 @@ from: ابتداءً من 97 دولارًا شهريًا
 
 ## المصادر
 
-صفحات ClickFunnels نفسها، كما قرأناها يومي 19 و24 ديسمبر 2026: [الأسعار](https://www.clickfunnels.com/pricing)، و[صفحة الدفع](https://support.myclickfunnels.com/docs/checkout-enable-users-to-complete-their-purchase/)، و[الباقات والحدود](https://support.myclickfunnels.com/docs/clickfunnels-pricing)، و[برنامج التسويق بالعمولة](https://support.myclickfunnels.com/docs/affiliate-center-create-your-affiliate-program-in-clickfunnels)، و[المدفوعات](https://support.myclickfunnels.com/docs/accepting-payments-introduction-to-payments-ai)، و[تصدير جهات الاتصال](https://support.myclickfunnels.com/docs/contacts-how-to-export-contacts)، و[الإلغاء](https://support.myclickfunnels.com/docs/billing-cancel-a-clickfunnels-account). واسم ClickFunnels علامة تجارية مملوكة لصاحبها، ولا صلة بينها وبين OpenFunnel.
+صفحات ClickFunnels نفسها، كما قرأناها يومي 19 و24 ديسمبر 2026: [الأسعار](https://www.clickfunnels.com/pricing)، و[صفحة الدفع](https://support.myclickfunnels.com/docs/checkout-enable-users-to-complete-their-purchase/)، و[اللغات](https://support.myclickfunnels.com/docs/navigating-the-teams-dashboard/)، و[الباقات والحدود](https://support.myclickfunnels.com/docs/clickfunnels-pricing)، و[برنامج التسويق بالعمولة](https://support.myclickfunnels.com/docs/affiliate-center-create-your-affiliate-program-in-clickfunnels)، و[المدفوعات](https://support.myclickfunnels.com/docs/accepting-payments-introduction-to-payments-ai)، و[تصدير جهات الاتصال](https://support.myclickfunnels.com/docs/contacts-how-to-export-contacts)، و[الإلغاء](https://support.myclickfunnels.com/docs/billing-cancel-a-clickfunnels-account). واسم ClickFunnels علامة تجارية مملوكة لصاحبها، ولا صلة بينها وبين OpenFunnel.

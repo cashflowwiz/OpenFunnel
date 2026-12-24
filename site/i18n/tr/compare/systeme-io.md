@@ -1,5 +1,5 @@
 ---
-source: a4838e5183
+source: 4da9dc9984
 title: systeme.io alternatifi: açık kaynak ve ücretsiz | OpenFunnel
 h1: OpenFunnel ve systeme.io karşılaştırması
 description: OpenFunnel ve systeme.io yan yana: ücretsiz paket nerede bitiyor, kişi sayısına göre gerçek maliyet ne, hesabınızı OpenFunnel'a nasıl taşırsınız.
@@ -47,7 +47,7 @@ Bu sitede karşılaştırılan on bir platformdan yalnızca systeme.io'nun ücre
 | Sertifika | Henüz yok | Var |
 | Kayıttan webinar | Henüz yok | Ayda 47 $'dan itibaren |
 | Avrupa KDV'si | Henüz yok | Dijital ürünlere eklenir |
-| Başka dillerde arayüz | Henüz yok | Kurslarda |
+| Başka dillerde arayüz | Henüz yok | Var; site, kurs ve öğrenci bazında |
 
 ## Ücretsiz paket nerede bitiyor
 
@@ -91,7 +91,7 @@ Yani 5.000 kişiye kadar systeme.io daha ucuz. 10.000 kişide ikisi birbirine ya
 - Orada her pakette olan **randevu takvimi, A/B testleri ve blog**.
 - **Kayıttan webinar**, orada ayda 47 $'dan itibaren.
 - **Sertifikalar ve zamana yayılan dersler.**
-- **Başka dillerde kurs ekranları.** OpenFunnel'da müşterilerinizin sizin metinlerinizin dışında gördükleri şimdilik İngilizce: giriş sayfası, ödeme sayfası, makbuzlar ve üye alanı.
+- **Başka dillerde arayüz.** OpenFunnel'da müşterilerinizin sizin metinlerinizin dışında gördükleri şimdilik İngilizce: giriş sayfası, ödeme sayfası, makbuzlar ve üye alanı.
 - Avrupa'da satılan dijital ürünlere kendiliğinden eklenen **KDV**.
 - **Geçişi sizin için ücretsiz yapan bir ekip**, yıllık paketlerde ya da 97 $'lık pakette.
 
@@ -158,4 +158,4 @@ Hayır. Bir kursun tamamına erişimi olanlar, aynı e-posta adresiyle girince k
 
 ## Kaynaklar
 
-systeme.io'nun kendi sayfaları, erişim tarihleri 19 ve 24 Aralık 2026: [fiyatlar ve sınırlar](https://systeme.io/pricing), [satış sınırını içeren koşullar](https://systeme.io/terms-and-conditions), [sınır aşılınca ne olduğu](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted), [kişileri dışa aktarma](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list), [iadeler](https://help.systeme.io/article/259-how-to-refund-a-customer), [sertifikalar](https://help.systeme.io/article/3031-how-to-provide-your-students-with-a-certificate-of-completion), [zamana yayılan dersler](https://help.systeme.io/article/301-what-is-the-difference-between-full-drip-content-access-and-partial-access-type), [kurs ayarları](https://help.systeme.io/article/275-how-to-manage-your-course-settings-and-theme), [beyaz etiket](https://systeme.io/white-label) ve [API'sinin paylaştıkları](https://developer.systeme.io/reference/api). systeme.io, sahibinin ticari markasıdır; OpenFunnel'ın onunla bir bağlantısı yoktur.
+systeme.io'nun kendi sayfaları, erişim tarihleri 19 ve 24 Aralık 2026: [fiyatlar ve sınırlar](https://systeme.io/pricing), [satış sınırını içeren koşullar](https://systeme.io/terms-and-conditions), [sınır aşılınca ne olduğu](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted), [kişileri dışa aktarma](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list), [iadeler](https://help.systeme.io/article/259-how-to-refund-a-customer), [sertifikalar](https://help.systeme.io/article/3031-how-to-provide-your-students-with-a-certificate-of-completion), [zamana yayılan dersler](https://help.systeme.io/article/301-what-is-the-difference-between-full-drip-content-access-and-partial-access-type), [kurs ayarları](https://help.systeme.io/article/275-how-to-manage-your-course-settings-and-theme), [diller](https://help.systeme.io/article/4526-how-to-create-a-website), [beyaz etiket](https://systeme.io/white-label) ve [API'sinin paylaştıkları](https://developer.systeme.io/reference/api). systeme.io, sahibinin ticari markasıdır; OpenFunnel'ın onunla bir bağlantısı yoktur.

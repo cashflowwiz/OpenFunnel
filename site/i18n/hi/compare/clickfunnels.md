@@ -1,5 +1,5 @@
 ---
-source: 94c937908a
+source: b855825291
 title: ClickFunnels का मुफ़्त ओपन सोर्स विकल्प | OpenFunnel
 h1: OpenFunnel vs ClickFunnels
 description: OpenFunnel और ClickFunnels आमने-सामने: प्लान और लिमिट, $197 या $297 से क्या शुरू होता है, कौन किस काम में बेहतर है, और अपने कॉन्टैक्ट कैसे शिफ़्ट करें।
@@ -44,7 +44,7 @@ ClickFunnels आपको फ़नल, चेकआउट, ईमेल और 
 | PayPal और सेल्स टैक्स | अभी नहीं | हाँ |
 | एक अकाउंट में कई साइट | एक इंस्टॉलेशन पर एक साइट | 1, 5 या 10 वर्कस्पेस |
 | पब्लिक API | अभी नहीं | $197 महीने वाले प्लान से |
-| दूसरी भाषाओं में स्क्रीन | अभी नहीं | चेकआउट, अगर आप उसका टेक्स्ट ख़ुद बदलें |
+| दूसरी भाषाओं में स्क्रीन | अभी नहीं | जापानी; चेकआउट, अगर आप उसका टेक्स्ट ख़ुद बदलें |
 
 ## ClickFunnels का खर्च कितना है
 
@@ -76,7 +76,7 @@ OpenFunnel वाले कॉलम में उसे चलाने का 
 - **अधूरे छोड़े गए कार्ट के रिमाइंडर**, जिन्हें आप वहाँ ऑटोमेशन से बनाते हैं।
 - **रेडीमेड फ़नल, वेबिनार फ़नल और ब्लॉग।**
 - **एक ही जगह कई ब्रांड।** OpenFunnel एक डोमेन पर एक साइट चलाता है, इसलिए दूसरे ब्रांड के लिए दूसरा इंस्टॉलेशन चाहिए।
-- **दूसरी भाषाओं में चेकआउट।** OpenFunnel में आपके लिखे टेक्स्ट को छोड़कर आपके ग्राहकों को जो कुछ दिखता है, वह फ़िलहाल अंग्रेज़ी में है: लॉग इन पेज, चेकआउट, रसीद और मेंबर्स एरिया।
+- **दूसरी भाषाओं में स्क्रीन।** OpenFunnel में आपके लिखे टेक्स्ट को छोड़कर आपके ग्राहकों को जो कुछ दिखता है, वह फ़िलहाल अंग्रेज़ी में है: लॉग इन पेज, चेकआउट, रसीद और मेंबर्स एरिया।
 - **सपोर्ट टीम**, और ऐसे सर्वर जिनकी चिंता आपको नहीं करनी पड़ती।
 
 ## ClickFunnels से कैसे शिफ़्ट करें
@@ -108,4 +108,4 @@ OpenFunnel वाले कॉलम में उसे चलाने का 
 
 ## स्रोत
 
-ClickFunnels के अपने पेज, जो 19 और 24 दिसंबर 2026 को देखे गए: [प्राइसिंग](https://www.clickfunnels.com/pricing), [चेकआउट](https://support.myclickfunnels.com/docs/checkout-enable-users-to-complete-their-purchase/), [प्लान और लिमिट](https://support.myclickfunnels.com/docs/clickfunnels-pricing), [एफ़िलिएट प्रोग्राम](https://support.myclickfunnels.com/docs/affiliate-center-create-your-affiliate-program-in-clickfunnels), [पेमेंट](https://support.myclickfunnels.com/docs/accepting-payments-introduction-to-payments-ai), [कॉन्टैक्ट एक्सपोर्ट करना](https://support.myclickfunnels.com/docs/contacts-how-to-export-contacts) और [कैंसिल करना](https://support.myclickfunnels.com/docs/billing-cancel-a-clickfunnels-account)। ClickFunnels अपने मालिक का ट्रेडमार्क है, और OpenFunnel का उससे कोई संबंध नहीं है।
+ClickFunnels के अपने पेज, जो 19 और 24 दिसंबर 2026 को देखे गए: [प्राइसिंग](https://www.clickfunnels.com/pricing), [चेकआउट](https://support.myclickfunnels.com/docs/checkout-enable-users-to-complete-their-purchase/), [भाषाएँ](https://support.myclickfunnels.com/docs/navigating-the-teams-dashboard/), [प्लान और लिमिट](https://support.myclickfunnels.com/docs/clickfunnels-pricing), [एफ़िलिएट प्रोग्राम](https://support.myclickfunnels.com/docs/affiliate-center-create-your-affiliate-program-in-clickfunnels), [पेमेंट](https://support.myclickfunnels.com/docs/accepting-payments-introduction-to-payments-ai), [कॉन्टैक्ट एक्सपोर्ट करना](https://support.myclickfunnels.com/docs/contacts-how-to-export-contacts) और [कैंसिल करना](https://support.myclickfunnels.com/docs/billing-cancel-a-clickfunnels-account)। ClickFunnels अपने मालिक का ट्रेडमार्क है, और OpenFunnel का उससे कोई संबंध नहीं है।

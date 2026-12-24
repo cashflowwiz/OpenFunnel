@@ -1,5 +1,5 @@
 ---
-source: 94c937908a
+source: b855825291
 title: Alternativa ke ClickFunnels, zdarma a open source | OpenFunnel
 h1: OpenFunnel vs. ClickFunnels
 description: Srovnání OpenFunnelu a ClickFunnels: tarify a limity, co začíná až na 197 nebo 297 USD, v čem je kdo lepší a jak si přenést kontakty.
@@ -44,7 +44,7 @@ ClickFunnels vám trychtýře, pokladnu, e-maily a kurzy pronajímá od 97 USD m
 | PayPal a daň z prodeje | Zatím ne | Ano |
 | Víc webů v jednom účtu | Jeden web na instalaci | 1, 5 nebo 10 pracovních prostorů |
 | Veřejné API | Zatím ne | Od 197 USD měsíčně |
-| Rozhraní v jiných jazycích | Zatím ne | Pokladna, pokud přepíšete její texty |
+| Rozhraní v jiných jazycích | Zatím ne | Japonština; pokladna, pokud přepíšete její texty |
 
 ## Kolik stojí ClickFunnels
 
@@ -76,7 +76,7 @@ Podíl z prodejů si nebere ani jeden. Payments AI, vlastní platební služba C
 - **Připomínky opuštěných košíků**, které si tam sestavíte jako automatizaci.
 - **Hotové trychtýře, webinářové trychtýře a blog.**
 - **Víc značek na jednom místě.** Na OpenFunnelu běží jeden web na jedné doméně, takže druhá značka potřebuje druhou instalaci.
-- **Pokladnu v jiných jazycích.** V OpenFunnelu je to, co zákazníci vidí kolem vašich textů, zatím v angličtině: přihlašovací stránka, pokladna, potvrzení o platbě a členská sekce.
+- **Rozhraní v jiných jazycích.** V OpenFunnelu je to, co zákazníci vidí kolem vašich textů, zatím v angličtině: přihlašovací stránka, pokladna, potvrzení o platbě a členská sekce.
 - **Tým podpory** a servery, na které nemusíte myslet.
 
 ## Jak přejít z ClickFunnels
@@ -108,4 +108,4 @@ Umí toho méně, takže se toho ani nemusíte tolik učit. ClickFunnels má ví
 
 ## Zdroje
 
-Oficiální stránky ClickFunnels, stav k 19. a 24. prosinci 2026: [ceník](https://www.clickfunnels.com/pricing), [pokladna](https://support.myclickfunnels.com/docs/checkout-enable-users-to-complete-their-purchase/), [tarify a limity](https://support.myclickfunnels.com/docs/clickfunnels-pricing), [affiliate program](https://support.myclickfunnels.com/docs/affiliate-center-create-your-affiliate-program-in-clickfunnels), [platby](https://support.myclickfunnels.com/docs/accepting-payments-introduction-to-payments-ai), [export kontaktů](https://support.myclickfunnels.com/docs/contacts-how-to-export-contacts) a [zrušení účtu](https://support.myclickfunnels.com/docs/billing-cancel-a-clickfunnels-account). ClickFunnels je ochranná známka svého vlastníka a OpenFunnel s ním není nijak spojený.
+Oficiální stránky ClickFunnels, stav k 19. a 24. prosinci 2026: [ceník](https://www.clickfunnels.com/pricing), [pokladna](https://support.myclickfunnels.com/docs/checkout-enable-users-to-complete-their-purchase/), [jazyky](https://support.myclickfunnels.com/docs/navigating-the-teams-dashboard/), [tarify a limity](https://support.myclickfunnels.com/docs/clickfunnels-pricing), [affiliate program](https://support.myclickfunnels.com/docs/affiliate-center-create-your-affiliate-program-in-clickfunnels), [platby](https://support.myclickfunnels.com/docs/accepting-payments-introduction-to-payments-ai), [export kontaktů](https://support.myclickfunnels.com/docs/contacts-how-to-export-contacts) a [zrušení účtu](https://support.myclickfunnels.com/docs/billing-cancel-a-clickfunnels-account). ClickFunnels je ochranná známka svého vlastníka a OpenFunnel s ním není nijak spojený.

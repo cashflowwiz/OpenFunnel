@@ -1,5 +1,5 @@
 ---
-source: a4838e5183
+source: 4da9dc9984
 title: بديل systeme.io مجاني ومفتوح المصدر | OpenFunnel
 h1: مقارنة بين OpenFunnel وsysteme.io
 description: مقارنة بين OpenFunnel وsysteme.io: حدود الباقة المجانية، والتكلفة الحقيقية حسب عدد جهات الاتصال، وكيف تنقل حسابك معك.
@@ -47,7 +47,7 @@ from: مجاني، ثم من 17 إلى 97 دولارًا شهريًا
 | الشهادات | ليس بعد | نعم |
 | الندوات الإلكترونية المسجّلة | ليس بعد | ابتداءً من 47 دولارًا شهريًا |
 | ضريبة القيمة المضافة الأوروبية | ليس بعد | تُضاف إلى المنتجات الرقمية |
-| واجهة بلغات أخرى | ليس بعد | في الدورات |
+| واجهة بلغات أخرى | ليس بعد | نعم، لكل موقع ودورة وطالب |
 
 ## حدود الباقة المجانية
 
@@ -91,7 +91,7 @@ from: مجاني، ثم من 17 إلى 97 دولارًا شهريًا
 - **تقويم الحجوزات واختبارات A/B والمدونة**، وهي موجودة في كل باقاتها.
 - **الندوات الإلكترونية المسجّلة**، ابتداءً من 47 دولارًا شهريًا.
 - **الشهادات، والدروس التي تُفتح تدريجيًا.**
-- **شاشات الدورات بلغات أخرى.** في OpenFunnel، ما يراه عملاؤك حول نصوصك بالإنجليزية في الوقت الحالي: صفحة تسجيل الدخول، وصفحة الدفع، والإيصالات، ومنطقة الأعضاء.
+- **واجهة بلغات أخرى.** في OpenFunnel، ما يراه عملاؤك حول نصوصك بالإنجليزية في الوقت الحالي: صفحة تسجيل الدخول، وصفحة الدفع، والإيصالات، ومنطقة الأعضاء.
 - **ضريبة القيمة المضافة**، وتُضاف تلقائيًا إلى المنتجات الرقمية التي تُباع في أوروبا.
 - **فريق ينقل أعمالك مجانًا**، مع باقة سنوية أو مع باقة 97 دولارًا.
 
@@ -158,4 +158,4 @@ from: مجاني، ثم من 17 إلى 97 دولارًا شهريًا
 
 ## المصادر
 
-صفحات systeme.io نفسها، كما قرأناها يومي 19 و24 ديسمبر 2026: [الأسعار والحدود](https://systeme.io/pricing)، و[الشروط، ومنها سقف المبيعات](https://systeme.io/terms-and-conditions)، و[ما يحدث عند تجاوز أحد الحدود](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted)، و[تصدير جهات الاتصال](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list)، و[الاسترداد](https://help.systeme.io/article/259-how-to-refund-a-customer)، و[الشهادات](https://help.systeme.io/article/3031-how-to-provide-your-students-with-a-certificate-of-completion)، و[الدروس التي تُفتح تدريجيًا](https://help.systeme.io/article/301-what-is-the-difference-between-full-drip-content-access-and-partial-access-type)، و[إعدادات الدورة](https://help.systeme.io/article/275-how-to-manage-your-course-settings-and-theme)، و[البيع بعلامتك التجارية](https://systeme.io/white-label)، و[ما تتيحه واجهتها البرمجية (API)](https://developer.systeme.io/reference/api). واسم systeme.io علامة تجارية مملوكة لصاحبها، ولا صلة بينها وبين OpenFunnel.
+صفحات systeme.io نفسها، كما قرأناها يومي 19 و24 ديسمبر 2026: [الأسعار والحدود](https://systeme.io/pricing)، و[الشروط، ومنها سقف المبيعات](https://systeme.io/terms-and-conditions)، و[ما يحدث عند تجاوز أحد الحدود](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted)، و[تصدير جهات الاتصال](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list)، و[الاسترداد](https://help.systeme.io/article/259-how-to-refund-a-customer)، و[الشهادات](https://help.systeme.io/article/3031-how-to-provide-your-students-with-a-certificate-of-completion)، و[الدروس التي تُفتح تدريجيًا](https://help.systeme.io/article/301-what-is-the-difference-between-full-drip-content-access-and-partial-access-type)، و[إعدادات الدورة](https://help.systeme.io/article/275-how-to-manage-your-course-settings-and-theme)، و[اللغات](https://help.systeme.io/article/4526-how-to-create-a-website)، و[البيع بعلامتك التجارية](https://systeme.io/white-label)، و[ما تتيحه واجهتها البرمجية (API)](https://developer.systeme.io/reference/api). واسم systeme.io علامة تجارية مملوكة لصاحبها، ولا صلة بينها وبين OpenFunnel.

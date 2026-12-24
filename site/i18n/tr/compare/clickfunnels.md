@@ -1,5 +1,5 @@
 ---
-source: 94c937908a
+source: b855825291
 title: ClickFunnels alternatifi: ücretsiz, açık kaynak | OpenFunnel
 h1: OpenFunnel ve ClickFunnels karşılaştırması
 description: OpenFunnel ve ClickFunnels yan yana: paketler ve sınırlar, 197 $ ya da 297 $'dan başlayan özellikler, hangisi neyi daha iyi yapıyor, kişilerinizi nasıl taşırsınız.
@@ -44,7 +44,7 @@ ClickFunnels size satış hunisi, ödeme sayfası, e-posta ve kursları ayda 97 
 | PayPal ve satış vergisi | Henüz yok | Var |
 | Tek hesapta birkaç site | Kurulum başına bir site | 1, 5 veya 10 çalışma alanı |
 | Herkese açık API | Henüz yok | Ayda 197 $'dan itibaren |
-| Başka dillerde arayüz | Henüz yok | Ödeme sayfası, metinlerini siz değiştirirseniz |
+| Başka dillerde arayüz | Henüz yok | Japonca; metinlerini siz değiştirirseniz ödeme sayfası |
 
 ## ClickFunnels fiyatları
 
@@ -76,7 +76,7 @@ OpenFunnel sütunu, yazılımı çalıştırmanın maliyetini gösteriyor: [Extr
 - **Terk edilmiş sepet hatırlatmaları**, orada otomasyonla kuruluyor.
 - **Hazır huniler, webinar hunileri ve blog.**
 - **Tek yerde birkaç marka.** OpenFunnel tek alan adında tek site çalıştırır, ikinci marka için ikinci bir kurulum gerekir.
-- **Başka dillerde ödeme sayfası.** OpenFunnel'da müşterilerinizin sizin metinlerinizin dışında gördükleri şimdilik İngilizce: giriş sayfası, ödeme sayfası, makbuzlar ve üye alanı.
+- **Başka dillerde arayüz.** OpenFunnel'da müşterilerinizin sizin metinlerinizin dışında gördükleri şimdilik İngilizce: giriş sayfası, ödeme sayfası, makbuzlar ve üye alanı.
 - **Bir destek ekibi** ve sizi hiç uğraştırmayan sunucular.
 
 ## ClickFunnels'tan nasıl geçersiniz
@@ -108,4 +108,4 @@ Daha az şey yapıyor, o yüzden öğrenecek şey de daha az. ClickFunnels'ta da
 
 ## Kaynaklar
 
-ClickFunnels'ın kendi sayfaları, erişim tarihleri 19 ve 24 Aralık 2026: [fiyatlar](https://www.clickfunnels.com/pricing), [ödeme sayfası](https://support.myclickfunnels.com/docs/checkout-enable-users-to-complete-their-purchase/), [paketler ve sınırlar](https://support.myclickfunnels.com/docs/clickfunnels-pricing), [affiliate programı](https://support.myclickfunnels.com/docs/affiliate-center-create-your-affiliate-program-in-clickfunnels), [ödemeler](https://support.myclickfunnels.com/docs/accepting-payments-introduction-to-payments-ai), [kişileri dışa aktarma](https://support.myclickfunnels.com/docs/contacts-how-to-export-contacts) ve [iptal](https://support.myclickfunnels.com/docs/billing-cancel-a-clickfunnels-account). ClickFunnels, sahibinin ticari markasıdır; OpenFunnel'ın onunla bir bağlantısı yoktur.
+ClickFunnels'ın kendi sayfaları, erişim tarihleri 19 ve 24 Aralık 2026: [fiyatlar](https://www.clickfunnels.com/pricing), [ödeme sayfası](https://support.myclickfunnels.com/docs/checkout-enable-users-to-complete-their-purchase/), [diller](https://support.myclickfunnels.com/docs/navigating-the-teams-dashboard/), [paketler ve sınırlar](https://support.myclickfunnels.com/docs/clickfunnels-pricing), [affiliate programı](https://support.myclickfunnels.com/docs/affiliate-center-create-your-affiliate-program-in-clickfunnels), [ödemeler](https://support.myclickfunnels.com/docs/accepting-payments-introduction-to-payments-ai), [kişileri dışa aktarma](https://support.myclickfunnels.com/docs/contacts-how-to-export-contacts) ve [iptal](https://support.myclickfunnels.com/docs/billing-cancel-a-clickfunnels-account). ClickFunnels, sahibinin ticari markasıdır; OpenFunnel'ın onunla bir bağlantısı yoktur.

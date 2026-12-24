@@ -1,5 +1,5 @@
 ---
-source: 94c937908a
+source: b855825291
 title: Phần mềm thay thế ClickFunnels miễn phí, mã nguồn mở | OpenFunnel
 h1: So sánh OpenFunnel và ClickFunnels
 description: OpenFunnel và ClickFunnels đặt cạnh nhau: các gói và giới hạn, những gì chỉ có từ 197 hoặc 297 USD, mỗi bên mạnh ở đâu, và cách chuyển danh sách liên hệ.
@@ -44,7 +44,7 @@ ClickFunnels cho bạn thuê phễu, trang thanh toán, email và khóa học, t
 | PayPal và thuế bán hàng | Chưa có | Có |
 | Nhiều website trong một tài khoản | Mỗi bản cài đặt một website | 1, 5 hoặc 10 workspace |
 | API công khai | Chưa có | Từ 197 USD/tháng |
-| Giao diện bằng ngôn ngữ khác | Chưa có | Trang thanh toán, nếu bạn tự viết lại chữ |
+| Giao diện bằng ngôn ngữ khác | Chưa có | Tiếng Nhật; trang thanh toán, nếu bạn tự viết lại chữ |
 
 ## ClickFunnels giá bao nhiêu
 
@@ -76,7 +76,7 @@ Không bên nào lấy phần trăm doanh thu của bạn. Payments AI, dịch v
 - **Lời nhắc cho khách bỏ quên giỏ hàng**, bên đó bạn dựng bằng một kịch bản tự động.
 - **Phễu dựng sẵn, phễu webinar và blog.**
 - **Nhiều thương hiệu ở một chỗ.** OpenFunnel chạy một website trên một tên miền, nên thương hiệu thứ hai cần một bản cài đặt thứ hai.
-- **Trang thanh toán bằng ngôn ngữ khác.** Trong OpenFunnel, những gì khách hàng thấy xung quanh nội dung của bạn hiện chỉ có tiếng Anh: trang đăng nhập, trang thanh toán, biên nhận và khu vực thành viên.
+- **Giao diện bằng ngôn ngữ khác.** Trong OpenFunnel, những gì khách hàng thấy xung quanh nội dung của bạn hiện chỉ có tiếng Anh: trang đăng nhập, trang thanh toán, biên nhận và khu vực thành viên.
 - **Đội ngũ hỗ trợ** và những máy chủ bạn không phải bận tâm.
 
 ## Cách chuyển từ ClickFunnels sang
@@ -108,4 +108,4 @@ OpenFunnel làm ít việc hơn, nên cũng ít thứ phải học hơn. ClickFu
 
 ## Nguồn tham khảo
 
-Trang của chính ClickFunnels, truy cập ngày 19 và 24/12/2026: [bảng giá](https://www.clickfunnels.com/pricing), [trang thanh toán](https://support.myclickfunnels.com/docs/checkout-enable-users-to-complete-their-purchase/), [các gói và giới hạn](https://support.myclickfunnels.com/docs/clickfunnels-pricing), [chương trình affiliate](https://support.myclickfunnels.com/docs/affiliate-center-create-your-affiliate-program-in-clickfunnels), [thanh toán](https://support.myclickfunnels.com/docs/accepting-payments-introduction-to-payments-ai), [xuất danh sách liên hệ](https://support.myclickfunnels.com/docs/contacts-how-to-export-contacts) và [hủy tài khoản](https://support.myclickfunnels.com/docs/billing-cancel-a-clickfunnels-account). ClickFunnels là nhãn hiệu của chủ sở hữu tương ứng, và OpenFunnel không liên quan gì đến họ.
+Trang của chính ClickFunnels, truy cập ngày 19 và 24/12/2026: [bảng giá](https://www.clickfunnels.com/pricing), [trang thanh toán](https://support.myclickfunnels.com/docs/checkout-enable-users-to-complete-their-purchase/), [ngôn ngữ](https://support.myclickfunnels.com/docs/navigating-the-teams-dashboard/), [các gói và giới hạn](https://support.myclickfunnels.com/docs/clickfunnels-pricing), [chương trình affiliate](https://support.myclickfunnels.com/docs/affiliate-center-create-your-affiliate-program-in-clickfunnels), [thanh toán](https://support.myclickfunnels.com/docs/accepting-payments-introduction-to-payments-ai), [xuất danh sách liên hệ](https://support.myclickfunnels.com/docs/contacts-how-to-export-contacts) và [hủy tài khoản](https://support.myclickfunnels.com/docs/billing-cancel-a-clickfunnels-account). ClickFunnels là nhãn hiệu của chủ sở hữu tương ứng, và OpenFunnel không liên quan gì đến họ.

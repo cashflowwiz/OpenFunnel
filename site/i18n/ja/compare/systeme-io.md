@@ -1,5 +1,5 @@
 ---
-source: a4838e5183
+source: 4da9dc9984
 title: systeme.ioの代替、無料のオープンソース | OpenFunnel
 h1: OpenFunnelとsysteme.ioの比較
 description: OpenFunnelとsysteme.ioを並べて比較。無料プランの上限、コンタクト数ごとの実際の費用、アカウントを引き継ぐ方法をまとめました。
@@ -47,7 +47,7 @@ from: 無料、有料プランは月額17〜97ドル
 | 修了証 | 未対応 | あり |
 | 録画ウェビナー | 未対応 | 月額47ドルから |
 | 欧州のVAT（付加価値税） | 未対応 | デジタル商品に加算 |
-| 英語以外の画面表示 | 未対応 | 講座で対応 |
+| 英語以外の画面表示 | 未対応 | あり（サイト、講座、受講生ごと） |
 
 ## 無料プランの上限
 
@@ -91,7 +91,7 @@ OpenFunnelの金額には、動かすのに必要なものをすべて入れて�
 - **予約カレンダー、A/Bテスト、ブログ**。systeme.ioでは全プランで使えます。
 - **録画ウェビナー**。月額47ドルから使えます。
 - **修了証、レッスンの段階公開**
-- **英語以外の講座画面**。OpenFunnelでは今のところ、お客様が見る画面のうち、自分で書いた文章以外は英語です。ログインページ、決済ページ、購入明細、会員サイトがそうです。
+- **英語以外の画面表示**。OpenFunnelでは今のところ、お客様が見る画面のうち、自分で書いた文章以外は英語です。ログインページ、決済ページ、購入明細、会員サイトがそうです。
 - **VAT**の自動計算。欧州で売るデジタル商品に加算されます。
 - **無料で移行を代行するチーム**。年払いか、97ドルのプランで利用できます。
 
@@ -158,4 +158,4 @@ systeme.ioでは、どのプランでも、ほかのツールと連携するた�
 
 ## 出典
 
-systeme.ioの公式ページを、2026年12月19日と24日に確認しました。[料金と上限](https://systeme.io/pricing)、[売上の上限を含む利用規約](https://systeme.io/terms-and-conditions)、[上限を超えた場合](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted)、[コンタクトの書き出し](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list)、[返金](https://help.systeme.io/article/259-how-to-refund-a-customer)、[修了証](https://help.systeme.io/article/3031-how-to-provide-your-students-with-a-certificate-of-completion)、[レッスンの段階公開](https://help.systeme.io/article/301-what-is-the-difference-between-full-drip-content-access-and-partial-access-type)、[講座の設定](https://help.systeme.io/article/275-how-to-manage-your-course-settings-and-theme)、[ホワイトラベル](https://systeme.io/white-label)、[APIで取得できるデータ](https://developer.systeme.io/reference/api)。systeme.ioは権利者の商標です。OpenFunnelとは関係ありません。
+systeme.ioの公式ページを、2026年12月19日と24日に確認しました。[料金と上限](https://systeme.io/pricing)、[売上の上限を含む利用規約](https://systeme.io/terms-and-conditions)、[上限を超えた場合](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted)、[コンタクトの書き出し](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list)、[返金](https://help.systeme.io/article/259-how-to-refund-a-customer)、[修了証](https://help.systeme.io/article/3031-how-to-provide-your-students-with-a-certificate-of-completion)、[レッスンの段階公開](https://help.systeme.io/article/301-what-is-the-difference-between-full-drip-content-access-and-partial-access-type)、[講座の設定](https://help.systeme.io/article/275-how-to-manage-your-course-settings-and-theme)、[対応言語](https://help.systeme.io/article/4526-how-to-create-a-website)、[ホワイトラベル](https://systeme.io/white-label)、[APIで取得できるデータ](https://developer.systeme.io/reference/api)。systeme.ioは権利者の商標です。OpenFunnelとは関係ありません。

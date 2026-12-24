@@ -1,5 +1,5 @@
 ---
-source: a4838e5183
+source: 4da9dc9984
 title: Alternativa k systeme.io, open source a zdarma | OpenFunnel
 h1: OpenFunnel vs. systeme.io
 description: Srovnání OpenFunnelu a systeme.io: kde končí bezplatný tarif, kolik co opravdu stojí podle počtu kontaktů a jak si přenést svůj účet.
@@ -47,7 +47,7 @@ Z jedenácti platforem, které na tomto webu srovnáváme, má bezplatný tarif 
 | Certifikáty | Zatím ne | Ano |
 | Webináře ze záznamu | Zatím ne | Od 47 USD měsíčně |
 | Evropská DPH | Zatím ne | Připočítává se k digitálním produktům |
-| Rozhraní v jiných jazycích | Zatím ne | U kurzů |
+| Rozhraní v jiných jazycích | Zatím ne | Ano, podle webu, kurzu i studenta |
 
 ## Kde končí bezplatný tarif
 
@@ -91,7 +91,7 @@ Do 5 000 kontaktů tedy vyjde levněji systeme.io. U 10 000 jsou na tom oba podo
 - **Rezervační kalendář, A/B testy a blog**, které jsou v každém tarifu.
 - **Webináře ze záznamu**, od 47 USD měsíčně.
 - **Certifikáty a postupné uvolňování lekcí.**
-- **Obrazovky kurzů v jiných jazycích.** V OpenFunnelu je to, co zákazníci vidí kolem vašich textů, zatím v angličtině: přihlašovací stránka, pokladna, potvrzení o platbě a členská sekce.
+- **Rozhraní v jiných jazycích.** V OpenFunnelu je to, co zákazníci vidí kolem vašich textů, zatím v angličtině: přihlašovací stránka, pokladna, potvrzení o platbě a členská sekce.
 - **DPH**, která se k digitálním produktům prodaným v Evropě připočítá sama.
 - **Tým, který vás zdarma přestěhuje**, s ročním tarifem nebo s tím za 97 USD.
 
@@ -158,4 +158,4 @@ Ne. Kdo má celý kurz, najde ho na vašem novém webu pod stejnou e-mailovou ad
 
 ## Zdroje
 
-Oficiální stránky systeme.io, stav k 19. a 24. prosinci 2026: [ceny a limity](https://systeme.io/pricing), [podmínky se stropem na prodeje](https://systeme.io/terms-and-conditions), [co se stane po překročení limitu](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted), [export kontaktů](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list), [vracení peněz](https://help.systeme.io/article/259-how-to-refund-a-customer), [certifikáty](https://help.systeme.io/article/3031-how-to-provide-your-students-with-a-certificate-of-completion), [postupné uvolňování lekcí](https://help.systeme.io/article/301-what-is-the-difference-between-full-drip-content-access-and-partial-access-type), [nastavení kurzu](https://help.systeme.io/article/275-how-to-manage-your-course-settings-and-theme), [white label](https://systeme.io/white-label) a [co sdílí přes API](https://developer.systeme.io/reference/api). systeme.io je ochranná známka svého vlastníka a OpenFunnel s ním není nijak spojený.
+Oficiální stránky systeme.io, stav k 19. a 24. prosinci 2026: [ceny a limity](https://systeme.io/pricing), [podmínky se stropem na prodeje](https://systeme.io/terms-and-conditions), [co se stane po překročení limitu](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted), [export kontaktů](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list), [vracení peněz](https://help.systeme.io/article/259-how-to-refund-a-customer), [certifikáty](https://help.systeme.io/article/3031-how-to-provide-your-students-with-a-certificate-of-completion), [postupné uvolňování lekcí](https://help.systeme.io/article/301-what-is-the-difference-between-full-drip-content-access-and-partial-access-type), [nastavení kurzu](https://help.systeme.io/article/275-how-to-manage-your-course-settings-and-theme), [jazyky](https://help.systeme.io/article/4526-how-to-create-a-website), [white label](https://systeme.io/white-label) a [co sdílí přes API](https://developer.systeme.io/reference/api). systeme.io je ochranná známka svého vlastníka a OpenFunnel s ním není nijak spojený.

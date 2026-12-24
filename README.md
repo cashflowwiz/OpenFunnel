@@ -375,7 +375,7 @@ from the smallest plan to the largest one). One page each, seven more platforms 
 | Booking calendar | Not yet | 1 to unlimited | Yes | Through Google Calendar or Calendly | Yes |
 | A/B tests | Not yet | 1 to unlimited | Yes | On the $199 plan | Yes |
 | PayPal | Not yet | Yes | Yes | Yes | Yes |
-| Screens in other languages | Not yet | In courses | The checkout, if you retype its words | The checkout only | 12 languages, 11 at the checkout |
+| Screens in other languages | Not yet | Yes, per site, course and student | Japanese; the checkout, if you retype its words | The checkout only | 12 languages, 11 at the checkout |
 
 ### License
 
@@ -763,7 +763,7 @@ https://openfunnel.org/fr#compare
 | Agenda de rendez-vous | Pas encore | 1 à illimité | Oui | Par Google Agenda ou Calendly | Oui |
 | Tests A/B | Pas encore | 1 à illimité | Oui | Dans la formule à 199 $ | Oui |
 | PayPal | Pas encore | Oui | Oui | Oui | Oui |
-| Écrans dans d'autres langues | Pas encore | Dans les formations | La page de paiement, si vous réécrivez ses textes | La page de paiement seulement | 12 langues, 11 sur la page de paiement |
+| Écrans dans d'autres langues | Pas encore | Oui, par site, formation et élève | Le japonais ; la page de paiement, si vous réécrivez ses textes | La page de paiement seulement | 12 langues, 11 sur la page de paiement |
 
 ### Licence
 

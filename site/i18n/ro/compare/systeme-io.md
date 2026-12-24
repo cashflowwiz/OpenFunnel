@@ -1,5 +1,5 @@
 ---
-source: a4838e5183
+source: 4da9dc9984
 title: Alternativă la systeme.io, open source și gratuită | OpenFunnel
 h1: OpenFunnel vs systeme.io
 description: OpenFunnel și systeme.io, față în față: unde se oprește planul gratuit, cât costă de fapt în funcție de contacte și cum îți muți contul.
@@ -47,7 +47,7 @@ Dintre cele unsprezece platforme comparate pe acest site, systeme.io este singur
 | Certificate | Încă nu | Da |
 | Webinare înregistrate | Încă nu | De la 47 $ pe lună |
 | TVA european | Încă nu | Adăugat la produsele digitale |
-| Ecrane în alte limbi | Încă nu | La cursuri |
+| Ecrane în alte limbi | Încă nu | Da, pe site, curs și cursant |
 
 ## Unde se oprește planul gratuit
 
@@ -91,7 +91,7 @@ Deci systeme.io costă mai puțin până la 5.000 de contacte. La 10.000 prețur
 - **Calendarul de programări, testele A/B și blogul**, incluse în toate planurile.
 - **Webinarele înregistrate**, de la 47 $ pe lună.
 - **Certificatele și lecțiile deblocate treptat.**
-- **Ecranele cursurilor în alte limbi.** În OpenFunnel, ce văd clienții în jurul textelor tale este deocamdată în engleză: pagina de conectare, checkoutul, confirmările de plată și zona de membri.
+- **Ecranele în alte limbi.** În OpenFunnel, ce văd clienții în jurul textelor tale este deocamdată în engleză: pagina de conectare, checkoutul, confirmările de plată și zona de membri.
 - **TVA-ul** adăugat automat la produsele digitale vândute în Europa.
 - **O echipă care te mută gratuit**, la un plan anual sau la cel de 97 $.
 
@@ -158,4 +158,4 @@ Nu. Cei care au cursul întreg îl regăsesc aici cu aceeași adresă de email. 
 
 ## Surse
 
-Paginile systeme.io, consultate pe 19 și 24 decembrie 2026: [prețuri și limite](https://systeme.io/pricing), [termeni, cu plafonul de vânzări](https://systeme.io/terms-and-conditions), [ce se întâmplă peste limită](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted), [exportul contactelor](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list), [rambursări](https://help.systeme.io/article/259-how-to-refund-a-customer), [certificate](https://help.systeme.io/article/3031-how-to-provide-your-students-with-a-certificate-of-completion), [lecții deblocate treptat](https://help.systeme.io/article/301-what-is-the-difference-between-full-drip-content-access-and-partial-access-type), [setările unui curs](https://help.systeme.io/article/275-how-to-manage-your-course-settings-and-theme), [white label](https://systeme.io/white-label) și [ce date oferă API-ul lor](https://developer.systeme.io/reference/api). systeme.io este o marcă a proprietarului său, iar OpenFunnel nu are nicio legătură cu ea.
+Paginile systeme.io, consultate pe 19 și 24 decembrie 2026: [prețuri și limite](https://systeme.io/pricing), [termeni, cu plafonul de vânzări](https://systeme.io/terms-and-conditions), [ce se întâmplă peste limită](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted), [exportul contactelor](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list), [rambursări](https://help.systeme.io/article/259-how-to-refund-a-customer), [certificate](https://help.systeme.io/article/3031-how-to-provide-your-students-with-a-certificate-of-completion), [lecții deblocate treptat](https://help.systeme.io/article/301-what-is-the-difference-between-full-drip-content-access-and-partial-access-type), [setările unui curs](https://help.systeme.io/article/275-how-to-manage-your-course-settings-and-theme), [limbi](https://help.systeme.io/article/4526-how-to-create-a-website), [white label](https://systeme.io/white-label) și [ce date oferă API-ul lor](https://developer.systeme.io/reference/api). systeme.io este o marcă a proprietarului său, iar OpenFunnel nu are nicio legătură cu ea.
