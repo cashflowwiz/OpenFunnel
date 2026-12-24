@@ -215,6 +215,7 @@
   "A form keeps the message people see once they sign up, and nothing is added to what it says.": "Un formular păstrează mesajul care apare după înscriere, iar la textul lui nu se adaugă nimic.",
   "Buttons and menus that go down the page still do.": "Butoanele și meniurile care coboară în pagină fac asta în continuare.",
   "The report also names the texts that had to be cut and the links that had to be left out.": "Raportul numește și textele care au trebuit scurtate, și linkurile care au trebuit lăsate deoparte.",
+  "The import page now says which of systeme.io's two keys to create: an API key, not an MCP key.": "Pagina de import spune acum care dintre cele două chei systeme.io trebuie creată: o cheie API, nu o cheie MCP.",
   "Your old links open your new pages": "Linkurile vechi îți deschid paginile noi",
   "Connect the domain you had at systeme.io to your OpenFunnel site, and the links to your old pages open the ones you brought over.": "Conectează la site-ul tău OpenFunnel domeniul pe care îl aveai la systeme.io, iar linkurile către paginile vechi le deschid pe cele aduse aici.",
   "The import's report now has a tab for each part of your account, and says more about what's left for you: certificates, reminders to students, ways to pay, and newsletters that systeme.io would still send.": "Raportul importului are acum câte un tab pentru fiecare parte a contului și spune mai multe despre ce rămâne în seama ta: certificate, remindere pentru cursanți, metode de plată și newslettere pe care systeme.io le-ar trimite oricum.",

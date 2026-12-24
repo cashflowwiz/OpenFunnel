@@ -180,6 +180,7 @@
   "A form keeps the message people see once they sign up, and nothing is added to what it says.": "फ़ॉर्म वही मैसेज दिखाता है जो साइन अप के बाद दिखता था, और उसके टेक्स्ट में कुछ नहीं जोड़ा जाता।",
   "Buttons and menus that go down the page still do.": "पेज में नीचे ले जाने वाले बटन और मेन्यू अब भी वैसे ही काम करते हैं।",
   "The report also names the texts that had to be cut and the links that had to be left out.": "रिपोर्ट वे टेक्स्ट भी बताती है जिन्हें छोटा करना पड़ा और वे लिंक भी जिन्हें छोड़ना पड़ा।",
+  "The import page now says which of systeme.io's two keys to create: an API key, not an MCP key.": "इंपोर्ट वाला पेज अब बताता है कि systeme.io की दो तरह की key में से कौन सी बनानी है: API key, MCP key नहीं।",
   "Your old links open your new pages": "पुराने लिंक अब आपके नए पेज खोलते हैं",
   "Connect the domain you had at systeme.io to your OpenFunnel site, and the links to your old pages open the ones you brought over.": "systeme.io वाला अपना डोमेन अपनी OpenFunnel साइट से जोड़ दें, और पुराने पेजों के लिंक वे पेज खोलेंगे जो आप साथ लाए हैं।",
   "The import's report now has a tab for each part of your account, and says more about what's left for you: certificates, reminders to students, ways to pay, and newsletters that systeme.io would still send.": "इंपोर्ट की रिपोर्ट में अब आपके अकाउंट के हर हिस्से का अपना टैब है, और वह ज़्यादा साफ़ बताती है कि आपके लिए क्या बचा है: सर्टिफ़िकेट, स्टूडेंट्स के रिमाइंडर, पेमेंट के तरीके, और वे न्यूज़लेटर जो systeme.io फिर भी भेज देगा।",

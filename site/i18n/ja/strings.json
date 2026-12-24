@@ -180,6 +180,7 @@
   "A form keeps the message people see once they sign up, and nothing is added to what it says.": "フォームは、登録後に表示されるメッセージをそのまま引き継ぎます。フォームの文章には何も足しません。",
   "Buttons and menus that go down the page still do.": "ページの下へ移動するボタンやメニューは、移したあとも同じように動きます。",
   "The report also names the texts that had to be cut and the links that had to be left out.": "レポートには、途中で切るしかなかった文章と、引き継げなかったリンクも載ります。",
+  "The import page now says which of systeme.io's two keys to create: an API key, not an MCP key.": "取り込みのページに、systeme.ioの2種類のキーのうちどちらを作るかが書かれるようになりました。MCPキーではなく、APIキーです。",
   "Your old links open your new pages": "以前のリンクから新しいページが開きます",
   "Connect the domain you had at systeme.io to your OpenFunnel site, and the links to your old pages open the ones you brought over.": "systeme.ioで使っていたドメインをOpenFunnelのサイトに接続すると、古いページへのリンクから、引き継いだページが開きます。",
   "The import's report now has a tab for each part of your account, and says more about what's left for you: certificates, reminders to students, ways to pay, and newsletters that systeme.io would still send.": "取り込みのレポートに、アカウントの項目ごとのタブが付きました。自分でやることも、より詳しくわかります。修了証、受講生へのリマインド、支払い方法、systeme.ioからそのまま送信されるメルマガなどです。",

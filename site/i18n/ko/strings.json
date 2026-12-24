@@ -216,6 +216,7 @@
   "A form keeps the message people see once they sign up, and nothing is added to what it says.": "폼은 신청한 뒤에 보이는 메시지를 그대로 유지하고, 폼의 문구에는 아무것도 덧붙이지 않습니다.",
   "Buttons and menus that go down the page still do.": "페이지 아래쪽으로 이동하는 버튼과 메뉴는 여전히 그대로 작동합니다.",
   "The report also names the texts that had to be cut and the links that had to be left out.": "보고서는 줄여야 했던 글과 빼야 했던 링크도 알려 줍니다.",
+  "The import page now says which of systeme.io's two keys to create: an API key, not an MCP key.": "이제 가져오기 페이지가 systeme.io의 두 가지 키 중 무엇을 만들어야 하는지 알려 줍니다. MCP 키가 아니라 API 키입니다.",
   "Your old links open your new pages": "예전 링크로 새 페이지가 열립니다",
   "Connect the domain you had at systeme.io to your OpenFunnel site, and the links to your old pages open the ones you brought over.": "systeme.io에서 쓰던 도메인을 OpenFunnel 사이트에 연결하면, 예전 페이지 링크로 옮겨 온 페이지가 열립니다.",
   "The import's report now has a tab for each part of your account, and says more about what's left for you: certificates, reminders to students, ways to pay, and newsletters that systeme.io would still send.": "가져오기 보고서에 이제 계정의 항목마다 탭이 있고, 직접 챙길 것도 더 자세히 알려 줍니다. 수료증, 수강생 알림, 결제 수단, 그리고 systeme.io가 그대로 보내게 될 뉴스레터입니다.",

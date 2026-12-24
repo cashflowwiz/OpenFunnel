@@ -215,6 +215,7 @@
   "A form keeps the message people see once they sign up, and nothing is added to what it says.": "Форма зберігає повідомлення, яке люди бачать після реєстрації, і до її тексту нічого не додається.",
   "Buttons and menus that go down the page still do.": "Кнопки й меню, які ведуть униз сторінкою, роблять це й далі.",
   "The report also names the texts that had to be cut and the links that had to be left out.": "У звіті названо й тексти, які довелося скоротити, і посилання, які довелося прибрати.",
+  "The import page now says which of systeme.io's two keys to create: an API key, not an MCP key.": "На сторінці імпорту тепер сказано, який із двох ключів systeme.io створити: ключ API, а не ключ MCP.",
   "Your old links open your new pages": "Старі посилання відкривають нові сторінки",
   "Connect the domain you had at systeme.io to your OpenFunnel site, and the links to your old pages open the ones you brought over.": "Підключіть до сайту на OpenFunnel домен, який був у вас у systeme.io, і посилання на старі сторінки відкриватимуть перенесені.",
   "The import's report now has a tab for each part of your account, and says more about what's left for you: certificates, reminders to students, ways to pay, and newsletters that systeme.io would still send.": "У звіті про імпорт тепер окрема вкладка для кожної частини акаунта, і він докладніше каже, що лишається вам: сертифікати, нагадування учням, способи оплати й розсилки, які systeme.io усе одно надішле.",

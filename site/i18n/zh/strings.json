@@ -215,6 +215,7 @@
   "A form keeps the message people see once they sign up, and nothing is added to what it says.": "表单会保留提交后显示的消息，内容里不会多加任何文字。",
   "Buttons and menus that go down the page still do.": "原本会跳到页面下方的按钮和菜单，搬过来后仍然如此。",
   "The report also names the texts that had to be cut and the links that had to be left out.": "报告里也会列出不得不截短的文字，以及不得不舍弃的链接。",
+  "The import page now says which of systeme.io's two keys to create: an API key, not an MCP key.": "导入页面现在会说明，systeme.io 的两种密钥里该创建哪一种：API 密钥，不是 MCP 密钥。",
   "Your old links open your new pages": "旧链接会打开你的新页面",
   "Connect the domain you had at systeme.io to your OpenFunnel site, and the links to your old pages open the ones you brought over.": "把你在 systeme.io 用的域名绑定到 OpenFunnel 网站，旧页面的链接就会打开搬过来的页面。",
   "The import's report now has a tab for each part of your account, and says more about what's left for you: certificates, reminders to students, ways to pay, and newsletters that systeme.io would still send.": "导入报告现在给账户的每个部分各设一个标签页，也更清楚地说明还有哪些要你自己处理：证书、发给学员的提醒、付款方式，以及 systeme.io 仍会发出的群发邮件。",

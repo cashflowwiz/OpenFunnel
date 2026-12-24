@@ -215,6 +215,7 @@
   "A form keeps the message people see once they sign up, and nothing is added to what it says.": "Form giữ lại thông báo hiện ra sau khi đăng ký, và không có gì được thêm vào nội dung của form.",
   "Buttons and menus that go down the page still do.": "Nút bấm và menu dẫn xuống phía dưới trang vẫn hoạt động như cũ.",
   "The report also names the texts that had to be cut and the links that had to be left out.": "Báo cáo cũng nêu tên những đoạn chữ phải cắt bớt và những link phải bỏ lại.",
+  "The import page now says which of systeme.io's two keys to create: an API key, not an MCP key.": "Trang nhập dữ liệu giờ nói rõ cần tạo loại nào trong hai loại khóa của systeme.io: khóa API, không phải khóa MCP.",
   "Your old links open your new pages": "Link cũ mở ra trang mới của bạn",
   "Connect the domain you had at systeme.io to your OpenFunnel site, and the links to your old pages open the ones you brought over.": "Kết nối tên miền bạn dùng ở systeme.io với website OpenFunnel, và link đến các trang cũ sẽ mở những trang bạn đã chuyển sang.",
   "The import's report now has a tab for each part of your account, and says more about what's left for you: certificates, reminders to students, ways to pay, and newsletters that systeme.io would still send.": "Báo cáo nhập dữ liệu giờ có một tab cho mỗi phần của tài khoản, và nói rõ hơn về những việc còn lại cho bạn: chứng chỉ, lời nhắc cho học viên, phương thức thanh toán, và những bản tin mà systeme.io vẫn sẽ gửi.",

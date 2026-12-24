@@ -215,6 +215,7 @@
   "A form keeps the message people see once they sign up, and nothing is added to what it says.": "Form, kayıttan sonra görünen mesajı koruyor ve yazdıklarına hiçbir şey eklenmiyor.",
   "Buttons and menus that go down the page still do.": "Sayfanın aşağısına götüren butonlar ve menüler yine oraya götürüyor.",
   "The report also names the texts that had to be cut and the links that had to be left out.": "Rapor, kısaltılması gereken metinleri ve dışarıda bırakılması gereken bağlantıları da adıyla gösterir.",
+  "The import page now says which of systeme.io's two keys to create: an API key, not an MCP key.": "Aktarım sayfası artık systeme.io'daki iki anahtardan hangisini oluşturacağınızı söylüyor: MCP anahtarı değil, API anahtarı.",
   "Your old links open your new pages": "Eski bağlantılarınız yeni sayfalarınızı açar",
   "Connect the domain you had at systeme.io to your OpenFunnel site, and the links to your old pages open the ones you brought over.": "systeme.io'da kullandığınız alan adını OpenFunnel sitenize bağlayın; eski sayfalarınızın bağlantıları taşıdığınız sayfaları açar.",
   "The import's report now has a tab for each part of your account, and says more about what's left for you: certificates, reminders to students, ways to pay, and newsletters that systeme.io would still send.": "Aktarım raporunda artık hesabınızın her kısmına ayrı bir sekme var; rapor size kalanları da daha açık söylüyor: sertifikalar, öğrencilere giden hatırlatmalar, ödeme yöntemleri ve systeme.io'nun yine de göndereceği bültenler.",

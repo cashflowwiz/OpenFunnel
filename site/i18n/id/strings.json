@@ -215,6 +215,7 @@
   "A form keeps the message people see once they sign up, and nothing is added to what it says.": "Formulir tetap menampilkan pesan yang muncul setelah orang mendaftar, dan tidak ada yang ditambahkan ke isinya.",
   "Buttons and menus that go down the page still do.": "Tombol dan menu yang membawa pengunjung ke bagian bawah halaman tetap bekerja seperti itu.",
   "The report also names the texts that had to be cut and the links that had to be left out.": "Laporannya juga menyebutkan teks yang harus dipotong dan link yang harus ditinggalkan.",
+  "The import page now says which of systeme.io's two keys to create: an API key, not an MCP key.": "Halaman impor kini menyebutkan mana dari dua jenis kunci systeme.io yang perlu dibuat: kunci API, bukan kunci MCP.",
   "Your old links open your new pages": "Link lama Anda membuka halaman yang baru",
   "Connect the domain you had at systeme.io to your OpenFunnel site, and the links to your old pages open the ones you brought over.": "Hubungkan domain yang Anda pakai di systeme.io ke website OpenFunnel Anda, dan link ke halaman lama akan membuka halaman yang sudah Anda pindahkan.",
   "The import's report now has a tab for each part of your account, and says more about what's left for you: certificates, reminders to students, ways to pay, and newsletters that systeme.io would still send.": "Laporan impor kini punya satu tab untuk setiap bagian akun Anda, dan lebih lengkap soal apa yang tersisa untuk Anda: sertifikat, pengingat untuk peserta, metode pembayaran, dan newsletter yang masih akan dikirim systeme.io.",

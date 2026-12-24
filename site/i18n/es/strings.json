@@ -215,6 +215,7 @@
   "A form keeps the message people see once they sign up, and nothing is added to what it says.": "Un formulario conserva el mensaje que se ve después de registrarse, y no se añade nada a lo que dice.",
   "Buttons and menus that go down the page still do.": "Los botones y los menús que bajan por la página lo siguen haciendo.",
   "The report also names the texts that had to be cut and the links that had to be left out.": "El informe nombra también los textos que hubo que cortar y los enlaces que hubo que dejar fuera.",
+  "The import page now says which of systeme.io's two keys to create: an API key, not an MCP key.": "La página de importación dice ahora cuál de las dos claves de systeme.io hay que crear: una clave API, no una clave MCP.",
   "Your old links open your new pages": "Tus enlaces anteriores abren tus páginas nuevas",
   "Connect the domain you had at systeme.io to your OpenFunnel site, and the links to your old pages open the ones you brought over.": "Conecta a tu sitio de OpenFunnel el dominio que tenías en systeme.io, y los enlaces a tus páginas anteriores abren las que trajiste.",
   "The import's report now has a tab for each part of your account, and says more about what's left for you: certificates, reminders to students, ways to pay, and newsletters that systeme.io would still send.": "El informe de la importación tiene ahora una pestaña para cada parte de tu cuenta y dice más sobre lo que te queda por hacer: certificados, recordatorios a los alumnos, formas de pago, y newsletters que systeme.io enviaría de todos modos.",

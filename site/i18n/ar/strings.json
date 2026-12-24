@@ -215,6 +215,7 @@
   "A form keeps the message people see once they sign up, and nothing is added to what it says.": "يحتفظ النموذج بالرسالة التي تظهر بعد التسجيل، ولا يُضاف شيء إلى نصه.",
   "Buttons and menus that go down the page still do.": "الأزرار والقوائم التي تنزل بالزائر في الصفحة ما زالت تفعل ذلك.",
   "The report also names the texts that had to be cut and the links that had to be left out.": "ويذكر التقرير أيضًا النصوص التي لزم اختصارها والروابط التي لزم تركها.",
+  "The import page now says which of systeme.io's two keys to create: an API key, not an MCP key.": "صارت صفحة الاستيراد توضّح أيّ المفتاحين لدى systeme.io يجب إنشاؤه: مفتاح API، لا مفتاح MCP.",
   "Your old links open your new pages": "روابطك القديمة تفتح صفحاتك الجديدة",
   "Connect the domain you had at systeme.io to your OpenFunnel site, and the links to your old pages open the ones you brought over.": "اربط بموقعك على OpenFunnel النطاق الذي كان لك في systeme.io، فتفتح روابط صفحاتك القديمة الصفحات التي نقلتها.",
   "The import's report now has a tab for each part of your account, and says more about what's left for you: certificates, reminders to students, ways to pay, and newsletters that systeme.io would still send.": "صار في تقرير الاستيراد تبويب لكل جزء من حسابك، وهو يوضّح أكثر ما يبقى عليك: الشهادات، وتذكيرات الطلاب، وطرق الدفع، والنشرات التي سترسلها systeme.io رغم ذلك.",

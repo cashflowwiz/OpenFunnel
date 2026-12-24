@@ -215,6 +215,7 @@
   "A form keeps the message people see once they sign up, and nothing is added to what it says.": "Formulář si nechá zprávu, která se ukáže po registraci, a k jeho textu se nic nepřidává.",
   "Buttons and menus that go down the page still do.": "Tlačítka a menu, která vedou níž na stránce, tam vedou dál.",
   "The report also names the texts that had to be cut and the links that had to be left out.": "Souhrn uvádí i texty, které bylo nutné zkrátit, a odkazy, které bylo nutné vynechat.",
+  "The import page now says which of systeme.io's two keys to create: an API key, not an MCP key.": "Stránka importu teď říká, který ze dvou klíčů systeme.io vytvořit: klíč API, ne klíč MCP.",
   "Your old links open your new pages": "Staré odkazy otevírají nové stránky",
   "Connect the domain you had at systeme.io to your OpenFunnel site, and the links to your old pages open the ones you brought over.": "Připojte k webu v OpenFunnelu doménu, kterou jste měli v systeme.io, a odkazy na staré stránky budou otevírat ty přenesené.",
   "The import's report now has a tab for each part of your account, and says more about what's left for you: certificates, reminders to students, ways to pay, and newsletters that systeme.io would still send.": "Souhrn importu má teď záložku pro každou část účtu a říká víc o tom, co zbývá na vás: certifikáty, připomínky studentům, způsoby platby a newslettery, které by systeme.io stejně odeslal.",
