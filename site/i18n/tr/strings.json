@@ -340,5 +340,11 @@
   "A part of your systeme.io account that can't be read no longer looks empty in the report.": "systeme.io hesabınızın okunamayan bir bölümü raporda artık boş görünmüyor.",
   "If systeme.io or a contact file says a person never confirmed their address, a free order placed with it no longer signs them up for your emails.": "systeme.io'da ya da kişi dosyasında birinin adresini hiç onaylamadığı yazıyorsa, o adresle verilen ücretsiz bir sipariş artık onu e-postalarınıza kaydetmiyor.",
   "Deleting a contact": "Bir kişiyi silmek",
-  "The name and the shipping address they typed at the checkout are erased too. Only the country stays on their orders.": "Ödeme sayfasında yazdığı ad ve teslimat adresi de siliniyor. Siparişlerinde yalnızca ülke kalıyor."
+  "Someone who still has payments to come can't be deleted until you end their subscription. Before, they disappeared from your contacts and were still charged.": "Önünde hâlâ ödemesi olan bir kişiyi, aboneliğini sonlandırmadan silemezsiniz. Önceden kişi listenizden kayboluyor, ama ödemeler çekilmeye devam ediyordu.",
+  "If you've deleted people before, look for *Deleted contact* in *Sales*, then *Subscriptions*, and end what's still running.": "Daha önce kişi sildiyseniz *Sales*, ardından *Subscriptions* bölümünde *Deleted contact* yazanları bulun ve hâlâ sürenleri sonlandırın.",
+  "The name and the shipping address they typed at the checkout are erased too. Only the country stays on their orders.": "Ödeme sayfasında yazdığı ad ve teslimat adresi de siliniyor. Siparişlerinde yalnızca ülke kalıyor.",
+  "An affiliate's PayPal address and link are erased too. What they earned stays in your records, without their name.": "Satış ortağının PayPal adresi ve bağlantısı da siliniyor. Kazandığı tutar, adı olmadan kayıtlarınızda kalıyor.",
+  "Orders, commissions and exports now say *Deleted contact* instead of a made-up address.": "Siparişler, komisyonlar ve dışa aktarılan dosyalar artık uydurma bir adres yerine *Deleted contact* gösteriyor.",
+  "Refunding someone you deleted no longer adds a member who doesn't exist.": "Sildiğiniz birine iade yapmak artık var olmayan bir üye eklemiyor.",
+  "When you act on several contacts at once and it can't be done, the page now says why, and keeps your selection.": "Aynı anda birden fazla kişiyle bir işlem yapılamadığında sayfa artık nedenini söylüyor ve seçiminizi koruyor."
 }

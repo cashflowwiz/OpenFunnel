@@ -1,5 +1,5 @@
 ---
-source: 104a57fca2
+source: 546bcd7948
 slug: kisi-yonetimi
 title: Kişi yönetimi, etiketler, geçmiş: kendi sunucunuzda | OpenFunnel
 h1: Her kişi için tek profil, yaptığı her şeyle birlikte.
@@ -40,7 +40,9 @@ Bir dosyada en fazla 20.000 satır olabilir, birkaç dosya aktarabilirsiniz. Lis
 
 ## İznin kanıtı
 
-Biri SMS almayı kabul ettiğinde ya da fikrini değiştirdiğinde OpenFunnel, gördüğü metni kelimesi kelimesine, sayfayı ve tarihi saklar. Biri verilerinin silinmesini isterse kişiyi silmeniz yeterli: bilgileri, mesajları ve geçmişi de silinir. Siparişleri muhasebeniz için kalır, ama üzerinde adı olmaz.
+Biri SMS almayı kabul ettiğinde ya da fikrini değiştirdiğinde OpenFunnel, gördüğü metni kelimesi kelimesine, sayfayı ve tarihi saklar. Biri verilerinin silinmesini isterse kişiyi silmeniz yeterli: bilgileri, mesajları ve geçmişi de silinir. Siparişleri ve komisyonları muhasebeniz için kalır, ama üzerinde adı olmaz.
+
+Hâlâ abonelik ödeyen birini, aboneliğini sonlandırmadan silemezsiniz. Üye alanınızda hesabı varsa o hesap da kalır: yönetim panelinden henüz silinemiyor.
 
 ## Henüz yapamadıkları
 

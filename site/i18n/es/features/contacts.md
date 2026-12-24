@@ -1,5 +1,5 @@
 ---
-source: 104a57fca2
+source: 546bcd7948
 slug: contactos-y-etiquetas
 title: Contactos, etiquetas e historial en tu servidor | OpenFunnel
 h1: Una ficha por persona, con todo lo que ha hecho.
@@ -40,7 +40,9 @@ Un archivo admite hasta 20 000 filas, y puedes importar varios. Si alguien ya es
 
 ## Prueba del consentimiento
 
-Cuando una persona acepta recibir tus SMS, o cambia de opinión, OpenFunnel guarda el texto exacto que vio, la página y la fecha. Si alguien te pide que lo borres todo, al eliminar su contacto desaparecen sus datos, sus mensajes y su historial. Sus pedidos se quedan para tu contabilidad, sin su nombre.
+Cuando una persona acepta recibir tus SMS, o cambia de opinión, OpenFunnel guarda el texto exacto que vio, la página y la fecha. Si alguien te pide que lo borres todo, al eliminar su contacto desaparecen sus datos, sus mensajes y su historial. Sus pedidos y sus comisiones se quedan para tu contabilidad, sin su nombre.
+
+Si alguien todavía paga una suscripción, no puedes eliminarlo hasta que la canceles. Y si tiene una cuenta en tu área de miembros, esa cuenta se queda: todavía no se puede borrar desde la administración.
 
 ## Lo que aún no hace
 

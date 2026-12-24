@@ -340,5 +340,11 @@
   "A part of your systeme.io account that can't be read no longer looks empty in the report.": "Een deel van je systeme.io-account dat niet te lezen is, lijkt in het rapport niet meer leeg.",
   "If systeme.io or a contact file says a person never confirmed their address, a free order placed with it no longer signs them up for your emails.": "Staat er bij systeme.io of in een contactbestand dat iemand het adres nooit heeft bevestigd, dan meldt een gratis bestelling met dat adres die persoon niet meer aan voor je e-mails.",
   "Deleting a contact": "Een contact verwijderen",
-  "The name and the shipping address they typed at the checkout are erased too. Only the country stays on their orders.": "Ook de naam en het verzendadres uit de checkout worden gewist. Op de bestellingen blijft alleen het land staan."
+  "Someone who still has payments to come can't be deleted until you end their subscription. Before, they disappeared from your contacts and were still charged.": "Iemand die nog betalingen te gaan heeft, kun je pas verwijderen als je het abonnement hebt stopgezet. Vroeger verdween die persoon uit je contacten, terwijl de afschrijvingen doorliepen.",
+  "If you've deleted people before, look for *Deleted contact* in *Sales*, then *Subscriptions*, and end what's still running.": "Heb je al eerder mensen verwijderd, zoek dan *Deleted contact* in *Sales*, dan *Subscriptions*, en zet stop wat nog loopt.",
+  "The name and the shipping address they typed at the checkout are erased too. Only the country stays on their orders.": "Ook de naam en het verzendadres uit de checkout worden gewist. Op de bestellingen blijft alleen het land staan.",
+  "An affiliate's PayPal address and link are erased too. What they earned stays in your records, without their name.": "Ook het PayPal-adres en de link van een affiliate worden gewist. Wat die verdiende, blijft in je administratie staan, zonder naam.",
+  "Orders, commissions and exports now say *Deleted contact* instead of a made-up address.": "Bestellingen, commissies en exports tonen nu *Deleted contact* in plaats van een verzonnen adres.",
+  "Refunding someone you deleted no longer adds a member who doesn't exist.": "Een terugbetaling aan iemand die je verwijderd hebt, voegt geen lid meer toe dat niet bestaat.",
+  "When you act on several contacts at once and it can't be done, the page now says why, and keeps your selection.": "Kan iets niet met meerdere contacten tegelijk, dan zegt de pagina nu waarom en blijft je selectie staan."
 }

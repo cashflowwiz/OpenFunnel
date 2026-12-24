@@ -340,5 +340,11 @@
   "A part of your systeme.io account that can't be read no longer looks empty in the report.": "Una parte de tu cuenta de systeme.io que no se puede leer ya no parece vacía en el informe.",
   "If systeme.io or a contact file says a person never confirmed their address, a free order placed with it no longer signs them up for your emails.": "Si systeme.io o un archivo de contactos dice que una persona nunca confirmó su dirección, un pedido gratuito hecho con ella ya no la suscribe a tus emails.",
   "Deleting a contact": "Eliminar un contacto",
-  "The name and the shipping address they typed at the checkout are erased too. Only the country stays on their orders.": "También se borran el nombre y la dirección de envío que escribió en la página de pago. En sus pedidos solo queda el país."
+  "Someone who still has payments to come can't be deleted until you end their subscription. Before, they disappeared from your contacts and were still charged.": "A alguien que todavía tiene pagos por hacer no se le puede eliminar hasta que canceles su suscripción. Antes desaparecía de tus contactos y se le seguía cobrando.",
+  "If you've deleted people before, look for *Deleted contact* in *Sales*, then *Subscriptions*, and end what's still running.": "Si ya has eliminado a alguien antes, busca *Deleted contact* en *Sales*, luego *Subscriptions*, y cancela lo que siga activo.",
+  "The name and the shipping address they typed at the checkout are erased too. Only the country stays on their orders.": "También se borran el nombre y la dirección de envío que escribió en la página de pago. En sus pedidos solo queda el país.",
+  "An affiliate's PayPal address and link are erased too. What they earned stays in your records, without their name.": "También se borran la dirección de PayPal y el enlace de un afiliado. Lo que ganó se queda en tus cuentas, sin su nombre.",
+  "Orders, commissions and exports now say *Deleted contact* instead of a made-up address.": "Los pedidos, las comisiones y las exportaciones muestran ahora *Deleted contact* en lugar de una dirección inventada.",
+  "Refunding someone you deleted no longer adds a member who doesn't exist.": "Reembolsar a alguien que eliminaste ya no añade un miembro que no existe.",
+  "When you act on several contacts at once and it can't be done, the page now says why, and keeps your selection.": "Cuando no se puede hacer algo con varios contactos a la vez, la página ahora dice por qué y mantiene tu selección."
 }

@@ -340,5 +340,11 @@
   "A part of your systeme.io account that can't be read no longer looks empty in the report.": "Část účtu systeme.io, kterou nejde přečíst, už v souhrnu nevypadá jako prázdná.",
   "If systeme.io or a contact file says a person never confirmed their address, a free order placed with it no longer signs them up for your emails.": "Když systeme.io nebo soubor s kontakty uvádí, že někdo svou adresu nikdy nepotvrdil, objednávka zdarma s touto adresou ho už nepřihlásí k vašim e-mailům.",
   "Deleting a contact": "Smazání kontaktu",
-  "The name and the shipping address they typed at the checkout are erased too. Only the country stays on their orders.": "Smaže se i jméno a doručovací adresa zadané v pokladně. U objednávek zůstane jen země."
+  "Someone who still has payments to come can't be deleted until you end their subscription. Before, they disappeared from your contacts and were still charged.": "Kdo má před sebou ještě nějaké platby, toho smažete, až když ukončíte jeho předplatné. Dřív z kontaktů zmizel, ale peníze se mu strhávaly dál.",
+  "If you've deleted people before, look for *Deleted contact* in *Sales*, then *Subscriptions*, and end what's still running.": "Pokud jste už dřív někoho smazali, najděte *Deleted contact* v *Sales*, pak *Subscriptions*, a ukončete, co ještě běží.",
+  "The name and the shipping address they typed at the checkout are erased too. Only the country stays on their orders.": "Smaže se i jméno a doručovací adresa zadané v pokladně. U objednávek zůstane jen země.",
+  "An affiliate's PayPal address and link are erased too. What they earned stays in your records, without their name.": "Smaže se i partnerova adresa PayPal a jeho odkaz. Co si vydělal, vám v záznamech zůstane, jen bez jména.",
+  "Orders, commissions and exports now say *Deleted contact* instead of a made-up address.": "Objednávky, provize a exporty teď ukazují *Deleted contact* místo vymyšlené adresy.",
+  "Refunding someone you deleted no longer adds a member who doesn't exist.": "Vrácení peněz člověku, kterého jste smazali, už nepřidá člena, který neexistuje.",
+  "When you act on several contacts at once and it can't be done, the page now says why, and keeps your selection.": "Když něco nejde udělat s více kontakty najednou, stránka teď řekne proč a výběr vám zůstane."
 }

@@ -1,5 +1,5 @@
 ---
-source: 104a57fca2
+source: 546bcd7948
 slug: contacts
 title: Contacts, tags et historique, hébergés chez vous | OpenFunnel
 h1: Une fiche par personne, avec tout ce qu'elle a fait.
@@ -40,7 +40,9 @@ Un fichier contient jusqu'à 20 000 lignes, et vous pouvez en importer plusieurs
 
 ## La preuve de l'accord
 
-Quand une personne accepte vos SMS, ou change d'avis, OpenFunnel garde le texte exact qu'elle a vu, la page et la date. Si quelqu'un demande à être oublié, supprimer sa fiche efface ses coordonnées, ses messages et son historique. Ses commandes restent pour votre comptabilité, sans son nom.
+Quand une personne accepte vos SMS, ou change d'avis, OpenFunnel garde le texte exact qu'elle a vu, la page et la date. Si quelqu'un demande à être oublié, supprimer sa fiche efface ses coordonnées, ses messages et son historique. Ses commandes et ses commissions restent pour votre comptabilité, sans son nom.
+
+Une personne qui paie encore un abonnement ne peut être supprimée qu'une fois cet abonnement arrêté. Et si elle a un compte dans votre espace membre, ce compte reste : il ne s'efface pas encore depuis l'administration.
 
 ## Ce qu'il ne fait pas encore
 

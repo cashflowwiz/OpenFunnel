@@ -340,5 +340,11 @@
   "A part of your systeme.io account that can't be read no longer looks empty in the report.": "Phần nào trong tài khoản systeme.io của bạn không đọc được thì báo cáo không còn hiện là trống.",
   "If systeme.io or a contact file says a person never confirmed their address, a free order placed with it no longer signs them up for your emails.": "Nếu systeme.io hoặc file liên hệ ghi rằng một người chưa bao giờ xác nhận địa chỉ, một đơn hàng miễn phí đặt bằng địa chỉ đó không còn đăng ký họ nhận email của bạn.",
   "Deleting a contact": "Xóa một liên hệ",
-  "The name and the shipping address they typed at the checkout are erased too. Only the country stays on their orders.": "Tên và địa chỉ giao hàng đã nhập ở trang thanh toán cũng bị xóa. Trên đơn hàng chỉ còn lại quốc gia."
+  "Someone who still has payments to come can't be deleted until you end their subscription. Before, they disappeared from your contacts and were still charged.": "Người còn khoản thanh toán sắp tới chỉ xóa được sau khi bạn dừng thuê bao của họ. Trước đây, họ biến mất khỏi danh sách liên hệ mà vẫn bị trừ tiền.",
+  "If you've deleted people before, look for *Deleted contact* in *Sales*, then *Subscriptions*, and end what's still running.": "Nếu trước đây bạn từng xóa ai đó, hãy tìm *Deleted contact* trong *Sales*, rồi *Subscriptions*, và dừng những gì còn đang chạy.",
+  "The name and the shipping address they typed at the checkout are erased too. Only the country stays on their orders.": "Tên và địa chỉ giao hàng đã nhập ở trang thanh toán cũng bị xóa. Trên đơn hàng chỉ còn lại quốc gia.",
+  "An affiliate's PayPal address and link are erased too. What they earned stays in your records, without their name.": "Địa chỉ PayPal và link của cộng tác viên cũng bị xóa. Số tiền họ kiếm được vẫn còn trong sổ sách của bạn, không kèm tên.",
+  "Orders, commissions and exports now say *Deleted contact* instead of a made-up address.": "Đơn hàng, hoa hồng và file xuất ra giờ ghi *Deleted contact* thay vì một địa chỉ bịa ra.",
+  "Refunding someone you deleted no longer adds a member who doesn't exist.": "Hoàn tiền cho người bạn đã xóa không còn tạo thêm một thành viên không có thật.",
+  "When you act on several contacts at once and it can't be done, the page now says why, and keeps your selection.": "Khi không thể thao tác với nhiều liên hệ cùng lúc, trang giờ sẽ nói rõ lý do và giữ nguyên lựa chọn của bạn."
 }

@@ -1,5 +1,5 @@
 ---
-source: 104a57fca2
+source: 546bcd7948
 slug: kontakty-a-stitky
 title: Kontakty, štítky a historie na vlastním serveru | OpenFunnel
 h1: Každý člověk má jeden profil a v něm všechno, co udělal.
@@ -40,7 +40,9 @@ Soubor může mít až 20 000 řádků a můžete jich naimportovat několik. Kd
 
 ## Doklad o souhlasu
 
-Když někdo se zasíláním SMS souhlasí, nebo si to rozmyslí, OpenFunnel uloží přesné znění, které viděl, stránku a datum. Když někdo požádá o výmaz, se smazáním kontaktu zmizí jeho údaje, zprávy i historie. Objednávky vám zůstanou kvůli účetnictví, ale už bez jména.
+Když někdo se zasíláním SMS souhlasí, nebo si to rozmyslí, OpenFunnel uloží přesné znění, které viděl, stránku a datum. Když někdo požádá o výmaz, se smazáním kontaktu zmizí jeho údaje, zprávy i historie. Objednávky a provize vám zůstanou kvůli účetnictví, ale už bez jména.
+
+Kdo ještě platí předplatné, toho smažete, až když jeho předplatné ukončíte. A pokud má účet ve vaší členské sekci, ten účet zůstane: v administraci ho zatím vymazat nejde.
 
 ## Co zatím chybí
 

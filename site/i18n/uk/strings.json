@@ -340,5 +340,11 @@
   "A part of your systeme.io account that can't be read no longer looks empty in the report.": "Частина акаунта systeme.io, яку не вдалося прочитати, більше не виглядає у звіті порожньою.",
   "If systeme.io or a contact file says a person never confirmed their address, a free order placed with it no longer signs them up for your emails.": "Якщо в systeme.io або у файлі контактів вказано, що людина так і не підтвердила свою адресу, безкоштовне замовлення з цією адресою більше не підписує її на ваші листи.",
   "Deleting a contact": "Видалення контакту",
-  "The name and the shipping address they typed at the checkout are erased too. Only the country stays on their orders.": "Ім'я та адреса доставки, вказані на сторінці оплати, теж стираються. У замовленнях лишається тільки країна."
+  "Someone who still has payments to come can't be deleted until you end their subscription. Before, they disappeared from your contacts and were still charged.": "Якщо в людини ще попереду платежі, видалити її можна лише після того, як ви зупините підписку. Раніше вона зникала з контактів, а гроші далі списувалися.",
+  "If you've deleted people before, look for *Deleted contact* in *Sales*, then *Subscriptions*, and end what's still running.": "Якщо ви вже видаляли людей, знайдіть *Deleted contact* у *Sales*, потім *Subscriptions*, і зупиніть те, що ще діє.",
+  "The name and the shipping address they typed at the checkout are erased too. Only the country stays on their orders.": "Ім'я та адреса доставки, вказані на сторінці оплати, теж стираються. У замовленнях лишається тільки країна.",
+  "An affiliate's PayPal address and link are erased too. What they earned stays in your records, without their name.": "Адреса PayPal і посилання партнера теж стираються. Те, що він заробив, лишається у ваших записах, але вже без імені.",
+  "Orders, commissions and exports now say *Deleted contact* instead of a made-up address.": "У замовленнях, винагородах та експортах тепер стоїть *Deleted contact*, а не вигадана адреса.",
+  "Refunding someone you deleted no longer adds a member who doesn't exist.": "Повернення коштів видаленій людині більше не додає учасника, якого не існує.",
+  "When you act on several contacts at once and it can't be done, the page now says why, and keeps your selection.": "Якщо щось не можна зробити з кількома контактами одразу, сторінка тепер пояснює чому й зберігає ваш вибір."
 }

@@ -1,5 +1,5 @@
 ---
-source: 104a57fca2
+source: 546bcd7948
 slug: gestionare-contacte
 title: Contacte, etichete și istoric, pe serverul tău | OpenFunnel
 h1: O fișă pentru fiecare persoană, cu tot ce a făcut.
@@ -40,7 +40,9 @@ Un fișier poate avea până la 20.000 de rânduri și poți importa mai multe. 
 
 ## Dovada acordului
 
-Când cineva acceptă SMS-urile tale sau se răzgândește, OpenFunnel păstrează textul exact pe care l-a văzut, pagina și data. Dacă cineva îți cere să fie uitat, ștergerea contactului îi șterge datele, mesajele și istoricul. Comenzile lui rămân pentru contabilitate, fără niciun nume pe ele.
+Când cineva acceptă SMS-urile tale sau se răzgândește, OpenFunnel păstrează textul exact pe care l-a văzut, pagina și data. Dacă cineva îți cere să fie uitat, ștergerea contactului îi șterge datele, mesajele și istoricul. Comenzile și comisioanele lui rămân pentru contabilitate, fără niciun nume pe ele.
+
+Cine încă plătește un abonament nu poate fi șters până nu oprești abonamentul. Iar dacă are un cont în zona ta de membri, contul rămâne: încă nu se poate șterge din administrare.
 
 ## Ce nu face încă
 

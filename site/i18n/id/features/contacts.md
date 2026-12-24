@@ -1,5 +1,5 @@
 ---
-source: 104a57fca2
+source: 546bcd7948
 slug: kontak-pelanggan
 title: Kontak, tag, dan riwayat pelanggan, self-hosted | OpenFunnel
 h1: Satu profil per orang, dengan seluruh riwayatnya.
@@ -40,7 +40,9 @@ Satu file bisa berisi sampai 20.000 baris, dan Anda bisa mengimpor beberapa file
 
 ## Bukti persetujuan
 
-Saat seseorang setuju menerima SMS Anda, atau berubah pikiran, OpenFunnel menyimpan kalimat persis yang dilihatnya, halamannya, dan tanggalnya. Kalau ada yang meminta datanya dihapus, hapus saja kontaknya: data diri, pesan, dan riwayatnya ikut hilang. Pesanannya tetap ada untuk pembukuan Anda, tanpa nama.
+Saat seseorang setuju menerima SMS Anda, atau berubah pikiran, OpenFunnel menyimpan kalimat persis yang dilihatnya, halamannya, dan tanggalnya. Kalau ada yang meminta datanya dihapus, hapus saja kontaknya: data diri, pesan, dan riwayatnya ikut hilang. Pesanan dan komisinya tetap ada untuk pembukuan Anda, tanpa nama.
+
+Orang yang masih membayar langganan baru bisa dihapus setelah Anda mengakhirinya. Dan kalau ia punya akun di member area Anda, akun itu tetap ada: akunnya belum bisa dihapus dari halaman admin.
 
 ## Yang belum ada
 

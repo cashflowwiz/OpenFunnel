@@ -340,5 +340,11 @@
   "A part of your systeme.io account that can't be read no longer looks empty in the report.": "Часть аккаунта systeme.io, которую не удалось прочитать, больше не выглядит в отчёте пустой.",
   "If systeme.io or a contact file says a person never confirmed their address, a free order placed with it no longer signs them up for your emails.": "Если в systeme.io или в файле контактов указано, что человек так и не подтвердил свой адрес, бесплатный заказ с этим адресом больше не подписывает его на ваши письма.",
   "Deleting a contact": "Удаление контакта",
-  "The name and the shipping address they typed at the checkout are erased too. Only the country stays on their orders.": "Имя и адрес доставки, указанные на странице оплаты, тоже стираются. В заказах остаётся только страна."
+  "Someone who still has payments to come can't be deleted until you end their subscription. Before, they disappeared from your contacts and were still charged.": "Если у человека впереди ещё есть платежи, удалить его можно только после того, как вы остановите подписку. Раньше он исчезал из контактов, а деньги продолжали списываться.",
+  "If you've deleted people before, look for *Deleted contact* in *Sales*, then *Subscriptions*, and end what's still running.": "Если вы уже удаляли людей, найдите *Deleted contact* в разделе *Sales*, затем *Subscriptions*, и остановите то, что ещё действует.",
+  "The name and the shipping address they typed at the checkout are erased too. Only the country stays on their orders.": "Имя и адрес доставки, указанные на странице оплаты, тоже стираются. В заказах остаётся только страна.",
+  "An affiliate's PayPal address and link are erased too. What they earned stays in your records, without their name.": "Адрес PayPal и ссылка партнёра тоже стираются. Сколько он заработал, остаётся в ваших записях, но уже без имени.",
+  "Orders, commissions and exports now say *Deleted contact* instead of a made-up address.": "В заказах, вознаграждениях и выгрузках теперь стоит *Deleted contact*, а не выдуманный адрес.",
+  "Refunding someone you deleted no longer adds a member who doesn't exist.": "Возврат денег удалённому человеку больше не добавляет участника, которого не существует.",
+  "When you act on several contacts at once and it can't be done, the page now says why, and keeps your selection.": "Если действие сразу с несколькими контактами невозможно, страница теперь объясняет почему и сохраняет ваш выбор."
 }

@@ -1,5 +1,5 @@
 ---
-source: 104a57fca2
+source: 546bcd7948
 slug: quan-ly-khach-hang
 title: Quản lý khách hàng có tag và lịch sử, tự host | OpenFunnel
 h1: Mỗi người một hồ sơ, ghi lại mọi việc họ đã làm.
@@ -40,7 +40,9 @@ Mỗi file chứa tối đa 20.000 dòng, và bạn nhập được nhiều file
 
 ## Bằng chứng đồng ý nhận tin
 
-Khi ai đó đồng ý nhận SMS của bạn, hoặc đổi ý, OpenFunnel lưu lại đúng câu chữ họ đã thấy, trang và ngày. Nếu có người yêu cầu xóa dữ liệu, bạn xóa hồ sơ của họ là thông tin cá nhân, tin nhắn và lịch sử cũng mất theo. Đơn hàng vẫn còn để bạn làm sổ sách, nhưng không còn tên người mua.
+Khi ai đó đồng ý nhận SMS của bạn, hoặc đổi ý, OpenFunnel lưu lại đúng câu chữ họ đã thấy, trang và ngày. Nếu có người yêu cầu xóa dữ liệu, bạn xóa hồ sơ của họ là thông tin cá nhân, tin nhắn và lịch sử cũng mất theo. Đơn hàng và hoa hồng vẫn còn để bạn làm sổ sách, nhưng không còn tên của họ.
+
+Người vẫn đang trả tiền thuê bao chỉ xóa được sau khi bạn dừng thuê bao đó. Và nếu họ có tài khoản trong khu vực thành viên của bạn, tài khoản đó vẫn còn: hiện chưa xóa được từ trang quản trị.
 
 ## Những gì chưa có
 

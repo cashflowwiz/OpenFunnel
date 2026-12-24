@@ -1,5 +1,5 @@
 ---
-source: 104a57fca2
+source: 546bcd7948
 slug: gestao-de-contatos
 title: Gestão de contatos, tags e histórico no seu servidor | OpenFunnel
 h1: Uma ficha por pessoa, com tudo o que ela fez.
@@ -40,7 +40,9 @@ Cada arquivo aceita até 20.000 linhas, e você pode importar vários. Quem já 
 
 ## Prova de consentimento
 
-Quando alguém aceita receber seus SMS, ou muda de ideia, o OpenFunnel guarda o texto exato que a pessoa viu, a página e a data. Se alguém pede para ser esquecido, excluir o contato apaga os dados, as mensagens e o histórico. Os pedidos ficam para a sua contabilidade, sem nome nenhum.
+Quando alguém aceita receber seus SMS, ou muda de ideia, o OpenFunnel guarda o texto exato que a pessoa viu, a página e a data. Se alguém pede para ser esquecido, excluir o contato apaga os dados, as mensagens e o histórico. Os pedidos e as comissões ficam para a sua contabilidade, sem nome nenhum.
+
+Quem ainda paga uma assinatura só pode ser excluído depois que você a encerrar. E, se a pessoa tiver uma conta na sua área de membros, essa conta continua lá: ela ainda não pode ser excluída pelo painel de administração.
 
 ## O que ele ainda não faz
 

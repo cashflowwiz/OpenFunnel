@@ -4,7 +4,7 @@ order: 7
 title: Contacts, tags and history, self-hosted | OpenFunnel
 h1: One record per person, with everything they did.
 description: Keep every lead, buyer and member in one self-hosted contact list, with tags, custom fields, notes and full history. Import and export in CSV, no limit.
-updated: 2026-12-19
+updated: 2026-12-24
 image: contact.webp
 alt: A contact in OpenFunnel, with sign-ups, orders and emails on one timeline
 ---
@@ -42,7 +42,9 @@ A file holds up to 20,000 rows, and you can import several. Someone already in y
 
 ## Proof of consent
 
-When a person agrees to your texts, or changes their mind, OpenFunnel keeps the exact wording they saw, the page and the date. If someone asks to be forgotten, deleting their contact erases their details, messages and history. Their orders stay for your accounts, with no name on them.
+When a person agrees to your texts, or changes their mind, OpenFunnel keeps the exact wording they saw, the page and the date. If someone asks to be forgotten, deleting their contact erases their details, messages and history. Their orders and commissions stay for your accounts, with no name on them.
+
+Someone who's still paying for a subscription can't be deleted until you end it. And if they have an account in your members area, that account stays: it can't be erased from the screens yet.
 
 ## What it doesn't do yet
 

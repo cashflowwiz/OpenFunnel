@@ -340,5 +340,11 @@
   "A part of your systeme.io account that can't be read no longer looks empty in the report.": "systeme.io 账户里读取不了的部分，在报告里不再显得是空的。",
   "If systeme.io or a contact file says a person never confirmed their address, a free order placed with it no longer signs them up for your emails.": "如果 systeme.io 或联系人文件写明某人从未确认过自己的地址，用这个地址下的免费订单不会再让这个人订阅你的邮件。",
   "Deleting a contact": "删除联系人",
-  "The name and the shipping address they typed at the checkout are erased too. Only the country stays on their orders.": "结账页上填写的姓名和收货地址也会一并删除，订单上只留下国家。"
+  "Someone who still has payments to come can't be deleted until you end their subscription. Before, they disappeared from your contacts and were still charged.": "还有款项要付的人，要先终止他的订阅才能删除。以前，这个人会从联系人里消失，却仍然继续被扣款。",
+  "If you've deleted people before, look for *Deleted contact* in *Sales*, then *Subscriptions*, and end what's still running.": "如果你以前删除过联系人，请在 *Sales* 的 *Subscriptions* 里查找 *Deleted contact*，把还在扣款的订阅终止掉。",
+  "The name and the shipping address they typed at the checkout are erased too. Only the country stays on their orders.": "结账页上填写的姓名和收货地址也会一并删除，订单上只留下国家。",
+  "An affiliate's PayPal address and link are erased too. What they earned stays in your records, without their name.": "联盟客的 PayPal 邮箱和专属链接也会一并删除。他赚到的佣金仍留在你的记录里，但不再有姓名。",
+  "Orders, commissions and exports now say *Deleted contact* instead of a made-up address.": "订单、佣金和导出文件现在显示 *Deleted contact*，不再是一个编出来的邮箱地址。",
+  "Refunding someone you deleted no longer adds a member who doesn't exist.": "给已删除的人退款，不会再多出一个并不存在的会员。",
+  "When you act on several contacts at once and it can't be done, the page now says why, and keeps your selection.": "对多个联系人一起操作却无法完成时，页面现在会说明原因，并保留你的选择。"
 }

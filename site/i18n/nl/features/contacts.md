@@ -1,5 +1,5 @@
 ---
-source: 104a57fca2
+source: 546bcd7948
 slug: contacten-beheren
 title: Contactbeheer met tags en historie, zelf gehost | OpenFunnel
 h1: Eén contactkaart per persoon, met alles wat er is gebeurd.
@@ -40,7 +40,9 @@ Een bestand mag tot 20.000 rijen hebben, en je kunt er meerdere importeren. Wie 
 
 ## Bewijs van toestemming
 
-Geeft iemand toestemming voor je sms'jes, of trekt iemand die weer in, dan bewaart OpenFunnel de precieze tekst die erbij stond, de pagina en de datum. Wil iemand vergeten worden, dan verwijder je het contact: de gegevens, de berichten en de historie worden gewist. De bestellingen blijven staan voor je boekhouding, zonder naam erop.
+Geeft iemand toestemming voor je sms'jes, of trekt iemand die weer in, dan bewaart OpenFunnel de precieze tekst die erbij stond, de pagina en de datum. Wil iemand vergeten worden, dan verwijder je het contact: de gegevens, de berichten en de historie worden gewist. De bestellingen en commissies blijven staan voor je boekhouding, zonder naam erop.
+
+Iemand die nog een abonnement betaalt, kun je pas verwijderen als je dat hebt stopgezet. En heeft die persoon een account in je ledenomgeving, dan blijft dat bestaan: je kunt het nog niet wissen vanuit het beheer.
 
 ## Wat het nog niet kan
 

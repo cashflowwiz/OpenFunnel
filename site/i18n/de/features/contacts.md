@@ -1,5 +1,5 @@
 ---
-source: 104a57fca2
+source: 546bcd7948
 slug: kontakte-verwalten
 title: Kontaktverwaltung mit Tags, selbst gehostet | OpenFunnel
 h1: Ein Profil pro Person, mit allem, was sie getan hat.
@@ -40,7 +40,9 @@ Eine Datei fasst bis zu 20.000 Zeilen, und du kannst mehrere importieren. Wer sc
 
 ## Nachweis der Einwilligung
 
-Willigt jemand in deine SMS ein oder überlegt es sich anders, hält OpenFunnel den genauen Wortlaut, die Seite und das Datum fest. Möchte jemand vergessen werden, löschst du den Kontakt, und seine Angaben, Nachrichten und sein Verlauf sind weg. Die Bestellungen bleiben für deine Buchhaltung, ohne Namen.
+Willigt jemand in deine SMS ein oder überlegt es sich anders, hält OpenFunnel den genauen Wortlaut, die Seite und das Datum fest. Möchte jemand vergessen werden, löschst du den Kontakt, und seine Angaben, Nachrichten und sein Verlauf sind weg. Die Bestellungen und Provisionen bleiben für deine Buchhaltung, ohne Namen.
+
+Wer noch ein Abo bezahlt, lässt sich erst löschen, wenn du es beendet hast. Und hat die Person ein Konto in deinem Mitgliederbereich, bleibt es bestehen: Im Adminbereich lässt es sich noch nicht löschen.
 
 ## Was noch fehlt
 
