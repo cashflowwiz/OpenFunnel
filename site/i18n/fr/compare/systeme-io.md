@@ -1,5 +1,5 @@
 ---
-source: 1bd1b9544d
+source: 4225043e55
 title: Alternative à systeme.io, open source et gratuite | OpenFunnel
 h1: OpenFunnel vs systeme.io
 description: OpenFunnel et systeme.io côte à côte : où s'arrête l'offre gratuite, le vrai coût selon vos contacts, et comment reprendre votre compte.
@@ -119,7 +119,7 @@ Les formations et les pages arrivent hors ligne, les automatisations arrivent é
 | Contacts | Nom, e-mail, téléphone, tags, champs, date d'inscription, et qui s'est désinscrit | Les numéros de téléphone sans indicatif de pays |
 | Formations | Titre, description, image, modules, titres des leçons, et les élèves qui ont la formation entière | La vidéo et le texte de chaque leçon, les élèves qui n'ont qu'une partie d'une formation, les quiz, les devoirs, les certificats, et les rappels aux élèves |
 | Communautés | Nom, image et membres | Les sujets, les messages et les commentaires |
-| Produits | Prix, abonnements, paiements en plusieurs fois, essais, codes de réduction, et les formations, tags et fichiers qu'ils ouvrent | Le stock, les frais de livraison, les images des produits et les e-mails de confirmation |
+| Produits | Image, stock, prix, abonnements, paiements en plusieurs fois, essais, codes de réduction, et les formations, tags et fichiers qu'ils ouvrent | Les frais de livraison, le stock de chaque taille ou couleur, les autres images et les e-mails de confirmation |
 | Tunnels | Chaque étape et sa page, avec les formulaires de commande et les produits proposés en plus | Les pop-ups, comptes à rebours et boutons à vérifier, le code personnalisé, les images de fond, les tests A/B |
 | E-mails | Les campagnes avec leurs délais et leurs heures d'envoi, et les newsletters pas encore envoyées | La mise en page des e-mails faits avec l'éditeur visuel, le nom et l'adresse de l'expéditeur, et la date des newsletters programmées |
 | Automatisations | Les règles, avec les déclencheurs et les actions qu'OpenFunnel a aussi | Les workflows |

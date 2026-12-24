@@ -1,5 +1,5 @@
 ---
-source: 1bd1b9544d
+source: 4225043e55
 title: Alternativa a systeme.io, gratis e open source | OpenFunnel
 h1: OpenFunnel vs systeme.io
 description: OpenFunnel e systeme.io a confronto: dove si ferma il piano gratuito, quanto costa davvero in base ai contatti e come portare qui il tuo account.
@@ -119,7 +119,7 @@ Corsi e pagine arrivano offline, le automazioni arrivano disattivate, e nessuno 
 | Contatti | Nome, email, telefono, tag, campi, data di iscrizione, e chi si è disiscritto | I numeri di telefono senza prefisso internazionale |
 | Corsi | Titolo, descrizione, immagine, moduli, titoli delle lezioni, e gli studenti che hanno il corso completo | Il video e il testo di ogni lezione, gli studenti che hanno solo una parte di un corso, i quiz, i compiti, i certificati e i promemoria agli studenti |
 | Community | Nome, immagine e membri | Argomenti, post e commenti |
-| Prodotti | Prezzi, abbonamenti, pagamenti a rate, prove, codici coupon, e i corsi, i tag e i file collegati | Scorte, spese di spedizione, immagini dei prodotti ed email di conferma |
+| Prodotti | Immagine, scorte, prezzi, abbonamenti, pagamenti a rate, prove, codici coupon, e i corsi, i tag e i file collegati | Spese di spedizione, scorte per taglia o colore, altre immagini ed email di conferma |
 | Funnel | Ogni passaggio con la sua pagina, compresi i moduli d'ordine e i loro order bump | Pop-up, conti alla rovescia e pulsanti da controllare, codice personalizzato, immagini di sfondo, test A/B |
 | Email | Le campagne, con i loro intervalli e orari di invio, e le newsletter che non hai ancora inviato | L'impaginazione delle email fatte con l'editor visuale, il nome e l'indirizzo del mittente, e la data delle newsletter programmate |
 | Automazioni | Le regole, con i trigger e le azioni che ha anche OpenFunnel | I workflow |

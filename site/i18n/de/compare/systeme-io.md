@@ -1,5 +1,5 @@
 ---
-source: 1bd1b9544d
+source: 4225043e55
 title: systeme.io-Alternative: kostenlos und Open Source | OpenFunnel
 h1: OpenFunnel vs. systeme.io
 description: OpenFunnel und systeme.io im Vergleich: wo der kostenlose Tarif endet, was du je nach Kontaktzahl wirklich zahlst und wie du dein Konto mitnimmst.
@@ -119,7 +119,7 @@ Kurse und Seiten kommen offline an, Automationen ausgeschaltet, und niemand beko
 | Kontakte | Name, E-Mail, Telefon, Tags, Felder, Anmeldedatum und wer sich abgemeldet hat | Telefonnummern ohne Ländervorwahl |
 | Kurse | Titel, Beschreibung, Bild, Module, Lektionstitel und die Teilnehmer, die den ganzen Kurs haben | Video und Text jeder Lektion, die Teilnehmer, die nur einen Teil eines Kurses haben, Quizze, Aufgaben, Zertifikate und Erinnerungen an die Teilnehmer |
 | Communitys | Name, Bild und Mitglieder | Themen, Beiträge und Kommentare |
-| Produkte | Preise, Abos, Ratenzahlungen, Testphasen, Rabattcodes und die Kurse, Tags und Dateien, die dazugehören | Lagerbestand, Versandkosten, Produktbilder und Bestätigungsmails |
+| Produkte | Bild, Lagerbestand, Preise, Abos, Ratenzahlungen, Testphasen, Rabattcodes und die Kurse, Tags und Dateien, die dazugehören | Versandkosten, der Bestand je Größe oder Farbe, weitere Bilder und Bestätigungsmails |
 | Funnels | Jeder Schritt mit seiner Seite, samt Bestellformularen und Order Bumps | Pop-ups, Countdowns und Buttons zum Prüfen, eigener Code, Hintergrundbilder und A/B-Tests |
 | E-Mails | Kampagnen mit ihren Wartezeiten und Versandzeiten, und Newsletter, die du noch nicht verschickt hast | Das Layout von E-Mails aus dem visuellen Editor, Name und Adresse des Absenders und das Datum geplanter Newsletter |
 | Automationen | Regeln, mit den Auslösern und Aktionen, die es auch in OpenFunnel gibt | Workflows |

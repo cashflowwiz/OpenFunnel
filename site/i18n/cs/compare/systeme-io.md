@@ -1,5 +1,5 @@
 ---
-source: 1bd1b9544d
+source: 4225043e55
 title: Alternativa k systeme.io, open source a zdarma | OpenFunnel
 h1: OpenFunnel vs. systeme.io
 description: Srovnání OpenFunnelu a systeme.io: kde končí bezplatný tarif, kolik co opravdu stojí podle počtu kontaktů a jak si přenést svůj účet.
@@ -119,7 +119,7 @@ Kurzy a stránky se přenesou nezveřejněné, automatizace vypnuté a nikomu ne
 | Kontakty | Jméno, e-mail, telefon, štítky, vlastní pole, datum registrace a to, kdo se odhlásil | Telefonní čísla bez předvolby země |
 | Kurzy | Název, popis, obrázek, moduly, názvy lekcí a studenti, kteří mají celý kurz | Video a text každé lekce, studenti, kteří mají jen část kurzu, kvízy, úkoly, certifikáty a připomínky studentům |
 | Komunity | Název, obrázek a členové | Témata, příspěvky a komentáře |
-| Produkty | Ceny, předplatné, splátky, zkušební doba, slevové kódy a také kurzy, štítky a soubory, které k produktu patří | Skladové zásoby, poplatky za dopravu, obrázky produktů a potvrzovací e-maily |
+| Produkty | Obrázek, skladové zásoby, ceny, předplatné, splátky, zkušební doba, slevové kódy a také kurzy, štítky a soubory, které k produktu patří | Poplatky za dopravu, zásoby podle velikosti nebo barvy, další obrázky a potvrzovací e-maily |
 | Trychtýře | Každý krok i se stránkou, objednávkovými formuláři a jejich doplňky | Vyskakovací okna, odpočty a tlačítka ke kontrole, vlastní kód, obrázky na pozadí, A/B testy |
 | E-maily | Kampaně s prodlevami a hodinami odesílání a newslettery, které jste ještě neodeslali | Rozvržení e-mailů z vizuálního editoru, jméno a adresa odesílatele a datum naplánovaných newsletterů |
 | Automatizace | Pravidla se spouštěči a akcemi, které má i OpenFunnel | Workflow |

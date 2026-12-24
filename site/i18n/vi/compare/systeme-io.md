@@ -1,5 +1,5 @@
 ---
-source: 1bd1b9544d
+source: 4225043e55
 title: Phần mềm thay thế systeme.io miễn phí, mã nguồn mở | OpenFunnel
 h1: So sánh OpenFunnel và systeme.io
 description: OpenFunnel và systeme.io đặt cạnh nhau: gói miễn phí dừng ở đâu, chi phí thật theo số liên hệ, và cách chuyển cả tài khoản của bạn sang.
@@ -119,7 +119,7 @@ Khóa học và trang chuyển sang ở trạng thái chưa xuất bản, kịch
 | Liên hệ | Tên, email, số điện thoại, tag, các trường thông tin, ngày đăng ký, và ai đã hủy đăng ký | Số điện thoại thiếu mã quốc gia |
 | Khóa học | Tên, mô tả, hình ảnh, các chương, tiêu đề bài học, và những học viên có quyền vào cả khóa | Video và phần chữ của từng bài học, những học viên chỉ có quyền vào một phần khóa học, bài trắc nghiệm, bài tập, chứng chỉ, và lời nhắc cho học viên |
 | Cộng đồng | Tên, hình ảnh và thành viên | Chủ đề, bài đăng và bình luận |
-| Sản phẩm | Giá, thuê bao, trả góp, dùng thử, mã giảm giá, cùng các khóa học, tag và file đi kèm | Số lượng tồn kho, phí vận chuyển, hình ảnh sản phẩm và email xác nhận |
+| Sản phẩm | Hình ảnh, số lượng tồn kho, giá, thuê bao, trả góp, dùng thử, mã giảm giá, cùng các khóa học, tag và file đi kèm | Phí vận chuyển, tồn kho của từng kích cỡ hoặc màu, các hình ảnh còn lại và email xác nhận |
 | Phễu | Mọi bước, trang của từng bước, cùng form đặt hàng và các món mua kèm | Popup, đồng hồ đếm ngược và nút bấm cần kiểm tra lại, mã chèn riêng, ảnh nền, A/B test |
 | Email | Các chiến dịch, kèm thời gian chờ và khung giờ gửi, và những bản tin bạn chưa gửi | Bố cục của các email làm bằng trình soạn thảo trực quan, tên và địa chỉ người gửi, và ngày gửi của những bản tin đã lên lịch |
 | Kịch bản tự động | Các quy tắc có sự kiện kích hoạt và hành động mà OpenFunnel cũng có | Workflow |

@@ -1,5 +1,5 @@
 ---
-source: 1bd1b9544d
+source: 4225043e55
 title: Alternatief voor systeme.io, gratis en open source | OpenFunnel
 h1: OpenFunnel vs systeme.io
 description: OpenFunnel en systeme.io naast elkaar: waar het gratis pakket ophoudt, wat het echt kost per aantal contacten en hoe je je account meeneemt.
@@ -119,7 +119,7 @@ Cursussen en pagina's komen offline binnen, automatiseringen staan nog uit, en n
 | Contacten | Naam, e-mailadres, telefoonnummer, tags, velden, aanmelddatum, en wie zich heeft afgemeld | Telefoonnummers zonder landcode |
 | Cursussen | Titel, beschrijving, afbeelding, modules, titels van de lessen, en de cursisten die de hele cursus hebben | De video en de tekst van elke les, de cursisten die een deel van een cursus hebben, quizzen, opdrachten, certificaten, en herinneringen aan cursisten |
 | Community's | Naam, afbeelding en leden | Onderwerpen, posts en reacties |
-| Producten | Prijzen, abonnementen, termijnbetalingen, proefperiodes, kortingscodes, en de cursussen, tags en bestanden die erbij horen | Voorraad, verzendkosten, productafbeeldingen en bevestigingsmails |
+| Producten | Afbeelding, voorraad, prijzen, abonnementen, termijnbetalingen, proefperiodes, kortingscodes, en de cursussen, tags en bestanden die erbij horen | Verzendkosten, de voorraad per maat of kleur, extra afbeeldingen en bevestigingsmails |
 | Funnels | Elke stap met de bijbehorende pagina, en de bestelformulieren met hun extra's | Pop-ups, afteltimers en knoppen nakijken, eigen code, achtergrondafbeeldingen, A/B-tests |
 | E-mails | Campagnes met hun wachttijden en verzendtijden, en nieuwsbrieven die je nog niet hebt verstuurd | De opmaak van e-mails die met de visuele editor zijn gemaakt, de naam en het adres van de afzender, en de datum van ingeplande nieuwsbrieven |
 | Automatiseringen | Regels, met de triggers en acties die OpenFunnel ook heeft | Workflows |

@@ -1,5 +1,5 @@
 ---
-source: 1bd1b9544d
+source: 4225043e55
 title: Alternatif systeme.io open source dan gratis | OpenFunnel
 h1: OpenFunnel vs systeme.io
 description: Perbandingan OpenFunnel dan systeme.io: sampai mana paket gratisnya, biaya sebenarnya menurut jumlah kontak, dan cara memindahkan akun Anda ke OpenFunnel.
@@ -119,7 +119,7 @@ Kursus dan halaman masuk dalam keadaan offline, otomatisasi dalam keadaan nonakt
 | Kontak | Nama, email, nomor HP, tag, kolom, tanggal pendaftaran, dan siapa yang sudah unsubscribe | Nomor HP tanpa kode negara |
 | Kursus | Judul, deskripsi, gambar, modul, judul materi, dan peserta yang punya akses ke seluruh kursus | Video dan teks setiap materi, peserta yang hanya punya akses ke sebagian kursus, kuis, tugas, sertifikat, dan pengingat untuk peserta |
 | Komunitas | Nama, gambar, dan anggota | Topik, postingan, dan komentar |
-| Produk | Harga, langganan, cicilan, uji coba, kode kupon, serta kursus, tag, dan file yang menyertainya | Stok, ongkos kirim, gambar produk, dan email konfirmasi |
+| Produk | Gambar, stok, harga, langganan, cicilan, uji coba, kode kupon, serta kursus, tag, dan file yang menyertainya | Ongkos kirim, stok per ukuran atau warna, gambar lainnya, dan email konfirmasi |
 | Funnel | Setiap tahap beserta halamannya, formulir pemesanan, dan produk tambahannya | Pop-up, hitung mundur, dan tombol yang perlu dicek, serta kode kustom, gambar latar, dan A/B testing |
 | Email | Kampanye beserta jeda dan jam kirimnya, serta newsletter yang belum Anda kirim | Tata letak email yang dibuat dengan editor visual, nama dan alamat pengirim, serta tanggal newsletter yang sudah dijadwalkan |
 | Otomatisasi | Aturan, dengan pemicu dan aksi yang juga ada di OpenFunnel | Workflow |

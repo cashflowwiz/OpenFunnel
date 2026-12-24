@@ -1,5 +1,5 @@
 ---
-source: 1bd1b9544d
+source: 4225043e55
 title: Alternativă la systeme.io, open source și gratuită | OpenFunnel
 h1: OpenFunnel vs systeme.io
 description: OpenFunnel și systeme.io, față în față: unde se oprește planul gratuit, cât costă de fapt în funcție de contacte și cum îți muți contul.
@@ -119,7 +119,7 @@ Cursurile și paginile vin nepublicate, automatizările vin oprite și nimeni nu
 | Contacte | Numele, emailul, telefonul, etichetele, câmpurile, data înscrierii și cine s-a dezabonat | Numerele de telefon fără prefix de țară |
 | Cursuri | Titlul, descrierea, imaginea, modulele, titlurile lecțiilor și cursanții care au cursul întreg | Videoclipul și textul fiecărei lecții, cursanții care au doar o parte din curs, quizurile, temele, certificatele și reminderele pentru cursanți |
 | Comunități | Numele, imaginea și membrii | Subiectele, postările și comentariile |
-| Produse | Prețurile, abonamentele, ratele, perioadele de probă și cupoanele, plus cursurile, etichetele și fișierele legate de ele | Stocul, costurile de livrare, imaginile produselor și emailurile de confirmare |
+| Produse | Imaginea, stocul, prețurile, abonamentele, ratele, perioadele de probă și cupoanele, plus cursurile, etichetele și fișierele legate de ele | Costurile de livrare, stocul fiecărei mărimi sau culori, celelalte imagini și emailurile de confirmare |
 | Funneluri | Fiecare pas și pagina lui, cu formularele de comandă și order bumpurile lor | Pop-upurile, numărătorile inverse și butoanele de verificat, codul propriu, imaginile de fundal, testele A/B |
 | Emailuri | Campaniile, cu pauzele și orele lor de trimitere, plus newsletterele netrimise | Aspectul emailurilor făcute în editorul vizual, numele și adresa expeditorului și data newsletterelor programate |
 | Automatizări | Regulile, cu declanșatoarele și acțiunile pe care le are și OpenFunnel | Workflow-urile |

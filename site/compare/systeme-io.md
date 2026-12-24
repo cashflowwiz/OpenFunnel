@@ -121,7 +121,7 @@ Courses and pages arrive offline, automations arrive turned off, and nobody gets
 | Contacts | Name, email, phone, tags, fields, sign-up date, and who unsubscribed | Phone numbers without a country code |
 | Courses | Title, description, image, modules, lesson titles, and the students who have the whole course | The video and the text of each lesson, the students who have part of a course, quizzes, assignments, certificates, and reminders to students |
 | Communities | Name, image and members | Topics, posts and comments |
-| Products | Prices, subscriptions, payment plans, trials, coupon codes, and the courses, tags and files they open | Stock, shipping fees, product images and confirmation emails |
+| Products | Image, stock, prices, subscriptions, payment plans, trials, coupon codes, and the courses, tags and files they open | Shipping fees, the stock of each size or color, extra images and confirmation emails |
 | Funnels | Every step and its page, with the order forms and their add-ons | Pop-ups, countdowns and buttons to check, custom code, background images, A/B tests |
 | Emails | Campaigns with their delays and sending hours, and newsletters you haven't sent | The layout of emails made with the visual editor, the sender's name and address, and the date of planned newsletters |
 | Automations | Rules, with the triggers and actions that OpenFunnel has too | Workflows |

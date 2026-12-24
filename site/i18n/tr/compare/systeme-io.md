@@ -1,5 +1,5 @@
 ---
-source: 1bd1b9544d
+source: 4225043e55
 title: systeme.io alternatifi: açık kaynak ve ücretsiz | OpenFunnel
 h1: OpenFunnel ve systeme.io karşılaştırması
 description: OpenFunnel ve systeme.io yan yana: ücretsiz paket nerede bitiyor, kişi sayısına göre gerçek maliyet ne, hesabınızı OpenFunnel'a nasıl taşırsınız.
@@ -119,7 +119,7 @@ Kurslar ve sayfalar yayınlanmamış, otomasyonlar kapalı olarak gelir, kimseye
 | Kişiler | Ad, e-posta, telefon, etiketler, alanlar, kayıt tarihi ve kimin listeden çıktığı | Ülke kodu olmayan telefon numaraları |
 | Kurslar | Başlık, açıklama, görsel, modüller, ders başlıkları ve kursun tamamına erişimi olan öğrenciler | Her dersin videosu ve metni, kursun bir kısmına erişimi olan öğrenciler, quizler, ödevler, sertifikalar ve öğrencilere giden hatırlatmalar |
 | Topluluklar | Ad, görsel ve üyeler | Konular, gönderiler ve yorumlar |
-| Ürünler | Fiyatlar, abonelikler, taksitli ödemeler, denemeler, kupon kodları; ürünle birlikte verilen kurslar, etiketler ve dosyalar | Stok, kargo ücretleri, ürün görselleri ve onay e-postaları |
+| Ürünler | Görsel, stok, fiyatlar, abonelikler, taksitli ödemeler, denemeler, kupon kodları; ürünle birlikte verilen kurslar, etiketler ve dosyalar | Kargo ücretleri, her beden veya rengin kendi stoku, diğer görseller ve onay e-postaları |
 | Satış hunileri | Her adım ve sayfası, sipariş formları ve ek ürünleriyle birlikte | Kontrol edilecek pop-up, geri sayım ve butonlar; özel kod, arka plan görselleri, A/B testleri |
 | E-postalar | Bekleme süreleri ve gönderim saatleriyle kampanyalar, henüz göndermediğiniz bültenler | Görsel editörle hazırlanan e-postaların düzeni, gönderenin adı ve adresi, planlanmış bültenlerin tarihi |
 | Otomasyonlar | Tetikleyicisi ve işlemi OpenFunnel'da da bulunan kurallar | İş akışları (workflow) |
