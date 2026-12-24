@@ -1,5 +1,5 @@
 ---
-source: 4225043e55
+source: 013ef4dad3
 title: Darmowa alternatywa dla systeme.io, open source | OpenFunnel
 h1: OpenFunnel vs systeme.io
 description: OpenFunnel i systeme.io obok siebie: gdzie kończy się darmowy plan, ile to naprawdę kosztuje przy twojej liczbie kontaktów i jak przenieść swoje konto.
@@ -103,7 +103,7 @@ Do 5000 kontaktów taniej wychodzi więc systeme.io. Przy 10 000 koszty są zbli
 
 W systeme.io możesz w każdym planie utworzyć klucz dla innych narzędzi. OpenFunnel odczytuje za jego pomocą twoje konto i odtwarza to samo na twojej stronie. W systeme.io niczego nie zmienia.
 
-1. **Utwórz klucz** w systeme.io, w ustawieniach swojego profilu, w części *MCP & API keys*.
+1. **Utwórz klucz** w systeme.io, w ustawieniach swojego profilu, w części *MCP & API keys*. Wybierz klucz API, a nie klucz MCP.
 2. **Wklej go w OpenFunnelu**: wejdź w *Settings*, potem w *Connections* i *systeme.io*, a następnie wybierz, co chcesz przenieść.
 3. **Przeczytaj, co udało się znaleźć**: co przejdzie, co trzeba sprawdzić, a co zostanie w systeme.io. Na tym etapie nic jeszcze nie zostało dodane.
 4. **Potwierdź.** W trakcie importu możesz zamknąć stronę. systeme.io ogranicza tempo odczytu, więc przy dużym koncie trwa to dłużej.

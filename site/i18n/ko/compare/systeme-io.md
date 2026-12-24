@@ -1,5 +1,5 @@
 ---
-source: 4225043e55
+source: 013ef4dad3
 title: systeme.io 대안, 무료 오픈소스 | OpenFunnel
 h1: OpenFunnel vs systeme.io 비교
 description: OpenFunnel과 systeme.io를 나란히 비교합니다. 무료 요금제의 한계, 연락처 수에 따른 실제 비용, 계정을 옮겨 오는 방법까지 정리했습니다.
@@ -103,7 +103,7 @@ OpenFunnel 금액에는 운영에 필요한 것을 모두 넣었습니다. [Extr
 
 systeme.io에서는 요금제에 상관없이 다른 툴과 연결하는 키를 만들 수 있습니다. OpenFunnel은 이 키로 계정을 읽어 내 사이트에 같은 내용을 만듭니다. systeme.io 쪽은 아무것도 바뀌지 않습니다.
 
-1. **키 만들기.** systeme.io의 프로필 설정에서 *MCP & API keys*를 열고 키를 만드세요.
+1. **키 만들기.** systeme.io의 프로필 설정에서 *MCP & API keys*를 열고 키를 만드세요. MCP 키가 아니라 API 키를 선택하세요.
 2. **OpenFunnel에 붙여 넣기.** *Settings*에서 *Connections*와 *systeme.io*를 차례로 열어 키를 붙여 넣고, 무엇을 가져올지 고르세요.
 3. **찾은 내용 살펴보기.** 넘어오는 것, 확인할 것, systeme.io에 남는 것이 나옵니다. 아직은 아무것도 추가되지 않은 상태입니다.
 4. **승인하기.** 작업하는 동안 페이지를 닫아도 됩니다. systeme.io가 계정을 읽는 속도를 제한하므로, 내용이 많은 계정은 시간이 더 걸립니다.

@@ -1,5 +1,5 @@
 ---
-source: 4225043e55
+source: 013ef4dad3
 title: Alternativa k systeme.io, open source a zdarma | OpenFunnel
 h1: OpenFunnel vs. systeme.io
 description: Srovnání OpenFunnelu a systeme.io: kde končí bezplatný tarif, kolik co opravdu stojí podle počtu kontaktů a jak si přenést svůj účet.
@@ -103,7 +103,7 @@ Do 5 000 kontaktů tedy vyjde levněji systeme.io. U 10 000 jsou na tom oba podo
 
 V systeme.io si v každém tarifu můžete vytvořit klíč pro jiné nástroje. OpenFunnel s ním váš účet načte a totéž vytvoří na vašem webu. V systeme.io přitom nic nezmění.
 
-1. **Vytvořte klíč** v systeme.io, v nastavení profilu pod *MCP & API keys*.
+1. **Vytvořte klíč** v systeme.io, v nastavení profilu pod *MCP & API keys*. Vyberte klíč API, ne klíč MCP.
 2. **Vložte ho do OpenFunnelu**, v *Settings*, pak *Connections* a pak *systeme.io*, a vyberte, co chcete přenést.
 3. **Projděte si, co se našlo**: co se přenese, co je potřeba zkontrolovat a co zůstane v systeme.io. V tu chvíli se ještě nic nepřidalo.
 4. **Potvrďte přenos.** Stránku můžete mezitím zavřít. systeme.io omezuje, jak rychle se dá účet číst, takže u velkého to trvá déle.

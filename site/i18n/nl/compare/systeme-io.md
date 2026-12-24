@@ -1,5 +1,5 @@
 ---
-source: 4225043e55
+source: 013ef4dad3
 title: Alternatief voor systeme.io, gratis en open source | OpenFunnel
 h1: OpenFunnel vs systeme.io
 description: OpenFunnel en systeme.io naast elkaar: waar het gratis pakket ophoudt, wat het echt kost per aantal contacten en hoe je je account meeneemt.
@@ -103,7 +103,7 @@ Tot 5.000 contacten is systeme.io dus goedkoper. Bij 10.000 liggen ze dicht bij 
 
 In systeme.io kun je bij elk pakket een sleutel aanmaken voor andere tools: een API-sleutel. Daarmee kan OpenFunnel je account uitlezen en nabouwen op je eigen site. In systeme.io zelf verandert er niets.
 
-1. **Maak de sleutel aan** in systeme.io, bij je profielinstellingen, onder *MCP & API keys*.
+1. **Maak de sleutel aan** in systeme.io, bij je profielinstellingen, onder *MCP & API keys*. Kies een API-sleutel, geen MCP-sleutel.
 2. **Plak hem in OpenFunnel**, onder *Settings*, dan *Connections*, dan *systeme.io*, en kies wat je wilt meenemen.
 3. **Bekijk wat er is gevonden**: wat er meekomt, wat je moet nakijken en wat daar blijft. Er is dan nog niets toegevoegd.
 4. **Ga akkoord.** Je kunt de pagina sluiten terwijl de import doorloopt. systeme.io beperkt hoe snel een account kan worden uitgelezen, dus een groot account duurt langer.

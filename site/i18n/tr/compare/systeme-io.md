@@ -1,5 +1,5 @@
 ---
-source: 4225043e55
+source: 013ef4dad3
 title: systeme.io alternatifi: açık kaynak ve ücretsiz | OpenFunnel
 h1: OpenFunnel ve systeme.io karşılaştırması
 description: OpenFunnel ve systeme.io yan yana: ücretsiz paket nerede bitiyor, kişi sayısına göre gerçek maliyet ne, hesabınızı OpenFunnel'a nasıl taşırsınız.
@@ -103,7 +103,7 @@ Yani 5.000 kişiye kadar systeme.io daha ucuz. 10.000 kişide ikisi birbirine ya
 
 systeme.io, başka araçlar için bir anahtar oluşturmanıza her pakette izin veriyor. OpenFunnel bu anahtarla hesabınızdakileri okur ve aynısını sitenizde kurar. systeme.io tarafında hiçbir şeyi değiştirmez.
 
-1. **Anahtarı oluşturun**: systeme.io'da, profil ayarlarınızdaki *MCP & API keys* bölümünde.
+1. **Anahtarı oluşturun**: systeme.io'da, profil ayarlarınızdaki *MCP & API keys* bölümünde. MCP anahtarı değil, API anahtarı seçin.
 2. **OpenFunnel'a yapıştırın**: *Settings*, *Connections*, ardından *systeme.io* bölümünü açın ve neleri aktaracağınızı seçin.
 3. **Bulunanları inceleyin**: neler aktarılacak, nelere bakmanız gerekiyor, neler orada kalacak. Buraya kadar sitenize hiçbir şey eklenmez.
 4. **Onaylayın.** Aktarım sürerken sayfayı kapatabilirsiniz. systeme.io bir hesabın ne hızla okunabileceğini sınırlıyor, bu yüzden büyük hesaplar daha uzun sürer.

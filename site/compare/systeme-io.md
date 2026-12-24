@@ -105,7 +105,7 @@ So systeme.io costs less up to 5,000 contacts. At 10,000 the two are close, and 
 
 systeme.io lets you create a key for other tools, on every plan. OpenFunnel reads your account with it and builds the same things on your site. It changes nothing in systeme.io.
 
-1. **Create the key** in systeme.io, in your profile settings, under *MCP & API keys*.
+1. **Create the key** in systeme.io, in your profile settings, under *MCP & API keys*. Choose an API key, not an MCP key.
 2. **Paste it in OpenFunnel**, in *Settings*, then *Connections*, then *systeme.io*, and choose what to bring over.
 3. **Read what was found**: what comes over, what to check and what stays there. Nothing has been added yet.
 4. **Say yes.** You can close the page while it works. systeme.io limits how fast an account can be read, so a large one takes longer.

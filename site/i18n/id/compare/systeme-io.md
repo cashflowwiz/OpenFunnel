@@ -1,5 +1,5 @@
 ---
-source: 4225043e55
+source: 013ef4dad3
 title: Alternatif systeme.io open source dan gratis | OpenFunnel
 h1: OpenFunnel vs systeme.io
 description: Perbandingan OpenFunnel dan systeme.io: sampai mana paket gratisnya, biaya sebenarnya menurut jumlah kontak, dan cara memindahkan akun Anda ke OpenFunnel.
@@ -103,7 +103,7 @@ Jadi, sampai 5.000 kontak, systeme.io lebih murah. Di 10.000 kontak selisihnya t
 
 Di semua paket systeme.io, Anda bisa membuat kunci API untuk tool lain. Dengan kunci itu, OpenFunnel membaca isi akun Anda, lalu membuatnya lagi di website Anda. Di systeme.io sendiri tidak ada yang berubah.
 
-1. **Buat kunci API** di systeme.io, di pengaturan profil Anda, bagian *MCP & API keys*.
+1. **Buat kunci API** di systeme.io, di pengaturan profil Anda, bagian *MCP & API keys*. Pilih kunci API, bukan kunci MCP.
 2. **Tempelkan di OpenFunnel**, di *Settings*, lalu *Connections*, lalu *systeme.io*, dan pilih apa saja yang mau dipindahkan.
 3. **Baca dulu hasilnya**: apa yang ikut pindah, apa yang perlu dicek, dan apa yang tertinggal. Sampai di sini belum ada yang ditambahkan.
 4. **Setujui.** Halamannya boleh Anda tutup selama proses berjalan. systeme.io membatasi seberapa cepat sebuah akun bisa dibaca, jadi akun yang besar butuh waktu lebih lama.

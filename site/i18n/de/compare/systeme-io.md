@@ -1,5 +1,5 @@
 ---
-source: 4225043e55
+source: 013ef4dad3
 title: systeme.io-Alternative: kostenlos und Open Source | OpenFunnel
 h1: OpenFunnel vs. systeme.io
 description: OpenFunnel und systeme.io im Vergleich: wo der kostenlose Tarif endet, was du je nach Kontaktzahl wirklich zahlst und wie du dein Konto mitnimmst.
@@ -103,7 +103,7 @@ Bis 5.000 Kontakte ist systeme.io also günstiger. Bei 10.000 liegen beide nah b
 
 In systeme.io kannst du in jedem Tarif einen API-Schlüssel für andere Tools anlegen. Damit liest OpenFunnel dein Konto aus und baut es auf deiner Website nach. In systeme.io ändert sich dabei nichts.
 
-1. **Lege den Schlüssel in systeme.io an**, in deinen Profileinstellungen unter *MCP & API keys*.
+1. **Lege den Schlüssel in systeme.io an**, in deinen Profileinstellungen unter *MCP & API keys*. Wähle einen API-Schlüssel, keinen MCP-Schlüssel.
 2. **Füge ihn in OpenFunnel ein**, unter *Settings*, dann *Connections*, dann *systeme.io*, und wähle aus, was mitkommen soll.
 3. **Sieh dir an, was gefunden wurde**: was mitkommt, was du prüfen solltest und was dort bleibt. Bis hierhin wurde noch nichts hinzugefügt.
 4. **Sag Ja.** Während der Import läuft, kannst du die Seite schließen. systeme.io begrenzt, wie schnell sich ein Konto auslesen lässt, bei einem großen dauert es also länger.

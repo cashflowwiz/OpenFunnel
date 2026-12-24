@@ -1,5 +1,5 @@
 ---
-source: 4225043e55
+source: 013ef4dad3
 title: Phần mềm thay thế systeme.io miễn phí, mã nguồn mở | OpenFunnel
 h1: So sánh OpenFunnel và systeme.io
 description: OpenFunnel và systeme.io đặt cạnh nhau: gói miễn phí dừng ở đâu, chi phí thật theo số liên hệ, và cách chuyển cả tài khoản của bạn sang.
@@ -103,7 +103,7 @@ Vậy là systeme.io rẻ hơn cho đến mức 5.000 liên hệ. Ở mức 10.0
 
 Gói nào của systeme.io cũng cho bạn tạo khóa API để dùng với công cụ khác. OpenFunnel dùng khóa đó để đọc tài khoản của bạn, rồi tạo lại những thứ đó trên website của bạn. Bên systeme.io không có gì thay đổi.
 
-1. **Tạo khóa API** trong systeme.io, ở phần cài đặt cá nhân, mục *MCP & API keys*.
+1. **Tạo khóa API** trong systeme.io, ở phần cài đặt cá nhân, mục *MCP & API keys*. Hãy chọn khóa API, không phải khóa MCP.
 2. **Dán khóa vào OpenFunnel**, trong *Settings*, rồi *Connections*, rồi *systeme.io*, và chọn những gì bạn muốn chuyển sang.
 3. **Xem kết quả**: những gì chuyển sang được, những gì cần kiểm tra và những gì ở lại bên đó. Lúc này vẫn chưa có gì được thêm vào.
 4. **Đồng ý.** Bạn có thể đóng trang trong lúc OpenFunnel làm việc. systeme.io giới hạn tốc độ đọc một tài khoản, nên tài khoản lớn sẽ mất nhiều thời gian hơn.

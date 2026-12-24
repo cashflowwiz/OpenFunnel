@@ -1,5 +1,5 @@
 ---
-source: 4225043e55
+source: 013ef4dad3
 title: systeme.ioの代替、無料のオープンソース | OpenFunnel
 h1: OpenFunnelとsysteme.ioの比較
 description: OpenFunnelとsysteme.ioを並べて比較。無料プランの上限、コンタクト数ごとの実際の費用、アカウントを引き継ぐ方法をまとめました。
@@ -103,7 +103,7 @@ OpenFunnelの金額には、動かすのに必要なものをすべて入れて�
 
 systeme.ioでは、どのプランでも、ほかのツールと連携するためのキーを作れます。OpenFunnelはそのキーを使ってアカウントの中身を読み取り、同じものを自分のサイトに作ります。systeme.io側は何も変わりません。
 
-1. **キーを作る**。systeme.ioのプロフィール設定で、*MCP & API keys*を開きます。
+1. **キーを作る**。systeme.ioのプロフィール設定で、*MCP & API keys*を開きます。MCPキーではなく、APIキーを選んでください。
 2. **OpenFunnelに貼り付ける**。*Settings*、*Connections*、*systeme.io*の順に進み、引き継ぐものを選びます。
 3. **見つかった内容を確認する**。引き継がれるもの、確認が必要なもの、systeme.ioに残るものが表示されます。この時点では、まだ何も追加されていません。
 4. **取り込みを始める**。作業中は、ページを閉じてもかまいません。systeme.ioにはアカウントを読み取る速さの制限があるので、データが多いほど時間がかかります。

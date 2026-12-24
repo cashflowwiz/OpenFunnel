@@ -1,5 +1,5 @@
 ---
-source: 4225043e55
+source: 013ef4dad3
 title: Alternativă la systeme.io, open source și gratuită | OpenFunnel
 h1: OpenFunnel vs systeme.io
 description: OpenFunnel și systeme.io, față în față: unde se oprește planul gratuit, cât costă de fapt în funcție de contacte și cum îți muți contul.
@@ -103,7 +103,7 @@ Deci systeme.io costă mai puțin până la 5.000 de contacte. La 10.000 prețur
 
 systeme.io te lasă să creezi o cheie pentru alte instrumente, în orice plan. Cu ea, OpenFunnel îți citește contul și reface aceleași lucruri pe site-ul tău. În systeme.io nu schimbă nimic.
 
-1. **Creează cheia** în systeme.io, în setările profilului, la *MCP & API keys*.
+1. **Creează cheia** în systeme.io, în setările profilului, la *MCP & API keys*. Alege o cheie API, nu o cheie MCP.
 2. **Lipește-o în OpenFunnel**, în *Settings*, apoi *Connections*, apoi *systeme.io*, și alege ce vrei să aduci.
 3. **Citește ce a găsit**: ce se importă, ce ai de verificat și ce rămâne acolo. Până aici nu s-a adăugat nimic.
 4. **Confirmă.** Poți închide pagina, importul merge mai departe. systeme.io limitează viteza cu care poate fi citit un cont, așa că la unul mare durează mai mult.

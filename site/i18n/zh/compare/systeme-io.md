@@ -1,5 +1,5 @@
 ---
-source: 4225043e55
+source: 013ef4dad3
 title: systeme.io 替代品：开源、免费 | OpenFunnel
 h1: OpenFunnel 与 systeme.io 对比
 description: OpenFunnel 与 systeme.io 逐项对比：免费套餐到哪里为止、按联系人数量算的真实成本，以及怎么把账户搬过来。
@@ -103,7 +103,7 @@ OpenFunnel 这一列算上了运行所需的一切：[ExtraOrbital](https://extr
 
 systeme.io 的每个套餐都能创建密钥，供其他工具使用。OpenFunnel 凭这个密钥读取你的账户，在你的网站上建好同样的内容，systeme.io 那边什么都不会改动。
 
-1. **创建密钥**。在 systeme.io 的个人资料设置里，打开 *MCP & API keys*。
+1. **创建密钥**。在 systeme.io 的个人资料设置里，打开 *MCP & API keys*。请选择 API 密钥，不要选 MCP 密钥。
 2. **粘贴到 OpenFunnel**。依次打开 *Settings*、*Connections*、*systeme.io*，再选择要搬哪些内容。
 3. **看看找到了什么**：哪些会搬过来，哪些要检查，哪些会留在那边。这时还没有添加任何内容。
 4. **确认导入**。导入期间可以关掉页面。systeme.io 限制了读取账户的速度，内容多的账户要久一些。

@@ -1,5 +1,5 @@
 ---
-source: 4225043e55
+source: 013ef4dad3
 title: Alternativa à systeme.io, open source e grátis | OpenFunnel
 h1: OpenFunnel vs systeme.io
 description: OpenFunnel e systeme.io lado a lado: até onde vai o plano gratuito, o custo real por número de contatos e como trazer a sua conta para cá.
@@ -103,7 +103,7 @@ Ou seja, a systeme.io sai mais barata até 5.000 contatos. Com 10.000, os dois f
 
 A systeme.io permite criar uma chave para outras ferramentas, em todos os planos. Com ela, o OpenFunnel lê a sua conta e monta as mesmas coisas no seu site. Nada muda na systeme.io.
 
-1. **Crie a chave** na systeme.io, nas configurações do seu perfil, em *MCP & API keys*.
+1. **Crie a chave** na systeme.io, nas configurações do seu perfil, em *MCP & API keys*. Escolha uma chave API, não uma chave MCP.
 2. **Cole a chave no OpenFunnel**, em *Settings*, depois *Connections*, depois *systeme.io*, e escolha o que trazer.
 3. **Veja o que foi encontrado**: o que vem, o que conferir e o que fica lá. Nada foi adicionado ainda.
 4. **Confirme.** Você pode fechar a página enquanto a importação roda. A systeme.io limita a velocidade de leitura de uma conta, então uma conta grande demora mais.

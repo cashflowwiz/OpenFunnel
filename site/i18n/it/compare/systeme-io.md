@@ -1,5 +1,5 @@
 ---
-source: 4225043e55
+source: 013ef4dad3
 title: Alternativa a systeme.io, gratis e open source | OpenFunnel
 h1: OpenFunnel vs systeme.io
 description: OpenFunnel e systeme.io a confronto: dove si ferma il piano gratuito, quanto costa davvero in base ai contatti e come portare qui il tuo account.
@@ -103,7 +103,7 @@ Quindi systeme.io costa meno fino a 5.000 contatti. A 10.000 la differenza è mi
 
 systeme.io ti permette di creare una chiave per altri strumenti, con qualsiasi piano. OpenFunnel la usa per leggere il tuo account, e ricrea le stesse cose sul tuo sito. Su systeme.io non cambia niente.
 
-1. **Crea la chiave** in systeme.io, nelle impostazioni del tuo profilo, alla voce *MCP & API keys*.
+1. **Crea la chiave** in systeme.io, nelle impostazioni del tuo profilo, alla voce *MCP & API keys*. Scegli una chiave API, non una chiave MCP.
 2. **Incollala in OpenFunnel**, in *Settings*, poi *Connections*, poi *systeme.io*, e scegli cosa importare.
 3. **Leggi cosa ha trovato**: cosa arriva, cosa va controllato e cosa resta lì. A questo punto non è ancora stato aggiunto niente.
 4. **Dai l'ok.** Puoi chiudere la pagina mentre l'importazione va avanti. systeme.io limita la velocità con cui si può leggere un account, quindi per uno grande ci vuole più tempo.

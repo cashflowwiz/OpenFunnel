@@ -236,7 +236,7 @@ These payments show in *Courses › Outside sales*; funnel orders are in *Sales*
 
 #### Coming from systeme.io
 
-1. In systeme.io, in your profile settings, create a key under *MCP & API keys*.
+1. In systeme.io, in your profile settings, create an API key, not an MCP key, under *MCP & API keys*.
 2. *Settings › Connections › systeme.io*: paste it and choose what to bring over. With courses and community alone, it's in
    *Admin › Integrations › systeme.io*, for your courses and the people who have access to them.
 3. Look at what was found, then confirm. It runs in the background (see 5), at the speed systeme.io allows for your plan.
@@ -624,7 +624,7 @@ Ces paiements se lisent dans *Courses › Outside sales* ; les commandes des tun
 
 #### Si vous venez de systeme.io
 
-1. Chez systeme.io, dans les réglages de votre profil, créez une clé sous *MCP & API keys*.
+1. Chez systeme.io, dans les réglages de votre profil, créez une clé API, pas une clé MCP, sous *MCP & API keys*.
 2. *Settings › Connections › systeme.io* : collez-la et choisissez ce que vous voulez reprendre. Avec les formations et la
    communauté seules, c'est dans *Admin › Integrations › systeme.io*, pour vos formations et les personnes qui y ont accès.
 3. Regardez ce qui a été trouvé, puis confirmez. Le travail se fait en arrière-plan (voir 5), à la vitesse que systeme.io permet
