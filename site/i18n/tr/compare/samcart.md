@@ -1,5 +1,5 @@
 ---
-source: d779ff33c9
+source: f3f4fbcf1f
 title: SamCart alternatifi: ücretsiz, açık kaynak | OpenFunnel
 h1: OpenFunnel ve SamCart karşılaştırması
 description: OpenFunnel ve SamCart yan yana: 199 $'lık paketle ya da paketsiz order bump, upsell ve satış ortakları, e-postaları kim gönderiyor, nasıl geçiş yaparsınız.
@@ -74,6 +74,7 @@ SamCart bugün satışlarınızdan pay almıyor. Koşulları ise kendi ödeme se
 - Klarna, Affirm ya da Afterpay ile **şimdi al, sonra öde**.
 - **Sepete göre değişen upsell yolları.** OpenFunnel'dakiler evet ya da hayır yanıtına göre ilerler.
 - **Sayfa şablonları ve sizinle birlikte yazan bir yapay zekâ.**
+- **Ana sayfanızı seçmek.** OpenFunnel'da alan adınız şimdilik üye alanını veya onun satış sayfasını açar.
 - **Başka dillerde ödeme sayfası.** OpenFunnel'da müşterilerinizin sizin metinlerinizin dışında gördükleri şimdilik İngilizce: giriş sayfası, ödeme sayfası, makbuzlar ve üye alanı.
 - **Taşıma işini sizin yerinize yapabilen bir ekip**, özel pakette.
 
@@ -106,4 +107,4 @@ Evet, Stripe olarak bağlıysa. SamPay ise kendisi için açılmış ayrı bir S
 
 ## Kaynaklar
 
-SamCart'ın kendi sayfaları, erişim tarihleri 19 ve 24 Aralık 2026: [fiyatlar](https://www.samcart.com/pricing), [ödeme sayfasının dilleri](https://help.samcart.com/support/solutions/articles/60000666591-language-settings), [her pakette neler var](https://help.samcart.com/support/solutions/articles/60001525818-a-guide-to-samcart-s-updated-plans), [ödeme servisleri](https://help.samcart.com/support/solutions/articles/60001643791-payment-processors-on-samcart), [koşullar](https://www.samcart.com/terms-and-conditions), [siparişleri dışa aktarma](https://help.samcart.com/support/solutions/articles/60000650286-export-orders) ve [hesap kapatma](https://help.samcart.com/support/solutions/articles/60001119291-how-to-cancel-in-app). SamCart, sahibinin ticari markasıdır; OpenFunnel'ın onunla bir bağlantısı yoktur.
+SamCart'ın kendi sayfaları, erişim tarihleri 19 ve 24 Aralık 2026: [fiyatlar](https://www.samcart.com/pricing), [ödeme sayfasının dilleri](https://help.samcart.com/support/solutions/articles/60000666591-language-settings), [ana sayfa](https://help.samcart.com/support/solutions/articles/60000650306-custom-domains), [her pakette neler var](https://help.samcart.com/support/solutions/articles/60001525818-a-guide-to-samcart-s-updated-plans), [ödeme servisleri](https://help.samcart.com/support/solutions/articles/60001643791-payment-processors-on-samcart), [koşullar](https://www.samcart.com/terms-and-conditions), [siparişleri dışa aktarma](https://help.samcart.com/support/solutions/articles/60000650286-export-orders) ve [hesap kapatma](https://help.samcart.com/support/solutions/articles/60001119291-how-to-cancel-in-app). SamCart, sahibinin ticari markasıdır; OpenFunnel'ın onunla bir bağlantısı yoktur.

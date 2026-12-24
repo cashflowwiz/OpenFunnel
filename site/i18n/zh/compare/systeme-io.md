@@ -1,5 +1,5 @@
 ---
-source: 4da9dc9984
+source: 3a2e677b54
 title: systeme.io 替代品：开源、免费 | OpenFunnel
 h1: OpenFunnel 与 systeme.io 对比
 description: OpenFunnel 与 systeme.io 逐项对比：免费套餐到哪里为止、按联系人数量算的真实成本，以及怎么把账户搬过来。
@@ -91,6 +91,7 @@ OpenFunnel 这一列算上了运行所需的一切：[ExtraOrbital](https://extr
 - **预约日历、A/B 测试和博客**，它的所有套餐都有。
 - **录播网络研讨会**，每月 47 美元起。
 - **证书，以及按时间解锁的课时**。
+- **自选首页**。在 OpenFunnel 里，目前打开你的域名，看到的是会员区或它的销售页。把原先在 systeme.io 上用这个域名打开的页面搬过来后，打开的又会是它。
 - **其他语言的界面**。在 OpenFunnel 里，除了你自己写的内容，客户看到的目前都是英文：登录页、结账页、收据和会员区。
 - **增值税（VAT）**，在欧洲卖数字产品时会自动加上。
 - **免费帮你搬家的团队**，年付套餐或 97 美元套餐才有。
@@ -158,4 +159,4 @@ OpenFunnel 就是为这个做的。漏斗、结账页、邮件、联盟计划和
 
 ## 资料来源
 
-systeme.io 自己的页面，查阅于 2026 年 12 月 19 日和 24 日：[价格与限制](https://systeme.io/pricing)、[条款，含销售额上限](https://systeme.io/terms-and-conditions)、[超出限制会怎样](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted)、[导出联系人](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list)、[退款](https://help.systeme.io/article/259-how-to-refund-a-customer)、[证书](https://help.systeme.io/article/3031-how-to-provide-your-students-with-a-certificate-of-completion)、[按时间解锁的课时](https://help.systeme.io/article/301-what-is-the-difference-between-full-drip-content-access-and-partial-access-type)、[课程设置](https://help.systeme.io/article/275-how-to-manage-your-course-settings-and-theme)、[语言](https://help.systeme.io/article/4526-how-to-create-a-website)、[白标](https://systeme.io/white-label)、[它的 API 提供哪些数据](https://developer.systeme.io/reference/api)。systeme.io 是其所有者的商标，OpenFunnel 与它没有关联。
+systeme.io 自己的页面，查阅于 2026 年 12 月 19 日和 24 日：[价格与限制](https://systeme.io/pricing)、[条款，含销售额上限](https://systeme.io/terms-and-conditions)、[超出限制会怎样](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted)、[导出联系人](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list)、[退款](https://help.systeme.io/article/259-how-to-refund-a-customer)、[证书](https://help.systeme.io/article/3031-how-to-provide-your-students-with-a-certificate-of-completion)、[按时间解锁的课时](https://help.systeme.io/article/301-what-is-the-difference-between-full-drip-content-access-and-partial-access-type)、[课程设置](https://help.systeme.io/article/275-how-to-manage-your-course-settings-and-theme)、[语言](https://help.systeme.io/article/4526-how-to-create-a-website)、[首页](https://help.systeme.io/article/143-how-to-define-a-blog-or-a-page-created-with-systeme-io)、[白标](https://systeme.io/white-label)、[它的 API 提供哪些数据](https://developer.systeme.io/reference/api)。systeme.io 是其所有者的商标，OpenFunnel 与它没有关联。

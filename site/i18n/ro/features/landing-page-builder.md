@@ -1,5 +1,5 @@
 ---
-source: 2ec77af01a
+source: 0fb569902a
 slug: creare-landing-page
 title: Editor de landing page gratuit și open source | OpenFunnel
 h1: Un editor de landing page care îți aparține.
@@ -47,6 +47,7 @@ Motoarele de căutare nu văd o pagină până când nu le dai tu voie. Atunci �
 - **O bibliotecă de șabloane.** Fiecare pas se deschide cu o singură pagină de pornire, pe care o aranjezi după gustul tău.
 - **Un bloc pentru cod propriu.** Codul sursă este deschis, deci un programator poate adăuga un bloc în editor.
 - **Un domeniu pentru fiecare funnel.** Tot site-ul stă la o singură adresă, cu oricâte funneluri vrei.
+- **Alegerea paginii principale.** Deocamdată, domeniul tău deschide zona de membri sau pagina ei de vânzare.
 
 ## Întrebări frecvente
 

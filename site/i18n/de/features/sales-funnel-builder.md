@@ -1,5 +1,5 @@
 ---
-source: 39c3aec462
+source: 13fc0732c4
 slug: sales-funnel-builder
 title: Sales-Funnel-Builder: kostenlos und Open Source | OpenFunnel
 h1: Ein kostenloser Funnel-Builder, Quellcode inklusive.
@@ -47,6 +47,7 @@ Als Umsatz zählt das Geld, das du mit den Bestellungen des Funnels wirklich ein
 - **Evergreen-Webinare**, die zu festen Zeiten immer wieder laufen.
 - **Eine Erinnerung für Leute, die den Checkout verlassen haben**, ohne zu bezahlen.
 - **Mehr vorbereitete Funnels** als die drei oben.
+- **Die Startseite selbst wählen.** Deine Domain öffnet vorerst den Mitgliederbereich oder dessen Verkaufsseite.
 
 ## Häufige Fragen
 

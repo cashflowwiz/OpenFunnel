@@ -1,5 +1,5 @@
 ---
-source: 2ec77af01a
+source: 0fb569902a
 slug: criador-de-landing-page
 title: Criador de landing page grátis e open source | OpenFunnel
 h1: Um criador de landing pages que é seu.
@@ -47,6 +47,7 @@ A página fica escondida dos buscadores até você liberar. Quando libera, é vo
 - **Uma biblioteca de modelos.** Cada etapa abre com uma página inicial, e você deixa com a sua cara.
 - **Um bloco para código personalizado.** O código é aberto, então um desenvolvedor pode acrescentar um bloco ao editor.
 - **Um domínio para cada funil.** O site inteiro responde em um só endereço, com quantos funis você quiser.
+- **Escolher a sua página inicial.** Por enquanto, o seu domínio abre a área de membros ou a página de vendas dela.
 
 ## Perguntas frequentes
 

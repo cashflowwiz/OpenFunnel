@@ -1,5 +1,5 @@
 ---
-source: 4d585d792d
+source: 084c8c7a7f
 title: GoHighLevel 대안, 무료 오픈소스 | OpenFunnel
 h1: OpenFunnel vs GoHighLevel 비교
 description: OpenFunnel과 GoHighLevel을 나란히 비교합니다. 내 사업 하나와 고객사 여럿 중 어디에 맞는지, 이메일과 문자까지 넣은 실제 비용, 각각의 강점, 옮기는 방법까지.
@@ -75,6 +75,7 @@ OpenFunnel 금액은 [ExtraOrbital](https://extraorbital.dev/pricing) 계정 20�
 - **AI 에이전트**: 채팅과 전화에 대신 답합니다.
 - **웨비나와 A/B 테스트**
 - **PayPal, 다른 결제 대행사, 세금**: 세금은 결제 페이지에서 계산해 줍니다.
+- **첫 화면 직접 고르기**: OpenFunnel에서는 아직 내 도메인을 열면 회원 전용 공간이나 그 판매 페이지가 나옵니다.
 - **다른 언어로 된 화면**: OpenFunnel에서 고객이 보는 화면은 내가 쓴 글을 빼면 아직 영어입니다. 로그인 페이지, 결제 페이지, 영수증, 회원 전용 공간이 그렇습니다.
 - **채팅과 전화로 받는 고객지원**: 첫 요금제부터 제공합니다.
 
@@ -107,4 +108,4 @@ OpenFunnel 금액은 [ExtraOrbital](https://extraorbital.dev/pricing) 계정 20�
 
 ## 출처
 
-2026년 12월 19일과 24일에 확인한 HighLevel의 공식 페이지입니다: [요금](https://www.gohighlevel.com/pricing), [지원 언어](https://help.gohighlevel.com/support/solutions/articles/155000004907-internationalization-for-client-portal-child-apps), [결제 페이지 언어](https://help.gohighlevel.com/support/solutions/articles/48000982605-business-profile-settings), [이메일 요금](https://help.gohighlevel.com/support/solutions/articles/48001220605-what-is-lc-email-), [문자와 통화 요금](https://help.gohighlevel.com/support/solutions/articles/48001223556), [연락처 내보내기](https://help.gohighlevel.com/support/solutions/articles/48001238482-contacts-export-as-csv-upgrade), [웹사이트 내보내기](https://help.gohighlevel.com/support/solutions/articles/155000007342-can-highlevel-websites-be-exported-), [해지 후 데이터](https://help.gohighlevel.com/support/solutions/articles/155000004281-what-happen-s-to-your-data-when-you-cancel-your-highlevel-subscription-). HighLevel과 GoHighLevel은 해당 소유자의 상표이며, OpenFunnel과는 관련이 없습니다.
+2026년 12월 19일과 24일에 확인한 HighLevel의 공식 페이지입니다: [요금](https://www.gohighlevel.com/pricing), [지원 언어](https://help.gohighlevel.com/support/solutions/articles/155000004907-internationalization-for-client-portal-child-apps), [결제 페이지 언어](https://help.gohighlevel.com/support/solutions/articles/48000982605-business-profile-settings), [첫 화면](https://help.gohighlevel.com/support/solutions/articles/48001153720-how-to-set-up-root-domain-subdomain-for-funnels-websites), [이메일 요금](https://help.gohighlevel.com/support/solutions/articles/48001220605-what-is-lc-email-), [문자와 통화 요금](https://help.gohighlevel.com/support/solutions/articles/48001223556), [연락처 내보내기](https://help.gohighlevel.com/support/solutions/articles/48001238482-contacts-export-as-csv-upgrade), [웹사이트 내보내기](https://help.gohighlevel.com/support/solutions/articles/155000007342-can-highlevel-websites-be-exported-), [해지 후 데이터](https://help.gohighlevel.com/support/solutions/articles/155000004281-what-happen-s-to-your-data-when-you-cancel-your-highlevel-subscription-). HighLevel과 GoHighLevel은 해당 소유자의 상표이며, OpenFunnel과는 관련이 없습니다.

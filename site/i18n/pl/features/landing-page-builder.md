@@ -1,5 +1,5 @@
 ---
-source: 2ec77af01a
+source: 0fb569902a
 slug: kreator-landing-page
 title: Darmowy kreator landing page'y, open source | OpenFunnel
 h1: Kreator landing page'y, który należy do ciebie.
@@ -47,6 +47,7 @@ Strona jest ukryta przed wyszukiwarkami, dopóki jej nie odsłonisz. Kiedy to zr
 - **Biblioteka szablonów.** Każdy etap ma jedną stronę startową, którą przerabiasz po swojemu.
 - **Blok na własny kod.** Kod źródłowy jest otwarty, więc programista może dodać do edytora nowy blok.
 - **Osobna domena dla każdego lejka.** Cała strona działa pod jednym adresem, a lejków może na niej być tyle, ile chcesz.
+- **Wybór strony głównej.** Na razie twoja domena otwiera strefę kursanta albo jej stronę sprzedażową.
 
 ## Pytania i odpowiedzi
 

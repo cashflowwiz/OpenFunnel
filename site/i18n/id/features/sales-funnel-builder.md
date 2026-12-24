@@ -1,5 +1,5 @@
 ---
-source: 39c3aec462
+source: 13fc0732c4
 slug: sales-funnel-builder-gratis
 title: Sales funnel builder gratis dan open source | OpenFunnel
 h1: Sales funnel builder gratis, lengkap dengan kodenya.
@@ -47,6 +47,7 @@ Pendapatan adalah uang yang benar-benar Anda terima dari pesanan di funnel itu, 
 - **Webinar evergreen**, dengan sesi yang diputar ulang pada jam tertentu.
 - **Pengingat untuk orang yang meninggalkan checkout** tanpa membayar.
 - **Funnel siap pakai lainnya**, selain tiga alur di atas.
+- **Memilih halaman utama sendiri.** Untuk saat ini, domain Anda membuka member area atau halaman penjualannya.
 
 ## Tanya jawab
 

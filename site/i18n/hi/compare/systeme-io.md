@@ -1,5 +1,5 @@
 ---
-source: 4da9dc9984
+source: 3a2e677b54
 title: systeme.io का मुफ़्त ओपन सोर्स विकल्प | OpenFunnel
 h1: OpenFunnel vs systeme.io
 description: OpenFunnel और systeme.io आमने-सामने: फ़्री प्लान कहाँ रुकता है, कॉन्टैक्ट के हिसाब से असली खर्च कितना है, और अपना अकाउंट यहाँ कैसे ले आएँ।
@@ -91,6 +91,7 @@ OpenFunnel वाले कॉलम में उसे चलाने का 
 - **बुकिंग कैलेंडर, A/B टेस्ट और ब्लॉग**, जो उसके हर प्लान में हैं।
 - **रिकॉर्डेड वेबिनार**, $47 महीने वाले प्लान से।
 - **सर्टिफ़िकेट, और धीरे-धीरे खुलने वाले लेसन।**
+- **अपना होम पेज चुनना।** OpenFunnel में आपके डोमेन पर फ़िलहाल मेंबर्स एरिया या उसका सेल्स पेज खुलता है। systeme.io में वहाँ जो पेज खुलता था, उसे साथ लाने पर वह फिर वहीं खुलता है।
 - **दूसरी भाषाओं में स्क्रीन।** OpenFunnel में आपके लिखे टेक्स्ट को छोड़कर आपके ग्राहकों को जो कुछ दिखता है, वह फ़िलहाल अंग्रेज़ी में है: लॉग इन पेज, चेकआउट, रसीद और मेंबर्स एरिया।
 - **VAT**, जो यूरोप में बिकने वाले डिजिटल प्रोडक्ट पर अपने आप जुड़ जाता है।
 - **एक टीम, जो आपका सब कुछ मुफ़्त में शिफ़्ट कर देती है**, सालाना प्लान या $97 वाले प्लान के साथ।
@@ -158,4 +159,4 @@ OpenFunnel इसीलिए है। इसमें फ़नल, चेक�
 
 ## स्रोत
 
-systeme.io के अपने पेज, जो 19 और 24 दिसंबर 2026 को देखे गए: [कीमतें और लिमिट](https://systeme.io/pricing), [शर्तें, जिनमें बिक्री की लिमिट लिखी है](https://systeme.io/terms-and-conditions), [लिमिट पार होने पर क्या होता है](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted), [कॉन्टैक्ट एक्सपोर्ट करना](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list), [रिफ़ंड](https://help.systeme.io/article/259-how-to-refund-a-customer), [सर्टिफ़िकेट](https://help.systeme.io/article/3031-how-to-provide-your-students-with-a-certificate-of-completion), [धीरे-धीरे खुलने वाले लेसन](https://help.systeme.io/article/301-what-is-the-difference-between-full-drip-content-access-and-partial-access-type), [कोर्स की सेटिंग्स](https://help.systeme.io/article/275-how-to-manage-your-course-settings-and-theme), [भाषाएँ](https://help.systeme.io/article/4526-how-to-create-a-website), [व्हाइट लेबल](https://systeme.io/white-label) और [उसका API क्या-क्या देता है](https://developer.systeme.io/reference/api)। systeme.io अपने मालिक का ट्रेडमार्क है, और OpenFunnel का उससे कोई संबंध नहीं है।
+systeme.io के अपने पेज, जो 19 और 24 दिसंबर 2026 को देखे गए: [कीमतें और लिमिट](https://systeme.io/pricing), [शर्तें, जिनमें बिक्री की लिमिट लिखी है](https://systeme.io/terms-and-conditions), [लिमिट पार होने पर क्या होता है](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted), [कॉन्टैक्ट एक्सपोर्ट करना](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list), [रिफ़ंड](https://help.systeme.io/article/259-how-to-refund-a-customer), [सर्टिफ़िकेट](https://help.systeme.io/article/3031-how-to-provide-your-students-with-a-certificate-of-completion), [धीरे-धीरे खुलने वाले लेसन](https://help.systeme.io/article/301-what-is-the-difference-between-full-drip-content-access-and-partial-access-type), [कोर्स की सेटिंग्स](https://help.systeme.io/article/275-how-to-manage-your-course-settings-and-theme), [भाषाएँ](https://help.systeme.io/article/4526-how-to-create-a-website), [होम पेज](https://help.systeme.io/article/143-how-to-define-a-blog-or-a-page-created-with-systeme-io), [व्हाइट लेबल](https://systeme.io/white-label) और [उसका API क्या-क्या देता है](https://developer.systeme.io/reference/api)। systeme.io अपने मालिक का ट्रेडमार्क है, और OpenFunnel का उससे कोई संबंध नहीं है।

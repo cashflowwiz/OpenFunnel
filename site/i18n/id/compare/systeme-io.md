@@ -1,5 +1,5 @@
 ---
-source: 4da9dc9984
+source: 3a2e677b54
 title: Alternatif systeme.io open source dan gratis | OpenFunnel
 h1: OpenFunnel vs systeme.io
 description: Perbandingan OpenFunnel dan systeme.io: sampai mana paket gratisnya, biaya sebenarnya menurut jumlah kontak, dan cara memindahkan akun Anda ke OpenFunnel.
@@ -91,6 +91,7 @@ Jadi, sampai 5.000 kontak, systeme.io lebih murah. Di 10.000 kontak selisihnya t
 - **Kalender booking, A/B testing, dan blog**, yang ada di semua paketnya.
 - **Webinar rekaman**, mulai $47 per bulan.
 - **Sertifikat, dan materi yang terbuka bertahap.**
+- **Memilih halaman utama sendiri.** Di OpenFunnel, domain Anda untuk saat ini membuka member area atau halaman penjualannya. Jika Anda memindahkan halaman yang dulu terbuka di domain itu di systeme.io, halaman itu terbuka lagi di sana.
 - **Tampilan dalam bahasa lain.** Di OpenFunnel, tulisan bawaan yang dilihat pelanggan Anda untuk saat ini berbahasa Inggris: di halaman login, checkout, bukti pembayaran, dan member area.
 - **PPN (VAT)** yang otomatis ditambahkan untuk produk digital yang dijual di Eropa.
 - **Tim yang memindahkan semuanya untuk Anda secara gratis**, dengan paket tahunan atau paket $97.
@@ -158,4 +159,4 @@ Tidak. Peserta yang punya akses ke seluruh kursus langsung menemukannya di sini 
 
 ## Sumber
 
-Halaman resmi systeme.io, dicek pada 19 dan 24 Desember 2026: [harga dan batasan](https://systeme.io/pricing), [ketentuan, termasuk batas penjualan](https://systeme.io/terms-and-conditions), [yang terjadi kalau batas terlewati](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted), [ekspor kontak](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list), [refund](https://help.systeme.io/article/259-how-to-refund-a-customer), [sertifikat](https://help.systeme.io/article/3031-how-to-provide-your-students-with-a-certificate-of-completion), [materi yang terbuka bertahap](https://help.systeme.io/article/301-what-is-the-difference-between-full-drip-content-access-and-partial-access-type), [pengaturan kursus](https://help.systeme.io/article/275-how-to-manage-your-course-settings-and-theme), [bahasa](https://help.systeme.io/article/4526-how-to-create-a-website), [white label](https://systeme.io/white-label), dan [data yang dibagikan API-nya](https://developer.systeme.io/reference/api). systeme.io adalah merek dagang milik pemiliknya, dan OpenFunnel tidak berafiliasi dengannya.
+Halaman resmi systeme.io, dicek pada 19 dan 24 Desember 2026: [harga dan batasan](https://systeme.io/pricing), [ketentuan, termasuk batas penjualan](https://systeme.io/terms-and-conditions), [yang terjadi kalau batas terlewati](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted), [ekspor kontak](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list), [refund](https://help.systeme.io/article/259-how-to-refund-a-customer), [sertifikat](https://help.systeme.io/article/3031-how-to-provide-your-students-with-a-certificate-of-completion), [materi yang terbuka bertahap](https://help.systeme.io/article/301-what-is-the-difference-between-full-drip-content-access-and-partial-access-type), [pengaturan kursus](https://help.systeme.io/article/275-how-to-manage-your-course-settings-and-theme), [bahasa](https://help.systeme.io/article/4526-how-to-create-a-website), [halaman utama](https://help.systeme.io/article/143-how-to-define-a-blog-or-a-page-created-with-systeme-io), [white label](https://systeme.io/white-label), dan [data yang dibagikan API-nya](https://developer.systeme.io/reference/api). systeme.io adalah merek dagang milik pemiliknya, dan OpenFunnel tidak berafiliasi dengannya.

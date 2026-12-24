@@ -1,5 +1,5 @@
 ---
-source: 39c3aec462
+source: 13fc0732c4
 slug: funil-de-vendas
 title: Criador de funil de vendas grátis e open source | OpenFunnel
 h1: Um criador de funil de vendas grátis, com o código na mão.
@@ -47,6 +47,7 @@ Faturamento é o dinheiro que entrou de verdade com os pedidos do funil, já sem
 - **Webinars perpétuos**, com sessões que se repetem em horários fixos.
 - **Um lembrete para quem saiu do checkout** sem pagar.
 - **Mais funis prontos** além dos três acima.
+- **Escolher a sua página inicial.** Por enquanto, o seu domínio abre a área de membros ou a página de vendas dela.
 
 ## Perguntas frequentes
 

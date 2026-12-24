@@ -1,5 +1,5 @@
 ---
-source: 2ec77af01a
+source: 0fb569902a
 slug: editor-landing-page
 title: Editor landing pages zdarma, open source | OpenFunnel
 h1: Editor landing pages, který vám patří.
@@ -47,6 +47,7 @@ Vyhledávače stránku neuvidí, dokud jim ji neotevřete. Titulek a popisek pro
 - **Knihovna šablon.** Každý krok se otevře s jednou výchozí stránkou a tu si předěláte podle sebe.
 - **Blok pro vlastní kód.** Zdrojový kód je otevřený, takže vývojář může do editoru přidat další blok.
 - **Samostatná doména pro každý trychtýř.** Celý web běží na jedné adrese a trychtýřů na něm může být, kolik chcete.
+- **Volba úvodní stránky.** Vaše doména zatím otevírá členskou sekci nebo její prodejní stránku.
 
 ## Časté dotazy
 

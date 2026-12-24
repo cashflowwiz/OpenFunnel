@@ -1,5 +1,5 @@
 ---
-source: b855825291
+source: e1b9d46957
 title: Бесплатная альтернатива ClickFunnels с открытым кодом | OpenFunnel
 h1: OpenFunnel vs ClickFunnels
 description: Сравнение OpenFunnel и ClickFunnels: тарифы и лимиты, что открывается только за 197 или 297 $, в чём сильнее каждый и как перенести контакты.
@@ -76,6 +76,7 @@ ClickFunnels сдаёт вам в аренду воронки, страницу 
 - **Напоминания о брошенной корзине**, которые там настраивают как автоматизацию.
 - **Готовые воронки, вебинарные воронки и блог.**
 - **Несколько брендов в одном месте.** OpenFunnel — это один сайт на одном домене, поэтому второму бренду нужна вторая установка.
+- **Выбор главной страницы.** В OpenFunnel по адресу вашего домена пока открывается закрытый раздел или его продающая страница.
 - **Интерфейс на других языках.** В OpenFunnel всё, что окружает ваши тексты, клиенты пока видят на английском: страницу входа, страницу оплаты, квитанции и закрытый раздел.
 - **Служба поддержки** и серверы, о которых не нужно думать.
 
@@ -108,4 +109,4 @@ ClickFunnels сдаёт вам в аренду воронки, страницу 
 
 ## Источники
 
-Страницы самого ClickFunnels на 19 и 24 декабря 2026 года: [цены](https://www.clickfunnels.com/pricing), [страница оплаты](https://support.myclickfunnels.com/docs/checkout-enable-users-to-complete-their-purchase/), [языки](https://support.myclickfunnels.com/docs/navigating-the-teams-dashboard/), [тарифы и лимиты](https://support.myclickfunnels.com/docs/clickfunnels-pricing), [партнёрская программа](https://support.myclickfunnels.com/docs/affiliate-center-create-your-affiliate-program-in-clickfunnels), [платежи](https://support.myclickfunnels.com/docs/accepting-payments-introduction-to-payments-ai), [экспорт контактов](https://support.myclickfunnels.com/docs/contacts-how-to-export-contacts) и [отмена подписки](https://support.myclickfunnels.com/docs/billing-cancel-a-clickfunnels-account). ClickFunnels — товарный знак своего владельца, и OpenFunnel с ним никак не связан.
+Страницы самого ClickFunnels на 19 и 24 декабря 2026 года: [цены](https://www.clickfunnels.com/pricing), [страница оплаты](https://support.myclickfunnels.com/docs/checkout-enable-users-to-complete-their-purchase/), [языки](https://support.myclickfunnels.com/docs/navigating-the-teams-dashboard/), [главная страница](https://support.myclickfunnels.com/docs/setting-funnel-as-the-domain-default-page/), [тарифы и лимиты](https://support.myclickfunnels.com/docs/clickfunnels-pricing), [партнёрская программа](https://support.myclickfunnels.com/docs/affiliate-center-create-your-affiliate-program-in-clickfunnels), [платежи](https://support.myclickfunnels.com/docs/accepting-payments-introduction-to-payments-ai), [экспорт контактов](https://support.myclickfunnels.com/docs/contacts-how-to-export-contacts) и [отмена подписки](https://support.myclickfunnels.com/docs/billing-cancel-a-clickfunnels-account). ClickFunnels — товарный знак своего владельца, и OpenFunnel с ним никак не связан.

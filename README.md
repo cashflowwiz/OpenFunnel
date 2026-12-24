@@ -320,6 +320,8 @@ What is there, and what is not yet: **done**, **partly** or **to do**.
 - Evergreen webinars: *To do.*
 - A blog: *To do.*
 - A different domain for each funnel: *To do; the whole app answers on one address.*
+- A funnel page as the home page: *To do; the site's address opens the members area, its sales page, or the page brought over
+  from the root of the same domain at systeme.io.*
 
 **Selling**
 - Order bumps, one-click upsells and downsells, coupons, trials, subscriptions, payment plans: *Done.*
@@ -707,6 +709,8 @@ Ce qui est là, et ce qui n'y est pas encore : **fait**, **en partie** ou **à f
 - Webinaires en continu : *À faire.*
 - Un blog : *À faire.*
 - Un domaine différent pour chaque tunnel : *À faire ; toute l'application répond à une seule adresse.*
+- Une page de tunnel comme page d'accueil : *À faire ; l'adresse du site ouvre l'espace membre, sa page de vente, ou la page
+  reprise de la racine du même domaine chez systeme.io.*
 
 **Vente**
 - Order bumps, upsells et downsells en un clic, codes de réduction, essais, abonnements, paiements en plusieurs fois : *Fait.*

@@ -1,5 +1,5 @@
 ---
-source: d779ff33c9
+source: f3f4fbcf1f
 title: SamCart 替代品：免费、开源 | OpenFunnel
 h1: OpenFunnel 与 SamCart 对比
 description: OpenFunnel 与 SamCart 逐项对比：加价购、追加销售和联盟计划要不要买 199 美元的套餐、邮件由谁来发，以及怎么搬家。
@@ -74,6 +74,7 @@ SamCart 现在不从销售里抽成。但它的条款允许它随时加收费用
 - **先买后付**，可用 Klarna、Affirm 或 Afterpay。
 - **随购物车内容变化的追加销售路径**。OpenFunnel 只看买家接受还是拒绝。
 - **页面模板，以及帮你写文案的 AI**。
+- **自选首页**。在 OpenFunnel 里，目前打开你的域名，看到的是会员区或它的销售页。
 - **其他语言的结账页**。在 OpenFunnel 里，除了你自己写的内容，客户看到的目前都是英文：登录页、结账页、收据和会员区。
 - **可以把你的业务整个搬过去的团队**，定制套餐才有。
 
@@ -106,4 +107,4 @@ OpenFunnel 的软件免费、开源，你要付的是主机费和邮件费。[�
 
 ## 资料来源
 
-SamCart 自己的页面，查阅于 2026 年 12 月 19 日和 24 日：[价格](https://www.samcart.com/pricing)、[结账页的语言](https://help.samcart.com/support/solutions/articles/60000666591-language-settings)、[各套餐包含什么](https://help.samcart.com/support/solutions/articles/60001525818-a-guide-to-samcart-s-updated-plans)、[支付服务](https://help.samcart.com/support/solutions/articles/60001643791-payment-processors-on-samcart)、[条款](https://www.samcart.com/terms-and-conditions)、[导出订单](https://help.samcart.com/support/solutions/articles/60000650286-export-orders)、[关闭账户](https://help.samcart.com/support/solutions/articles/60001119291-how-to-cancel-in-app)。SamCart 是其所有者的商标，OpenFunnel 与它没有关联。
+SamCart 自己的页面，查阅于 2026 年 12 月 19 日和 24 日：[价格](https://www.samcart.com/pricing)、[结账页的语言](https://help.samcart.com/support/solutions/articles/60000666591-language-settings)、[首页](https://help.samcart.com/support/solutions/articles/60000650306-custom-domains)、[各套餐包含什么](https://help.samcart.com/support/solutions/articles/60001525818-a-guide-to-samcart-s-updated-plans)、[支付服务](https://help.samcart.com/support/solutions/articles/60001643791-payment-processors-on-samcart)、[条款](https://www.samcart.com/terms-and-conditions)、[导出订单](https://help.samcart.com/support/solutions/articles/60000650286-export-orders)、[关闭账户](https://help.samcart.com/support/solutions/articles/60001119291-how-to-cancel-in-app)。SamCart 是其所有者的商标，OpenFunnel 与它没有关联。

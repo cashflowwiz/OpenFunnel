@@ -1,5 +1,5 @@
 ---
-source: 2ec77af01a
+source: 0fb569902a
 slug: tao-landing-page
 title: Phần mềm tạo landing page miễn phí, mã nguồn mở | OpenFunnel
 h1: Công cụ tạo landing page thuộc về bạn.
@@ -47,6 +47,7 @@ Trang được ẩn khỏi công cụ tìm kiếm cho đến khi bạn mở ra. 
 - **Kho mẫu thiết kế.** Mỗi bước có sẵn một trang khởi đầu, và bạn chỉnh lại theo ý mình.
 - **Khối để chèn mã riêng.** Vì là mã nguồn mở, lập trình viên có thể thêm khối mới vào trình chỉnh sửa.
 - **Tên miền riêng cho từng phễu.** Cả website chạy trên một địa chỉ, và bạn đặt bao nhiêu phễu trên đó cũng được.
+- **Tự chọn trang chủ.** Hiện tại, tên miền của bạn mở khu vực thành viên hoặc trang bán hàng của khu vực đó.
 
 ## Câu hỏi thường gặp
 

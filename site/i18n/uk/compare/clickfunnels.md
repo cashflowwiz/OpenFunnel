@@ -1,5 +1,5 @@
 ---
-source: b855825291
+source: e1b9d46957
 title: Безкоштовна альтернатива ClickFunnels, відкритий код | OpenFunnel
 h1: OpenFunnel і ClickFunnels: порівняння
 description: OpenFunnel і ClickFunnels поруч: тарифи й обмеження, що доступно лише від 197 або 297 $, у чому сильніший кожен і як перенести свої контакти.
@@ -76,6 +76,7 @@ ClickFunnels здає вам в оренду воронки, сторінку о
 - **Нагадування про покинуті кошики**, які там створюють як автоматизацію.
 - **Готові воронки, вебінарні воронки та блог.**
 - **Кілька брендів в одному місці.** OpenFunnel веде один сайт на одному домені, тож для другого бренду потрібна друга інсталяція.
+- **Вибір головної сторінки.** В OpenFunnel за адресою вашого домену поки відкривається кабінет учасника або його сторінка продажу.
 - **Інтерфейс іншими мовами.** В OpenFunnel усе, що ваші клієнти бачать навколо ваших текстів, поки англійською: сторінка входу, сторінка оплати, чеки й кабінет учасника.
 - **Команду підтримки** й сервери, про які не треба думати.
 
@@ -108,4 +109,4 @@ ClickFunnels здає вам в оренду воронки, сторінку о
 
 ## Джерела
 
-Власні сторінки ClickFunnels, переглянуті 19 і 24 грудня 2026 року: [ціни](https://www.clickfunnels.com/pricing), [сторінка оплати](https://support.myclickfunnels.com/docs/checkout-enable-users-to-complete-their-purchase/), [мови](https://support.myclickfunnels.com/docs/navigating-the-teams-dashboard/), [тарифи й обмеження](https://support.myclickfunnels.com/docs/clickfunnels-pricing), [партнерська програма](https://support.myclickfunnels.com/docs/affiliate-center-create-your-affiliate-program-in-clickfunnels), [платежі](https://support.myclickfunnels.com/docs/accepting-payments-introduction-to-payments-ai), [експорт контактів](https://support.myclickfunnels.com/docs/contacts-how-to-export-contacts) і [скасування](https://support.myclickfunnels.com/docs/billing-cancel-a-clickfunnels-account). ClickFunnels — торговельна марка свого власника, і OpenFunnel із нею не пов'язаний.
+Власні сторінки ClickFunnels, переглянуті 19 і 24 грудня 2026 року: [ціни](https://www.clickfunnels.com/pricing), [сторінка оплати](https://support.myclickfunnels.com/docs/checkout-enable-users-to-complete-their-purchase/), [мови](https://support.myclickfunnels.com/docs/navigating-the-teams-dashboard/), [головна сторінка](https://support.myclickfunnels.com/docs/setting-funnel-as-the-domain-default-page/), [тарифи й обмеження](https://support.myclickfunnels.com/docs/clickfunnels-pricing), [партнерська програма](https://support.myclickfunnels.com/docs/affiliate-center-create-your-affiliate-program-in-clickfunnels), [платежі](https://support.myclickfunnels.com/docs/accepting-payments-introduction-to-payments-ai), [експорт контактів](https://support.myclickfunnels.com/docs/contacts-how-to-export-contacts) і [скасування](https://support.myclickfunnels.com/docs/billing-cancel-a-clickfunnels-account). ClickFunnels — торговельна марка свого власника, і OpenFunnel із нею не пов'язаний.

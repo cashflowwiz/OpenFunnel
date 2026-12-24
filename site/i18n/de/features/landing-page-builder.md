@@ -1,5 +1,5 @@
 ---
-source: 2ec77af01a
+source: 0fb569902a
 slug: landingpage-builder
 title: Landingpage-Builder: kostenlos und Open Source | OpenFunnel
 h1: Ein Landingpage-Builder, der dir gehört.
@@ -47,6 +47,7 @@ Eine Seite bleibt für Suchmaschinen unsichtbar, bis du sie freigibst. Dann schr
 - **Eine Auswahl an Designvorlagen.** Zu jedem Schritt gibt es genau eine fertig angelegte Seite, die du dir anpasst.
 - **Ein Block für eigenen Code.** Der Quellcode ist offen, ein Entwickler kann den Editor also um einen Block erweitern.
 - **Eine Domain pro Funnel.** Die ganze Website läuft unter einer Adresse, mit so vielen Funnels, wie du willst.
+- **Die Startseite selbst wählen.** Deine Domain öffnet vorerst den Mitgliederbereich oder dessen Verkaufsseite.
 
 ## Häufige Fragen
 

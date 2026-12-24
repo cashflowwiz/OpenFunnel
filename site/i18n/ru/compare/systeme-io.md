@@ -1,5 +1,5 @@
 ---
-source: 4da9dc9984
+source: 3a2e677b54
 title: Бесплатная альтернатива systeme.io с открытым кодом | OpenFunnel
 h1: OpenFunnel vs systeme.io
 description: Сравнение OpenFunnel и systeme.io: где заканчивается бесплатный тариф, реальная цена по числу контактов и как перенести свой аккаунт.
@@ -91,6 +91,7 @@ from: Бесплатно, затем от 17 до 97 $ в месяц
 - **Календарь для записи, A/B-тесты и блог**, которые есть там на каждом тарифе.
 - **Вебинары в записи**, от 47 $ в месяц.
 - **Сертификаты и постепенное открытие уроков.**
+- **Выбор главной страницы.** В OpenFunnel по адресу вашего домена пока открывается закрытый раздел или его продающая страница. Если перенести страницу, которая открывалась там в systeme.io, она снова будет открываться там же.
 - **Интерфейс на других языках.** В OpenFunnel всё, что окружает ваши тексты, клиенты пока видят на английском: страницу входа, страницу оплаты, квитанции и закрытый раздел.
 - **НДС**, который сам добавляется к цифровым продуктам, проданным в Европе.
 - **Команда, которая перенесёт вас бесплатно**, с годовым тарифом или с тарифом за 97 $.
@@ -158,4 +159,4 @@ OpenFunnel читает каждую страницу по её публично
 
 ## Источники
 
-Страницы самого systeme.io на 19 и 24 декабря 2026 года: [цены и лимиты](https://systeme.io/pricing), [условия, включая лимит продаж](https://systeme.io/terms-and-conditions), [что бывает после превышения лимита](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted), [экспорт контактов](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list), [возвраты](https://help.systeme.io/article/259-how-to-refund-a-customer), [сертификаты](https://help.systeme.io/article/3031-how-to-provide-your-students-with-a-certificate-of-completion), [постепенное открытие уроков](https://help.systeme.io/article/301-what-is-the-difference-between-full-drip-content-access-and-partial-access-type), [настройки курса](https://help.systeme.io/article/275-how-to-manage-your-course-settings-and-theme), [языки](https://help.systeme.io/article/4526-how-to-create-a-website), [white label](https://systeme.io/white-label) и [что отдаёт его API](https://developer.systeme.io/reference/api). systeme.io — товарный знак своего владельца, и OpenFunnel с ним никак не связан.
+Страницы самого systeme.io на 19 и 24 декабря 2026 года: [цены и лимиты](https://systeme.io/pricing), [условия, включая лимит продаж](https://systeme.io/terms-and-conditions), [что бывает после превышения лимита](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted), [экспорт контактов](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list), [возвраты](https://help.systeme.io/article/259-how-to-refund-a-customer), [сертификаты](https://help.systeme.io/article/3031-how-to-provide-your-students-with-a-certificate-of-completion), [постепенное открытие уроков](https://help.systeme.io/article/301-what-is-the-difference-between-full-drip-content-access-and-partial-access-type), [настройки курса](https://help.systeme.io/article/275-how-to-manage-your-course-settings-and-theme), [языки](https://help.systeme.io/article/4526-how-to-create-a-website), [главная страница](https://help.systeme.io/article/143-how-to-define-a-blog-or-a-page-created-with-systeme-io), [white label](https://systeme.io/white-label) и [что отдаёт его API](https://developer.systeme.io/reference/api). systeme.io — товарный знак своего владельца, и OpenFunnel с ним никак не связан.

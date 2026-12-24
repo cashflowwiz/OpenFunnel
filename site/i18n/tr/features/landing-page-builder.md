@@ -1,5 +1,5 @@
 ---
-source: 2ec77af01a
+source: 0fb569902a
 slug: landing-page-olusturucu
 title: Açık kaynak landing page oluşturucu, ücretsiz | OpenFunnel
 h1: Tamamen size ait bir landing page oluşturucu.
@@ -47,6 +47,7 @@ Sayfalar, siz açana kadar arama motorlarından gizli kalır. Açtığınızda G
 - **Tasarım kütüphanesi.** Her adım tek bir başlangıç sayfasıyla açılır, siz onu kendinize göre düzenlersiniz.
 - **Özel kod bloğu.** Kaynak kodu açık olduğu için bir yazılımcı editöre yeni blok ekleyebilir.
 - **Her huniye ayrı alan adı.** Sitenin tamamı tek adreste çalışır, o adreste istediğiniz kadar huni açabilirsiniz.
+- **Ana sayfanızı seçmek.** Alan adınız şimdilik üye alanını veya onun satış sayfasını açar.
 
 ## Sık sorulan sorular
 

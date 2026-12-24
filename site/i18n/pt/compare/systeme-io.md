@@ -1,5 +1,5 @@
 ---
-source: 4da9dc9984
+source: 3a2e677b54
 title: Alternativa à systeme.io, open source e grátis | OpenFunnel
 h1: OpenFunnel vs systeme.io
 description: OpenFunnel e systeme.io lado a lado: até onde vai o plano gratuito, o custo real por número de contatos e como trazer a sua conta para cá.
@@ -91,6 +91,7 @@ Ou seja, a systeme.io sai mais barata até 5.000 contatos. Com 10.000, os dois f
 - **O calendário de agendamentos, os testes A/B e o blog**, que ela tem em todos os planos.
 - **Webinars gravados**, a partir de US$ 47 por mês.
 - **Certificados e aulas liberadas aos poucos.**
+- **Escolher a sua página inicial.** No OpenFunnel, o seu domínio abre por enquanto a área de membros ou a página de vendas dela. Se você trouxer a página que abria nesse domínio na systeme.io, ela volta a abrir nele.
 - **Telas em outros idiomas.** No OpenFunnel, o que os seus clientes veem além dos seus próprios textos está em inglês por enquanto: a página de login, o checkout, os recibos e a área de membros.
 - **O IVA** somado automaticamente ao preço dos produtos digitais vendidos na Europa.
 - **Uma equipe que faz a sua migração de graça**, no plano anual ou no de US$ 97.
@@ -158,4 +159,4 @@ Não. Quem tem um curso inteiro encontra esse curso aqui, com o mesmo e-mail. Pa
 
 ## Fontes
 
-Páginas da própria systeme.io, consultadas em 19 e 24 de dezembro de 2026: [preços e limites](https://systeme.io/pricing), [termos, com o teto de vendas](https://systeme.io/terms-and-conditions), [o que acontece quando você passa de um limite](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted), [exportação de contatos](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list), [reembolsos](https://help.systeme.io/article/259-how-to-refund-a-customer), [certificados](https://help.systeme.io/article/3031-how-to-provide-your-students-with-a-certificate-of-completion), [aulas liberadas aos poucos](https://help.systeme.io/article/301-what-is-the-difference-between-full-drip-content-access-and-partial-access-type), [configurações de um curso](https://help.systeme.io/article/275-how-to-manage-your-course-settings-and-theme), [idiomas](https://help.systeme.io/article/4526-how-to-create-a-website), [white label](https://systeme.io/white-label) e [o que a API compartilha](https://developer.systeme.io/reference/api). systeme.io é uma marca de seu proprietário, e o OpenFunnel não tem ligação com ela.
+Páginas da própria systeme.io, consultadas em 19 e 24 de dezembro de 2026: [preços e limites](https://systeme.io/pricing), [termos, com o teto de vendas](https://systeme.io/terms-and-conditions), [o que acontece quando você passa de um limite](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted), [exportação de contatos](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list), [reembolsos](https://help.systeme.io/article/259-how-to-refund-a-customer), [certificados](https://help.systeme.io/article/3031-how-to-provide-your-students-with-a-certificate-of-completion), [aulas liberadas aos poucos](https://help.systeme.io/article/301-what-is-the-difference-between-full-drip-content-access-and-partial-access-type), [configurações de um curso](https://help.systeme.io/article/275-how-to-manage-your-course-settings-and-theme), [idiomas](https://help.systeme.io/article/4526-how-to-create-a-website), [página inicial](https://help.systeme.io/article/143-how-to-define-a-blog-or-a-page-created-with-systeme-io), [white label](https://systeme.io/white-label) e [o que a API compartilha](https://developer.systeme.io/reference/api). systeme.io é uma marca de seu proprietário, e o OpenFunnel não tem ligação com ela.

@@ -1,5 +1,5 @@
 ---
-source: b855825291
+source: e1b9d46957
 title: ClickFunnels 대안, 무료 오픈소스 | OpenFunnel
 h1: OpenFunnel vs ClickFunnels 비교
 description: OpenFunnel과 ClickFunnels를 나란히 비교합니다. 요금제와 한도, 197달러나 297달러부터 열리는 기능, 각각의 강점, 연락처를 옮기는 방법까지.
@@ -76,6 +76,7 @@ OpenFunnel 금액은 운영하는 데 드는 비용입니다. [ExtraOrbital](htt
 - **장바구니 이탈 알림**: ClickFunnels에서는 자동화로 만듭니다.
 - **미리 만들어진 퍼널, 웨비나 퍼널, 블로그**
 - **여러 브랜드를 한곳에서 관리하기.** OpenFunnel은 도메인 하나에 사이트 하나입니다. 두 번째 브랜드는 따로 설치해야 합니다.
+- **첫 화면 직접 고르기**: OpenFunnel에서는 아직 내 도메인을 열면 회원 전용 공간이나 그 판매 페이지가 나옵니다.
 - **다른 언어로 된 화면**: OpenFunnel에서 고객이 보는 화면은 내가 쓴 글을 빼면 아직 영어입니다. 로그인 페이지, 결제 페이지, 영수증, 회원 전용 공간이 그렇습니다.
 - **고객지원팀**, 그리고 신경 쓰지 않아도 되는 서버
 
@@ -108,4 +109,4 @@ OpenFunnel 금액은 운영하는 데 드는 비용입니다. [ExtraOrbital](htt
 
 ## 출처
 
-2026년 12월 19일과 24일에 확인한 ClickFunnels의 공식 페이지입니다: [요금](https://www.clickfunnels.com/pricing), [결제 페이지](https://support.myclickfunnels.com/docs/checkout-enable-users-to-complete-their-purchase/), [지원 언어](https://support.myclickfunnels.com/docs/navigating-the-teams-dashboard/), [요금제와 한도](https://support.myclickfunnels.com/docs/clickfunnels-pricing), [제휴 프로그램](https://support.myclickfunnels.com/docs/affiliate-center-create-your-affiliate-program-in-clickfunnels), [결제](https://support.myclickfunnels.com/docs/accepting-payments-introduction-to-payments-ai), [연락처 내보내기](https://support.myclickfunnels.com/docs/contacts-how-to-export-contacts), [해지](https://support.myclickfunnels.com/docs/billing-cancel-a-clickfunnels-account). ClickFunnels는 해당 소유자의 상표이며, OpenFunnel과는 관련이 없습니다.
+2026년 12월 19일과 24일에 확인한 ClickFunnels의 공식 페이지입니다: [요금](https://www.clickfunnels.com/pricing), [결제 페이지](https://support.myclickfunnels.com/docs/checkout-enable-users-to-complete-their-purchase/), [지원 언어](https://support.myclickfunnels.com/docs/navigating-the-teams-dashboard/), [첫 화면](https://support.myclickfunnels.com/docs/setting-funnel-as-the-domain-default-page/), [요금제와 한도](https://support.myclickfunnels.com/docs/clickfunnels-pricing), [제휴 프로그램](https://support.myclickfunnels.com/docs/affiliate-center-create-your-affiliate-program-in-clickfunnels), [결제](https://support.myclickfunnels.com/docs/accepting-payments-introduction-to-payments-ai), [연락처 내보내기](https://support.myclickfunnels.com/docs/contacts-how-to-export-contacts), [해지](https://support.myclickfunnels.com/docs/billing-cancel-a-clickfunnels-account). ClickFunnels는 해당 소유자의 상표이며, OpenFunnel과는 관련이 없습니다.

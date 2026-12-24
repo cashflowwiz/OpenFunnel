@@ -1,5 +1,5 @@
 ---
-source: 4da9dc9984
+source: 3a2e677b54
 title: Alternatief voor systeme.io, gratis en open source | OpenFunnel
 h1: OpenFunnel vs systeme.io
 description: OpenFunnel en systeme.io naast elkaar: waar het gratis pakket ophoudt, wat het echt kost per aantal contacten en hoe je je account meeneemt.
@@ -91,6 +91,7 @@ Tot 5.000 contacten is systeme.io dus goedkoper. Bij 10.000 liggen ze dicht bij 
 - **De afsprakenagenda, A/B-tests en een blog**, die bij elk pakket zitten.
 - **Opgenomen webinars**, vanaf $ 47 per maand.
 - **Certificaten, en lessen die geleidelijk vrijkomen.**
+- **Je homepage kiezen.** In OpenFunnel opent je domein voorlopig de ledenomgeving of de salespagina daarvan. Neem je de pagina mee die daar bij systeme.io opende, dan opent die er weer.
 - **Schermen in andere talen.** In OpenFunnel is wat je klanten rond je eigen teksten zien voorlopig in het Engels: de inlogpagina, de checkout, de betaalbewijzen en de ledenomgeving.
 - **Btw** die er vanzelf bij komt op digitale producten die je in Europa verkoopt.
 - **Een team dat je overstap gratis regelt**, bij een jaarpakket of het pakket van $ 97.
@@ -158,4 +159,4 @@ Nee. Wie een hele cursus heeft, vindt die in OpenFunnel terug met hetzelfde e-ma
 
 ## Bronnen
 
-De eigen pagina's van systeme.io, bekeken op 19 en 24 december 2026: [prijzen en limieten](https://systeme.io/pricing), [voorwaarden, met de omzetlimiet](https://systeme.io/terms-and-conditions), [wat er gebeurt als je over een limiet gaat](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted), [contacten exporteren](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list), [terugbetalingen](https://help.systeme.io/article/259-how-to-refund-a-customer), [certificaten](https://help.systeme.io/article/3031-how-to-provide-your-students-with-a-certificate-of-completion), [lessen die geleidelijk vrijkomen](https://help.systeme.io/article/301-what-is-the-difference-between-full-drip-content-access-and-partial-access-type), [cursusinstellingen](https://help.systeme.io/article/275-how-to-manage-your-course-settings-and-theme), [talen](https://help.systeme.io/article/4526-how-to-create-a-website), [white label](https://systeme.io/white-label) en [wat de API deelt](https://developer.systeme.io/reference/api). systeme.io is een merk van de rechthebbende, en OpenFunnel heeft er geen banden mee.
+De eigen pagina's van systeme.io, bekeken op 19 en 24 december 2026: [prijzen en limieten](https://systeme.io/pricing), [voorwaarden, met de omzetlimiet](https://systeme.io/terms-and-conditions), [wat er gebeurt als je over een limiet gaat](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted), [contacten exporteren](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list), [terugbetalingen](https://help.systeme.io/article/259-how-to-refund-a-customer), [certificaten](https://help.systeme.io/article/3031-how-to-provide-your-students-with-a-certificate-of-completion), [lessen die geleidelijk vrijkomen](https://help.systeme.io/article/301-what-is-the-difference-between-full-drip-content-access-and-partial-access-type), [cursusinstellingen](https://help.systeme.io/article/275-how-to-manage-your-course-settings-and-theme), [talen](https://help.systeme.io/article/4526-how-to-create-a-website), [homepage](https://help.systeme.io/article/143-how-to-define-a-blog-or-a-page-created-with-systeme-io), [white label](https://systeme.io/white-label) en [wat de API deelt](https://developer.systeme.io/reference/api). systeme.io is een merk van de rechthebbende, en OpenFunnel heeft er geen banden mee.

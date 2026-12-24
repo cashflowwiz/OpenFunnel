@@ -1,5 +1,5 @@
 ---
-source: 4da9dc9984
+source: 3a2e677b54
 title: Phần mềm thay thế systeme.io miễn phí, mã nguồn mở | OpenFunnel
 h1: So sánh OpenFunnel và systeme.io
 description: OpenFunnel và systeme.io đặt cạnh nhau: gói miễn phí dừng ở đâu, chi phí thật theo số liên hệ, và cách chuyển cả tài khoản của bạn sang.
@@ -91,6 +91,7 @@ Vậy là systeme.io rẻ hơn cho đến mức 5.000 liên hệ. Ở mức 10.0
 - **Lịch đặt hẹn, A/B test và blog**, có sẵn ở mọi gói.
 - **Webinar ghi sẵn**, từ 47 USD mỗi tháng.
 - **Chứng chỉ, và bài học mở dần theo thời gian.**
+- **Tự chọn trang chủ.** Trong OpenFunnel, tên miền của bạn hiện mở khu vực thành viên hoặc trang bán hàng của khu vực đó. Nếu bạn chuyển sang cả trang từng mở ở tên miền này bên systeme.io, trang đó sẽ lại mở tại đây.
 - **Giao diện bằng ngôn ngữ khác.** Trong OpenFunnel, những gì khách hàng thấy xung quanh nội dung của bạn hiện chỉ có tiếng Anh: trang đăng nhập, trang thanh toán, biên nhận và khu vực thành viên.
 - **VAT** tự động cộng vào sản phẩm số bán ở châu Âu.
 - **Đội ngũ chuyển dữ liệu giúp bạn miễn phí**, khi mua gói năm hoặc gói 97 USD.
@@ -158,4 +159,4 @@ Không. Ai đang có quyền vào cả khóa học thì sang đây vẫn thấy 
 
 ## Nguồn tham khảo
 
-Trang của chính systeme.io, truy cập ngày 19 và 24/12/2026: [giá và giới hạn](https://systeme.io/pricing), [điều khoản, có nêu trần doanh thu](https://systeme.io/terms-and-conditions), [điều gì xảy ra khi vượt giới hạn](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted), [xuất danh sách liên hệ](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list), [hoàn tiền](https://help.systeme.io/article/259-how-to-refund-a-customer), [chứng chỉ](https://help.systeme.io/article/3031-how-to-provide-your-students-with-a-certificate-of-completion), [bài học mở dần theo thời gian](https://help.systeme.io/article/301-what-is-the-difference-between-full-drip-content-access-and-partial-access-type), [cài đặt khóa học](https://help.systeme.io/article/275-how-to-manage-your-course-settings-and-theme), [ngôn ngữ](https://help.systeme.io/article/4526-how-to-create-a-website), [white label](https://systeme.io/white-label) và [những gì API của họ chia sẻ](https://developer.systeme.io/reference/api). systeme.io là nhãn hiệu của chủ sở hữu tương ứng, và OpenFunnel không liên quan gì đến họ.
+Trang của chính systeme.io, truy cập ngày 19 và 24/12/2026: [giá và giới hạn](https://systeme.io/pricing), [điều khoản, có nêu trần doanh thu](https://systeme.io/terms-and-conditions), [điều gì xảy ra khi vượt giới hạn](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted), [xuất danh sách liên hệ](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list), [hoàn tiền](https://help.systeme.io/article/259-how-to-refund-a-customer), [chứng chỉ](https://help.systeme.io/article/3031-how-to-provide-your-students-with-a-certificate-of-completion), [bài học mở dần theo thời gian](https://help.systeme.io/article/301-what-is-the-difference-between-full-drip-content-access-and-partial-access-type), [cài đặt khóa học](https://help.systeme.io/article/275-how-to-manage-your-course-settings-and-theme), [ngôn ngữ](https://help.systeme.io/article/4526-how-to-create-a-website), [trang chủ](https://help.systeme.io/article/143-how-to-define-a-blog-or-a-page-created-with-systeme-io), [white label](https://systeme.io/white-label) và [những gì API của họ chia sẻ](https://developer.systeme.io/reference/api). systeme.io là nhãn hiệu của chủ sở hữu tương ứng, và OpenFunnel không liên quan gì đến họ.

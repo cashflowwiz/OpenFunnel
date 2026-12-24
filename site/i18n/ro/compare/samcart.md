@@ -1,5 +1,5 @@
 ---
-source: d779ff33c9
+source: f3f4fbcf1f
 title: Alternativă la SamCart, gratuită și open source | OpenFunnel
 h1: OpenFunnel vs SamCart
 description: OpenFunnel și SamCart, față în față: order bump, upsell și afiliați cu sau fără planul de 199 $, cine trimite emailurile și cum te muți.
@@ -74,6 +74,7 @@ Astăzi, SamCart nu ia nimic din vânzările tale. Termenii lor le permit însă
 - **Plata mai târziu** cu Klarna, Affirm sau Afterpay.
 - **Trasee de upsell care se schimbă după coș.** Cele din OpenFunnel depind doar de un "da" sau de un "nu".
 - **Șabloanele de pagini și un AI care te ajută să scrii.**
+- **Alegerea paginii principale.** În OpenFunnel, domeniul tău deschide deocamdată zona de membri sau pagina ei de vânzare.
 - **Checkoutul în alte limbi.** În OpenFunnel, ce văd clienții în jurul textelor tale este deocamdată în engleză: pagina de conectare, checkoutul, confirmările de plată și zona de membri.
 - **O echipă care îți poate muta afacerea**, în planul lor personalizat.
 
@@ -106,4 +107,4 @@ Da, dacă este conectat ca Stripe. SamPay lucrează cu un cont Stripe separat, d
 
 ## Surse
 
-Paginile SamCart, consultate pe 19 și 24 decembrie 2026: [prețuri](https://www.samcart.com/pricing), [limbile din checkout](https://help.samcart.com/support/solutions/articles/60000666591-language-settings), [ce include fiecare plan](https://help.samcart.com/support/solutions/articles/60001525818-a-guide-to-samcart-s-updated-plans), [serviciile de plată](https://help.samcart.com/support/solutions/articles/60001643791-payment-processors-on-samcart), [termenii](https://www.samcart.com/terms-and-conditions), [exportul comenzilor](https://help.samcart.com/support/solutions/articles/60000650286-export-orders) și [închiderea unui cont](https://help.samcart.com/support/solutions/articles/60001119291-how-to-cancel-in-app). SamCart este o marcă a proprietarului său, iar OpenFunnel nu are nicio legătură cu ea.
+Paginile SamCart, consultate pe 19 și 24 decembrie 2026: [prețuri](https://www.samcart.com/pricing), [limbile din checkout](https://help.samcart.com/support/solutions/articles/60000666591-language-settings), [pagina principală](https://help.samcart.com/support/solutions/articles/60000650306-custom-domains), [ce include fiecare plan](https://help.samcart.com/support/solutions/articles/60001525818-a-guide-to-samcart-s-updated-plans), [serviciile de plată](https://help.samcart.com/support/solutions/articles/60001643791-payment-processors-on-samcart), [termenii](https://www.samcart.com/terms-and-conditions), [exportul comenzilor](https://help.samcart.com/support/solutions/articles/60000650286-export-orders) și [închiderea unui cont](https://help.samcart.com/support/solutions/articles/60001119291-how-to-cancel-in-app). SamCart este o marcă a proprietarului său, iar OpenFunnel nu are nicio legătură cu ea.

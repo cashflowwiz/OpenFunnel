@@ -78,6 +78,7 @@ Neither takes a share of your sales. ClickFunnels' own payment service, Payments
 - **Reminders for abandoned carts**, which you build there as an automation.
 - **Ready-made funnels, webinar funnels and a blog.**
 - **Several brands in one place.** OpenFunnel runs one site on one domain, so a second brand needs a second installation.
+- **Choosing your home page.** In OpenFunnel, your domain opens the members area or its sales page for now.
 - **Screens in other languages.** In OpenFunnel, what your customers see around your own words is in English for now: the login page, the checkout, the receipts and the members area.
 - **A support team** and servers you don't have to think about.
 
@@ -110,4 +111,4 @@ It does less, so there's less to learn. ClickFunnels has more templates and more
 
 ## Sources
 
-ClickFunnels' own pages, read on December 19 and 24, 2026: [pricing](https://www.clickfunnels.com/pricing), [the checkout](https://support.myclickfunnels.com/docs/checkout-enable-users-to-complete-their-purchase/), [languages](https://support.myclickfunnels.com/docs/navigating-the-teams-dashboard/), [plans and limits](https://support.myclickfunnels.com/docs/clickfunnels-pricing), [affiliate program](https://support.myclickfunnels.com/docs/affiliate-center-create-your-affiliate-program-in-clickfunnels), [payments](https://support.myclickfunnels.com/docs/accepting-payments-introduction-to-payments-ai), [exporting contacts](https://support.myclickfunnels.com/docs/contacts-how-to-export-contacts) and [canceling](https://support.myclickfunnels.com/docs/billing-cancel-a-clickfunnels-account). ClickFunnels is a trademark of its owner, and OpenFunnel isn't connected to it.
+ClickFunnels' own pages, read on December 19 and 24, 2026: [pricing](https://www.clickfunnels.com/pricing), [the checkout](https://support.myclickfunnels.com/docs/checkout-enable-users-to-complete-their-purchase/), [languages](https://support.myclickfunnels.com/docs/navigating-the-teams-dashboard/), [home page](https://support.myclickfunnels.com/docs/setting-funnel-as-the-domain-default-page/), [plans and limits](https://support.myclickfunnels.com/docs/clickfunnels-pricing), [affiliate program](https://support.myclickfunnels.com/docs/affiliate-center-create-your-affiliate-program-in-clickfunnels), [payments](https://support.myclickfunnels.com/docs/accepting-payments-introduction-to-payments-ai), [exporting contacts](https://support.myclickfunnels.com/docs/contacts-how-to-export-contacts) and [canceling](https://support.myclickfunnels.com/docs/billing-cancel-a-clickfunnels-account). ClickFunnels is a trademark of its owner, and OpenFunnel isn't connected to it.

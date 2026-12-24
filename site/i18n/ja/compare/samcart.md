@@ -1,5 +1,5 @@
 ---
-source: d779ff33c9
+source: f3f4fbcf1f
 title: SamCartの代替ツール、無料のオープンソース | OpenFunnel
 h1: OpenFunnelとSamCartの比較
 description: OpenFunnelとSamCartを並べて比較。オーダーバンプやアップセル、アフィリエイトに199ドルのプランが必要か、メールはどちらが送るか、乗り換えの手順をまとめました。
@@ -74,6 +74,7 @@ SamCartは、今のところ売上から手数料を取りません。ただし�
 - **後払い**。Klarna、Affirm、Afterpayに対応しています。
 - **カートの中身で変わるアップセル**。OpenFunnelのアップセルは、"はい"か"いいえ"で分かれます。
 - **ページのテンプレートと、文章を手伝うAI**
+- **トップページの選択**。OpenFunnelでは今のところ、自分のドメインを開くと会員サイトか、その販売ページが表示されます。
 - **英語以外の決済ページ**。OpenFunnelでは今のところ、お客様が見る画面のうち、自分で書いた文章以外は英語です。ログインページ、決済ページ、購入明細、会員サイトがそうです。
 - **事業の移行を手伝うチーム**。個別見積もりのプランで利用できます。
 
@@ -106,4 +107,4 @@ Stripeとして接続しているなら、使えます。SamPayは、専用に�
 
 ## 出典
 
-SamCartの公式ページを、2026年12月19日と24日に確認しました。[料金](https://www.samcart.com/pricing)、[決済ページの対応言語](https://help.samcart.com/support/solutions/articles/60000666591-language-settings)、[各プランの内容](https://help.samcart.com/support/solutions/articles/60001525818-a-guide-to-samcart-s-updated-plans)、[決済サービス](https://help.samcart.com/support/solutions/articles/60001643791-payment-processors-on-samcart)、[利用規約](https://www.samcart.com/terms-and-conditions)、[注文の書き出し](https://help.samcart.com/support/solutions/articles/60000650286-export-orders)、[アカウントの解約](https://help.samcart.com/support/solutions/articles/60001119291-how-to-cancel-in-app)。SamCartは権利者の商標です。OpenFunnelとは関係ありません。
+SamCartの公式ページを、2026年12月19日と24日に確認しました。[料金](https://www.samcart.com/pricing)、[決済ページの対応言語](https://help.samcart.com/support/solutions/articles/60000666591-language-settings)、[トップページ](https://help.samcart.com/support/solutions/articles/60000650306-custom-domains)、[各プランの内容](https://help.samcart.com/support/solutions/articles/60001525818-a-guide-to-samcart-s-updated-plans)、[決済サービス](https://help.samcart.com/support/solutions/articles/60001643791-payment-processors-on-samcart)、[利用規約](https://www.samcart.com/terms-and-conditions)、[注文の書き出し](https://help.samcart.com/support/solutions/articles/60000650286-export-orders)、[アカウントの解約](https://help.samcart.com/support/solutions/articles/60001119291-how-to-cancel-in-app)。SamCartは権利者の商標です。OpenFunnelとは関係ありません。

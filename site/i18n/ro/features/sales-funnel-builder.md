@@ -1,5 +1,5 @@
 ---
-source: 39c3aec462
+source: 13fc0732c4
 slug: creare-funnel-de-vanzari
 title: Creează un funnel de vânzări gratuit, open source | OpenFunnel
 h1: Creează funneluri de vânzări gratuit, cu codul sursă inclus.
@@ -47,6 +47,7 @@ Stabilești câte zile este valabilă oferta, calculate de la prima vizită a fi
 - **Webinare evergreen**, cu sesiuni reluate la ore fixe.
 - **Un reminder pentru cei care au părăsit checkoutul** fără să plătească.
 - **Mai multe funneluri gata făcute** decât cele trei de mai sus.
+- **Alegerea paginii principale.** Deocamdată, domeniul tău deschide zona de membri sau pagina ei de vânzare.
 
 ## Întrebări frecvente
 

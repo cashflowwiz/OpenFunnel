@@ -1,5 +1,5 @@
 ---
-source: 4da9dc9984
+source: 3a2e677b54
 title: systeme.io 대안, 무료 오픈소스 | OpenFunnel
 h1: OpenFunnel vs systeme.io 비교
 description: OpenFunnel과 systeme.io를 나란히 비교합니다. 무료 요금제의 한계, 연락처 수에 따른 실제 비용, 계정을 옮겨 오는 방법까지 정리했습니다.
@@ -91,6 +91,7 @@ OpenFunnel 금액에는 운영에 필요한 것을 모두 넣었습니다. [Extr
 - **예약 캘린더, A/B 테스트, 블로그**: 모든 요금제에 들어 있습니다.
 - **녹화 웨비나**: 월 47달러부터 쓸 수 있습니다.
 - **수료증, 시간차로 공개되는 수업**
+- **첫 화면 직접 고르기**: OpenFunnel에서는 아직 내 도메인을 열면 회원 전용 공간이나 그 판매 페이지가 나옵니다. systeme.io에서 그 주소로 열리던 페이지를 옮겨 오면, 다시 그 페이지가 열립니다.
 - **다른 언어로 된 화면**: OpenFunnel에서 고객이 보는 화면은 내가 쓴 글을 빼면 아직 영어입니다. 로그인 페이지, 결제 페이지, 영수증, 회원 전용 공간이 그렇습니다.
 - **부가세(VAT)**: 유럽에서 팔리는 디지털 상품에 자동으로 붙습니다.
 - **무료로 옮겨 주는 팀**: 연간 요금제나 97달러 요금제에서 제공합니다.
@@ -158,4 +159,4 @@ OpenFunnel이 바로 그 용도입니다. 퍼널, 결제 페이지, 이메일, �
 
 ## 출처
 
-2026년 12월 19일과 24일에 확인한 systeme.io의 공식 페이지입니다: [가격과 한도](https://systeme.io/pricing), [매출 상한이 나온 약관](https://systeme.io/terms-and-conditions), [한도를 넘으면 생기는 일](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted), [연락처 내보내기](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list), [환불](https://help.systeme.io/article/259-how-to-refund-a-customer), [수료증](https://help.systeme.io/article/3031-how-to-provide-your-students-with-a-certificate-of-completion), [시간차로 공개되는 수업](https://help.systeme.io/article/301-what-is-the-difference-between-full-drip-content-access-and-partial-access-type), [강의 설정](https://help.systeme.io/article/275-how-to-manage-your-course-settings-and-theme), [지원 언어](https://help.systeme.io/article/4526-how-to-create-a-website), [화이트 라벨](https://systeme.io/white-label), [API가 제공하는 정보](https://developer.systeme.io/reference/api). systeme.io는 해당 소유자의 상표이며, OpenFunnel과는 관련이 없습니다.
+2026년 12월 19일과 24일에 확인한 systeme.io의 공식 페이지입니다: [가격과 한도](https://systeme.io/pricing), [매출 상한이 나온 약관](https://systeme.io/terms-and-conditions), [한도를 넘으면 생기는 일](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted), [연락처 내보내기](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list), [환불](https://help.systeme.io/article/259-how-to-refund-a-customer), [수료증](https://help.systeme.io/article/3031-how-to-provide-your-students-with-a-certificate-of-completion), [시간차로 공개되는 수업](https://help.systeme.io/article/301-what-is-the-difference-between-full-drip-content-access-and-partial-access-type), [강의 설정](https://help.systeme.io/article/275-how-to-manage-your-course-settings-and-theme), [지원 언어](https://help.systeme.io/article/4526-how-to-create-a-website), [첫 화면](https://help.systeme.io/article/143-how-to-define-a-blog-or-a-page-created-with-systeme-io), [화이트 라벨](https://systeme.io/white-label), [API가 제공하는 정보](https://developer.systeme.io/reference/api). systeme.io는 해당 소유자의 상표이며, OpenFunnel과는 관련이 없습니다.

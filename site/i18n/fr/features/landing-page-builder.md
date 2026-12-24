@@ -1,5 +1,5 @@
 ---
-source: 2ec77af01a
+source: 0fb569902a
 slug: editeur-landing-page
 title: Éditeur de landing pages open source et gratuit | OpenFunnel
 h1: Un éditeur de landing pages qui est à vous.
@@ -47,6 +47,7 @@ Une page reste cachée des moteurs de recherche tant que vous ne l'ouvrez pas. Q
 - **Une bibliothèque de modèles.** Chaque étape s'ouvre sur une page de départ, que vous adaptez.
 - **Un bloc pour votre propre code.** Le code est ouvert : un développeur peut ajouter un bloc à l'éditeur.
 - **Un domaine pour chaque tunnel.** Tout le site répond à une seule adresse, avec autant de tunnels que vous voulez.
+- **Choisir votre page d'accueil.** Pour l'instant, votre domaine ouvre l'espace membre ou sa page de vente.
 
 ## Questions
 

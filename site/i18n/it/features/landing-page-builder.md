@@ -1,5 +1,5 @@
 ---
-source: 2ec77af01a
+source: 0fb569902a
 slug: creare-landing-page
 title: Creare landing page gratis con un editor open source | OpenFunnel
 h1: Un editor di landing page tutto tuo.
@@ -47,6 +47,7 @@ Una pagina resta nascosta ai motori di ricerca finché non decidi di renderla vi
 - **Una libreria di template.** Ogni passaggio si apre su una pagina di partenza, e da lì la fai tua.
 - **Un blocco per il codice personalizzato.** Il codice sorgente è aperto, quindi uno sviluppatore può aggiungere un blocco all'editor.
 - **Un dominio per ogni funnel.** Tutto il sito ha un solo indirizzo, con tutti i funnel che vuoi.
+- **Scegliere la tua home page.** Per ora il tuo dominio apre l'area membri o la sua pagina di vendita.
 
 ## Domande frequenti
 

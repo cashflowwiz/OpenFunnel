@@ -49,6 +49,7 @@ A page stays hidden from search engines until you open it. When you do, you writ
 - **A library of designs.** Each step opens on one starter page, and you make it yours.
 - **A block for custom code.** The source is open, so a developer can add a block to the editor.
 - **A domain for each funnel.** The whole site answers on one address, with as many funnels as you want on it.
+- **Choosing your home page.** For now, your domain opens the members area or its sales page.
 
 ## Questions
 

@@ -1,5 +1,5 @@
 ---
-source: 2ec77af01a
+source: 0fb569902a
 slug: landingspagina-maken
 title: Gratis landingspagina maken, open source | OpenFunnel
 h1: Landingspagina's maken met een editor die van jou is.
@@ -47,6 +47,7 @@ Een pagina blijft verborgen voor zoekmachines tot jij hem openzet. Dan schrijf j
 - **Een bibliotheek met ontwerpen.** Elke stap begint met één basispagina, die je naar je hand zet.
 - **Een blok voor eigen code.** De broncode is open, dus een ontwikkelaar kan een blok aan de editor toevoegen.
 - **Een domein per funnel.** De hele site draait op één adres, met zoveel funnels als je wilt.
+- **Je homepage kiezen.** Je domein opent voorlopig de ledenomgeving of de salespagina daarvan.
 
 ## Veelgestelde vragen
 

@@ -1,5 +1,5 @@
 ---
-source: 2ec77af01a
+source: 0fb569902a
 slug: creador-de-landing-pages
 title: Creador de landing pages gratis y de código abierto | OpenFunnel
 h1: Un creador de landing pages que es tuyo.
@@ -47,6 +47,7 @@ Una página queda oculta para los buscadores hasta que tú la abres. Cuando lo h
 - **Una biblioteca de plantillas.** Cada paso empieza con una página básica, y tú la haces tuya.
 - **Un bloque para código propio.** El código es abierto, así que un desarrollador puede añadir un bloque al editor.
 - **Un dominio para cada embudo.** Todo el sitio está en una sola dirección, con todos los embudos que quieras.
+- **Elegir tu página de inicio.** Por ahora, tu dominio abre el área de miembros o su página de ventas.
 
 ## Preguntas frecuentes
 

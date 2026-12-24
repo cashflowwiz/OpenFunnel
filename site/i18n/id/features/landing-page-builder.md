@@ -1,5 +1,5 @@
 ---
-source: 2ec77af01a
+source: 0fb569902a
 slug: landing-page-builder-gratis
 title: Landing page builder gratis dan open source | OpenFunnel
 h1: Landing page builder milik Anda sendiri.
@@ -47,6 +47,7 @@ Halaman tersembunyi dari mesin pencari sampai Anda membukanya. Saat itu, Anda se
 - **Koleksi desain.** Setiap tahap dibuka dengan satu halaman awal, lalu Anda sesuaikan sendiri.
 - **Blok untuk kode kustom.** Kode sumbernya terbuka, jadi developer bisa menambahkan blok ke editor.
 - **Domain tersendiri untuk tiap funnel.** Seluruh website memakai satu alamat, dengan funnel sebanyak yang Anda mau di dalamnya.
+- **Memilih halaman utama sendiri.** Untuk saat ini, domain Anda membuka member area atau halaman penjualannya.
 
 ## Tanya jawab
 
