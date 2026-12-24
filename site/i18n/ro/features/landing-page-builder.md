@@ -1,5 +1,5 @@
 ---
-source: 0fb569902a
+source: 1b8d16e3f4
 slug: creare-landing-page
 title: Editor de landing page gratuit și open source | OpenFunnel
 h1: Un editor de landing page care îți aparține.
@@ -23,6 +23,7 @@ Faci un landing page trăgând blocuri pe pagină, îl publici la adresa ta și 
 | Video | YouTube, Vimeo, Wistia, Loom, Bunny Stream, Dailymotion, Google Drive, Cloudflare Stream, Mux sau un fișier video |
 | Dovadă socială | Testimoniale cu poză, nume și ocupație |
 | Întrebări | Răspunsuri care se deschid la clic |
+| Butoane | Duc la pasul următor, la altul, la o parte din pagină sau la orice adresă |
 | Formular de înscriere | Email, nume, telefon și câmpurile tale, cu acordul de a primi SMS-uri |
 | Numărătoare inversă | Până la o dată sau calculată de la prima vizită a fiecăruia. La zero rămâne pe loc, arată un mesaj sau deschide altă pagină |
 | Prețuri | Până la patru planuri alăturate, unul dintre ele scos în evidență |

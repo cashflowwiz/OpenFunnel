@@ -1,5 +1,5 @@
 ---
-source: 0fb569902a
+source: 1b8d16e3f4
 slug: tao-landing-page
 title: Phần mềm tạo landing page miễn phí, mã nguồn mở | OpenFunnel
 h1: Công cụ tạo landing page thuộc về bạn.
@@ -23,6 +23,7 @@ Kéo thả các khối vào trang, xuất bản trên địa chỉ của riêng 
 | Video | YouTube, Vimeo, Wistia, Loom, Bunny Stream, Dailymotion, Google Drive, Cloudflare Stream, Mux, hoặc file video |
 | Cảm nhận | Lời nhận xét của khách hàng, kèm ảnh, tên và chức danh |
 | Câu hỏi thường gặp | Câu trả lời mở ra khi người xem bấm vào |
+| Nút bấm | Dẫn sang bước tiếp theo, sang một bước khác, đến một phần của trang hoặc đến địa chỉ bất kỳ |
 | Form đăng ký | Email, họ tên, số điện thoại và các trường của riêng bạn, kèm ô đồng ý nhận SMS |
 | Đồng hồ đếm ngược | Đếm đến một ngày cụ thể, hoặc tính từ lần đầu mỗi khách ghé trang. Về 0, đồng hồ đứng yên, hiện một thông báo hoặc mở trang khác |
 | Bảng giá | Tối đa bốn gói đặt cạnh nhau, một gói được làm nổi bật |

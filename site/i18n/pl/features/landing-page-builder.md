@@ -1,5 +1,5 @@
 ---
-source: 0fb569902a
+source: 1b8d16e3f4
 slug: kreator-landing-page
 title: Darmowy kreator landing page'y, open source | OpenFunnel
 h1: Kreator landing page'y, który należy do ciebie.
@@ -23,6 +23,7 @@ Układasz landing page z gotowych bloków, publikujesz go pod własnym adresem i
 | Wideo | YouTube, Vimeo, Wistia, Loom, Bunny Stream, Dailymotion, Dysk Google, Cloudflare Stream, Mux albo plik wideo |
 | Opinie | Opinie klientów ze zdjęciem, imieniem i stanowiskiem |
 | Pytania | Odpowiedzi, które rozwijają się po kliknięciu |
+| Przyciski | Prowadzą do następnego etapu, do innego etapu, do części strony albo pod dowolny adres |
 | Formularz zapisu | E-mail, imię i nazwisko, telefon i twoje własne pola, razem ze zgodą na SMS-y |
 | Odliczanie | Do konkretnej daty albo od pierwszej wizyty każdej osoby. Po dojściu do zera zostaje na stronie, pokazuje komunikat lub otwiera inną stronę |
 | Cennik | Do czterech wariantów obok siebie, jeden z nich wyróżniony |

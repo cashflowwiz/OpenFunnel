@@ -1,5 +1,5 @@
 ---
-source: 0fb569902a
+source: 1b8d16e3f4
 slug: creador-de-landing-pages
 title: Creador de landing pages gratis y de código abierto | OpenFunnel
 h1: Un creador de landing pages que es tuyo.
@@ -23,6 +23,7 @@ Arrastra bloques a una página, publícala en tu propia dirección y cámbiala c
 | Video | YouTube, Vimeo, Wistia, Loom, Bunny Stream, Dailymotion, Google Drive, Cloudflare Stream, Mux o un archivo de video |
 | Prueba social | Testimonios con foto, nombre y cargo |
 | Preguntas | Respuestas que se despliegan al hacer clic |
+| Botones | Llevan al paso siguiente, a otro paso, a una parte de la página o a la dirección que quieras |
 | Formulario de registro | Email, nombre, apellido, teléfono y tus propios campos, con el permiso para recibir SMS |
 | Cuenta regresiva | Hasta una fecha, o desde la primera visita de cada persona. Al llegar a cero se queda ahí, muestra un mensaje o abre otra página |
 | Precios | Hasta cuatro planes, uno al lado del otro, con uno destacado |

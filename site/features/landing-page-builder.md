@@ -4,7 +4,7 @@ order: 1
 title: Open source landing page builder, free | OpenFunnel
 h1: A landing page builder you own.
 description: A free, open source landing page builder you host yourself. Drag blocks, publish at your own address, keep every version. No limit on pages or visitors.
-updated: 2026-12-19
+updated: 2026-12-24
 image: editeur.webp
 alt: The OpenFunnel page editor, with a sales page open
 ---
@@ -25,6 +25,7 @@ Drag blocks onto a page, publish it at your own address, and change it whenever 
 | Video | YouTube, Vimeo, Wistia, Loom, Bunny Stream, Dailymotion, Google Drive, Cloudflare Stream, Mux, or a video file |
 | Proof | Testimonials with a photo, a name and a role |
 | Questions | Answers that unfold when people click |
+| Buttons | They lead to the next step, to another one, to a part of the page or to any address |
 | Sign-up form | Email, names, phone and your own fields, with the agreement to receive texts |
 | Countdown | To a date, or counted from each visitor's first visit. At zero it stays there, shows a message or opens another page |
 | Pricing | Up to four plans side by side, one of them highlighted |

@@ -1,5 +1,5 @@
 ---
-source: 0fb569902a
+source: 1b8d16e3f4
 slug: landingspagina-maken
 title: Gratis landingspagina maken, open source | OpenFunnel
 h1: Landingspagina's maken met een editor die van jou is.
@@ -23,6 +23,7 @@ Sleep blokken op je landingspagina, publiceer hem op je eigen adres en pas hem a
 | Video | YouTube, Vimeo, Wistia, Loom, Bunny Stream, Dailymotion, Google Drive, Cloudflare Stream, Mux of een videobestand |
 | Bewijs | Testimonials met een foto, een naam en een functie |
 | Vragen | Antwoorden die uitklappen als je erop klikt |
+| Knoppen | Ze leiden naar de volgende stap, naar een andere stap, naar een deel van de pagina of naar een adres naar keuze |
 | Aanmeldformulier | E-mailadres, voor- en achternaam, telefoonnummer en je eigen velden, met de toestemming om sms'jes te ontvangen |
 | Afteltimer | Tot een datum, of vanaf het eerste bezoek van elke bezoeker. Op nul blijft de timer staan, toont hij een bericht of opent hij een andere pagina |
 | Prijzen | Tot vier pakketten naast elkaar, waarvan één uitgelicht |

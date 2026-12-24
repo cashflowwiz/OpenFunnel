@@ -1,5 +1,5 @@
 ---
-source: 0fb569902a
+source: 1b8d16e3f4
 slug: editeur-landing-page
 title: Éditeur de landing pages open source et gratuit | OpenFunnel
 h1: Un éditeur de landing pages qui est à vous.
@@ -23,6 +23,7 @@ Glissez des blocs sur une page, publiez-la à votre adresse et changez-la quand 
 | Vidéo | YouTube, Vimeo, Wistia, Loom, Bunny Stream, Dailymotion, Google Drive, Cloudflare Stream, Mux ou un fichier vidéo |
 | Preuves | Des témoignages avec une photo, un nom et un métier |
 | Questions | Des réponses qui se déroulent au clic |
+| Boutons | Ils mènent à l'étape suivante, à une autre, à une partie de la page ou à l'adresse de votre choix |
 | Formulaire d'inscription | E-mail, prénom et nom, téléphone et vos propres champs, avec l'accord pour recevoir des SMS |
 | Compte à rebours | Jusqu'à une date, ou à partir de la première visite de chacun. À zéro, il reste en place, affiche un message ou ouvre une autre page |
 | Prix | Jusqu'à quatre formules côte à côte, dont une mise en avant |

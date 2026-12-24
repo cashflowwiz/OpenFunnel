@@ -1,5 +1,5 @@
 ---
-source: 0fb569902a
+source: 1b8d16e3f4
 slug: creare-landing-page
 title: Creare landing page gratis con un editor open source | OpenFunnel
 h1: Un editor di landing page tutto tuo.
@@ -23,6 +23,7 @@ Trascini i blocchi su una landing page, la pubblichi sul tuo dominio e la cambi 
 | Video | YouTube, Vimeo, Wistia, Loom, Bunny Stream, Dailymotion, Google Drive, Cloudflare Stream, Mux o un file video |
 | Riprova sociale | Testimonianze con foto, nome e ruolo |
 | Domande | Risposte che si aprono con un clic |
+| Pulsanti | Portano al passaggio successivo, a un altro, a una parte della pagina o all'indirizzo che vuoi |
 | Modulo di iscrizione | Email, nome e cognome, telefono e i tuoi campi, con il consenso a ricevere SMS |
 | Conto alla rovescia | Fino a una data, oppure a partire dalla prima visita di ciascuno. Arrivato a zero resta lì, mostra un messaggio o apre un'altra pagina |
 | Prezzi | Fino a quattro piani fianco a fianco, con uno in evidenza |

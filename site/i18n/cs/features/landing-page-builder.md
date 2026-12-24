@@ -1,5 +1,5 @@
 ---
-source: 0fb569902a
+source: 1b8d16e3f4
 slug: editor-landing-page
 title: Editor landing pages zdarma, open source | OpenFunnel
 h1: Editor landing pages, který vám patří.
@@ -23,6 +23,7 @@ Naskládejte na stránku bloky, zveřejněte ji na vlastní adrese a upravujte j
 | Video | YouTube, Vimeo, Wistia, Loom, Bunny Stream, Dailymotion, Google Drive, Cloudflare Stream, Mux nebo videosoubor |
 | Reference | Hodnocení zákazníků s fotkou, jménem a pozicí |
 | Otázky | Odpovědi, které se po kliknutí rozbalí |
+| Tlačítka | Vedou na další krok, na jiný krok, na část stránky nebo na libovolnou adresu |
 | Registrační formulář | E-mail, jméno a příjmení, telefon a vaše vlastní pole, včetně souhlasu se zasíláním SMS |
 | Odpočet | Do určitého data, nebo od první návštěvy každého člověka. Na nule se zastaví, ukáže zprávu, nebo otevře jinou stránku |
 | Ceník | Až čtyři varianty vedle sebe, jedna z nich zvýrazněná |

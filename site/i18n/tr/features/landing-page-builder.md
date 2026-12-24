@@ -1,5 +1,5 @@
 ---
-source: 0fb569902a
+source: 1b8d16e3f4
 slug: landing-page-olusturucu
 title: Açık kaynak landing page oluşturucu, ücretsiz | OpenFunnel
 h1: Tamamen size ait bir landing page oluşturucu.
@@ -23,6 +23,7 @@ Blokları sayfaya sürükleyin, landing page'inizi (açılış sayfanızı) kend
 | Video | YouTube, Vimeo, Wistia, Loom, Bunny Stream, Dailymotion, Google Drive, Cloudflare Stream, Mux ya da bir video dosyası |
 | Sosyal kanıt | Fotoğraf, ad ve unvanla birlikte müşteri yorumları |
 | Sorular | Tıklayınca açılan yanıtlar |
+| Butonlar | Bir sonraki adıma, başka bir adıma, sayfanın bir bölümüne ya da istediğiniz adrese götürür |
 | Kayıt formu | E-posta, ad, soyad, telefon, sizin eklediğiniz alanlar ve SMS izni |
 | Geri sayım | Bir tarihe kadar ya da her ziyaretçinin ilk ziyaretinden itibaren. Sıfıra gelince öylece kalır, bir mesaj gösterir ya da başka bir sayfa açar |
 | Fiyatlar | Yan yana en fazla dört paket, biri öne çıkarılmış |

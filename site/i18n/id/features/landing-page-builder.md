@@ -1,5 +1,5 @@
 ---
-source: 0fb569902a
+source: 1b8d16e3f4
 slug: landing-page-builder-gratis
 title: Landing page builder gratis dan open source | OpenFunnel
 h1: Landing page builder milik Anda sendiri.
@@ -23,6 +23,7 @@ Buat landing page dengan menyeret blok, terbitkan di alamat Anda sendiri, lalu u
 | Video | YouTube, Vimeo, Wistia, Loom, Bunny Stream, Dailymotion, Google Drive, Cloudflare Stream, Mux, atau file video |
 | Bukti | Testimoni dengan foto, nama, dan profesi |
 | Tanya jawab | Jawaban yang terbuka saat diklik |
+| Tombol | Mengarah ke tahap berikutnya, tahap lain, bagian tertentu di halaman, atau alamat mana pun |
 | Formulir pendaftaran | Email, nama, nomor HP, dan kolom buatan Anda sendiri, termasuk persetujuan menerima SMS |
 | Hitung mundur | Sampai tanggal tertentu, atau dihitung sejak kunjungan pertama tiap pengunjung. Saat waktunya habis, hitung mundur tetap tampil, menampilkan pesan, atau membuka halaman lain |
 | Harga | Sampai empat paket berdampingan, salah satunya ditonjolkan |

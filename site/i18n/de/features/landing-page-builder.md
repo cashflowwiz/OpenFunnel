@@ -1,5 +1,5 @@
 ---
-source: 0fb569902a
+source: 1b8d16e3f4
 slug: landingpage-builder
 title: Landingpage-Builder: kostenlos und Open Source | OpenFunnel
 h1: Ein Landingpage-Builder, der dir gehört.
@@ -23,6 +23,7 @@ Zieh Blöcke auf deine Landingpage, veröffentliche sie unter deiner eigenen Adr
 | Video | YouTube, Vimeo, Wistia, Loom, Bunny Stream, Dailymotion, Google Drive, Cloudflare Stream, Mux oder eine Videodatei |
 | Social Proof | Kundenstimmen mit Foto, Name und Position |
 | Fragen | Antworten, die beim Anklicken aufklappen |
+| Buttons | Sie führen zum nächsten Schritt, zu einem anderen, zu einem Teil der Seite oder zu einer beliebigen Adresse |
 | Anmeldeformular | E-Mail, Vor- und Nachname, Telefon und deine eigenen Felder, samt Einwilligung für SMS |
 | Countdown | Bis zu einem Datum oder ab dem ersten Besuch jeder Person. Bei null bleibt er stehen, zeigt eine Nachricht oder öffnet eine andere Seite |
 | Preise | Bis zu vier Pakete nebeneinander, eines davon hervorgehoben |
