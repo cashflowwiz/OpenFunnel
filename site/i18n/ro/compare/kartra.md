@@ -1,5 +1,5 @@
 ---
-source: 63930e0e0e
+source: 9c85bddbc7
 title: Alternativă la Kartra, gratuită și open source | OpenFunnel
 h1: OpenFunnel vs Kartra
 description: OpenFunnel și Kartra, față în față: ce se întâmplă peste limita de contacte, ce începe abia de la 229 $ pe lună, unde câștigă fiecare și cum te muți.
@@ -73,7 +73,7 @@ Ca să cobori la loc, trebuie mai întâi să te încadrezi din nou în planul m
 - **Testele A/B**, pe până la patru versiuni ale unei pagini și pe emailuri.
 - **Calendarul de programări**, de la 119 $ pe lună.
 - **PayPal, Square, Braintree și Authorize.net.**
-- **Costurile de livrare**, dacă trimiți ceva prin curier.
+- **Costurile de livrare și mai multe bucăți într-o comandă**, dacă trimiți ceva prin curier.
 - **Helpdeskul, chestionarele și quizurile.**
 - **Certificatele și lecțiile deblocate treptat.**
 - **Sute de șabloane** și campanii gata de încărcat.

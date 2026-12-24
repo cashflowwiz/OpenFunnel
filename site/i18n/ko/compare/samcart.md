@@ -1,5 +1,5 @@
 ---
-source: 32e6d58490
+source: 4fc7e6f4cd
 title: SamCart 대안, 무료 오픈소스 | OpenFunnel
 h1: OpenFunnel vs SamCart 비교
 description: OpenFunnel과 SamCart를 나란히 비교합니다. 오더범프, 업셀, 제휴 프로그램에 199달러 요금제가 필요한지, 이메일은 어디서 보내는지, 어떻게 옮기는지 정리했습니다.
@@ -70,7 +70,7 @@ SamCart는 지금은 판매액에서 몫을 떼지 않습니다. 다만 약관�
 
 - **PayPal**, 그리고 199달러 요금제에서 쓰는 다른 결제 대행사
 - **판매세**: 미국, 캐나다, 호주, 영국, 유럽의 세금을 계산하고 걷어 줍니다.
-- **재고와 배송비 설정**: 배송하는 상품이 있을 때 필요합니다.
+- **배송비 설정과 주문 수량 선택**: 배송하는 상품이 있을 때 필요합니다.
 - **A/B 테스트**
 - **후불 결제**: Klarna, Affirm, Afterpay를 쓸 수 있습니다.
 - **장바구니에 따라 달라지는 업셀 경로.** OpenFunnel의 경로는 "예"와 "아니요"에 따라 나뉩니다.
@@ -109,4 +109,4 @@ OpenFunnel 소프트웨어는 무료 오픈소스입니다. 호스팅과 이메�
 
 ## 출처
 
-2026년 12월 19일과 24일에 확인한 SamCart의 공식 페이지입니다: [요금](https://www.samcart.com/pricing), [결제 페이지 언어](https://help.samcart.com/support/solutions/articles/60000666591-language-settings), [첫 화면](https://help.samcart.com/support/solutions/articles/60000650306-custom-domains), [퀴즈](https://help.samcart.com/support/solutions/articles/60000699962-quizzes), [시간차로 공개되는 수업](https://help.samcart.com/support/solutions/articles/60000700008-scheduling-your-units-lessons-drip-content-), [재고](https://help.samcart.com/support/solutions/articles/60001321449-inventory), [배송비](https://help.samcart.com/support/solutions/articles/60000648132-shipping-for-physical-products), [요금제마다 포함된 것](https://help.samcart.com/support/solutions/articles/60001525818-a-guide-to-samcart-s-updated-plans), [결제 서비스](https://help.samcart.com/support/solutions/articles/60001643791-payment-processors-on-samcart), [약관](https://www.samcart.com/terms-and-conditions), [주문 내보내기](https://help.samcart.com/support/solutions/articles/60000650286-export-orders), [계정 닫기](https://help.samcart.com/support/solutions/articles/60001119291-how-to-cancel-in-app). SamCart는 해당 소유자의 상표이며, OpenFunnel과는 관련이 없습니다.
+2026년 12월 19일과 24일에 확인한 SamCart의 공식 페이지입니다: [요금](https://www.samcart.com/pricing), [결제 페이지 언어](https://help.samcart.com/support/solutions/articles/60000666591-language-settings), [첫 화면](https://help.samcart.com/support/solutions/articles/60000650306-custom-domains), [퀴즈](https://help.samcart.com/support/solutions/articles/60000699962-quizzes), [시간차로 공개되는 수업](https://help.samcart.com/support/solutions/articles/60000700008-scheduling-your-units-lessons-drip-content-), [주문 수량 선택](https://help.samcart.com/support/solutions/articles/60000648151-quantity), [배송비](https://help.samcart.com/support/solutions/articles/60000648132-shipping-for-physical-products), [요금제마다 포함된 것](https://help.samcart.com/support/solutions/articles/60001525818-a-guide-to-samcart-s-updated-plans), [결제 서비스](https://help.samcart.com/support/solutions/articles/60001643791-payment-processors-on-samcart), [약관](https://www.samcart.com/terms-and-conditions), [주문 내보내기](https://help.samcart.com/support/solutions/articles/60000650286-export-orders), [계정 닫기](https://help.samcart.com/support/solutions/articles/60001119291-how-to-cancel-in-app). SamCart는 해당 소유자의 상표이며, OpenFunnel과는 관련이 없습니다.

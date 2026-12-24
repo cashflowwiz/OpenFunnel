@@ -1,5 +1,5 @@
 ---
-source: 0adbab147d
+source: 1bd1b9544d
 title: Darmowa alternatywa dla systeme.io, open source | OpenFunnel
 h1: OpenFunnel vs systeme.io
 description: OpenFunnel i systeme.io obok siebie: gdzie kończy się darmowy plan, ile to naprawdę kosztuje przy twojej liczbie kontaktów i jak przenieść swoje konto.
@@ -45,7 +45,7 @@ Z jedenastu platform porównanych na tej stronie tylko systeme.io ma darmowy pla
 | PayPal | Jeszcze nie | Tak |
 | Kalendarz, testy A/B, blog | Jeszcze nie | W każdym planie |
 | Pipeline sprzedaży, helpdesk | Jeszcze nie | W każdym planie |
-| Stany magazynowe i koszty wysyłki | Jeszcze nie | W każdym planie |
+| Koszty wysyłki, kilka sztuk w jednym zamówieniu | Jeszcze nie | W każdym planie |
 | Quizy i certyfikaty | Jeszcze nie | Tak |
 | Webinary z nagrania | Jeszcze nie | Od 47 USD miesięcznie |
 | Europejski VAT | Jeszcze nie | Doliczany do produktów cyfrowych |
@@ -93,7 +93,7 @@ Do 5000 kontaktów taniej wychodzi więc systeme.io. Przy 10 000 koszty są zbli
 - **Kalendarz rezerwacji, testy A/B, blog, pipeline sprzedaży i helpdesk**, które systeme.io ma w każdym planie.
 - **Webinary z nagrania**, od 47 USD miesięcznie.
 - **Quizy, zadania, certyfikaty i lekcje odblokowywane stopniowo.**
-- **Stany magazynowe i koszty wysyłki**, jeśli wysyłasz coś pocztą.
+- **Koszty wysyłki i kilka sztuk w jednym zamówieniu**, jeśli wysyłasz coś pocztą.
 - **Wybór strony głównej.** W OpenFunnelu twoja domena otwiera na razie strefę kursanta albo jej stronę sprzedażową. Jeśli przeniesiesz stronę, która otwierała się tam w systeme.io, znów będzie się tam otwierać.
 - **Interfejs w innych językach.** W OpenFunnelu to, co twoi klienci widzą wokół twoich własnych treści, jest na razie po angielsku: strona logowania, strona zamówienia, potwierdzenia zakupu i strefa kursanta.
 - **VAT** doliczany automatycznie do produktów cyfrowych sprzedawanych w Europie.

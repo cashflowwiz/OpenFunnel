@@ -1,5 +1,5 @@
 ---
-source: 086d8c81ad
+source: 12e3b165db
 title: Alternativa ao Kajabi, grátis e open source | OpenFunnel
 h1: OpenFunnel vs Kajabi
 description: OpenFunnel e Kajabi lado a lado: preço por número de contatos, taxas sobre as suas vendas, o que cada um faz melhor e como migrar seus cursos.
@@ -75,6 +75,7 @@ O Kajabi não fica com nenhuma parte das suas vendas. Com o serviço dele, o Kaj
 - **Testes A/B**, em páginas e em e-mails.
 - **PayPal e imposto sobre vendas** calculado no checkout.
 - **Podcasts, newsletters e blog.**
+- **Escolher a sua página inicial.** No OpenFunnel, o seu domínio abre por enquanto a área de membros ou a página de vendas dela.
 - **Telas em outros idiomas.** No OpenFunnel, o que os seus clientes veem além dos seus próprios textos está em inglês por enquanto: a página de login, o checkout, os recibos e a área de membros.
 - **Uma equipe que cuida de tudo.** Com o OpenFunnel, o site é seu: é você que paga a hospedagem e clica no botão para atualizar.
 
@@ -106,4 +107,4 @@ Só enquanto você pagar o Kajabi. O OpenFunnel não hospeda vídeos, então esc
 
 ## Fontes
 
-Páginas do próprio Kajabi, consultadas em 19 e 24 de dezembro de 2026: [planos, limites e taxas](https://help.kajabi.com/en/articles/18440112-kajabi-plans-and-pricing), [idiomas](https://help.kajabi.com/en/articles/17174356-change-a-site-language), [quizzes](https://help.kajabi.com/en/articles/17175391-view-and-grade-assessment-results), [certificados](https://help.kajabi.com/en/articles/17174484-course-completion-certificates), [aulas liberadas aos poucos](https://help.kajabi.com/en/articles/17174546-schedule-and-drip-content-in-courses), [extras](https://help.kajabi.com/en/articles/18440115-kajabi-paid-extras), [limites de contatos](https://help.kajabi.com/en/articles/17175292-understand-contact-usage-limits), [automações por plano](https://help.kajabi.com/en/articles/17175196-compare-automations-on-each-kajabi-plan), [exportação de contatos](https://help.kajabi.com/en/articles/17175324-export-contacts) e [cancelamento](https://help.kajabi.com/en/articles/17174343-cancel-a-kajabi-subscription). Kajabi é uma marca de seu proprietário, e o OpenFunnel não tem ligação com ela.
+Páginas do próprio Kajabi, consultadas em 19 e 24 de dezembro de 2026: [planos, limites e taxas](https://help.kajabi.com/en/articles/18440112-kajabi-plans-and-pricing), [idiomas](https://help.kajabi.com/en/articles/17174356-change-a-site-language), [página inicial](https://help.kajabi.com/en/articles/17174794-customize-standard-website-pages), [quizzes](https://help.kajabi.com/en/articles/17175391-view-and-grade-assessment-results), [certificados](https://help.kajabi.com/en/articles/17174484-course-completion-certificates), [aulas liberadas aos poucos](https://help.kajabi.com/en/articles/17174546-schedule-and-drip-content-in-courses), [extras](https://help.kajabi.com/en/articles/18440115-kajabi-paid-extras), [limites de contatos](https://help.kajabi.com/en/articles/17175292-understand-contact-usage-limits), [automações por plano](https://help.kajabi.com/en/articles/17175196-compare-automations-on-each-kajabi-plan), [exportação de contatos](https://help.kajabi.com/en/articles/17175324-export-contacts) e [cancelamento](https://help.kajabi.com/en/articles/17174343-cancel-a-kajabi-subscription). Kajabi é uma marca de seu proprietário, e o OpenFunnel não tem ligação com ela.

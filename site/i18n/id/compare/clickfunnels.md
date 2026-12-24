@@ -1,5 +1,5 @@
 ---
-source: 4980f66015
+source: a541a5d413
 title: Alternatif ClickFunnels gratis dan open source | OpenFunnel
 h1: OpenFunnel vs ClickFunnels
 description: Perbandingan OpenFunnel dan ClickFunnels: paket dan batasannya, fitur yang baru ada mulai $197 atau $297, kelebihan masing-masing, dan cara memindahkan kontak.
@@ -77,7 +77,7 @@ Keduanya tidak mengambil bagian dari penjualan Anda. Layanan pembayaran milik Cl
 - **Pengingat keranjang yang ditinggalkan**, yang di sana Anda buat sebagai otomatisasi.
 - **Funnel siap pakai, funnel webinar, dan blog.**
 - **Sertifikat, dan materi yang terbuka bertahap.**
-- **Stok dan ongkos kirim**, kalau ada barang yang dikirim.
+- **Ongkos kirim, dan beberapa unit dalam satu pesanan**, kalau ada barang yang dikirim.
 - **Beberapa brand di satu tempat.** OpenFunnel menjalankan satu website di satu domain, jadi brand kedua butuh instalasi kedua.
 - **Memilih halaman utama sendiri.** Di OpenFunnel, domain Anda untuk saat ini membuka member area atau halaman penjualannya.
 - **Tampilan dalam bahasa lain.** Di OpenFunnel, tulisan bawaan yang dilihat pelanggan Anda untuk saat ini berbahasa Inggris: di halaman login, checkout, bukti pembayaran, dan member area.
@@ -112,4 +112,4 @@ Fiturnya lebih sedikit, jadi yang perlu dipelajari juga lebih sedikit. ClickFunn
 
 ## Sumber
 
-Halaman resmi ClickFunnels, dicek pada 19 dan 24 Desember 2026: [harga](https://www.clickfunnels.com/pricing), [checkout](https://support.myclickfunnels.com/docs/checkout-enable-users-to-complete-their-purchase/), [bahasa](https://support.myclickfunnels.com/docs/navigating-the-teams-dashboard/), [halaman utama](https://support.myclickfunnels.com/docs/setting-funnel-as-the-domain-default-page/), [sales pipeline](https://support.myclickfunnels.com/docs/how-to-create-and-manage-pipelines/), [sertifikat](https://support.myclickfunnels.com/docs/how-to-enable-and-manage-course-completion-certificates/), [materi yang terbuka bertahap](https://support.myclickfunnels.com/docs/courses-module-settings/), [stok](https://support.myclickfunnels.com/docs/inventory/), [ongkos kirim](https://support.myclickfunnels.com/docs/shipping-shipping-overview/), [paket dan batasan](https://support.myclickfunnels.com/docs/clickfunnels-pricing), [program afiliasi](https://support.myclickfunnels.com/docs/affiliate-center-create-your-affiliate-program-in-clickfunnels), [pembayaran](https://support.myclickfunnels.com/docs/accepting-payments-introduction-to-payments-ai), [ekspor kontak](https://support.myclickfunnels.com/docs/contacts-how-to-export-contacts), dan [berhenti berlangganan](https://support.myclickfunnels.com/docs/billing-cancel-a-clickfunnels-account). ClickFunnels adalah merek dagang milik pemiliknya, dan OpenFunnel tidak berafiliasi dengannya.
+Halaman resmi ClickFunnels, dicek pada 19 dan 24 Desember 2026: [harga](https://www.clickfunnels.com/pricing), [checkout](https://support.myclickfunnels.com/docs/checkout-enable-users-to-complete-their-purchase/), [bahasa](https://support.myclickfunnels.com/docs/navigating-the-teams-dashboard/), [halaman utama](https://support.myclickfunnels.com/docs/setting-funnel-as-the-domain-default-page/), [sales pipeline](https://support.myclickfunnels.com/docs/how-to-create-and-manage-pipelines/), [sertifikat](https://support.myclickfunnels.com/docs/how-to-enable-and-manage-course-completion-certificates/), [materi yang terbuka bertahap](https://support.myclickfunnels.com/docs/courses-module-settings/), [beberapa unit dalam satu pesanan](https://support.myclickfunnels.com/docs/adding-a-checkout-order-form-page-in-a-funnel/), [ongkos kirim](https://support.myclickfunnels.com/docs/shipping-shipping-overview/), [paket dan batasan](https://support.myclickfunnels.com/docs/clickfunnels-pricing), [program afiliasi](https://support.myclickfunnels.com/docs/affiliate-center-create-your-affiliate-program-in-clickfunnels), [pembayaran](https://support.myclickfunnels.com/docs/accepting-payments-introduction-to-payments-ai), [ekspor kontak](https://support.myclickfunnels.com/docs/contacts-how-to-export-contacts), dan [berhenti berlangganan](https://support.myclickfunnels.com/docs/billing-cancel-a-clickfunnels-account). ClickFunnels adalah merek dagang milik pemiliknya, dan OpenFunnel tidak berafiliasi dengannya.

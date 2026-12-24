@@ -1,5 +1,5 @@
 ---
-source: 0adbab147d
+source: 1bd1b9544d
 title: Alternativa k systeme.io, open source a zdarma | OpenFunnel
 h1: OpenFunnel vs. systeme.io
 description: Srovnání OpenFunnelu a systeme.io: kde končí bezplatný tarif, kolik co opravdu stojí podle počtu kontaktů a jak si přenést svůj účet.
@@ -45,7 +45,7 @@ Z jedenácti platforem, které na tomto webu srovnáváme, má bezplatný tarif 
 | PayPal | Zatím ne | Ano |
 | Kalendář, A/B testy, blog | Zatím ne | V každém tarifu |
 | Obchodní pipeline, helpdesk | Zatím ne | V každém tarifu |
-| Skladové zásoby a poplatky za dopravu | Zatím ne | V každém tarifu |
+| Poplatky za dopravu, více kusů v jedné objednávce | Zatím ne | V každém tarifu |
 | Kvízy a certifikáty | Zatím ne | Ano |
 | Webináře ze záznamu | Zatím ne | Od 47 USD měsíčně |
 | Evropská DPH | Zatím ne | Připočítává se k digitálním produktům |
@@ -93,7 +93,7 @@ Do 5 000 kontaktů tedy vyjde levněji systeme.io. U 10 000 jsou na tom oba podo
 - **Rezervační kalendář, A/B testy, blog, obchodní pipeline a helpdesk**, které jsou v každém tarifu.
 - **Webináře ze záznamu**, od 47 USD měsíčně.
 - **Kvízy, úkoly, certifikáty a postupné uvolňování lekcí.**
-- **Skladové zásoby a poplatky za dopravu**, pokud něco posíláte poštou.
+- **Poplatky za dopravu a více kusů v jedné objednávce**, pokud něco posíláte poštou.
 - **Volba úvodní stránky.** V OpenFunnelu vaše doména zatím otevírá členskou sekci nebo její prodejní stránku. Když přenesete stránku, která se tam otevírala v systeme.io, bude se tam otevírat znovu.
 - **Rozhraní v jiných jazycích.** V OpenFunnelu je to, co zákazníci vidí kolem vašich textů, zatím v angličtině: přihlašovací stránka, pokladna, potvrzení o platbě a členská sekce.
 - **DPH**, která se k digitálním produktům prodaným v Evropě připočítá sama.

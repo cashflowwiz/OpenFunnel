@@ -188,7 +188,7 @@
   "It now takes the same time to answer any address. An address with an account used to wait a little longer, and that could give it away.": "どのアドレスでも、応答にかかる時間が同じになりました。これまでは、アカウントのあるアドレスだけ少し時間が長く、登録済みだとわかるおそれがありました。",
   "After too many wrong codes, the link in the same email still works. It used to be canceled too.": "コードを何度も間違えたあとでも、同じメールにあるリンクは使えます。これまでは、リンクも無効になっていました。",
   "Every comparison now says if your customers can use the platform in their own language. OpenFunnel's own screens are in English for now.": "どの比較ページでも、お客様が自分の言語でそのサービスを使えるかどうかがわかるようになりました。OpenFunnelの画面は、今のところ英語です。",
-  "The comparison with systeme.io also lists its sales pipelines, helpdesk, quizzes, stock and shipping fees, which OpenFunnel doesn't have yet.": "systeme.ioとの比較に、OpenFunnelにはまだない営業パイプライン、ヘルプデスク、小テスト、在庫管理、送料の設定も載せました。",
+  "The comparison with systeme.io also lists its sales pipelines, helpdesk, quizzes and shipping fees, which OpenFunnel doesn't have yet.": "systeme.ioとの比較に、OpenFunnelにはまだない営業パイプライン、ヘルプデスク、小テスト、送料の設定も載せました。",
   "Security, explained": "セキュリティをわかりやすく解説",
   "A page about [the six levels of security](https://openfunnel.org/features/security) that protect a site, and answers to the most common questions at the bottom of the home page.": "サイトを守る[6層のセキュリティ](https://openfunnel.org/features/security)のページを追加しました。トップページの一番下では、よくある質問に答えています。",
   "The login page now answers the same thing for every address, however many codes are tried. After five wrong codes, it used to give away that an address had an account.": "ログインページでは、どのアドレスでも、コードを何回試しても、同じメッセージが表示されるようになりました。これまでは、5回間違えると、そのアドレスにアカウントがあることがわかってしまいました。",

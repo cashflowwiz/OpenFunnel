@@ -1,5 +1,5 @@
 ---
-source: abf9b8273d
+source: 057e6f2346
 title: Alternatief voor Podia, gratis en open source | OpenFunnel
 h1: OpenFunnel vs Podia
 description: OpenFunnel en Podia naast elkaar: de 5% per verkoop, wat een groeiende e-maillijst kost, wie quizzen, evenementen of upsells met één klik heeft, en hoe je overstapt.
@@ -81,6 +81,7 @@ Bij OpenFunnel staat wat nodig is om het te laten draaien: $ 20 voor een account
 - **Omzetbelasting** die in de checkout bij de prijs komt op de plekken waar je geregistreerd staat.
 - **PayPal**, vanaf $ 99 per maand, en achteraf betalen met Affirm, Klarna of Afterpay.
 - **Een blog, en een automatische e-mail** aan mensen die de checkout verlaten.
+- **Je homepage kiezen.** In OpenFunnel opent je domein voorlopig de ledenomgeving of de salespagina daarvan.
 - **Schermen in andere talen.** In OpenFunnel is wat je klanten rond je eigen teksten zien voorlopig in het Engels: de inlogpagina, de checkout, de betaalbewijzen en de ledenomgeving.
 - **Een team dat je producten met de hand overzet**, gratis.
 
@@ -114,4 +115,4 @@ De software van OpenFunnel is gratis en open source. Je betaalt voor de hosting 
 
 ## Bronnen
 
-De eigen pagina's van Podia, bekeken op 19 en 24 december 2026: [prijzen](https://www.podia.com/pricing), [talen](https://help.podia.com/en/articles/11370274-setting-your-site-s-default-language), [limieten per pakket](https://help.podia.com/en/articles/15350975-understanding-podia-plan-limits), [maandprijzen](https://www.podia.com/podia-vs-skool), [upsells](https://help.podia.com/en/articles/11370406-offering-upsells), [API en webhooks](https://help.podia.com/en/articles/11371075-does-podia-have-a-public-api-or-webhooks), [contacten exporteren](https://help.podia.com/en/articles/11370285-exporting-your-contacts) en [wat er gebeurt als je opzegt](https://help.podia.com/en/articles/11370476-what-happens-when-i-cancel-my-account). Podia is een merk van de rechthebbende, en OpenFunnel heeft er geen banden mee.
+De eigen pagina's van Podia, bekeken op 19 en 24 december 2026: [prijzen](https://www.podia.com/pricing), [talen](https://help.podia.com/en/articles/11370274-setting-your-site-s-default-language), [homepage](https://help.podia.com/en/articles/11370815-setting-a-custom-homepage-for-your-site), [limieten per pakket](https://help.podia.com/en/articles/15350975-understanding-podia-plan-limits), [maandprijzen](https://www.podia.com/podia-vs-skool), [upsells](https://help.podia.com/en/articles/11370406-offering-upsells), [API en webhooks](https://help.podia.com/en/articles/11371075-does-podia-have-a-public-api-or-webhooks), [contacten exporteren](https://help.podia.com/en/articles/11370285-exporting-your-contacts) en [wat er gebeurt als je opzegt](https://help.podia.com/en/articles/11370476-what-happens-when-i-cancel-my-account). Podia is een merk van de rechthebbende, en OpenFunnel heeft er geen banden mee.

@@ -1,5 +1,5 @@
 ---
-source: a379f42add
+source: e8b2d2474c
 title: بديل ThriveCart مجاني ومفتوح المصدر | OpenFunnel
 h1: مقارنة بين OpenFunnel وThriveCart
 description: مقارنة بين OpenFunnel وThriveCart: دفع 495 دولارًا مرة واحدة أو 47 دولارًا شهريًا، وما يحتاج إلى باقة Pro+، ومن يرسل البريد، وكيف تنقل عملاءك.
@@ -70,7 +70,7 @@ from: ابتداءً من 47 دولارًا شهريًا، أو 495 دولارً
 - **سعر تدفعه مرة واحدة.** لا يكلّف OpenFunnel شيئًا، لكن ثمن استضافته يتكرر كل شهر.
 - **الدفع عبر PayPal**، ومعه Pay Later وVenmo، وعبر Authorize.net.
 - **ضريبة المبيعات وضريبة القيمة المضافة**، وتُحسبان في صفحة الدفع.
-- **المخزون ورسوم الشحن**، إن كنت تشحن شيئًا إلى المشتري.
+- **رسوم الشحن، وأكثر من قطعة في الطلب الواحد**، إن كنت تشحن شيئًا إلى المشتري.
 - **اختبارات A/B** تحتفظ بالصفحة الفائزة من تلقاء نفسها.
 - **الاختبارات القصيرة والشهادات والدروس التي تُفتح تدريجيًا.**
 - **صرف العمولات تلقائيًا** للمسوّقين عبر PayPal.
@@ -106,4 +106,4 @@ from: ابتداءً من 47 دولارًا شهريًا، أو 495 دولارً
 
 ## المصادر
 
-صفحات ThriveCart نفسها، كما قرأناها يومي 19 و24 ديسمبر 2026: [الباقات والأسعار](https://support.thrivecart.com/help/what-are-the-current-plan-tiers-and-subscription-options/)، و[اللغات](https://support.thrivecart.com/help/setting-your-carts-language/)، و[ترجماتك الخاصة](https://support.thrivecart.com/help/creating-your-own-custom-language-translations/)، و[المخزون](https://support.thrivecart.com/help/scarcity-marketing-quantity-limits/)، و[رسوم الشحن](https://support.thrivecart.com/help/setting-your-physical-fulfilment-shipping-options/)، و[الرسوم](https://thrivecart.com/company/processorfees/)، و[عروض Order Bump](https://support.thrivecart.com/help/multiple-bumps-setup/)، و[أدوات البريد](https://support.thrivecart.com/help/connecting-an-autoresponder/)، و[تصدير البيانات](https://support.thrivecart.com/help/exporting-data-from-thrivecart/)، و[الاشتراكات](https://support.thrivecart.com/help/how-subscriptions-are-processed-within-thrivecart/). واسم ThriveCart علامة تجارية مملوكة لصاحبها، ولا صلة بينها وبين OpenFunnel.
+صفحات ThriveCart نفسها، كما قرأناها يومي 19 و24 ديسمبر 2026: [الباقات والأسعار](https://support.thrivecart.com/help/what-are-the-current-plan-tiers-and-subscription-options/)، و[اللغات](https://support.thrivecart.com/help/setting-your-carts-language/)، و[ترجماتك الخاصة](https://support.thrivecart.com/help/creating-your-own-custom-language-translations/)، و[أكثر من قطعة في الطلب الواحد](https://support.thrivecart.com/help/enable-multiple-quantity-selector/)، و[رسوم الشحن](https://support.thrivecart.com/help/setting-your-physical-fulfilment-shipping-options/)، و[الرسوم](https://thrivecart.com/company/processorfees/)، و[عروض Order Bump](https://support.thrivecart.com/help/multiple-bumps-setup/)، و[أدوات البريد](https://support.thrivecart.com/help/connecting-an-autoresponder/)، و[تصدير البيانات](https://support.thrivecart.com/help/exporting-data-from-thrivecart/)، و[الاشتراكات](https://support.thrivecart.com/help/how-subscriptions-are-processed-within-thrivecart/). واسم ThriveCart علامة تجارية مملوكة لصاحبها، ولا صلة بينها وبين OpenFunnel.

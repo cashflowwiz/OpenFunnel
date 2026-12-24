@@ -1,5 +1,5 @@
 ---
-source: cc4cdc324c
+source: 94cfb465e5
 title: Teachableの代替、無料のオープンソース | OpenFunnel
 h1: OpenFunnelとTeachableの比較
 description: OpenFunnelとTeachableを並べて比較。7.5%の手数料、商品数の上限、売上税は誰が納めるか、それぞれの得意なこと、乗り換えの手順をまとめました。
@@ -74,6 +74,7 @@ OpenFunnelの金額は、動かすのにかかる費用です。[ExtraOrbital](h
 - **小テスト、修了証、レッスンの段階公開**
 - **動画の保管**。Vimeo、Bunny Stream、YouTubeなどの置き場所が必要になります。
 - **ZoomとCalendly**。レッスンやコーチングと連携しています。
+- **トップページの選択**。OpenFunnelでは今のところ、自分のドメインを開くと会員サイトか、その販売ページが表示されます。
 - **英語以外の画面表示**。OpenFunnelでは今のところ、お客様が見る画面のうち、自分で書いた文章以外は英語です。ログインページ、決済ページ、購入明細、会員サイトがそうです。
 - **全プランのメールサポート**と、サーバーの運用を任せられること。
 
@@ -107,4 +108,4 @@ OpenFunnelがその1つで、一般の人に講座を売る人のために作ら
 
 ## 出典
 
-Teachableの公式ページを、2026年12月19日と24日に確認しました。[料金](https://www.teachable.com/pricing)、[対応言語](https://support.teachable.com/en/articles/11682512-how-do-i-translate-my-school)、[決済ページの対応言語](https://support.teachable.com/en/articles/15646496-customize-your-checkout-page)、[レッスンの段階公開](https://support.teachable.com/en/articles/11682465-drip-content)、[利用に応じた手数料](https://www.teachable.com/legal/usage-fees)、[取引手数料](https://support.teachable.com/en/articles/15661316-understand-your-transaction-fees-and-bundles)、[Teachable Paymentsでの変更点](https://support.teachable.com/en/articles/15646505-from-teachable-pay-to-teachable-payments-what-s-changing)、[税金](https://support.teachable.com/en/articles/15663382-how-teachable-handles-tax)、[スクールの書き出し](https://support.teachable.com/en/articles/12053250-how-to-export-school-content-and-data)、[解約](https://support.teachable.com/en/articles/11682421-cancel-your-paid-school-plan)。Teachableは権利者の商標です。OpenFunnelとは関係ありません。
+Teachableの公式ページを、2026年12月19日と24日に確認しました。[料金](https://www.teachable.com/pricing)、[対応言語](https://support.teachable.com/en/articles/11682512-how-do-i-translate-my-school)、[決済ページの対応言語](https://support.teachable.com/en/articles/15646496-customize-your-checkout-page)、[トップページ](https://support.teachable.com/en/articles/11682496-personalize-your-navigation)、[レッスンの段階公開](https://support.teachable.com/en/articles/11682465-drip-content)、[利用に応じた手数料](https://www.teachable.com/legal/usage-fees)、[取引手数料](https://support.teachable.com/en/articles/15661316-understand-your-transaction-fees-and-bundles)、[Teachable Paymentsでの変更点](https://support.teachable.com/en/articles/15646505-from-teachable-pay-to-teachable-payments-what-s-changing)、[税金](https://support.teachable.com/en/articles/15663382-how-teachable-handles-tax)、[スクールの書き出し](https://support.teachable.com/en/articles/12053250-how-to-export-school-content-and-data)、[解約](https://support.teachable.com/en/articles/11682421-cancel-your-paid-school-plan)。Teachableは権利者の商標です。OpenFunnelとは関係ありません。

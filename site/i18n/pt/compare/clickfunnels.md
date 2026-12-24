@@ -1,5 +1,5 @@
 ---
-source: 4980f66015
+source: a541a5d413
 title: Alternativa ao ClickFunnels, grátis e open source | OpenFunnel
 h1: OpenFunnel vs ClickFunnels
 description: OpenFunnel e ClickFunnels lado a lado: planos e limites, o que só começa em US$ 197 ou US$ 297, o que cada um faz melhor e como migrar seus contatos.
@@ -77,7 +77,7 @@ Nenhum dos dois fica com uma parte das suas vendas. O serviço de pagamento do p
 - **Lembretes de carrinho abandonado**, que lá você monta como uma automação.
 - **Funis prontos, funis de webinar e blog.**
 - **Certificados e aulas liberadas aos poucos.**
-- **Estoque e frete**, se você envia algo pelo correio.
+- **Frete, e várias unidades por pedido**, se você envia algo pelo correio.
 - **Várias marcas no mesmo lugar.** O OpenFunnel roda um site em um domínio, então uma segunda marca precisa de uma segunda instalação.
 - **Escolher a sua página inicial.** No OpenFunnel, o seu domínio abre por enquanto a área de membros ou a página de vendas dela.
 - **Telas em outros idiomas.** No OpenFunnel, o que os seus clientes veem além dos seus próprios textos está em inglês por enquanto: a página de login, o checkout, os recibos e a área de membros.
@@ -112,4 +112,4 @@ Ele faz menos coisas, então há menos para aprender. O ClickFunnels tem mais mo
 
 ## Fontes
 
-Páginas do próprio ClickFunnels, consultadas em 19 e 24 de dezembro de 2026: [preços](https://www.clickfunnels.com/pricing), [checkout](https://support.myclickfunnels.com/docs/checkout-enable-users-to-complete-their-purchase/), [idiomas](https://support.myclickfunnels.com/docs/navigating-the-teams-dashboard/), [página inicial](https://support.myclickfunnels.com/docs/setting-funnel-as-the-domain-default-page/), [pipelines de vendas](https://support.myclickfunnels.com/docs/how-to-create-and-manage-pipelines/), [certificados](https://support.myclickfunnels.com/docs/how-to-enable-and-manage-course-completion-certificates/), [aulas liberadas aos poucos](https://support.myclickfunnels.com/docs/courses-module-settings/), [estoque](https://support.myclickfunnels.com/docs/inventory/), [frete](https://support.myclickfunnels.com/docs/shipping-shipping-overview/), [planos e limites](https://support.myclickfunnels.com/docs/clickfunnels-pricing), [programa de afiliados](https://support.myclickfunnels.com/docs/affiliate-center-create-your-affiliate-program-in-clickfunnels), [pagamentos](https://support.myclickfunnels.com/docs/accepting-payments-introduction-to-payments-ai), [exportação de contatos](https://support.myclickfunnels.com/docs/contacts-how-to-export-contacts) e [cancelamento](https://support.myclickfunnels.com/docs/billing-cancel-a-clickfunnels-account). ClickFunnels é uma marca de seu proprietário, e o OpenFunnel não tem ligação com ela.
+Páginas do próprio ClickFunnels, consultadas em 19 e 24 de dezembro de 2026: [preços](https://www.clickfunnels.com/pricing), [checkout](https://support.myclickfunnels.com/docs/checkout-enable-users-to-complete-their-purchase/), [idiomas](https://support.myclickfunnels.com/docs/navigating-the-teams-dashboard/), [página inicial](https://support.myclickfunnels.com/docs/setting-funnel-as-the-domain-default-page/), [pipelines de vendas](https://support.myclickfunnels.com/docs/how-to-create-and-manage-pipelines/), [certificados](https://support.myclickfunnels.com/docs/how-to-enable-and-manage-course-completion-certificates/), [aulas liberadas aos poucos](https://support.myclickfunnels.com/docs/courses-module-settings/), [várias unidades por pedido](https://support.myclickfunnels.com/docs/adding-a-checkout-order-form-page-in-a-funnel/), [frete](https://support.myclickfunnels.com/docs/shipping-shipping-overview/), [planos e limites](https://support.myclickfunnels.com/docs/clickfunnels-pricing), [programa de afiliados](https://support.myclickfunnels.com/docs/affiliate-center-create-your-affiliate-program-in-clickfunnels), [pagamentos](https://support.myclickfunnels.com/docs/accepting-payments-introduction-to-payments-ai), [exportação de contatos](https://support.myclickfunnels.com/docs/contacts-how-to-export-contacts) e [cancelamento](https://support.myclickfunnels.com/docs/billing-cancel-a-clickfunnels-account). ClickFunnels é uma marca de seu proprietário, e o OpenFunnel não tem ligação com ela.

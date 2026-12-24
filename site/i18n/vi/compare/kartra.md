@@ -1,5 +1,5 @@
 ---
-source: 63930e0e0e
+source: 9c85bddbc7
 title: Phần mềm thay thế Kartra miễn phí, mã nguồn mở | OpenFunnel
 h1: So sánh OpenFunnel và Kartra
 description: OpenFunnel và Kartra đặt cạnh nhau: điều gì xảy ra khi vượt giới hạn liên hệ, những gì chỉ có từ 229 USD mỗi tháng, bên nào hơn ở điểm nào, và cách chuyển sang.
@@ -73,7 +73,7 @@ Muốn hạ gói, trước hết bạn phải đưa số liên hệ về vừa v
 - **A/B test**, cho tối đa bốn phiên bản của một trang, và cho email.
 - **Lịch đặt hẹn**, từ 119 USD mỗi tháng.
 - **PayPal, Square, Braintree và Authorize.net.**
-- **Phí vận chuyển**, nếu bạn gửi hàng qua bưu điện.
+- **Phí vận chuyển, và chọn số lượng khi đặt hàng**, nếu bạn gửi hàng qua bưu điện.
 - **Helpdesk, khảo sát và trắc nghiệm.**
 - **Chứng chỉ, và bài học mở dần theo thời gian.**
 - **Hàng trăm mẫu có sẵn**, cùng các chiến dịch chỉ cần nạp vào là dùng được.

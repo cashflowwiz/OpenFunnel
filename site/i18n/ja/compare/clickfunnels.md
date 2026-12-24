@@ -1,5 +1,5 @@
 ---
-source: 4980f66015
+source: a541a5d413
 title: ClickFunnelsの代替、無料オープンソース | OpenFunnel
 h1: OpenFunnelとClickFunnelsの比較
 description: OpenFunnelとClickFunnelsを並べて比較。プランと上限、197ドルや297ドルから使える機能、それぞれの得意なこと、コンタクトの移し方をまとめました。
@@ -77,7 +77,7 @@ OpenFunnelの金額は、動かすのにかかる費用です。[ExtraOrbital](h
 - **カゴ落ちのリマインド**。ClickFunnelsでは自動化として作れます。
 - **既製のファネル、ウェビナー用のファネル、ブログ**
 - **修了証、レッスンの段階公開**
-- **在庫管理と送料の設定**。商品を郵送する場合に関わります。
+- **送料の設定と、1回の注文での数量指定**。商品を郵送する場合に関わります。
 - **複数ブランドの一元管理**。OpenFunnelは1つのドメインで1つのサイトを動かすので、2つ目のブランドにはもう1回設置が必要です。
 - **トップページの選択**。OpenFunnelでは今のところ、自分のドメインを開くと会員サイトか、その販売ページが表示されます。
 - **英語以外の画面表示**。OpenFunnelでは今のところ、お客様が見る画面のうち、自分で書いた文章以外は英語です。ログインページ、決済ページ、購入明細、会員サイトがそうです。
@@ -112,4 +112,4 @@ OpenFunnelの金額は、動かすのにかかる費用です。[ExtraOrbital](h
 
 ## 出典
 
-ClickFunnelsの公式ページを、2026年12月19日と24日に確認しました。[料金](https://www.clickfunnels.com/pricing)、[決済ページ](https://support.myclickfunnels.com/docs/checkout-enable-users-to-complete-their-purchase/)、[対応言語](https://support.myclickfunnels.com/docs/navigating-the-teams-dashboard/)、[トップページ](https://support.myclickfunnels.com/docs/setting-funnel-as-the-domain-default-page/)、[営業パイプライン](https://support.myclickfunnels.com/docs/how-to-create-and-manage-pipelines/)、[修了証](https://support.myclickfunnels.com/docs/how-to-enable-and-manage-course-completion-certificates/)、[レッスンの段階公開](https://support.myclickfunnels.com/docs/courses-module-settings/)、[在庫管理](https://support.myclickfunnels.com/docs/inventory/)、[送料](https://support.myclickfunnels.com/docs/shipping-shipping-overview/)、[プランと上限](https://support.myclickfunnels.com/docs/clickfunnels-pricing)、[アフィリエイトプログラム](https://support.myclickfunnels.com/docs/affiliate-center-create-your-affiliate-program-in-clickfunnels)、[決済](https://support.myclickfunnels.com/docs/accepting-payments-introduction-to-payments-ai)、[コンタクトの書き出し](https://support.myclickfunnels.com/docs/contacts-how-to-export-contacts)、[解約](https://support.myclickfunnels.com/docs/billing-cancel-a-clickfunnels-account)。ClickFunnelsは権利者の商標です。OpenFunnelとは関係ありません。
+ClickFunnelsの公式ページを、2026年12月19日と24日に確認しました。[料金](https://www.clickfunnels.com/pricing)、[決済ページ](https://support.myclickfunnels.com/docs/checkout-enable-users-to-complete-their-purchase/)、[対応言語](https://support.myclickfunnels.com/docs/navigating-the-teams-dashboard/)、[トップページ](https://support.myclickfunnels.com/docs/setting-funnel-as-the-domain-default-page/)、[営業パイプライン](https://support.myclickfunnels.com/docs/how-to-create-and-manage-pipelines/)、[修了証](https://support.myclickfunnels.com/docs/how-to-enable-and-manage-course-completion-certificates/)、[レッスンの段階公開](https://support.myclickfunnels.com/docs/courses-module-settings/)、[数量指定](https://support.myclickfunnels.com/docs/adding-a-checkout-order-form-page-in-a-funnel/)、[送料](https://support.myclickfunnels.com/docs/shipping-shipping-overview/)、[プランと上限](https://support.myclickfunnels.com/docs/clickfunnels-pricing)、[アフィリエイトプログラム](https://support.myclickfunnels.com/docs/affiliate-center-create-your-affiliate-program-in-clickfunnels)、[決済](https://support.myclickfunnels.com/docs/accepting-payments-introduction-to-payments-ai)、[コンタクトの書き出し](https://support.myclickfunnels.com/docs/contacts-how-to-export-contacts)、[解約](https://support.myclickfunnels.com/docs/billing-cancel-a-clickfunnels-account)。ClickFunnelsは権利者の商標です。OpenFunnelとは関係ありません。

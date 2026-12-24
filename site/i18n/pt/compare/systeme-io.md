@@ -1,5 +1,5 @@
 ---
-source: 0adbab147d
+source: 1bd1b9544d
 title: Alternativa à systeme.io, open source e grátis | OpenFunnel
 h1: OpenFunnel vs systeme.io
 description: OpenFunnel e systeme.io lado a lado: até onde vai o plano gratuito, o custo real por número de contatos e como trazer a sua conta para cá.
@@ -45,7 +45,7 @@ Das onze plataformas comparadas neste site, a systeme.io é a única com plano g
 | PayPal | Ainda não | Sim |
 | Calendário, testes A/B, blog | Ainda não | Em todos os planos |
 | Pipelines de vendas, helpdesk | Ainda não | Em todos os planos |
-| Estoque e frete | Ainda não | Em todos os planos |
+| Frete, várias unidades por pedido | Ainda não | Em todos os planos |
 | Quizzes e certificados | Ainda não | Sim |
 | Webinars gravados | Ainda não | A partir de US$ 47 por mês |
 | IVA europeu | Ainda não | Somado ao preço dos produtos digitais |
@@ -93,7 +93,7 @@ Ou seja, a systeme.io sai mais barata até 5.000 contatos. Com 10.000, os dois f
 - **O calendário de agendamentos, os testes A/B, o blog, os pipelines de vendas e o helpdesk**, que ela tem em todos os planos.
 - **Webinars gravados**, a partir de US$ 47 por mês.
 - **Quizzes, tarefas, certificados e aulas liberadas aos poucos.**
-- **Estoque e frete**, se você envia algo pelo correio.
+- **Frete, e várias unidades por pedido**, se você envia algo pelo correio.
 - **Escolher a sua página inicial.** No OpenFunnel, o seu domínio abre por enquanto a área de membros ou a página de vendas dela. Se você trouxer a página que abria nesse domínio na systeme.io, ela volta a abrir nele.
 - **Telas em outros idiomas.** No OpenFunnel, o que os seus clientes veem além dos seus próprios textos está em inglês por enquanto: a página de login, o checkout, os recibos e a área de membros.
 - **O IVA** somado automaticamente ao preço dos produtos digitais vendidos na Europa.

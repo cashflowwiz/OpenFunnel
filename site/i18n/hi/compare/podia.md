@@ -1,5 +1,5 @@
 ---
-source: abf9b8273d
+source: 057e6f2346
 title: Podia का मुफ़्त ओपन सोर्स विकल्प | OpenFunnel
 h1: OpenFunnel vs Podia
 description: OpenFunnel और Podia आमने-सामने: 5% फ़ीस, बढ़ती ईमेल लिस्ट का खर्च, क्विज़, इवेंट या वन क्लिक अपसेल किसके पास हैं, और शिफ़्ट कैसे करें।
@@ -81,6 +81,7 @@ OpenFunnel वाले कॉलम में उसे चलाने का 
 - **सेल्स टैक्स**, जो उन जगहों पर चेकआउट में ही जुड़ जाता है जहाँ आप रजिस्टर्ड हैं।
 - **PayPal**, $99 महीने वाले प्लान से, और Affirm, Klarna या Afterpay से बाद में पेमेंट।
 - **ब्लॉग, और अपने आप जाने वाला ईमेल** उन लोगों को, जो चेकआउट से लौट जाते हैं।
+- **अपना होम पेज चुनना।** OpenFunnel में आपके डोमेन पर फ़िलहाल मेंबर्स एरिया या उसका सेल्स पेज खुलता है।
 - **दूसरी भाषाओं में स्क्रीन।** OpenFunnel में आपके लिखे टेक्स्ट को छोड़कर आपके ग्राहकों को जो कुछ दिखता है, वह फ़िलहाल अंग्रेज़ी में है: लॉग इन पेज, चेकआउट, रसीद और मेंबर्स एरिया।
 - **एक टीम, जो आपके प्रोडक्ट अपने हाथ से शिफ़्ट करती है**, मुफ़्त में।
 
@@ -114,4 +115,4 @@ OpenFunnel का सॉफ़्टवेयर मुफ़्त और ओ�
 
 ## स्रोत
 
-Podia के अपने पेज, जो 19 और 24 दिसंबर 2026 को देखे गए: [प्राइसिंग](https://www.podia.com/pricing), [भाषाएँ](https://help.podia.com/en/articles/11370274-setting-your-site-s-default-language), [प्लान की लिमिट](https://help.podia.com/en/articles/15350975-understanding-podia-plan-limits), [महीने की कीमतें](https://www.podia.com/podia-vs-skool), [अपसेल](https://help.podia.com/en/articles/11370406-offering-upsells), [API और वेबहुक](https://help.podia.com/en/articles/11371075-does-podia-have-a-public-api-or-webhooks), [कॉन्टैक्ट एक्सपोर्ट करना](https://help.podia.com/en/articles/11370285-exporting-your-contacts) और [कैंसिल करने पर क्या होता है](https://help.podia.com/en/articles/11370476-what-happens-when-i-cancel-my-account)। Podia अपने मालिक का ट्रेडमार्क है, और OpenFunnel का उससे कोई संबंध नहीं है।
+Podia के अपने पेज, जो 19 और 24 दिसंबर 2026 को देखे गए: [प्राइसिंग](https://www.podia.com/pricing), [भाषाएँ](https://help.podia.com/en/articles/11370274-setting-your-site-s-default-language), [होम पेज](https://help.podia.com/en/articles/11370815-setting-a-custom-homepage-for-your-site), [प्लान की लिमिट](https://help.podia.com/en/articles/15350975-understanding-podia-plan-limits), [महीने की कीमतें](https://www.podia.com/podia-vs-skool), [अपसेल](https://help.podia.com/en/articles/11370406-offering-upsells), [API और वेबहुक](https://help.podia.com/en/articles/11371075-does-podia-have-a-public-api-or-webhooks), [कॉन्टैक्ट एक्सपोर्ट करना](https://help.podia.com/en/articles/11370285-exporting-your-contacts) और [कैंसिल करने पर क्या होता है](https://help.podia.com/en/articles/11370476-what-happens-when-i-cancel-my-account)। Podia अपने मालिक का ट्रेडमार्क है, और OpenFunnel का उससे कोई संबंध नहीं है।

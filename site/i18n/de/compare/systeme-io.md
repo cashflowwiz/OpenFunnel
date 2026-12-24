@@ -1,5 +1,5 @@
 ---
-source: 0adbab147d
+source: 1bd1b9544d
 title: systeme.io-Alternative: kostenlos und Open Source | OpenFunnel
 h1: OpenFunnel vs. systeme.io
 description: OpenFunnel und systeme.io im Vergleich: wo der kostenlose Tarif endet, was du je nach Kontaktzahl wirklich zahlst und wie du dein Konto mitnimmst.
@@ -45,7 +45,7 @@ Von den elf Plattformen, die wir auf dieser Website vergleichen, hat nur systeme
 | PayPal | Noch nicht | Ja |
 | Kalender, A/B-Tests, Blog | Noch nicht | In jedem Tarif |
 | Vertriebs-Pipelines, Helpdesk | Noch nicht | In jedem Tarif |
-| Lagerbestand und Versandkosten | Noch nicht | In jedem Tarif |
+| Versandkosten, mehrere Exemplare pro Bestellung | Noch nicht | In jedem Tarif |
 | Quizze und Zertifikate | Noch nicht | Ja |
 | Aufgezeichnete Webinare | Noch nicht | Ab 47 $ im Monat |
 | Europäische Umsatzsteuer | Noch nicht | Wird auf digitale Produkte aufgeschlagen |
@@ -93,7 +93,7 @@ Bis 5.000 Kontakte ist systeme.io also günstiger. Bei 10.000 liegen beide nah b
 - **Buchungskalender, A/B-Tests, Blog, Vertriebs-Pipelines und Helpdesk**, die es dort in jedem Tarif gibt.
 - **Aufgezeichnete Webinare**, ab 47 $ im Monat.
 - **Quizze, Aufgaben, Zertifikate und Lektionen, die nach und nach freigeschaltet werden.**
-- **Lagerbestand und Versandkosten**, wenn du etwas per Post verschickst.
+- **Versandkosten und mehrere Exemplare pro Bestellung**, wenn du etwas per Post verschickst.
 - **Die Startseite selbst wählen.** In OpenFunnel öffnet deine Domain vorerst den Mitgliederbereich oder dessen Verkaufsseite. Nimmst du die Seite mit, die dort bei systeme.io erschien, erscheint sie wieder dort.
 - **Die Oberfläche in anderen Sprachen.** In OpenFunnel ist alles, was deine Kunden rund um deine eigenen Texte sehen, vorerst auf Englisch: Login-Seite, Checkout, Belege und Mitgliederbereich.
 - **Die Umsatzsteuer**, die auf digitale Produkte in Europa von selbst aufgeschlagen wird.

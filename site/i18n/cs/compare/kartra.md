@@ -1,5 +1,5 @@
 ---
-source: 63930e0e0e
+source: 9c85bddbc7
 title: Alternativa k platformě Kartra, zdarma a open source | OpenFunnel
 h1: OpenFunnel vs. Kartra
 description: Srovnání OpenFunnelu a Kartry: co se stane po překročení limitu kontaktů, co začíná až na 229 USD měsíčně, kdo v čem vyhrává a jak přejít.
@@ -73,7 +73,7 @@ Když se chcete vrátit níž, musíte se nejdřív do menšího tarifu znovu ve
 - **A/B testy** až čtyř verzí stránky a také e-mailů.
 - **Rezervační kalendář**, od 119 USD měsíčně.
 - **PayPal, Square, Braintree a Authorize.net.**
-- **Poplatky za dopravu**, pokud něco posíláte poštou.
+- **Poplatky za dopravu a více kusů v jedné objednávce**, pokud něco posíláte poštou.
 - **Helpdesk, průzkumy a kvízy.**
 - **Certifikáty a postupné uvolňování lekcí.**
 - **Stovky šablon** a hotové kampaně, které stačí načíst.

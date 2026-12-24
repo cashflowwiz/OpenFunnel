@@ -1,5 +1,5 @@
 ---
-source: cc4cdc324c
+source: 94cfb465e5
 title: Бесплатная альтернатива Teachable с открытым кодом | OpenFunnel
 h1: OpenFunnel vs Teachable
 description: Сравнение OpenFunnel и Teachable: комиссия 7,5%, лимиты на продукты, кто платит налог с продаж, в чём сильнее каждый и как переехать.
@@ -74,6 +74,7 @@ Starter стоит 39 $ в месяц, Builder — 89 $, Growth — 189 $. Пр�
 - **Тесты, сертификаты и постепенное открытие уроков.**
 - **Хостинг видео.** Вам понадобится видеохостинг вроде Vimeo, Bunny Stream или YouTube.
 - **Zoom и Calendly**, подключённые к урокам и коучингу.
+- **Выбор главной страницы.** В OpenFunnel по адресу вашего домена пока открывается закрытый раздел или его продающая страница.
 - **Интерфейс на других языках.** В OpenFunnel всё, что окружает ваши тексты, клиенты пока видят на английском: страницу входа, страницу оплаты, квитанции и закрытый раздел.
 - **Поддержка по почте на каждом тарифе** и серверы, которыми занимается кто-то другой.
 
@@ -107,4 +108,4 @@ OpenFunnel — один из них, он сделан для тех, кто п�
 
 ## Источники
 
-Страницы самого Teachable на 19 и 24 декабря 2026 года: [цены](https://www.teachable.com/pricing), [языки](https://support.teachable.com/en/articles/11682512-how-do-i-translate-my-school), [языки страницы оплаты](https://support.teachable.com/en/articles/15646496-customize-your-checkout-page), [постепенное открытие уроков](https://support.teachable.com/en/articles/11682465-drip-content), [плата за использование](https://www.teachable.com/legal/usage-fees), [комиссии за транзакции](https://support.teachable.com/en/articles/15661316-understand-your-transaction-fees-and-bundles), [что изменилось с Teachable Payments](https://support.teachable.com/en/articles/15646505-from-teachable-pay-to-teachable-payments-what-s-changing), [налоги](https://support.teachable.com/en/articles/15663382-how-teachable-handles-tax), [экспорт школы](https://support.teachable.com/en/articles/12053250-how-to-export-school-content-and-data) и [отмена подписки](https://support.teachable.com/en/articles/11682421-cancel-your-paid-school-plan). Teachable — товарный знак своего владельца, и OpenFunnel с ним никак не связан.
+Страницы самого Teachable на 19 и 24 декабря 2026 года: [цены](https://www.teachable.com/pricing), [языки](https://support.teachable.com/en/articles/11682512-how-do-i-translate-my-school), [языки страницы оплаты](https://support.teachable.com/en/articles/15646496-customize-your-checkout-page), [главная страница](https://support.teachable.com/en/articles/11682496-personalize-your-navigation), [постепенное открытие уроков](https://support.teachable.com/en/articles/11682465-drip-content), [плата за использование](https://www.teachable.com/legal/usage-fees), [комиссии за транзакции](https://support.teachable.com/en/articles/15661316-understand-your-transaction-fees-and-bundles), [что изменилось с Teachable Payments](https://support.teachable.com/en/articles/15646505-from-teachable-pay-to-teachable-payments-what-s-changing), [налоги](https://support.teachable.com/en/articles/15663382-how-teachable-handles-tax), [экспорт школы](https://support.teachable.com/en/articles/12053250-how-to-export-school-content-and-data) и [отмена подписки](https://support.teachable.com/en/articles/11682421-cancel-your-paid-school-plan). Teachable — товарный знак своего владельца, и OpenFunnel с ним никак не связан.

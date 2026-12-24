@@ -1,5 +1,5 @@
 ---
-source: 63930e0e0e
+source: 9c85bddbc7
 title: Alternatif Kartra gratis dan open source | OpenFunnel
 h1: OpenFunnel vs Kartra
 description: Perbandingan OpenFunnel dan Kartra: yang terjadi kalau batas kontak terlewati, fitur yang baru ada mulai $229 per bulan, siapa unggul di bagian mana, dan cara pindah.
@@ -73,7 +73,7 @@ Untuk turun lagi, isi akun Anda harus muat dulu di paket yang lebih kecil. Dan k
 - **A/B testing**, sampai empat versi untuk satu halaman, dan untuk email.
 - **Kalender booking**, mulai $119 per bulan.
 - **PayPal, Square, Braintree, dan Authorize.net.**
-- **Ongkos kirim**, kalau ada barang yang dikirim.
+- **Ongkos kirim, dan beberapa unit dalam satu pesanan**, kalau ada barang yang dikirim.
 - **Helpdesk, survei, dan kuis.**
 - **Sertifikat, dan materi yang terbuka bertahap.**
 - **Ratusan template**, dan kampanye siap pakai.

@@ -1,5 +1,5 @@
 ---
-source: cc4cdc324c
+source: 94cfb465e5
 title: Teachable का मुफ़्त ओपन सोर्स विकल्प | OpenFunnel
 h1: OpenFunnel vs Teachable
 description: OpenFunnel और Teachable आमने-सामने: 7.5% फ़ीस, प्रोडक्ट की लिमिट, आपका सेल्स टैक्स कौन भरता है, कौन किस काम में बेहतर है, और शिफ़्ट कैसे करें।
@@ -74,6 +74,7 @@ OpenFunnel वाले कॉलम में उसे चलाने का 
 - **क्विज़, सर्टिफ़िकेट और धीरे-धीरे खुलने वाले लेसन।**
 - **वीडियो होस्टिंग।** आपको Vimeo, Bunny Stream या YouTube जैसा कोई होस्ट चाहिए होगा।
 - **Zoom और Calendly**, जो आपके लेसन और कोचिंग से जुड़े रहते हैं।
+- **अपना होम पेज चुनना।** OpenFunnel में आपके डोमेन पर फ़िलहाल मेंबर्स एरिया या उसका सेल्स पेज खुलता है।
 - **दूसरी भाषाओं में स्क्रीन।** OpenFunnel में आपके लिखे टेक्स्ट को छोड़कर आपके ग्राहकों को जो कुछ दिखता है, वह फ़िलहाल अंग्रेज़ी में है: लॉग इन पेज, चेकआउट, रसीद और मेंबर्स एरिया।
 - **हर प्लान में ईमेल पर सपोर्ट**, और यह आराम कि सर्वर कोई और चलाता है।
 
@@ -107,4 +108,4 @@ Starter प्लान पर 7.5%, कार्ड फ़ीस के ऊप�
 
 ## स्रोत
 
-Teachable के अपने पेज, जो 19 और 24 दिसंबर 2026 को देखे गए: [प्राइसिंग](https://www.teachable.com/pricing), [भाषाएँ](https://support.teachable.com/en/articles/11682512-how-do-i-translate-my-school), [चेकआउट की भाषाएँ](https://support.teachable.com/en/articles/15646496-customize-your-checkout-page), [धीरे-धीरे खुलने वाले लेसन](https://support.teachable.com/en/articles/11682465-drip-content), [इस्तेमाल की फ़ीस](https://www.teachable.com/legal/usage-fees), [ट्रांज़ैक्शन फ़ीस](https://support.teachable.com/en/articles/15661316-understand-your-transaction-fees-and-bundles), [Teachable Payments आने पर क्या बदला](https://support.teachable.com/en/articles/15646505-from-teachable-pay-to-teachable-payments-what-s-changing), [टैक्स](https://support.teachable.com/en/articles/15663382-how-teachable-handles-tax), [अपने अकाउंट का डेटा एक्सपोर्ट करना](https://support.teachable.com/en/articles/12053250-how-to-export-school-content-and-data) और [कैंसिल करना](https://support.teachable.com/en/articles/11682421-cancel-your-paid-school-plan)। Teachable अपने मालिक का ट्रेडमार्क है, और OpenFunnel का उससे कोई संबंध नहीं है।
+Teachable के अपने पेज, जो 19 और 24 दिसंबर 2026 को देखे गए: [प्राइसिंग](https://www.teachable.com/pricing), [भाषाएँ](https://support.teachable.com/en/articles/11682512-how-do-i-translate-my-school), [चेकआउट की भाषाएँ](https://support.teachable.com/en/articles/15646496-customize-your-checkout-page), [होम पेज](https://support.teachable.com/en/articles/11682496-personalize-your-navigation), [धीरे-धीरे खुलने वाले लेसन](https://support.teachable.com/en/articles/11682465-drip-content), [इस्तेमाल की फ़ीस](https://www.teachable.com/legal/usage-fees), [ट्रांज़ैक्शन फ़ीस](https://support.teachable.com/en/articles/15661316-understand-your-transaction-fees-and-bundles), [Teachable Payments आने पर क्या बदला](https://support.teachable.com/en/articles/15646505-from-teachable-pay-to-teachable-payments-what-s-changing), [टैक्स](https://support.teachable.com/en/articles/15663382-how-teachable-handles-tax), [अपने अकाउंट का डेटा एक्सपोर्ट करना](https://support.teachable.com/en/articles/12053250-how-to-export-school-content-and-data) और [कैंसिल करना](https://support.teachable.com/en/articles/11682421-cancel-your-paid-school-plan)। Teachable अपने मालिक का ट्रेडमार्क है, और OpenFunnel का उससे कोई संबंध नहीं है।

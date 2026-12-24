@@ -331,7 +331,7 @@ What is there, and what is not yet: **done**, **partly** or **to do**.
 - Refunds, disputes, failed payments, a page where buyers change their card: *Done.*
 - Sales tax and VAT, invoices in your company's name: *To do.*
 - A box to accept your terms at checkout: *To do.*
-- Stock and shipping fees: *To do; the checkout asks for the address, and the price you set has to cover the shipping.*
+- Shipping fees, and several units in one order: *To do; the checkout asks for the address, and the price you set has to cover the shipping.*
 
 **Emails and texts**
 - Broadcasts, sequences, opens and clicks, one-click unsubscribe: *Done.*
@@ -723,7 +723,7 @@ Ce qui est là, et ce qui n'y est pas encore : **fait**, **en partie** ou **à f
 - Remboursements, litiges, paiements refusés, une page où l'acheteur change sa carte : *Fait.*
 - TVA, factures au nom de votre société : *À faire.*
 - Une case pour accepter vos conditions au bon de commande : *À faire.*
-- Stock et frais de livraison : *À faire ; le bon de commande demande l'adresse, et votre prix doit couvrir l'envoi.*
+- Frais de livraison, et plusieurs exemplaires par commande : *À faire ; le bon de commande demande l'adresse, et votre prix doit couvrir l'envoi.*
 
 **E-mails et SMS**
 - Envois groupés, séquences, ouvertures et clics, désinscription en un clic : *Fait.*

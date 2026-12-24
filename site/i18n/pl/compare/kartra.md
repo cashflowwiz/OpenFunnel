@@ -1,5 +1,5 @@
 ---
-source: 63930e0e0e
+source: 9c85bddbc7
 title: Darmowa alternatywa dla platformy Kartra, open source | OpenFunnel
 h1: OpenFunnel vs Kartra
 description: OpenFunnel i Kartra obok siebie: co się dzieje po przekroczeniu limitu kontaktów, co zaczyna się od 229 USD miesięcznie, kto w czym wygrywa i jak się przenieść.
@@ -73,7 +73,7 @@ Przy płatności za cały rok Kartra kosztuje 52, 99, 189 i 429 USD miesięcznie
 - **Testy A/B** nawet czterech wersji strony, a także e-maili.
 - **Kalendarz rezerwacji**, od 119 USD miesięcznie.
 - **PayPal, Square, Braintree i Authorize.net.**
-- **Koszty wysyłki**, jeśli wysyłasz coś pocztą.
+- **Koszty wysyłki i kilka sztuk w jednym zamówieniu**, jeśli wysyłasz coś pocztą.
 - **Helpdesk, ankiety i quizy.**
 - **Certyfikaty i lekcje odblokowywane stopniowo.**
 - **Setki szablonów** i kampanie gotowe do wczytania.

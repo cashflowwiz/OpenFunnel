@@ -1,5 +1,5 @@
 ---
-source: 0adbab147d
+source: 1bd1b9544d
 title: Alternatief voor systeme.io, gratis en open source | OpenFunnel
 h1: OpenFunnel vs systeme.io
 description: OpenFunnel en systeme.io naast elkaar: waar het gratis pakket ophoudt, wat het echt kost per aantal contacten en hoe je je account meeneemt.
@@ -45,7 +45,7 @@ Van de elf platforms die we op deze site vergelijken, is systeme.io het enige me
 | PayPal | Nog niet | Ja |
 | Agenda, A/B-tests, blog | Nog niet | Bij elk pakket |
 | Salespipelines, helpdesk | Nog niet | Bij elk pakket |
-| Voorraad en verzendkosten | Nog niet | Bij elk pakket |
+| Verzendkosten, meerdere exemplaren per bestelling | Nog niet | Bij elk pakket |
 | Quizzen en certificaten | Nog niet | Ja |
 | Opgenomen webinars | Nog niet | Vanaf $ 47 per maand |
 | Europese btw | Nog niet | Komt erbij op digitale producten |
@@ -93,7 +93,7 @@ Tot 5.000 contacten is systeme.io dus goedkoper. Bij 10.000 liggen ze dicht bij 
 - **De afsprakenagenda, A/B-tests, een blog, salespipelines en een helpdesk**, die bij elk pakket zitten.
 - **Opgenomen webinars**, vanaf $ 47 per maand.
 - **Quizzen, opdrachten, certificaten, en lessen die geleidelijk vrijkomen.**
-- **Voorraad en verzendkosten**, als je iets met de post verstuurt.
+- **Verzendkosten, en meerdere exemplaren per bestelling**, als je iets met de post verstuurt.
 - **Je homepage kiezen.** In OpenFunnel opent je domein voorlopig de ledenomgeving of de salespagina daarvan. Neem je de pagina mee die daar bij systeme.io opende, dan opent die er weer.
 - **Schermen in andere talen.** In OpenFunnel is wat je klanten rond je eigen teksten zien voorlopig in het Engels: de inlogpagina, de checkout, de betaalbewijzen en de ledenomgeving.
 - **Btw** die er vanzelf bij komt op digitale producten die je in Europa verkoopt.

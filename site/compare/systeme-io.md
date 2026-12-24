@@ -47,7 +47,7 @@ Of the eleven platforms compared on this site, systeme.io is the only one with a
 | PayPal | Not yet | Yes |
 | Calendar, A/B tests, blog | Not yet | On every plan |
 | Sales pipelines, helpdesk | Not yet | On every plan |
-| Stock and shipping fees | Not yet | On every plan |
+| Shipping fees, several units in one order | Not yet | On every plan |
 | Quizzes and certificates | Not yet | Yes |
 | Recorded webinars | Not yet | From $47 a month |
 | European VAT | Not yet | Added on digital products |
@@ -95,7 +95,7 @@ So systeme.io costs less up to 5,000 contacts. At 10,000 the two are close, and 
 - **The booking calendar, A/B tests, blog, sales pipelines and helpdesk**, which it has on every plan.
 - **Recorded webinars**, from $47 a month.
 - **Quizzes, assignments, certificates, and lessons released over time.**
-- **Stock and shipping fees**, if you send something by post.
+- **Shipping fees, and several units in one order**, if you send something by post.
 - **Choosing your home page.** In OpenFunnel, your domain opens the members area or its sales page for now. If you bring over the page that opened there at systeme.io, it opens there again.
 - **Screens in other languages.** In OpenFunnel, what your customers see around your own words is in English for now: the login page, the checkout, the receipts and the members area.
 - **VAT** added by itself on digital products sold in Europe.

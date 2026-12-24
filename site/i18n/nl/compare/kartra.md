@@ -1,5 +1,5 @@
 ---
-source: 63930e0e0e
+source: 9c85bddbc7
 title: Alternatief voor Kartra, gratis en open source | OpenFunnel
 h1: OpenFunnel vs Kartra
 description: OpenFunnel en Kartra naast elkaar: wat er gebeurt boven je contactlimiet, wat pas bij $ 229 per maand begint, wie waar beter in is en hoe je overstapt.
@@ -73,7 +73,7 @@ Wil je weer omlaag, dan moet je eerst weer binnen het kleinere pakket passen. En
 - **A/B-tests**, met maximaal vier versies van een pagina, en ook voor e-mails.
 - **De afsprakenagenda**, vanaf $ 119 per maand.
 - **PayPal, Square, Braintree en Authorize.net.**
-- **Verzendkosten**, als je iets met de post verstuurt.
+- **Verzendkosten, en meerdere exemplaren per bestelling**, als je iets met de post verstuurt.
 - **De helpdesk, enquêtes en quizzen.**
 - **Certificaten, en lessen die geleidelijk vrijkomen.**
 - **Honderden templates**, en campagnes die je zo inlaadt.

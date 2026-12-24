@@ -1,5 +1,5 @@
 ---
-source: c159ccb753
+source: 0959cc61ec
 title: Бесплатная альтернатива Thinkific с открытым кодом | OpenFunnel
 h1: OpenFunnel vs Thinkific
 description: Сравнение OpenFunnel и Thinkific: тарифы от 109 $ в месяц, комиссия за свой аккаунт Stripe, в чём сильнее каждый и как переехать.
@@ -78,6 +78,7 @@ Thinkific ничего не берёт с продаж через собстве
 - **Живые уроки** через Zoom с учётом посещаемости.
 - **Мобильное приложение.**
 - **Налог с продаж**, который собирают и платят за вас в США и Канаде, и расчёт НДС в Европе.
+- **Выбор главной страницы.** В OpenFunnel по адресу вашего домена пока открывается закрытый раздел или его продающая страница.
 - **Интерфейс на других языках.** В OpenFunnel всё, что окружает ваши тексты, клиенты пока видят на английском: страницу входа, страницу оплаты, квитанции и закрытый раздел.
 - **Хостинг видео** и команда, которая за всем этим следит.
 
@@ -111,4 +112,4 @@ OpenFunnel — один из них, он сделан для тех, кто п�
 
 ## Источники
 
-Страницы самого Thinkific на 19 и 24 декабря 2026 года: [гид по тарифам](https://www.thinkific.com/blog/which-thinkific-plan-for-you/) с ценами и лимитами, [вопросы и ответы](https://www.thinkific.com/faq/), [постепенное открытие уроков](https://support.thinkific.com/hc/en-us/articles/360030741033-Drip-Schedule), [Thinkific Payments](https://www.thinkific.com/features/thinkific-payments/), [приложение с вашим брендом](https://www.thinkific.com/features/branded-mobile/), [платная сертификация](https://www.thinkific.com/updates/november-2026-product-updates/) и [условия](https://www.thinkific.com/terms-of-service/). Thinkific — товарный знак своего владельца, и OpenFunnel с ним никак не связан.
+Страницы самого Thinkific на 19 и 24 декабря 2026 года: [гид по тарифам](https://www.thinkific.com/blog/which-thinkific-plan-for-you/) с ценами и лимитами, [вопросы и ответы](https://www.thinkific.com/faq/), [постепенное открытие уроков](https://support.thinkific.com/hc/en-us/articles/360030741033-Drip-Schedule), [главная страница](https://support.thinkific.com/hc/en-us/articles/360030361394-How-to-Redirect-Your-Home-Page), [Thinkific Payments](https://www.thinkific.com/features/thinkific-payments/), [приложение с вашим брендом](https://www.thinkific.com/features/branded-mobile/), [платная сертификация](https://www.thinkific.com/updates/november-2026-product-updates/) и [условия](https://www.thinkific.com/terms-of-service/). Thinkific — товарный знак своего владельца, и OpenFunnel с ним никак не связан.

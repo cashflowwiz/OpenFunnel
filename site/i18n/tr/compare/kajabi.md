@@ -1,5 +1,5 @@
 ---
-source: 086d8c81ad
+source: 12e3b165db
 title: Kajabi alternatifi: ücretsiz, açık kaynak | OpenFunnel
 h1: OpenFunnel ve Kajabi karşılaştırması
 description: OpenFunnel ve Kajabi yan yana: kişi sayısına göre fiyatlar, satışlarınızdan yapılan kesintiler, hangisi neyi daha iyi yapıyor ve kurslarınızı nasıl taşırsınız.
@@ -75,6 +75,7 @@ Kajabi satışlarınızdan pay almıyor. Kendi servisi Kajabi Payments ile ABD'd
 - Sayfalarda ve e-postalarda **A/B testleri**.
 - **PayPal ve ödeme sayfasında hesaplanan satış vergisi.**
 - **Podcast, bülten ve blog.**
+- **Ana sayfanızı seçmek.** OpenFunnel'da alan adınız şimdilik üye alanını veya onun satış sayfasını açar.
 - **Başka dillerde arayüz.** OpenFunnel'da müşterilerinizin sizin metinlerinizin dışında gördükleri şimdilik İngilizce: giriş sayfası, ödeme sayfası, makbuzlar ve üye alanı.
 - **Siteyle sizin yerinize ilgilenen bir ekip.** OpenFunnel siteniz sizindir: hosting'i siz ödersiniz, güncelleme butonuna siz basarsınız.
 
@@ -106,4 +107,4 @@ Yalnızca Kajabi'ye ödeme yaptığınız sürece. OpenFunnel video barındırma
 
 ## Kaynaklar
 
-Kajabi'nin kendi sayfaları, erişim tarihleri 19 ve 24 Aralık 2026: [paketler, sınırlar ve kesintiler](https://help.kajabi.com/en/articles/18440112-kajabi-plans-and-pricing), [diller](https://help.kajabi.com/en/articles/17174356-change-a-site-language), [quizler](https://help.kajabi.com/en/articles/17175391-view-and-grade-assessment-results), [sertifikalar](https://help.kajabi.com/en/articles/17174484-course-completion-certificates), [zamana yayılan dersler](https://help.kajabi.com/en/articles/17174546-schedule-and-drip-content-in-courses), [ek hizmetler](https://help.kajabi.com/en/articles/18440115-kajabi-paid-extras), [kişi sınırları](https://help.kajabi.com/en/articles/17175292-understand-contact-usage-limits), [pakete göre otomasyonlar](https://help.kajabi.com/en/articles/17175196-compare-automations-on-each-kajabi-plan), [kişileri dışa aktarma](https://help.kajabi.com/en/articles/17175324-export-contacts) ve [iptal](https://help.kajabi.com/en/articles/17174343-cancel-a-kajabi-subscription). Kajabi, sahibinin ticari markasıdır; OpenFunnel'ın onunla bir bağlantısı yoktur.
+Kajabi'nin kendi sayfaları, erişim tarihleri 19 ve 24 Aralık 2026: [paketler, sınırlar ve kesintiler](https://help.kajabi.com/en/articles/18440112-kajabi-plans-and-pricing), [diller](https://help.kajabi.com/en/articles/17174356-change-a-site-language), [ana sayfa](https://help.kajabi.com/en/articles/17174794-customize-standard-website-pages), [quizler](https://help.kajabi.com/en/articles/17175391-view-and-grade-assessment-results), [sertifikalar](https://help.kajabi.com/en/articles/17174484-course-completion-certificates), [zamana yayılan dersler](https://help.kajabi.com/en/articles/17174546-schedule-and-drip-content-in-courses), [ek hizmetler](https://help.kajabi.com/en/articles/18440115-kajabi-paid-extras), [kişi sınırları](https://help.kajabi.com/en/articles/17175292-understand-contact-usage-limits), [pakete göre otomasyonlar](https://help.kajabi.com/en/articles/17175196-compare-automations-on-each-kajabi-plan), [kişileri dışa aktarma](https://help.kajabi.com/en/articles/17175324-export-contacts) ve [iptal](https://help.kajabi.com/en/articles/17174343-cancel-a-kajabi-subscription). Kajabi, sahibinin ticari markasıdır; OpenFunnel'ın onunla bir bağlantısı yoktur.

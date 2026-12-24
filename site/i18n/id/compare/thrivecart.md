@@ -1,5 +1,5 @@
 ---
-source: a379f42add
+source: e8b2d2474c
 title: Alternatif ThriveCart gratis dan open source | OpenFunnel
 h1: OpenFunnel vs ThriveCart
 description: Perbandingan OpenFunnel dan ThriveCart: $495 sekali bayar atau $47 per bulan, apa yang butuh Pro+, siapa yang mengirim emailnya, dan cara memindahkan pelanggan.
@@ -70,7 +70,7 @@ ThriveCart tidak mengambil bagian dari penjualan Anda, tapi beberapa opsi ada bi
 - **Harga yang dibayar sekali saja.** OpenFunnel gratis, tapi biaya hosting-nya datang setiap bulan.
 - **PayPal**, dengan Pay Later dan Venmo, serta Authorize.net.
 - **Pajak penjualan dan PPN (VAT)** yang dihitung saat checkout.
-- **Stok dan ongkos kirim**, kalau ada barang yang dikirim.
+- **Ongkos kirim, dan beberapa unit dalam satu pesanan**, kalau ada barang yang dikirim.
 - **A/B testing** yang otomatis mempertahankan versi pemenangnya.
 - **Kuis, sertifikat, dan materi yang terbuka bertahap.**
 - **Afiliator yang dibayar otomatis** lewat PayPal.
@@ -106,4 +106,4 @@ OpenFunnel gratis dan open source. Coba [funnel demo](/f/launch-workshop), denga
 
 ## Sumber
 
-Halaman resmi ThriveCart, dicek pada 19 dan 24 Desember 2026: [paket dan harga](https://support.thrivecart.com/help/what-are-the-current-plan-tiers-and-subscription-options/), [bahasa](https://support.thrivecart.com/help/setting-your-carts-language/), [terjemahan sendiri](https://support.thrivecart.com/help/creating-your-own-custom-language-translations/), [stok](https://support.thrivecart.com/help/scarcity-marketing-quantity-limits/), [ongkos kirim](https://support.thrivecart.com/help/setting-your-physical-fulfilment-shipping-options/), [biaya](https://thrivecart.com/company/processorfees/), [order bump](https://support.thrivecart.com/help/multiple-bumps-setup/), [tool email](https://support.thrivecart.com/help/connecting-an-autoresponder/), [ekspor data](https://support.thrivecart.com/help/exporting-data-from-thrivecart/), dan [langganan](https://support.thrivecart.com/help/how-subscriptions-are-processed-within-thrivecart/). ThriveCart adalah merek dagang milik pemiliknya, dan OpenFunnel tidak berafiliasi dengannya.
+Halaman resmi ThriveCart, dicek pada 19 dan 24 Desember 2026: [paket dan harga](https://support.thrivecart.com/help/what-are-the-current-plan-tiers-and-subscription-options/), [bahasa](https://support.thrivecart.com/help/setting-your-carts-language/), [terjemahan sendiri](https://support.thrivecart.com/help/creating-your-own-custom-language-translations/), [beberapa unit dalam satu pesanan](https://support.thrivecart.com/help/enable-multiple-quantity-selector/), [ongkos kirim](https://support.thrivecart.com/help/setting-your-physical-fulfilment-shipping-options/), [biaya](https://thrivecart.com/company/processorfees/), [order bump](https://support.thrivecart.com/help/multiple-bumps-setup/), [tool email](https://support.thrivecart.com/help/connecting-an-autoresponder/), [ekspor data](https://support.thrivecart.com/help/exporting-data-from-thrivecart/), dan [langganan](https://support.thrivecart.com/help/how-subscriptions-are-processed-within-thrivecart/). ThriveCart adalah merek dagang milik pemiliknya, dan OpenFunnel tidak berafiliasi dengannya.

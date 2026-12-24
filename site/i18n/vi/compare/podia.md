@@ -1,5 +1,5 @@
 ---
-source: abf9b8273d
+source: 057e6f2346
 title: Phần mềm thay thế Podia miễn phí, mã nguồn mở | OpenFunnel
 h1: So sánh OpenFunnel và Podia
 description: OpenFunnel và Podia đặt cạnh nhau: mức phí 5%, chi phí khi danh sách email lớn dần, bên nào có trắc nghiệm, sự kiện hay upsell 1 click, và cách chuyển sang.
@@ -81,6 +81,7 @@ Cột OpenFunnel là chi phí để vận hành: 20 USD cho tài khoản [ExtraO
 - **Thuế bán hàng** được cộng ở trang thanh toán, tại những nơi bạn đã đăng ký thuế.
 - **PayPal**, từ 99 USD mỗi tháng, và mua trước trả sau với Affirm, Klarna hoặc Afterpay.
 - **Blog, và email tự động** gửi cho người bỏ ngang trang thanh toán.
+- **Tự chọn trang chủ.** Trong OpenFunnel, tên miền của bạn hiện mở khu vực thành viên hoặc trang bán hàng của khu vực đó.
 - **Giao diện bằng ngôn ngữ khác.** Trong OpenFunnel, những gì khách hàng thấy xung quanh nội dung của bạn hiện chỉ có tiếng Anh: trang đăng nhập, trang thanh toán, biên nhận và khu vực thành viên.
 - **Đội ngũ tự tay chuyển sản phẩm vào cho bạn**, miễn phí.
 
@@ -114,4 +115,4 @@ OpenFunnel là phần mềm miễn phí, mã nguồn mở. Bạn trả tiền ho
 
 ## Nguồn tham khảo
 
-Trang của chính Podia, truy cập ngày 19 và 24/12/2026: [bảng giá](https://www.podia.com/pricing), [ngôn ngữ](https://help.podia.com/en/articles/11370274-setting-your-site-s-default-language), [giới hạn của từng gói](https://help.podia.com/en/articles/15350975-understanding-podia-plan-limits), [giá theo tháng](https://www.podia.com/podia-vs-skool), [upsell](https://help.podia.com/en/articles/11370406-offering-upsells), [API và webhook](https://help.podia.com/en/articles/11371075-does-podia-have-a-public-api-or-webhooks), [xuất danh sách liên hệ](https://help.podia.com/en/articles/11370285-exporting-your-contacts) và [điều gì xảy ra khi bạn hủy](https://help.podia.com/en/articles/11370476-what-happens-when-i-cancel-my-account). Podia là nhãn hiệu của chủ sở hữu tương ứng, và OpenFunnel không liên quan gì đến họ.
+Trang của chính Podia, truy cập ngày 19 và 24/12/2026: [bảng giá](https://www.podia.com/pricing), [ngôn ngữ](https://help.podia.com/en/articles/11370274-setting-your-site-s-default-language), [trang chủ](https://help.podia.com/en/articles/11370815-setting-a-custom-homepage-for-your-site), [giới hạn của từng gói](https://help.podia.com/en/articles/15350975-understanding-podia-plan-limits), [giá theo tháng](https://www.podia.com/podia-vs-skool), [upsell](https://help.podia.com/en/articles/11370406-offering-upsells), [API và webhook](https://help.podia.com/en/articles/11371075-does-podia-have-a-public-api-or-webhooks), [xuất danh sách liên hệ](https://help.podia.com/en/articles/11370285-exporting-your-contacts) và [điều gì xảy ra khi bạn hủy](https://help.podia.com/en/articles/11370476-what-happens-when-i-cancel-my-account). Podia là nhãn hiệu của chủ sở hữu tương ứng, và OpenFunnel không liên quan gì đến họ.

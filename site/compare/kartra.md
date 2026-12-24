@@ -75,7 +75,7 @@ To come back down, you first have to fit in the smaller plan again. And if you g
 - **A/B tests**, on up to four versions of a page, and on emails.
 - **The booking calendar**, from $119 a month.
 - **PayPal, Square, Braintree and Authorize.net.**
-- **Shipping fees**, if you send something by post.
+- **Shipping fees, and several units in one order**, if you send something by post.
 - **The helpdesk, surveys and quizzes.**
 - **Certificates, and lessons released over time.**
 - **Hundreds of templates**, and campaigns ready to load.

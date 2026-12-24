@@ -1,5 +1,5 @@
 ---
-source: 0adbab147d
+source: 1bd1b9544d
 title: Phần mềm thay thế systeme.io miễn phí, mã nguồn mở | OpenFunnel
 h1: So sánh OpenFunnel và systeme.io
 description: OpenFunnel và systeme.io đặt cạnh nhau: gói miễn phí dừng ở đâu, chi phí thật theo số liên hệ, và cách chuyển cả tài khoản của bạn sang.
@@ -45,7 +45,7 @@ Trong mười một nền tảng được so sánh trên website này, chỉ sys
 | PayPal | Chưa có | Có |
 | Lịch đặt hẹn, A/B test, blog | Chưa có | Có ở mọi gói |
 | Pipeline bán hàng, helpdesk | Chưa có | Có ở mọi gói |
-| Tồn kho và phí vận chuyển | Chưa có | Có ở mọi gói |
+| Phí vận chuyển, chọn số lượng khi đặt hàng | Chưa có | Có ở mọi gói |
 | Bài trắc nghiệm và chứng chỉ | Chưa có | Có |
 | Webinar ghi sẵn | Chưa có | Từ 47 USD/tháng |
 | VAT châu Âu | Chưa có | Tự cộng vào sản phẩm số |
@@ -93,7 +93,7 @@ Vậy là systeme.io rẻ hơn cho đến mức 5.000 liên hệ. Ở mức 10.0
 - **Lịch đặt hẹn, A/B test, blog, pipeline bán hàng và helpdesk**, có sẵn ở mọi gói.
 - **Webinar ghi sẵn**, từ 47 USD mỗi tháng.
 - **Bài trắc nghiệm, bài tập, chứng chỉ, và bài học mở dần theo thời gian.**
-- **Tồn kho và phí vận chuyển**, nếu bạn gửi hàng qua bưu điện.
+- **Phí vận chuyển, và chọn số lượng khi đặt hàng**, nếu bạn gửi hàng qua bưu điện.
 - **Tự chọn trang chủ.** Trong OpenFunnel, tên miền của bạn hiện mở khu vực thành viên hoặc trang bán hàng của khu vực đó. Nếu bạn chuyển sang cả trang từng mở ở tên miền này bên systeme.io, trang đó sẽ lại mở tại đây.
 - **Giao diện bằng ngôn ngữ khác.** Trong OpenFunnel, những gì khách hàng thấy xung quanh nội dung của bạn hiện chỉ có tiếng Anh: trang đăng nhập, trang thanh toán, biên nhận và khu vực thành viên.
 - **VAT** tự động cộng vào sản phẩm số bán ở châu Âu.

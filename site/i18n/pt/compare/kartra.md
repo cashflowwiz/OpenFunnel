@@ -1,5 +1,5 @@
 ---
-source: 63930e0e0e
+source: 9c85bddbc7
 title: Alternativa ao Kartra, grátis e open source | OpenFunnel
 h1: OpenFunnel vs Kartra
 description: OpenFunnel e Kartra lado a lado: o que acontece acima do limite de contatos, o que só começa em US$ 229 por mês, em que cada um leva a melhor e como migrar.
@@ -73,7 +73,7 @@ Para descer de plano, primeiro você precisa caber de novo no menor. E, se você
 - **Testes A/B**, com até quatro versões de uma página, e também em e-mails.
 - **O calendário de agendamentos**, a partir de US$ 119 por mês.
 - **PayPal, Square, Braintree e Authorize.net.**
-- **Frete**, se você envia algo pelo correio.
+- **Frete, e várias unidades por pedido**, se você envia algo pelo correio.
 - **O helpdesk, as pesquisas e os quizzes.**
 - **Certificados e aulas liberadas aos poucos.**
 - **Centenas de modelos**, e campanhas prontas para carregar.

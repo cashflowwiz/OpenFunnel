@@ -1,5 +1,5 @@
 ---
-source: 32e6d58490
+source: 4fc7e6f4cd
 title: Phần mềm thay thế SamCart miễn phí, mã nguồn mở | OpenFunnel
 h1: So sánh OpenFunnel và SamCart
 description: OpenFunnel và SamCart đặt cạnh nhau: order bump, upsell và affiliate khi có hay không có gói 199 USD, bên nào lo gửi email, và cách chuyển sang.
@@ -70,7 +70,7 @@ Hiện tại SamCart không lấy phần trăm doanh thu của bạn. Nhưng đi
 
 - **PayPal**, và các cổng thanh toán khác ở gói 199 USD.
 - **Thuế bán hàng** được tính và thu sẵn cho Mỹ, Canada, Úc, Anh và châu Âu.
-- **Tồn kho và phí vận chuyển**, nếu bạn gửi hàng qua bưu điện.
+- **Phí vận chuyển, và chọn số lượng khi đặt hàng**, nếu bạn gửi hàng qua bưu điện.
 - **A/B test.**
 - **Mua trước trả sau** với Klarna, Affirm hoặc Afterpay.
 - **Lộ trình upsell thay đổi theo giỏ hàng.** Với OpenFunnel, lộ trình đi theo câu trả lời có hoặc không.
@@ -109,4 +109,4 @@ OpenFunnel là phần mềm miễn phí, mã nguồn mở. Bạn trả tiền ho
 
 ## Nguồn tham khảo
 
-Trang của chính SamCart, truy cập ngày 19 và 24/12/2026: [bảng giá](https://www.samcart.com/pricing), [ngôn ngữ của trang thanh toán](https://help.samcart.com/support/solutions/articles/60000666591-language-settings), [trang chủ](https://help.samcart.com/support/solutions/articles/60000650306-custom-domains), [bài trắc nghiệm](https://help.samcart.com/support/solutions/articles/60000699962-quizzes), [bài học mở dần theo thời gian](https://help.samcart.com/support/solutions/articles/60000700008-scheduling-your-units-lessons-drip-content-), [tồn kho](https://help.samcart.com/support/solutions/articles/60001321449-inventory), [phí vận chuyển](https://help.samcart.com/support/solutions/articles/60000648132-shipping-for-physical-products), [mỗi gói gồm những gì](https://help.samcart.com/support/solutions/articles/60001525818-a-guide-to-samcart-s-updated-plans), [dịch vụ thanh toán](https://help.samcart.com/support/solutions/articles/60001643791-payment-processors-on-samcart), [điều khoản](https://www.samcart.com/terms-and-conditions), [xuất đơn hàng](https://help.samcart.com/support/solutions/articles/60000650286-export-orders) và [đóng tài khoản](https://help.samcart.com/support/solutions/articles/60001119291-how-to-cancel-in-app). SamCart là nhãn hiệu của chủ sở hữu tương ứng, và OpenFunnel không liên quan gì đến họ.
+Trang của chính SamCart, truy cập ngày 19 và 24/12/2026: [bảng giá](https://www.samcart.com/pricing), [ngôn ngữ của trang thanh toán](https://help.samcart.com/support/solutions/articles/60000666591-language-settings), [trang chủ](https://help.samcart.com/support/solutions/articles/60000650306-custom-domains), [bài trắc nghiệm](https://help.samcart.com/support/solutions/articles/60000699962-quizzes), [bài học mở dần theo thời gian](https://help.samcart.com/support/solutions/articles/60000700008-scheduling-your-units-lessons-drip-content-), [chọn số lượng khi đặt hàng](https://help.samcart.com/support/solutions/articles/60000648151-quantity), [phí vận chuyển](https://help.samcart.com/support/solutions/articles/60000648132-shipping-for-physical-products), [mỗi gói gồm những gì](https://help.samcart.com/support/solutions/articles/60001525818-a-guide-to-samcart-s-updated-plans), [dịch vụ thanh toán](https://help.samcart.com/support/solutions/articles/60001643791-payment-processors-on-samcart), [điều khoản](https://www.samcart.com/terms-and-conditions), [xuất đơn hàng](https://help.samcart.com/support/solutions/articles/60000650286-export-orders) và [đóng tài khoản](https://help.samcart.com/support/solutions/articles/60001119291-how-to-cancel-in-app). SamCart là nhãn hiệu của chủ sở hữu tương ứng, và OpenFunnel không liên quan gì đến họ.

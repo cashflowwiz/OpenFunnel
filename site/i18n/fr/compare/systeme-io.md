@@ -1,5 +1,5 @@
 ---
-source: 0adbab147d
+source: 1bd1b9544d
 title: Alternative à systeme.io, open source et gratuite | OpenFunnel
 h1: OpenFunnel vs systeme.io
 description: OpenFunnel et systeme.io côte à côte : où s'arrête l'offre gratuite, le vrai coût selon vos contacts, et comment reprendre votre compte.
@@ -45,7 +45,7 @@ Des onze plateformes comparées sur ce site, systeme.io est la seule à avoir un
 | PayPal | Pas encore | Oui |
 | Agenda, tests A/B, blog | Pas encore | Dans toutes les formules |
 | Pipelines de vente, helpdesk | Pas encore | Dans toutes les formules |
-| Stock et frais de livraison | Pas encore | Dans toutes les formules |
+| Frais de livraison, plusieurs exemplaires par commande | Pas encore | Dans toutes les formules |
 | Quiz et certificats | Pas encore | Oui |
 | Webinaires enregistrés | Pas encore | À partir de 47 $ par mois |
 | TVA européenne | Pas encore | Ajoutée sur les produits numériques |
@@ -93,7 +93,7 @@ systeme.io coûte donc moins cher jusqu'à 5 000 contacts. À 10 000, les deux s
 - **L'agenda de rendez-vous, les tests A/B, le blog, les pipelines de vente et le helpdesk**, présents dans toutes ses formules.
 - **Les webinaires enregistrés**, à partir de 47 $ par mois.
 - **Les quiz, les devoirs, les certificats, et les leçons ouvertes au fil du temps.**
-- **Le stock et les frais de livraison**, si vous envoyez quelque chose par la poste.
+- **Les frais de livraison, et plusieurs exemplaires par commande**, si vous envoyez quelque chose par la poste.
 - **Choisir votre page d'accueil.** Dans OpenFunnel, votre domaine ouvre pour l'instant l'espace membre ou sa page de vente. Si vous importez la page qui s'y ouvrait chez systeme.io, elle s'y ouvre à nouveau.
 - **Des écrans dans d'autres langues.** Dans OpenFunnel, ce que vos clients voient autour de vos textes est en anglais pour l'instant : la page de connexion, la page de paiement, les reçus et l'espace membre.
 - **La TVA**, ajoutée toute seule sur les produits numériques vendus en Europe.

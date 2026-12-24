@@ -1,5 +1,5 @@
 ---
-source: 0adbab147d
+source: 1bd1b9544d
 title: Alternatif systeme.io open source dan gratis | OpenFunnel
 h1: OpenFunnel vs systeme.io
 description: Perbandingan OpenFunnel dan systeme.io: sampai mana paket gratisnya, biaya sebenarnya menurut jumlah kontak, dan cara memindahkan akun Anda ke OpenFunnel.
@@ -45,7 +45,7 @@ Dari sebelas platform yang dibandingkan di website ini, hanya systeme.io yang pu
 | PayPal | Belum | Ya |
 | Kalender, A/B testing, blog | Belum | Di semua paket |
 | Sales pipeline, helpdesk | Belum | Di semua paket |
-| Stok dan ongkos kirim | Belum | Di semua paket |
+| Ongkos kirim, beberapa unit dalam satu pesanan | Belum | Di semua paket |
 | Kuis dan sertifikat | Belum | Ya |
 | Webinar rekaman | Belum | Mulai $47 per bulan |
 | PPN Eropa (VAT) | Belum | Ditambahkan untuk produk digital |
@@ -93,7 +93,7 @@ Jadi, sampai 5.000 kontak, systeme.io lebih murah. Di 10.000 kontak selisihnya t
 - **Kalender booking, A/B testing, blog, sales pipeline, dan helpdesk**, yang ada di semua paketnya.
 - **Webinar rekaman**, mulai $47 per bulan.
 - **Kuis, tugas, sertifikat, dan materi yang terbuka bertahap.**
-- **Stok dan ongkos kirim**, kalau ada barang yang dikirim.
+- **Ongkos kirim, dan beberapa unit dalam satu pesanan**, kalau ada barang yang dikirim.
 - **Memilih halaman utama sendiri.** Di OpenFunnel, domain Anda untuk saat ini membuka member area atau halaman penjualannya. Jika Anda memindahkan halaman yang dulu terbuka di domain itu di systeme.io, halaman itu terbuka lagi di sana.
 - **Tampilan dalam bahasa lain.** Di OpenFunnel, tulisan bawaan yang dilihat pelanggan Anda untuk saat ini berbahasa Inggris: di halaman login, checkout, bukti pembayaran, dan member area.
 - **PPN (VAT)** yang otomatis ditambahkan untuk produk digital yang dijual di Eropa.

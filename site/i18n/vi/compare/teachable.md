@@ -1,5 +1,5 @@
 ---
-source: cc4cdc324c
+source: 94cfb465e5
 title: Phần mềm thay thế Teachable miễn phí, mã nguồn mở | OpenFunnel
 h1: So sánh OpenFunnel và Teachable
 description: OpenFunnel và Teachable đặt cạnh nhau: mức phí 7,5%, giới hạn sản phẩm, ai nộp thuế bán hàng cho bạn, mỗi bên mạnh ở đâu, và cách chuyển sang.
@@ -74,6 +74,7 @@ Hãy để ý số học viên miễn phí. Với tài khoản mở từ ngày 3
 - **Bài trắc nghiệm, chứng chỉ và bài học mở dần theo thời gian.**
 - **Lưu trữ video.** Bạn sẽ cần một nơi lưu như Vimeo, Bunny Stream hoặc YouTube.
 - **Zoom và Calendly** nối sẵn với bài học và buổi coaching của bạn.
+- **Tự chọn trang chủ.** Trong OpenFunnel, tên miền của bạn hiện mở khu vực thành viên hoặc trang bán hàng của khu vực đó.
 - **Giao diện bằng ngôn ngữ khác.** Trong OpenFunnel, những gì khách hàng thấy xung quanh nội dung của bạn hiện chỉ có tiếng Anh: trang đăng nhập, trang thanh toán, biên nhận và khu vực thành viên.
 - **Hỗ trợ qua email ở mọi gói**, và có người khác lo máy chủ.
 
@@ -107,4 +108,4 @@ Có, đó là OpenFunnel, dành cho người bán khóa học ra công chúng. N
 
 ## Nguồn tham khảo
 
-Trang của chính Teachable, truy cập ngày 19 và 24/12/2026: [bảng giá](https://www.teachable.com/pricing), [ngôn ngữ](https://support.teachable.com/en/articles/11682512-how-do-i-translate-my-school), [ngôn ngữ của trang thanh toán](https://support.teachable.com/en/articles/15646496-customize-your-checkout-page), [bài học mở dần theo thời gian](https://support.teachable.com/en/articles/11682465-drip-content), [phí sử dụng](https://www.teachable.com/legal/usage-fees), [phí giao dịch](https://support.teachable.com/en/articles/15661316-understand-your-transaction-fees-and-bundles), [những gì thay đổi với Teachable Payments](https://support.teachable.com/en/articles/15646505-from-teachable-pay-to-teachable-payments-what-s-changing), [thuế](https://support.teachable.com/en/articles/15663382-how-teachable-handles-tax), [xuất dữ liệu tài khoản](https://support.teachable.com/en/articles/12053250-how-to-export-school-content-and-data) và [hủy gói](https://support.teachable.com/en/articles/11682421-cancel-your-paid-school-plan). Teachable là nhãn hiệu của chủ sở hữu tương ứng, và OpenFunnel không liên quan gì đến họ.
+Trang của chính Teachable, truy cập ngày 19 và 24/12/2026: [bảng giá](https://www.teachable.com/pricing), [ngôn ngữ](https://support.teachable.com/en/articles/11682512-how-do-i-translate-my-school), [ngôn ngữ của trang thanh toán](https://support.teachable.com/en/articles/15646496-customize-your-checkout-page), [trang chủ](https://support.teachable.com/en/articles/11682496-personalize-your-navigation), [bài học mở dần theo thời gian](https://support.teachable.com/en/articles/11682465-drip-content), [phí sử dụng](https://www.teachable.com/legal/usage-fees), [phí giao dịch](https://support.teachable.com/en/articles/15661316-understand-your-transaction-fees-and-bundles), [những gì thay đổi với Teachable Payments](https://support.teachable.com/en/articles/15646505-from-teachable-pay-to-teachable-payments-what-s-changing), [thuế](https://support.teachable.com/en/articles/15663382-how-teachable-handles-tax), [xuất dữ liệu tài khoản](https://support.teachable.com/en/articles/12053250-how-to-export-school-content-and-data) và [hủy gói](https://support.teachable.com/en/articles/11682421-cancel-your-paid-school-plan). Teachable là nhãn hiệu của chủ sở hữu tương ứng, và OpenFunnel không liên quan gì đến họ.

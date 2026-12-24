@@ -83,6 +83,7 @@ OpenFunnel's side is what it takes to run it: $20 for an [ExtraOrbital](https://
 - **Sales tax** added at the checkout in the places where you're registered.
 - **PayPal**, from $99 a month, and pay later with Affirm, Klarna or Afterpay.
 - **A blog, and an automatic email** to people who leave the checkout.
+- **Choosing your home page.** In OpenFunnel, your domain opens the members area or its sales page for now.
 - **Screens in other languages.** In OpenFunnel, what your customers see around your own words is in English for now: the login page, the checkout, the receipts and the members area.
 - **A team that moves your products in by hand**, for free.
 
@@ -116,4 +117,4 @@ OpenFunnel's software is free and open source. You pay for the hosting and the e
 
 ## Sources
 
-Podia's own pages, read on December 19 and 24, 2026: [pricing](https://www.podia.com/pricing), [languages](https://help.podia.com/en/articles/11370274-setting-your-site-s-default-language), [plan limits](https://help.podia.com/en/articles/15350975-understanding-podia-plan-limits), [monthly prices](https://www.podia.com/podia-vs-skool), [upsells](https://help.podia.com/en/articles/11370406-offering-upsells), [API and webhooks](https://help.podia.com/en/articles/11371075-does-podia-have-a-public-api-or-webhooks), [exporting contacts](https://help.podia.com/en/articles/11370285-exporting-your-contacts) and [what happens when you cancel](https://help.podia.com/en/articles/11370476-what-happens-when-i-cancel-my-account). Podia is a trademark of its owner, and OpenFunnel isn't connected to it.
+Podia's own pages, read on December 19 and 24, 2026: [pricing](https://www.podia.com/pricing), [languages](https://help.podia.com/en/articles/11370274-setting-your-site-s-default-language), [home page](https://help.podia.com/en/articles/11370815-setting-a-custom-homepage-for-your-site), [plan limits](https://help.podia.com/en/articles/15350975-understanding-podia-plan-limits), [monthly prices](https://www.podia.com/podia-vs-skool), [upsells](https://help.podia.com/en/articles/11370406-offering-upsells), [API and webhooks](https://help.podia.com/en/articles/11371075-does-podia-have-a-public-api-or-webhooks), [exporting contacts](https://help.podia.com/en/articles/11370285-exporting-your-contacts) and [what happens when you cancel](https://help.podia.com/en/articles/11370476-what-happens-when-i-cancel-my-account). Podia is a trademark of its owner, and OpenFunnel isn't connected to it.

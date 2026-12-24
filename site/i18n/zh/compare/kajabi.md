@@ -1,5 +1,5 @@
 ---
-source: 086d8c81ad
+source: 12e3b165db
 title: Kajabi 替代品：免费、开源 | OpenFunnel
 h1: OpenFunnel 与 Kajabi 对比
 description: OpenFunnel 与 Kajabi 逐项对比：按联系人数量算的价格、销售抽成、各自的强项，以及怎么把课程搬过来。
@@ -75,6 +75,7 @@ Kajabi 不从销售里抽成。用它自己的支付服务 Kajabi Payments，美
 - **A/B 测试**，页面和邮件都能测。
 - **PayPal，以及结账时算好的销售税**。
 - **播客、Newsletter 和博客**。
+- **自选首页**。在 OpenFunnel 里，目前打开你的域名，看到的是会员区或它的销售页。
 - **其他语言的界面**。在 OpenFunnel 里，除了你自己写的内容，客户看到的目前都是英文：登录页、结账页、收据和会员区。
 - **有团队替你运维**。OpenFunnel 网站是你自己的：主机费由你付，要更新也由你点一下按钮。
 
@@ -106,4 +107,4 @@ Kajabi 不从销售里抽成。用它自己的支付服务 Kajabi Payments，美
 
 ## 资料来源
 
-Kajabi 自己的页面，查阅于 2026 年 12 月 19 日和 24 日：[套餐、限制和费用](https://help.kajabi.com/en/articles/18440112-kajabi-plans-and-pricing)、[语言](https://help.kajabi.com/en/articles/17174356-change-a-site-language)、[测验](https://help.kajabi.com/en/articles/17175391-view-and-grade-assessment-results)、[证书](https://help.kajabi.com/en/articles/17174484-course-completion-certificates)、[按时间解锁的课时](https://help.kajabi.com/en/articles/17174546-schedule-and-drip-content-in-courses)、[附加项目](https://help.kajabi.com/en/articles/18440115-kajabi-paid-extras)、[联系人上限](https://help.kajabi.com/en/articles/17175292-understand-contact-usage-limits)、[各套餐的自动化](https://help.kajabi.com/en/articles/17175196-compare-automations-on-each-kajabi-plan)、[导出联系人](https://help.kajabi.com/en/articles/17175324-export-contacts)、[取消订阅](https://help.kajabi.com/en/articles/17174343-cancel-a-kajabi-subscription)。Kajabi 是其所有者的商标，OpenFunnel 与它没有关联。
+Kajabi 自己的页面，查阅于 2026 年 12 月 19 日和 24 日：[套餐、限制和费用](https://help.kajabi.com/en/articles/18440112-kajabi-plans-and-pricing)、[语言](https://help.kajabi.com/en/articles/17174356-change-a-site-language)、[首页](https://help.kajabi.com/en/articles/17174794-customize-standard-website-pages)、[测验](https://help.kajabi.com/en/articles/17175391-view-and-grade-assessment-results)、[证书](https://help.kajabi.com/en/articles/17174484-course-completion-certificates)、[按时间解锁的课时](https://help.kajabi.com/en/articles/17174546-schedule-and-drip-content-in-courses)、[附加项目](https://help.kajabi.com/en/articles/18440115-kajabi-paid-extras)、[联系人上限](https://help.kajabi.com/en/articles/17175292-understand-contact-usage-limits)、[各套餐的自动化](https://help.kajabi.com/en/articles/17175196-compare-automations-on-each-kajabi-plan)、[导出联系人](https://help.kajabi.com/en/articles/17175324-export-contacts)、[取消订阅](https://help.kajabi.com/en/articles/17174343-cancel-a-kajabi-subscription)。Kajabi 是其所有者的商标，OpenFunnel 与它没有关联。

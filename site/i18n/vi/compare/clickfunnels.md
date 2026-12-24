@@ -1,5 +1,5 @@
 ---
-source: 4980f66015
+source: a541a5d413
 title: Phần mềm thay thế ClickFunnels miễn phí, mã nguồn mở | OpenFunnel
 h1: So sánh OpenFunnel và ClickFunnels
 description: OpenFunnel và ClickFunnels đặt cạnh nhau: các gói và giới hạn, những gì chỉ có từ 197 hoặc 297 USD, mỗi bên mạnh ở đâu, và cách chuyển danh sách liên hệ.
@@ -77,7 +77,7 @@ Không bên nào lấy phần trăm doanh thu của bạn. Payments AI, dịch v
 - **Lời nhắc cho khách bỏ quên giỏ hàng**, bên đó bạn dựng bằng một kịch bản tự động.
 - **Phễu dựng sẵn, phễu webinar và blog.**
 - **Chứng chỉ, và bài học mở dần theo thời gian.**
-- **Tồn kho và phí vận chuyển**, nếu bạn gửi hàng qua bưu điện.
+- **Phí vận chuyển, và chọn số lượng khi đặt hàng**, nếu bạn gửi hàng qua bưu điện.
 - **Nhiều thương hiệu ở một chỗ.** OpenFunnel chạy một website trên một tên miền, nên thương hiệu thứ hai cần một bản cài đặt thứ hai.
 - **Tự chọn trang chủ.** Trong OpenFunnel, tên miền của bạn hiện mở khu vực thành viên hoặc trang bán hàng của khu vực đó.
 - **Giao diện bằng ngôn ngữ khác.** Trong OpenFunnel, những gì khách hàng thấy xung quanh nội dung của bạn hiện chỉ có tiếng Anh: trang đăng nhập, trang thanh toán, biên nhận và khu vực thành viên.
@@ -112,4 +112,4 @@ OpenFunnel làm ít việc hơn, nên cũng ít thứ phải học hơn. ClickFu
 
 ## Nguồn tham khảo
 
-Trang của chính ClickFunnels, truy cập ngày 19 và 24/12/2026: [bảng giá](https://www.clickfunnels.com/pricing), [trang thanh toán](https://support.myclickfunnels.com/docs/checkout-enable-users-to-complete-their-purchase/), [ngôn ngữ](https://support.myclickfunnels.com/docs/navigating-the-teams-dashboard/), [trang chủ](https://support.myclickfunnels.com/docs/setting-funnel-as-the-domain-default-page/), [pipeline bán hàng](https://support.myclickfunnels.com/docs/how-to-create-and-manage-pipelines/), [chứng chỉ](https://support.myclickfunnels.com/docs/how-to-enable-and-manage-course-completion-certificates/), [bài học mở dần theo thời gian](https://support.myclickfunnels.com/docs/courses-module-settings/), [tồn kho](https://support.myclickfunnels.com/docs/inventory/), [phí vận chuyển](https://support.myclickfunnels.com/docs/shipping-shipping-overview/), [các gói và giới hạn](https://support.myclickfunnels.com/docs/clickfunnels-pricing), [chương trình affiliate](https://support.myclickfunnels.com/docs/affiliate-center-create-your-affiliate-program-in-clickfunnels), [thanh toán](https://support.myclickfunnels.com/docs/accepting-payments-introduction-to-payments-ai), [xuất danh sách liên hệ](https://support.myclickfunnels.com/docs/contacts-how-to-export-contacts) và [hủy tài khoản](https://support.myclickfunnels.com/docs/billing-cancel-a-clickfunnels-account). ClickFunnels là nhãn hiệu của chủ sở hữu tương ứng, và OpenFunnel không liên quan gì đến họ.
+Trang của chính ClickFunnels, truy cập ngày 19 và 24/12/2026: [bảng giá](https://www.clickfunnels.com/pricing), [trang thanh toán](https://support.myclickfunnels.com/docs/checkout-enable-users-to-complete-their-purchase/), [ngôn ngữ](https://support.myclickfunnels.com/docs/navigating-the-teams-dashboard/), [trang chủ](https://support.myclickfunnels.com/docs/setting-funnel-as-the-domain-default-page/), [pipeline bán hàng](https://support.myclickfunnels.com/docs/how-to-create-and-manage-pipelines/), [chứng chỉ](https://support.myclickfunnels.com/docs/how-to-enable-and-manage-course-completion-certificates/), [bài học mở dần theo thời gian](https://support.myclickfunnels.com/docs/courses-module-settings/), [chọn số lượng khi đặt hàng](https://support.myclickfunnels.com/docs/adding-a-checkout-order-form-page-in-a-funnel/), [phí vận chuyển](https://support.myclickfunnels.com/docs/shipping-shipping-overview/), [các gói và giới hạn](https://support.myclickfunnels.com/docs/clickfunnels-pricing), [chương trình affiliate](https://support.myclickfunnels.com/docs/affiliate-center-create-your-affiliate-program-in-clickfunnels), [thanh toán](https://support.myclickfunnels.com/docs/accepting-payments-introduction-to-payments-ai), [xuất danh sách liên hệ](https://support.myclickfunnels.com/docs/contacts-how-to-export-contacts) và [hủy tài khoản](https://support.myclickfunnels.com/docs/billing-cancel-a-clickfunnels-account). ClickFunnels là nhãn hiệu của chủ sở hữu tương ứng, và OpenFunnel không liên quan gì đến họ.

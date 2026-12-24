@@ -1,5 +1,5 @@
 ---
-source: a379f42add
+source: e8b2d2474c
 title: ThriveCartの代替、無料のオープンソース | OpenFunnel
 h1: OpenFunnelとThriveCartの比較
 description: OpenFunnelとThriveCartを並べて比較。買い切り495ドルか月額47ドルか、Pro+が必要な機能、メールはどちらが送るか、お客様の移し方をまとめました。
@@ -70,7 +70,7 @@ ThriveCartは売上から手数料を取りませんが、有料のオプショ�
 - **一度で済む支払い**。OpenFunnelは無料ですが、サーバー代は毎月かかります。
 - **PayPal**。Pay LaterとVenmo、Authorize.netも使えます。
 - **売上税とVAT**。決済ページで計算されます。
-- **在庫管理と送料の設定**。商品を郵送する場合に関わります。
+- **送料の設定と、1回の注文での数量指定**。商品を郵送する場合に関わります。
 - **A/Bテスト**。成績のよいほうが自動で残ります。
 - **小テスト、修了証、レッスンの段階公開**
 - **アフィリエイターへの自動支払い**。PayPalから行われます。
@@ -106,4 +106,4 @@ OpenFunnelは無料で、オープンソースです。決める前に、オー�
 
 ## 出典
 
-ThriveCartの公式ページを、2026年12月19日と24日に確認しました。[プランと料金](https://support.thrivecart.com/help/what-are-the-current-plan-tiers-and-subscription-options/)、[対応言語](https://support.thrivecart.com/help/setting-your-carts-language/)、[独自の翻訳](https://support.thrivecart.com/help/creating-your-own-custom-language-translations/)、[在庫管理](https://support.thrivecart.com/help/scarcity-marketing-quantity-limits/)、[送料](https://support.thrivecart.com/help/setting-your-physical-fulfilment-shipping-options/)、[手数料](https://thrivecart.com/company/processorfees/)、[オーダーバンプ](https://support.thrivecart.com/help/multiple-bumps-setup/)、[メール配信ツール](https://support.thrivecart.com/help/connecting-an-autoresponder/)、[データの書き出し](https://support.thrivecart.com/help/exporting-data-from-thrivecart/)、[サブスク](https://support.thrivecart.com/help/how-subscriptions-are-processed-within-thrivecart/)。ThriveCartは権利者の商標です。OpenFunnelとは関係ありません。
+ThriveCartの公式ページを、2026年12月19日と24日に確認しました。[プランと料金](https://support.thrivecart.com/help/what-are-the-current-plan-tiers-and-subscription-options/)、[対応言語](https://support.thrivecart.com/help/setting-your-carts-language/)、[独自の翻訳](https://support.thrivecart.com/help/creating-your-own-custom-language-translations/)、[数量指定](https://support.thrivecart.com/help/enable-multiple-quantity-selector/)、[送料](https://support.thrivecart.com/help/setting-your-physical-fulfilment-shipping-options/)、[手数料](https://thrivecart.com/company/processorfees/)、[オーダーバンプ](https://support.thrivecart.com/help/multiple-bumps-setup/)、[メール配信ツール](https://support.thrivecart.com/help/connecting-an-autoresponder/)、[データの書き出し](https://support.thrivecart.com/help/exporting-data-from-thrivecart/)、[サブスク](https://support.thrivecart.com/help/how-subscriptions-are-processed-within-thrivecart/)。ThriveCartは権利者の商標です。OpenFunnelとは関係ありません。

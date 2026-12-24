@@ -1,5 +1,5 @@
 ---
-source: abf9b8273d
+source: 057e6f2346
 title: Podia alternatifi: ücretsiz, açık kaynak | OpenFunnel
 h1: OpenFunnel ve Podia karşılaştırması
 description: OpenFunnel ve Podia yan yana: %5 kesinti, büyüyen bir e-posta listesinin maliyeti, quiz, etkinlik ve tek tıkla upsell kimde var, nasıl geçiş yaparsınız.
@@ -81,6 +81,7 @@ OpenFunnel sütunu, yazılımı çalıştırmanın maliyetini gösteriyor: [Extr
 - Vergi kaydınızın olduğu yerlerde ödeme sayfasında eklenen **satış vergisi**.
 - **PayPal**, ayda 99 $'dan itibaren; Affirm, Klarna ya da Afterpay ile şimdi al, sonra öde seçeneği de var.
 - **Blog, bir de otomatik e-posta**: ödemeyi yarıda bırakanlara gidiyor.
+- **Ana sayfanızı seçmek.** OpenFunnel'da alan adınız şimdilik üye alanını veya onun satış sayfasını açar.
 - **Başka dillerde arayüz.** OpenFunnel'da müşterilerinizin sizin metinlerinizin dışında gördükleri şimdilik İngilizce: giriş sayfası, ödeme sayfası, makbuzlar ve üye alanı.
 - **Ürünlerinizi sizin için elle taşıyan bir ekip**, ücretsiz.
 
@@ -114,4 +115,4 @@ OpenFunnel yazılımı ücretsiz ve açık kaynaklı. Hosting'i ve e-postaları 
 
 ## Kaynaklar
 
-Podia'nın kendi sayfaları, erişim tarihleri 19 ve 24 Aralık 2026: [fiyatlar](https://www.podia.com/pricing), [diller](https://help.podia.com/en/articles/11370274-setting-your-site-s-default-language), [paket sınırları](https://help.podia.com/en/articles/15350975-understanding-podia-plan-limits), [aylık fiyatlar](https://www.podia.com/podia-vs-skool), [upsell'ler](https://help.podia.com/en/articles/11370406-offering-upsells), [API ve webhook'lar](https://help.podia.com/en/articles/11371075-does-podia-have-a-public-api-or-webhooks), [kişileri dışa aktarma](https://help.podia.com/en/articles/11370285-exporting-your-contacts) ve [iptal edince ne olduğu](https://help.podia.com/en/articles/11370476-what-happens-when-i-cancel-my-account). Podia, sahibinin ticari markasıdır; OpenFunnel'ın onunla bir bağlantısı yoktur.
+Podia'nın kendi sayfaları, erişim tarihleri 19 ve 24 Aralık 2026: [fiyatlar](https://www.podia.com/pricing), [diller](https://help.podia.com/en/articles/11370274-setting-your-site-s-default-language), [ana sayfa](https://help.podia.com/en/articles/11370815-setting-a-custom-homepage-for-your-site), [paket sınırları](https://help.podia.com/en/articles/15350975-understanding-podia-plan-limits), [aylık fiyatlar](https://www.podia.com/podia-vs-skool), [upsell'ler](https://help.podia.com/en/articles/11370406-offering-upsells), [API ve webhook'lar](https://help.podia.com/en/articles/11371075-does-podia-have-a-public-api-or-webhooks), [kişileri dışa aktarma](https://help.podia.com/en/articles/11370285-exporting-your-contacts) ve [iptal edince ne olduğu](https://help.podia.com/en/articles/11370476-what-happens-when-i-cancel-my-account). Podia, sahibinin ticari markasıdır; OpenFunnel'ın onunla bir bağlantısı yoktur.

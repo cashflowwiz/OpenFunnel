@@ -1,5 +1,5 @@
 ---
-source: 086d8c81ad
+source: 12e3b165db
 title: Alternativa ke Kajabi, zdarma a open source | OpenFunnel
 h1: OpenFunnel vs. Kajabi
 description: Srovnání OpenFunnelu a Kajabi: ceny podle počtu kontaktů, poplatky z prodejů, v čem je kdo lepší a jak si přenést kurzy.
@@ -75,6 +75,7 @@ Podíl z prodejů si Kajabi nebere. U jeho vlastní služby Kajabi Payments se p
 - **A/B testy** stránek i e-mailů.
 - **PayPal a daň z prodeje** spočítanou rovnou v pokladně.
 - **Podcasty, newslettery a blog.**
+- **Volba úvodní stránky.** V OpenFunnelu vaše doména zatím otevírá členskou sekci nebo její prodejní stránku.
 - **Rozhraní v jiných jazycích.** V OpenFunnelu je to, co zákazníci vidí kolem vašich textů, zatím v angličtině: přihlašovací stránka, pokladna, potvrzení o platbě a členská sekce.
 - **Tým, který se o provoz stará za vás.** Web na OpenFunnelu je váš: hosting si platíte sami a aktualizaci spouštíte tlačítkem.
 
@@ -106,4 +107,4 @@ Jen dokud Kajabi platíte. OpenFunnel videa nehostuje, takže si před přechode
 
 ## Zdroje
 
-Oficiální stránky Kajabi, stav k 19. a 24. prosinci 2026: [tarify, limity a poplatky](https://help.kajabi.com/en/articles/18440112-kajabi-plans-and-pricing), [jazyky](https://help.kajabi.com/en/articles/17174356-change-a-site-language), [kvízy](https://help.kajabi.com/en/articles/17175391-view-and-grade-assessment-results), [certifikáty](https://help.kajabi.com/en/articles/17174484-course-completion-certificates), [postupné uvolňování lekcí](https://help.kajabi.com/en/articles/17174546-schedule-and-drip-content-in-courses), [doplňky](https://help.kajabi.com/en/articles/18440115-kajabi-paid-extras), [limity kontaktů](https://help.kajabi.com/en/articles/17175292-understand-contact-usage-limits), [automatizace podle tarifu](https://help.kajabi.com/en/articles/17175196-compare-automations-on-each-kajabi-plan), [export kontaktů](https://help.kajabi.com/en/articles/17175324-export-contacts) a [zrušení účtu](https://help.kajabi.com/en/articles/17174343-cancel-a-kajabi-subscription). Kajabi je ochranná známka svého vlastníka a OpenFunnel s ním není nijak spojený.
+Oficiální stránky Kajabi, stav k 19. a 24. prosinci 2026: [tarify, limity a poplatky](https://help.kajabi.com/en/articles/18440112-kajabi-plans-and-pricing), [jazyky](https://help.kajabi.com/en/articles/17174356-change-a-site-language), [úvodní stránka](https://help.kajabi.com/en/articles/17174794-customize-standard-website-pages), [kvízy](https://help.kajabi.com/en/articles/17175391-view-and-grade-assessment-results), [certifikáty](https://help.kajabi.com/en/articles/17174484-course-completion-certificates), [postupné uvolňování lekcí](https://help.kajabi.com/en/articles/17174546-schedule-and-drip-content-in-courses), [doplňky](https://help.kajabi.com/en/articles/18440115-kajabi-paid-extras), [limity kontaktů](https://help.kajabi.com/en/articles/17175292-understand-contact-usage-limits), [automatizace podle tarifu](https://help.kajabi.com/en/articles/17175196-compare-automations-on-each-kajabi-plan), [export kontaktů](https://help.kajabi.com/en/articles/17175324-export-contacts) a [zrušení účtu](https://help.kajabi.com/en/articles/17174343-cancel-a-kajabi-subscription). Kajabi je ochranná známka svého vlastníka a OpenFunnel s ním není nijak spojený.

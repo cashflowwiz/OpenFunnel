@@ -1,5 +1,5 @@
 ---
-source: abf9b8273d
+source: 057e6f2346
 title: Podia-Alternative: kostenlos und Open Source | OpenFunnel
 h1: OpenFunnel vs. Podia
 description: OpenFunnel und Podia im Vergleich: die Gebühr von 5 %, die Kosten einer wachsenden E-Mail-Liste, wer Quizze, Events oder One-Click-Upsells hat und wie du umziehst.
@@ -81,6 +81,7 @@ In der Spalte OpenFunnel stehen die Kosten für den Betrieb: 20 $ für ein Konto
 - **Umsatzsteuer**, die im Checkout dort aufgeschlagen wird, wo du registriert bist.
 - **PayPal**, ab 99 $ im Monat, und späteres Bezahlen mit Affirm, Klarna oder Afterpay.
 - **Einen Blog und eine automatische E-Mail** an Leute, die den Checkout verlassen.
+- **Die Startseite selbst wählen.** In OpenFunnel öffnet deine Domain vorerst den Mitgliederbereich oder dessen Verkaufsseite.
 - **Die Oberfläche in anderen Sprachen.** In OpenFunnel ist alles, was deine Kunden rund um deine eigenen Texte sehen, vorerst auf Englisch: Login-Seite, Checkout, Belege und Mitgliederbereich.
 - **Ein Team, das deine Produkte von Hand überträgt**, und das kostenlos.
 
@@ -114,4 +115,4 @@ Die Software von OpenFunnel ist kostenlos und Open Source. Du zahlst das Hosting
 
 ## Quellen
 
-Die eigenen Seiten von Podia, gelesen am 19. und 24. Dezember 2026: [Preise](https://www.podia.com/pricing), [Sprachen](https://help.podia.com/en/articles/11370274-setting-your-site-s-default-language), [Limits der Tarife](https://help.podia.com/en/articles/15350975-understanding-podia-plan-limits), [Monatspreise](https://www.podia.com/podia-vs-skool), [Upsells](https://help.podia.com/en/articles/11370406-offering-upsells), [API und Webhooks](https://help.podia.com/en/articles/11371075-does-podia-have-a-public-api-or-webhooks), [Kontakte exportieren](https://help.podia.com/en/articles/11370285-exporting-your-contacts) und [was nach der Kündigung passiert](https://help.podia.com/en/articles/11370476-what-happens-when-i-cancel-my-account). Podia ist eine Marke des jeweiligen Inhabers, und OpenFunnel steht in keiner Verbindung dazu.
+Die eigenen Seiten von Podia, gelesen am 19. und 24. Dezember 2026: [Preise](https://www.podia.com/pricing), [Sprachen](https://help.podia.com/en/articles/11370274-setting-your-site-s-default-language), [Startseite](https://help.podia.com/en/articles/11370815-setting-a-custom-homepage-for-your-site), [Limits der Tarife](https://help.podia.com/en/articles/15350975-understanding-podia-plan-limits), [Monatspreise](https://www.podia.com/podia-vs-skool), [Upsells](https://help.podia.com/en/articles/11370406-offering-upsells), [API und Webhooks](https://help.podia.com/en/articles/11371075-does-podia-have-a-public-api-or-webhooks), [Kontakte exportieren](https://help.podia.com/en/articles/11370285-exporting-your-contacts) und [was nach der Kündigung passiert](https://help.podia.com/en/articles/11370476-what-happens-when-i-cancel-my-account). Podia ist eine Marke des jeweiligen Inhabers, und OpenFunnel steht in keiner Verbindung dazu.

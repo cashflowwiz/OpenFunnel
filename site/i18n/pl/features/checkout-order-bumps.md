@@ -1,5 +1,5 @@
 ---
-source: bec7cfa397
+source: f6af7200be
 slug: strona-zamowienia-order-bump
 title: Order bump i strona zamówienia, open source | OpenFunnel
 h1: Strona zamówienia z order bumpami.
@@ -44,7 +44,7 @@ Klient widzi twój [upsell jednym kliknięciem](/features/one-click-upsells), je
 - **PayPal.**
 - **Podatek od sprzedaży i VAT** oraz faktury wystawiane w imieniu twojej firmy.
 - **Pole do akceptacji regulaminu** przed zapłatą.
-- **Stany magazynowe i koszty wysyłki.** Strona zamówienia pyta o adres, a koszt wysyłki musi pokryć twoja cena.
+- **Koszty wysyłki i kilka sztuk w jednym zamówieniu.** Strona zamówienia pyta o adres, a koszt wysyłki musi pokryć twoja cena.
 - **Przypomnienie** dla osób, które wpisały e-mail i wyszły.
 - **Interfejs w innych językach.** To, co twoi klienci widzą wokół twoich własnych treści, jest na razie po angielsku.
 

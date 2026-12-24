@@ -1,5 +1,5 @@
 ---
-source: 0adbab147d
+source: 1bd1b9544d
 title: systeme.io alternatifi: açık kaynak ve ücretsiz | OpenFunnel
 h1: OpenFunnel ve systeme.io karşılaştırması
 description: OpenFunnel ve systeme.io yan yana: ücretsiz paket nerede bitiyor, kişi sayısına göre gerçek maliyet ne, hesabınızı OpenFunnel'a nasıl taşırsınız.
@@ -45,7 +45,7 @@ Bu sitede karşılaştırılan on bir platformdan yalnızca systeme.io'nun ücre
 | PayPal | Henüz yok | Var |
 | Takvim, A/B testi, blog | Henüz yok | Her pakette |
 | Satış hatları, destek masası | Henüz yok | Her pakette |
-| Stok ve kargo ücretleri | Henüz yok | Her pakette |
+| Kargo ücretleri, tek siparişte birden fazla adet | Henüz yok | Her pakette |
 | Quiz ve sertifika | Henüz yok | Var |
 | Kayıttan webinar | Henüz yok | Ayda 47 $'dan itibaren |
 | Avrupa KDV'si | Henüz yok | Dijital ürünlere eklenir |
@@ -93,7 +93,7 @@ Yani 5.000 kişiye kadar systeme.io daha ucuz. 10.000 kişide ikisi birbirine ya
 - Orada her pakette olan **randevu takvimi, A/B testleri, blog, satış hatları ve destek masası**.
 - **Kayıttan webinar**, orada ayda 47 $'dan itibaren.
 - **Quizler, ödevler, sertifikalar ve zamana yayılan dersler.**
-- Kargoyla bir şey gönderiyorsanız **stok ve kargo ücretleri**.
+- Kargoyla bir şey gönderiyorsanız **kargo ücretleri ve tek siparişte birden fazla adet**.
 - **Ana sayfanızı seçmek.** OpenFunnel'da alan adınız şimdilik üye alanını veya onun satış sayfasını açar. systeme.io'da orada açılan sayfayı taşırsanız yine orada açılır.
 - **Başka dillerde arayüz.** OpenFunnel'da müşterilerinizin sizin metinlerinizin dışında gördükleri şimdilik İngilizce: giriş sayfası, ödeme sayfası, makbuzlar ve üye alanı.
 - Avrupa'da satılan dijital ürünlere kendiliğinden eklenen **KDV**.

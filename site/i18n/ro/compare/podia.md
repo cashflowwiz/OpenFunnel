@@ -1,5 +1,5 @@
 ---
-source: abf9b8273d
+source: 057e6f2346
 title: Alternativă la Podia, gratuită și open source | OpenFunnel
 h1: OpenFunnel vs Podia
 description: OpenFunnel și Podia, față în față: comisionul de 5%, cât costă o listă de email care crește, cine are quizuri, evenimente sau upsell cu un clic și cum te muți.
@@ -81,6 +81,7 @@ La OpenFunnel am calculat cât costă să-l ții pornit: 20 $ pentru un cont [Ex
 - **Taxa pe vânzări** adăugată în checkout, acolo unde ești înregistrat fiscal.
 - **PayPal**, de la 99 $ pe lună, și plata mai târziu cu Affirm, Klarna sau Afterpay.
 - **Un blog și un email automat** către cei care pleacă din checkout.
+- **Alegerea paginii principale.** În OpenFunnel, domeniul tău deschide deocamdată zona de membri sau pagina ei de vânzare.
 - **Ecranele în alte limbi.** În OpenFunnel, ce văd clienții în jurul textelor tale este deocamdată în engleză: pagina de conectare, checkoutul, confirmările de plată și zona de membri.
 - **O echipă care îți mută produsele de mână**, gratuit.
 
@@ -114,4 +115,4 @@ Programul OpenFunnel este gratuit și open source. Plătești găzduirea și ema
 
 ## Surse
 
-Paginile Podia, consultate pe 19 și 24 decembrie 2026: [prețuri](https://www.podia.com/pricing), [limbi](https://help.podia.com/en/articles/11370274-setting-your-site-s-default-language), [limitele planurilor](https://help.podia.com/en/articles/15350975-understanding-podia-plan-limits), [prețurile lunare](https://www.podia.com/podia-vs-skool), [upselluri](https://help.podia.com/en/articles/11370406-offering-upsells), [API și webhookuri](https://help.podia.com/en/articles/11371075-does-podia-have-a-public-api-or-webhooks), [exportul contactelor](https://help.podia.com/en/articles/11370285-exporting-your-contacts) și [ce se întâmplă când anulezi](https://help.podia.com/en/articles/11370476-what-happens-when-i-cancel-my-account). Podia este o marcă a proprietarului său, iar OpenFunnel nu are nicio legătură cu ea.
+Paginile Podia, consultate pe 19 și 24 decembrie 2026: [prețuri](https://www.podia.com/pricing), [limbi](https://help.podia.com/en/articles/11370274-setting-your-site-s-default-language), [pagina principală](https://help.podia.com/en/articles/11370815-setting-a-custom-homepage-for-your-site), [limitele planurilor](https://help.podia.com/en/articles/15350975-understanding-podia-plan-limits), [prețurile lunare](https://www.podia.com/podia-vs-skool), [upselluri](https://help.podia.com/en/articles/11370406-offering-upsells), [API și webhookuri](https://help.podia.com/en/articles/11371075-does-podia-have-a-public-api-or-webhooks), [exportul contactelor](https://help.podia.com/en/articles/11370285-exporting-your-contacts) și [ce se întâmplă când anulezi](https://help.podia.com/en/articles/11370476-what-happens-when-i-cancel-my-account). Podia este o marcă a proprietarului său, iar OpenFunnel nu are nicio legătură cu ea.

@@ -1,5 +1,5 @@
 ---
-source: c159ccb753
+source: 0959cc61ec
 title: بديل Thinkific مجاني ومفتوح المصدر | OpenFunnel
 h1: مقارنة بين OpenFunnel وThinkific
 description: مقارنة بين OpenFunnel وThinkific: باقات تبدأ من 109 دولارات شهريًا، ورسوم إذا استخدمت حسابك في Stripe، وما يتفوق فيه كل منهما، وكيف تنتقل.
@@ -78,6 +78,7 @@ from: ابتداءً من 109 دولارات شهريًا
 - **الدروس المباشرة** عبر Zoom، مع تسجيل الحضور.
 - **تطبيق الهاتف.**
 - **ضريبة المبيعات** التي تُحصَّل وتُسدَّد عنك في الولايات المتحدة وكندا، وضريبة القيمة المضافة التي تُحسب لك في أوروبا.
+- **اختيار صفحتك الرئيسية.** في OpenFunnel، يفتح نطاقك في الوقت الحالي منطقة الأعضاء أو صفحة البيع الخاصة بها.
 - **واجهة بلغات أخرى.** في OpenFunnel، ما يراه عملاؤك حول نصوصك بالإنجليزية في الوقت الحالي: صفحة تسجيل الدخول، وصفحة الدفع، والإيصالات، ومنطقة الأعضاء.
 - **استضافة الفيديو** وفريق يشغّل كل شيء.
 
@@ -111,4 +112,4 @@ from: ابتداءً من 109 دولارات شهريًا
 
 ## المصادر
 
-صفحات Thinkific نفسها، كما قرأناها يومي 19 و24 ديسمبر 2026: [دليل الباقات](https://www.thinkific.com/blog/which-thinkific-plan-for-you/)، وفيه الأسعار والحدود، و[الأسئلة والأجوبة](https://www.thinkific.com/faq/)، و[الدروس التي تُفتح تدريجيًا](https://support.thinkific.com/hc/en-us/articles/360030741033-Drip-Schedule)، و[خدمة Thinkific Payments](https://www.thinkific.com/features/thinkific-payments/)، و[التطبيق بعلامتك التجارية](https://www.thinkific.com/features/branded-mobile/)، و[الشهادات المهنية المدفوعة](https://www.thinkific.com/updates/november-2026-product-updates/)، و[الشروط](https://www.thinkific.com/terms-of-service/). واسم Thinkific علامة تجارية مملوكة لصاحبها، ولا صلة بينها وبين OpenFunnel.
+صفحات Thinkific نفسها، كما قرأناها يومي 19 و24 ديسمبر 2026: [دليل الباقات](https://www.thinkific.com/blog/which-thinkific-plan-for-you/)، وفيه الأسعار والحدود، و[الأسئلة والأجوبة](https://www.thinkific.com/faq/)، و[الدروس التي تُفتح تدريجيًا](https://support.thinkific.com/hc/en-us/articles/360030741033-Drip-Schedule)، و[الصفحة الرئيسية](https://support.thinkific.com/hc/en-us/articles/360030361394-How-to-Redirect-Your-Home-Page)، و[خدمة Thinkific Payments](https://www.thinkific.com/features/thinkific-payments/)، و[التطبيق بعلامتك التجارية](https://www.thinkific.com/features/branded-mobile/)، و[الشهادات المهنية المدفوعة](https://www.thinkific.com/updates/november-2026-product-updates/)، و[الشروط](https://www.thinkific.com/terms-of-service/). واسم Thinkific علامة تجارية مملوكة لصاحبها، ولا صلة بينها وبين OpenFunnel.

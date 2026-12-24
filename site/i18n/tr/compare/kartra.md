@@ -1,5 +1,5 @@
 ---
-source: 63930e0e0e
+source: 9c85bddbc7
 title: Kartra alternatifi: ücretsiz, açık kaynak | OpenFunnel
 h1: OpenFunnel ve Kartra karşılaştırması
 description: OpenFunnel ve Kartra yan yana: kişi sınırını aşınca ne oluyor, ayda 229 $'lık paketle neler başlıyor, kim nerede önde, nasıl geçiş yaparsınız.
@@ -73,7 +73,7 @@ Alt pakete dönmek için önce o paketin sınırlarına yeniden sığmanız gere
 - Bir sayfanın en fazla dört sürümünde ve e-postalarda **A/B testleri**.
 - **Randevu takvimi**, orada ayda 119 $'dan itibaren.
 - **PayPal, Square, Braintree ve Authorize.net.**
-- Kargoyla bir şey gönderiyorsanız **kargo ücretleri**.
+- Kargoyla bir şey gönderiyorsanız **kargo ücretleri ve tek siparişte birden fazla adet**.
 - **Destek masası, anketler ve quizler.**
 - **Sertifikalar ve zamana yayılan dersler.**
 - **Yüzlerce şablon** ve yüklemeye hazır kampanyalar.

@@ -1,5 +1,5 @@
 ---
-source: 086d8c81ad
+source: 12e3b165db
 title: Kajabi 대안, 무료 오픈소스 | OpenFunnel
 h1: OpenFunnel vs Kajabi 비교
 description: OpenFunnel과 Kajabi를 나란히 비교합니다. 연락처 수에 따른 가격, 판매 수수료, 각각의 강점, 강의를 옮기는 방법까지 정리했습니다.
@@ -75,6 +75,7 @@ Kajabi는 판매액에서 몫을 떼지 않습니다. 자체 서비스인 Kajabi
 - **A/B 테스트**: 페이지에서도 이메일에서도 할 수 있습니다.
 - **PayPal과 판매세**: 세금은 결제 페이지에서 계산해 줍니다.
 - **팟캐스트, 뉴스레터, 블로그**
+- **첫 화면 직접 고르기**: OpenFunnel에서는 아직 내 도메인을 열면 회원 전용 공간이나 그 판매 페이지가 나옵니다.
 - **다른 언어로 된 화면**: OpenFunnel에서 고객이 보는 화면은 내가 쓴 글을 빼면 아직 영어입니다. 로그인 페이지, 결제 페이지, 영수증, 회원 전용 공간이 그렇습니다.
 - **대신 운영해 주는 팀.** OpenFunnel 사이트는 내 것인 만큼, 호스팅비도 직접 내고 업데이트 버튼도 직접 눌러야 합니다.
 
@@ -106,4 +107,4 @@ Kajabi 요금을 내는 동안에만 가능합니다. OpenFunnel은 영상을 �
 
 ## 출처
 
-2026년 12월 19일과 24일에 확인한 Kajabi의 공식 페이지입니다: [요금제, 한도, 수수료](https://help.kajabi.com/en/articles/18440112-kajabi-plans-and-pricing), [지원 언어](https://help.kajabi.com/en/articles/17174356-change-a-site-language), [퀴즈](https://help.kajabi.com/en/articles/17175391-view-and-grade-assessment-results), [수료증](https://help.kajabi.com/en/articles/17174484-course-completion-certificates), [시간차로 공개되는 수업](https://help.kajabi.com/en/articles/17174546-schedule-and-drip-content-in-courses), [추가 상품](https://help.kajabi.com/en/articles/18440115-kajabi-paid-extras), [연락처 한도](https://help.kajabi.com/en/articles/17175292-understand-contact-usage-limits), [요금제별 자동화](https://help.kajabi.com/en/articles/17175196-compare-automations-on-each-kajabi-plan), [연락처 내보내기](https://help.kajabi.com/en/articles/17175324-export-contacts), [해지](https://help.kajabi.com/en/articles/17174343-cancel-a-kajabi-subscription). Kajabi는 해당 소유자의 상표이며, OpenFunnel과는 관련이 없습니다.
+2026년 12월 19일과 24일에 확인한 Kajabi의 공식 페이지입니다: [요금제, 한도, 수수료](https://help.kajabi.com/en/articles/18440112-kajabi-plans-and-pricing), [지원 언어](https://help.kajabi.com/en/articles/17174356-change-a-site-language), [첫 화면](https://help.kajabi.com/en/articles/17174794-customize-standard-website-pages), [퀴즈](https://help.kajabi.com/en/articles/17175391-view-and-grade-assessment-results), [수료증](https://help.kajabi.com/en/articles/17174484-course-completion-certificates), [시간차로 공개되는 수업](https://help.kajabi.com/en/articles/17174546-schedule-and-drip-content-in-courses), [추가 상품](https://help.kajabi.com/en/articles/18440115-kajabi-paid-extras), [연락처 한도](https://help.kajabi.com/en/articles/17175292-understand-contact-usage-limits), [요금제별 자동화](https://help.kajabi.com/en/articles/17175196-compare-automations-on-each-kajabi-plan), [연락처 내보내기](https://help.kajabi.com/en/articles/17175324-export-contacts), [해지](https://help.kajabi.com/en/articles/17174343-cancel-a-kajabi-subscription). Kajabi는 해당 소유자의 상표이며, OpenFunnel과는 관련이 없습니다.

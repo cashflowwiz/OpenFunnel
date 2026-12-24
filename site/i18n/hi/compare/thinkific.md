@@ -1,5 +1,5 @@
 ---
-source: c159ccb753
+source: 0959cc61ec
 title: Thinkific का मुफ़्त ओपन सोर्स विकल्प | OpenFunnel
 h1: OpenFunnel vs Thinkific
 description: OpenFunnel और Thinkific आमने-सामने: $109 महीने से शुरू होने वाले प्लान, अपने Stripe अकाउंट पर लगने वाली फ़ीस, कौन किस काम में बेहतर है, और शिफ़्ट कैसे करें।
@@ -78,6 +78,7 @@ Thinkific अपनी पेमेंट सर्विस से हुई �
 - Zoom पर **लाइव लेसन**, अटेंडेंस के साथ।
 - **मोबाइल ऐप।**
 - **सेल्स टैक्स**, जो अमेरिका और कनाडा में वसूला और भरा जाता है, और VAT, जिसका हिसाब यूरोप में हो जाता है।
+- **अपना होम पेज चुनना।** OpenFunnel में आपके डोमेन पर फ़िलहाल मेंबर्स एरिया या उसका सेल्स पेज खुलता है।
 - **दूसरी भाषाओं में स्क्रीन।** OpenFunnel में आपके लिखे टेक्स्ट को छोड़कर आपके ग्राहकों को जो कुछ दिखता है, वह फ़िलहाल अंग्रेज़ी में है: लॉग इन पेज, चेकआउट, रसीद और मेंबर्स एरिया।
 - **वीडियो होस्टिंग**, और एक टीम जो यह सब चलाती है।
 
@@ -111,4 +112,4 @@ Thinkific Payments के साथ नहीं। अपना Stripe या P
 
 ## स्रोत
 
-Thinkific के अपने पेज, जो 19 और 24 दिसंबर 2026 को देखे गए: [प्लान की उसकी गाइड](https://www.thinkific.com/blog/which-thinkific-plan-for-you/), जिसमें कीमतें और लिमिट हैं, [उसके सवाल जवाब](https://www.thinkific.com/faq/), [धीरे-धीरे खुलने वाले लेसन](https://support.thinkific.com/hc/en-us/articles/360030741033-Drip-Schedule), [Thinkific Payments](https://www.thinkific.com/features/thinkific-payments/), [आपके ब्रांड वाला ऐप](https://www.thinkific.com/features/branded-mobile/), [उसके पेड सर्टिफ़िकेशन](https://www.thinkific.com/updates/november-2026-product-updates/) और [उसकी शर्तें](https://www.thinkific.com/terms-of-service/)। Thinkific अपने मालिक का ट्रेडमार्क है, और OpenFunnel का उससे कोई संबंध नहीं है।
+Thinkific के अपने पेज, जो 19 और 24 दिसंबर 2026 को देखे गए: [प्लान की उसकी गाइड](https://www.thinkific.com/blog/which-thinkific-plan-for-you/), जिसमें कीमतें और लिमिट हैं, [उसके सवाल जवाब](https://www.thinkific.com/faq/), [धीरे-धीरे खुलने वाले लेसन](https://support.thinkific.com/hc/en-us/articles/360030741033-Drip-Schedule), [होम पेज](https://support.thinkific.com/hc/en-us/articles/360030361394-How-to-Redirect-Your-Home-Page), [Thinkific Payments](https://www.thinkific.com/features/thinkific-payments/), [आपके ब्रांड वाला ऐप](https://www.thinkific.com/features/branded-mobile/), [उसके पेड सर्टिफ़िकेशन](https://www.thinkific.com/updates/november-2026-product-updates/) और [उसकी शर्तें](https://www.thinkific.com/terms-of-service/)। Thinkific अपने मालिक का ट्रेडमार्क है, और OpenFunnel का उससे कोई संबंध नहीं है।

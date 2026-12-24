@@ -1,5 +1,5 @@
 ---
-source: c159ccb753
+source: 0959cc61ec
 title: Thinkific alternatifi: ücretsiz, açık kaynak | OpenFunnel
 h1: OpenFunnel ve Thinkific karşılaştırması
 description: OpenFunnel ve Thinkific yan yana: ayda 109 $'dan başlayan paketler, kendi Stripe hesabınızdaki kesinti, hangisi neyi daha iyi yapıyor, nasıl geçersiniz.
@@ -78,6 +78,7 @@ Thinkific, kendi ödeme servisiyle yapılan satışlardan bir şey almıyor. Ken
 - **Canlı dersler**, Zoom üzerinden ve katılım takibiyle.
 - **Mobil uygulama.**
 - ABD ve Kanada'da tahsil edilip ödenen **satış vergisi**, Avrupa'da da hesaplanan KDV.
+- **Ana sayfanızı seçmek.** OpenFunnel'da alan adınız şimdilik üye alanını veya onun satış sayfasını açar.
 - **Başka dillerde arayüz.** OpenFunnel'da müşterilerinizin sizin metinlerinizin dışında gördükleri şimdilik İngilizce: giriş sayfası, ödeme sayfası, makbuzlar ve üye alanı.
 - **Video barındırma** ve her şeyle ilgilenen bir ekip.
 
@@ -111,4 +112,4 @@ Hayır. Thinkific Payments ile satışların parası genellikle iki ya da üç i
 
 ## Kaynaklar
 
-Thinkific'in kendi sayfaları, erişim tarihleri 19 ve 24 Aralık 2026: fiyatlar ve sınırlarla birlikte [paket rehberi](https://www.thinkific.com/blog/which-thinkific-plan-for-you/), [sık sorulan sorular](https://www.thinkific.com/faq/), [zamana yayılan dersler](https://support.thinkific.com/hc/en-us/articles/360030741033-Drip-Schedule), [Thinkific Payments](https://www.thinkific.com/features/thinkific-payments/), [markalı uygulama](https://www.thinkific.com/features/branded-mobile/), [ücretli sertifika programları](https://www.thinkific.com/updates/november-2026-product-updates/) ve [koşullar](https://www.thinkific.com/terms-of-service/). Thinkific, sahibinin ticari markasıdır; OpenFunnel'ın onunla bir bağlantısı yoktur.
+Thinkific'in kendi sayfaları, erişim tarihleri 19 ve 24 Aralık 2026: fiyatlar ve sınırlarla birlikte [paket rehberi](https://www.thinkific.com/blog/which-thinkific-plan-for-you/), [sık sorulan sorular](https://www.thinkific.com/faq/), [zamana yayılan dersler](https://support.thinkific.com/hc/en-us/articles/360030741033-Drip-Schedule), [ana sayfa](https://support.thinkific.com/hc/en-us/articles/360030361394-How-to-Redirect-Your-Home-Page), [Thinkific Payments](https://www.thinkific.com/features/thinkific-payments/), [markalı uygulama](https://www.thinkific.com/features/branded-mobile/), [ücretli sertifika programları](https://www.thinkific.com/updates/november-2026-product-updates/) ve [koşullar](https://www.thinkific.com/terms-of-service/). Thinkific, sahibinin ticari markasıdır; OpenFunnel'ın onunla bir bağlantısı yoktur.

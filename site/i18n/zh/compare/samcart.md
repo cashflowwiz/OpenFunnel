@@ -1,5 +1,5 @@
 ---
-source: 32e6d58490
+source: 4fc7e6f4cd
 title: SamCart 替代品：免费、开源 | OpenFunnel
 h1: OpenFunnel 与 SamCart 对比
 description: OpenFunnel 与 SamCart 逐项对比：加价购、追加销售和联盟计划要不要买 199 美元的套餐、邮件由谁来发，以及怎么搬家。
@@ -70,7 +70,7 @@ SamCart 现在不从销售里抽成。但它的条款允许它随时加收费用
 
 - **PayPal**，以及 199 美元套餐里的其他支付渠道。
 - **销售税**，美国、加拿大、澳大利亚、英国和欧洲的，都替你算好并代收。
-- **库存和运费设置**，需要寄东西的话会用到。
+- **运费设置，以及一单购买多件**，需要寄东西的话会用到。
 - **A/B 测试**。
 - **先买后付**，可用 Klarna、Affirm 或 Afterpay。
 - **随购物车内容变化的追加销售路径**。OpenFunnel 只看买家接受还是拒绝。
@@ -109,4 +109,4 @@ OpenFunnel 的软件免费、开源，你要付的是主机费和邮件费。[�
 
 ## 资料来源
 
-SamCart 自己的页面，查阅于 2026 年 12 月 19 日和 24 日：[价格](https://www.samcart.com/pricing)、[结账页的语言](https://help.samcart.com/support/solutions/articles/60000666591-language-settings)、[首页](https://help.samcart.com/support/solutions/articles/60000650306-custom-domains)、[测验](https://help.samcart.com/support/solutions/articles/60000699962-quizzes)、[按时间解锁的课时](https://help.samcart.com/support/solutions/articles/60000700008-scheduling-your-units-lessons-drip-content-)、[库存](https://help.samcart.com/support/solutions/articles/60001321449-inventory)、[运费](https://help.samcart.com/support/solutions/articles/60000648132-shipping-for-physical-products)、[各套餐包含什么](https://help.samcart.com/support/solutions/articles/60001525818-a-guide-to-samcart-s-updated-plans)、[支付服务](https://help.samcart.com/support/solutions/articles/60001643791-payment-processors-on-samcart)、[条款](https://www.samcart.com/terms-and-conditions)、[导出订单](https://help.samcart.com/support/solutions/articles/60000650286-export-orders)、[关闭账户](https://help.samcart.com/support/solutions/articles/60001119291-how-to-cancel-in-app)。SamCart 是其所有者的商标，OpenFunnel 与它没有关联。
+SamCart 自己的页面，查阅于 2026 年 12 月 19 日和 24 日：[价格](https://www.samcart.com/pricing)、[结账页的语言](https://help.samcart.com/support/solutions/articles/60000666591-language-settings)、[首页](https://help.samcart.com/support/solutions/articles/60000650306-custom-domains)、[测验](https://help.samcart.com/support/solutions/articles/60000699962-quizzes)、[按时间解锁的课时](https://help.samcart.com/support/solutions/articles/60000700008-scheduling-your-units-lessons-drip-content-)、[一单购买多件](https://help.samcart.com/support/solutions/articles/60000648151-quantity)、[运费](https://help.samcart.com/support/solutions/articles/60000648132-shipping-for-physical-products)、[各套餐包含什么](https://help.samcart.com/support/solutions/articles/60001525818-a-guide-to-samcart-s-updated-plans)、[支付服务](https://help.samcart.com/support/solutions/articles/60001643791-payment-processors-on-samcart)、[条款](https://www.samcart.com/terms-and-conditions)、[导出订单](https://help.samcart.com/support/solutions/articles/60000650286-export-orders)、[关闭账户](https://help.samcart.com/support/solutions/articles/60001119291-how-to-cancel-in-app)。SamCart 是其所有者的商标，OpenFunnel 与它没有关联。

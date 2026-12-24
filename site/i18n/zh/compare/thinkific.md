@@ -1,5 +1,5 @@
 ---
-source: c159ccb753
+source: 0959cc61ec
 title: Thinkific 替代品：免费、开源 | OpenFunnel
 h1: OpenFunnel 与 Thinkific 对比
 description: OpenFunnel 与 Thinkific 逐项对比：每月 109 美元起的套餐、用自己的 Stripe 账户要加收多少、各自的强项，以及怎么搬家。
@@ -78,6 +78,7 @@ OpenFunnel 这一列是运行它的成本：[ExtraOrbital](https://extraorbital.
 - **直播课**，通过 Zoom 进行，带出勤记录。
 - **手机 App**。
 - **销售税**，美国和加拿大的代收代缴，欧洲的增值税（VAT）自动算好。
+- **自选首页**。在 OpenFunnel 里，目前打开你的域名，看到的是会员区或它的销售页。
 - **其他语言的界面**。在 OpenFunnel 里，除了你自己写的内容，客户看到的目前都是英文：登录页、结账页、收据和会员区。
 - **视频托管**，以及替你打理一切的团队。
 
@@ -111,4 +112,4 @@ OpenFunnel 就是一个，适合面向大众卖课的人。如果你做的是员
 
 ## 资料来源
 
-Thinkific 自己的页面，查阅于 2026 年 12 月 19 日和 24 日：[套餐指南](https://www.thinkific.com/blog/which-thinkific-plan-for-you/)（含价格和限制）、[常见问题](https://www.thinkific.com/faq/)、[按时间解锁的课时](https://support.thinkific.com/hc/en-us/articles/360030741033-Drip-Schedule)、[Thinkific Payments](https://www.thinkific.com/features/thinkific-payments/)、[自有品牌 App](https://www.thinkific.com/features/branded-mobile/)、[付费认证](https://www.thinkific.com/updates/november-2026-product-updates/)、[条款](https://www.thinkific.com/terms-of-service/)。Thinkific 是其所有者的商标，OpenFunnel 与它没有关联。
+Thinkific 自己的页面，查阅于 2026 年 12 月 19 日和 24 日：[套餐指南](https://www.thinkific.com/blog/which-thinkific-plan-for-you/)（含价格和限制）、[常见问题](https://www.thinkific.com/faq/)、[按时间解锁的课时](https://support.thinkific.com/hc/en-us/articles/360030741033-Drip-Schedule)、[首页](https://support.thinkific.com/hc/en-us/articles/360030361394-How-to-Redirect-Your-Home-Page)、[Thinkific Payments](https://www.thinkific.com/features/thinkific-payments/)、[自有品牌 App](https://www.thinkific.com/features/branded-mobile/)、[付费认证](https://www.thinkific.com/updates/november-2026-product-updates/)、[条款](https://www.thinkific.com/terms-of-service/)。Thinkific 是其所有者的商标，OpenFunnel 与它没有关联。

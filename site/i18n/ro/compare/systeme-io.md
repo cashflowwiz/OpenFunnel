@@ -1,5 +1,5 @@
 ---
-source: 0adbab147d
+source: 1bd1b9544d
 title: Alternativă la systeme.io, open source și gratuită | OpenFunnel
 h1: OpenFunnel vs systeme.io
 description: OpenFunnel și systeme.io, față în față: unde se oprește planul gratuit, cât costă de fapt în funcție de contacte și cum îți muți contul.
@@ -45,7 +45,7 @@ Dintre cele unsprezece platforme comparate pe acest site, systeme.io este singur
 | PayPal | Încă nu | Da |
 | Calendar, teste A/B, blog | Încă nu | În toate planurile |
 | Pipeline-uri de vânzări, helpdesk | Încă nu | În toate planurile |
-| Stoc și costuri de livrare | Încă nu | În toate planurile |
+| Costuri de livrare, mai multe bucăți într-o comandă | Încă nu | În toate planurile |
 | Quizuri și certificate | Încă nu | Da |
 | Webinare înregistrate | Încă nu | De la 47 $ pe lună |
 | TVA european | Încă nu | Adăugat la produsele digitale |
@@ -93,7 +93,7 @@ Deci systeme.io costă mai puțin până la 5.000 de contacte. La 10.000 prețur
 - **Calendarul de programări, testele A/B, blogul, pipeline-urile de vânzări și helpdeskul**, incluse în toate planurile.
 - **Webinarele înregistrate**, de la 47 $ pe lună.
 - **Quizurile, temele, certificatele și lecțiile deblocate treptat.**
-- **Stocul și costurile de livrare**, dacă trimiți ceva prin curier.
+- **Costurile de livrare și mai multe bucăți într-o comandă**, dacă trimiți ceva prin curier.
 - **Alegerea paginii principale.** În OpenFunnel, domeniul tău deschide deocamdată zona de membri sau pagina ei de vânzare. Dacă aduci pagina care se deschidea acolo la systeme.io, se va deschide din nou acolo.
 - **Ecranele în alte limbi.** În OpenFunnel, ce văd clienții în jurul textelor tale este deocamdată în engleză: pagina de conectare, checkoutul, confirmările de plată și zona de membri.
 - **TVA-ul** adăugat automat la produsele digitale vândute în Europa.

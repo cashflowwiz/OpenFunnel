@@ -1,5 +1,5 @@
 ---
-source: 5c83999d0a
+source: ff194dfa87
 title: GoHighLevel 替代品：免费、开源 | OpenFunnel
 h1: OpenFunnel 与 GoHighLevel 对比
 description: OpenFunnel 与 GoHighLevel 逐项对比：管自己一家还是管很多客户、算上邮件和短信的真实成本、各自强在哪里，以及怎么搬家。
@@ -76,7 +76,7 @@ OpenFunnel 这一列包括 [ExtraOrbital](https://extraorbital.dev/pricing) 账�
 - **网络研讨会和 A/B 测试**。
 - **测验、证书和按时间解锁的课时**。
 - **PayPal、其他支付渠道，以及结账时算好的税费**。
-- **库存和运费设置**，需要寄东西的话会用到。
+- **运费设置，以及一单购买多件**，需要寄东西的话会用到。
 - **自选首页**。在 OpenFunnel 里，目前打开你的域名，看到的是会员区或它的销售页。
 - **其他语言的界面**。在 OpenFunnel 里，除了你自己写的内容，客户看到的目前都是英文：登录页、结账页、收据和会员区。
 - **在线聊天和电话客服**，最低的套餐就有。
@@ -110,4 +110,4 @@ OpenFunnel 这一列包括 [ExtraOrbital](https://extraorbital.dev/pricing) 账�
 
 ## 资料来源
 
-HighLevel 自己的页面，查阅于 2026 年 12 月 19 日和 24 日：[价格](https://www.gohighlevel.com/pricing)、[语言](https://help.gohighlevel.com/support/solutions/articles/155000004907-internationalization-for-client-portal-child-apps)、[结账页的语言](https://help.gohighlevel.com/support/solutions/articles/48000982605-business-profile-settings)、[首页](https://help.gohighlevel.com/support/solutions/articles/48001153720-how-to-set-up-root-domain-subdomain-for-funnels-websites)、[测验](https://help.gohighlevel.com/support/solutions/articles/48001224429-how-to-create-assessments-quizzes-for-membership-courses)、[证书](https://help.gohighlevel.com/support/solutions/articles/155000001236-issue-certificates-on-course-completion)、[按时间解锁的课时](https://help.gohighlevel.com/support/solutions/articles/155000006758-course-preview-and-drip-scheduling-improvements)、[库存](https://help.gohighlevel.com/support/solutions/articles/155000003435-how-to-use-the-inventory-management-features-for-your-online-store-in-highlevel)、[运费](https://help.gohighlevel.com/support/solutions/articles/155000002428-how-to-configure-shipping-delivery-rates-in-ecommerce-stores)、[邮件价格](https://help.gohighlevel.com/support/solutions/articles/48001220605-what-is-lc-email-)、[短信和电话价格](https://help.gohighlevel.com/support/solutions/articles/48001223556)、[导出联系人](https://help.gohighlevel.com/support/solutions/articles/48001238482-contacts-export-as-csv-upgrade)、[导出网站](https://help.gohighlevel.com/support/solutions/articles/155000007342-can-highlevel-websites-be-exported-)、[取消后的数据](https://help.gohighlevel.com/support/solutions/articles/155000004281-what-happen-s-to-your-data-when-you-cancel-your-highlevel-subscription-)。HighLevel 和 GoHighLevel 是其所有者的商标，OpenFunnel 与它没有关联。
+HighLevel 自己的页面，查阅于 2026 年 12 月 19 日和 24 日：[价格](https://www.gohighlevel.com/pricing)、[语言](https://help.gohighlevel.com/support/solutions/articles/155000004907-internationalization-for-client-portal-child-apps)、[结账页的语言](https://help.gohighlevel.com/support/solutions/articles/48000982605-business-profile-settings)、[首页](https://help.gohighlevel.com/support/solutions/articles/48001153720-how-to-set-up-root-domain-subdomain-for-funnels-websites)、[测验](https://help.gohighlevel.com/support/solutions/articles/48001224429-how-to-create-assessments-quizzes-for-membership-courses)、[证书](https://help.gohighlevel.com/support/solutions/articles/155000001236-issue-certificates-on-course-completion)、[按时间解锁的课时](https://help.gohighlevel.com/support/solutions/articles/155000006758-course-preview-and-drip-scheduling-improvements)、[一单购买多件](https://help.gohighlevel.com/support/solutions/articles/155000009109-how-to-set-up-and-customize-the-new-order-form-in-highlevel)、[运费](https://help.gohighlevel.com/support/solutions/articles/155000002428-how-to-configure-shipping-delivery-rates-in-ecommerce-stores)、[邮件价格](https://help.gohighlevel.com/support/solutions/articles/48001220605-what-is-lc-email-)、[短信和电话价格](https://help.gohighlevel.com/support/solutions/articles/48001223556)、[导出联系人](https://help.gohighlevel.com/support/solutions/articles/48001238482-contacts-export-as-csv-upgrade)、[导出网站](https://help.gohighlevel.com/support/solutions/articles/155000007342-can-highlevel-websites-be-exported-)、[取消后的数据](https://help.gohighlevel.com/support/solutions/articles/155000004281-what-happen-s-to-your-data-when-you-cancel-your-highlevel-subscription-)。HighLevel 和 GoHighLevel 是其所有者的商标，OpenFunnel 与它没有关联。
