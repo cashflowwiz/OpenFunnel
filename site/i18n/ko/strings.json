@@ -337,5 +337,8 @@
   "If systeme.io doesn't clearly say whether a person unsubscribed, or if a contact file gives them a status OpenFunnel doesn't know, they get no newsletter and no sequence until they sign up again.": "수신 거부했는지 systeme.io가 분명히 알려 주지 않거나, 연락처 파일에 OpenFunnel이 모르는 상태가 적혀 있는 사람은 다시 구독할 때까지 뉴스레터도 시퀀스도 받지 않습니다.",
   "Contact files from more tools are understood: an unsubscribe column can hold a date or a reason, and a column about texts no longer counts for emails.": "더 많은 툴의 연락처 파일을 이해합니다. 수신 거부 열에는 날짜나 사유가 들어 있어도 되고, 문자에 관한 열은 이제 이메일에 영향을 주지 않습니다.",
   "When systeme.io gives a price, a coupon code or an email's delay in a way OpenFunnel can't read, it's left out or turned off, and the report names it.": "systeme.io가 가격, 쿠폰 코드, 이메일 발송 간격을 OpenFunnel이 읽을 수 없는 방식으로 주면, 그 항목은 빼거나 꺼 두고 보고서에 이름을 적습니다.",
-  "A part of your systeme.io account that can't be read no longer looks empty in the report.": "systeme.io 계정에서 읽지 못한 부분이 이제 보고서에서 비어 있는 것처럼 보이지 않습니다."
+  "A part of your systeme.io account that can't be read no longer looks empty in the report.": "systeme.io 계정에서 읽지 못한 부분이 이제 보고서에서 비어 있는 것처럼 보이지 않습니다.",
+  "If systeme.io or a contact file says a person never confirmed their address, a free order placed with it no longer signs them up for your emails.": "systeme.io나 연락처 파일에 주소를 한 번도 확인하지 않았다고 나오는 사람은, 그 주소로 무료 주문이 들어와도 더 이상 이메일 수신자로 등록되지 않습니다.",
+  "Deleting a contact": "연락처 삭제",
+  "The name and the shipping address they typed at the checkout are erased too. Only the country stays on their orders.": "결제 페이지에서 입력한 이름과 배송 주소도 함께 지워집니다. 주문에는 국가만 남습니다."
 }

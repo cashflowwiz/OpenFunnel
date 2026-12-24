@@ -337,5 +337,8 @@
   "If systeme.io doesn't clearly say whether a person unsubscribed, or if a contact file gives them a status OpenFunnel doesn't know, they get no newsletter and no sequence until they sign up again.": "Když systeme.io jasně neříká, jestli se někdo odhlásil, nebo má v souboru s kontakty stav, který OpenFunnel nezná, nedostává newslettery ani sekvence, dokud se znovu nepřihlásí.",
   "Contact files from more tools are understood: an unsubscribe column can hold a date or a reason, and a column about texts no longer counts for emails.": "OpenFunnel rozumí souborům s kontakty z více nástrojů: ve sloupci odhlášení může být datum nebo důvod a sloupec o SMS se už nepočítá pro e-maily.",
   "When systeme.io gives a price, a coupon code or an email's delay in a way OpenFunnel can't read, it's left out or turned off, and the report names it.": "Když systeme.io uvede cenu, slevový kód nebo prodlevu e-mailu způsobem, který OpenFunnel neumí přečíst, položka se vynechá nebo zůstane vypnutá a souhrn ji uvede.",
-  "A part of your systeme.io account that can't be read no longer looks empty in the report.": "Část účtu systeme.io, kterou nejde přečíst, už v souhrnu nevypadá jako prázdná."
+  "A part of your systeme.io account that can't be read no longer looks empty in the report.": "Část účtu systeme.io, kterou nejde přečíst, už v souhrnu nevypadá jako prázdná.",
+  "If systeme.io or a contact file says a person never confirmed their address, a free order placed with it no longer signs them up for your emails.": "Když systeme.io nebo soubor s kontakty uvádí, že někdo svou adresu nikdy nepotvrdil, objednávka zdarma s touto adresou ho už nepřihlásí k vašim e-mailům.",
+  "Deleting a contact": "Smazání kontaktu",
+  "The name and the shipping address they typed at the checkout are erased too. Only the country stays on their orders.": "Smaže se i jméno a doručovací adresa zadané v pokladně. U objednávek zůstane jen země."
 }

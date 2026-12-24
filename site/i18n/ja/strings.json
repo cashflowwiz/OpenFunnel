@@ -337,5 +337,8 @@
   "If systeme.io doesn't clearly say whether a person unsubscribed, or if a contact file gives them a status OpenFunnel doesn't know, they get no newsletter and no sequence until they sign up again.": "配信停止したかどうかがsysteme.ioではっきりしない人や、コンタクトのファイルにOpenFunnelの知らないステータスが書かれている人には、もう一度登録するまで、メルマガもステップメールも届きません。",
   "Contact files from more tools are understood: an unsubscribe column can hold a date or a reason, and a column about texts no longer counts for emails.": "より多くのツールのコンタクトファイルを読み取れます。配信停止の列には日付や理由が入っていてもよく、SMSについての列はメールの扱いに影響しなくなりました。",
   "When systeme.io gives a price, a coupon code or an email's delay in a way OpenFunnel can't read, it's left out or turned off, and the report names it.": "systeme.ioの価格、クーポンコード、メールの配信間隔がOpenFunnelに読み取れない形のときは、引き継がないか、オフのままにして、レポートに名前を載せます。",
-  "A part of your systeme.io account that can't be read no longer looks empty in the report.": "systeme.ioのアカウントで読み取れなかった部分が、レポートで空に見えることはなくなりました。"
+  "A part of your systeme.io account that can't be read no longer looks empty in the report.": "systeme.ioのアカウントで読み取れなかった部分が、レポートで空に見えることはなくなりました。",
+  "If systeme.io or a contact file says a person never confirmed their address, a free order placed with it no longer signs them up for your emails.": "systeme.ioやコンタクトのファイルに、アドレスを一度も確認していないと書かれている人は、そのアドレスで無料の注文があっても、メールの配信先に加わらなくなりました。",
+  "Deleting a contact": "コンタクトの削除",
+  "The name and the shipping address they typed at the checkout are erased too. Only the country stays on their orders.": "決済ページで入力された名前と配送先の住所も消えます。注文に残るのは国だけです。"
 }

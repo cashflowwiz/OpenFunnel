@@ -337,5 +337,8 @@
   "If systeme.io doesn't clearly say whether a person unsubscribed, or if a contact file gives them a status OpenFunnel doesn't know, they get no newsletter and no sequence until they sign up again.": "如果 systeme.io 没有说清某人是否已退订，或者联系人文件里写着 OpenFunnel 不认识的状态，这个人在重新订阅之前，既不会收到群发邮件，也不会收到邮件序列。",
   "Contact files from more tools are understood: an unsubscribe column can hold a date or a reason, and a column about texts no longer counts for emails.": "能看懂更多工具的联系人文件：退订那一列可以是日期或原因，关于短信的列也不再影响邮件。",
   "When systeme.io gives a price, a coupon code or an email's delay in a way OpenFunnel can't read, it's left out or turned off, and the report names it.": "如果 systeme.io 给出的价格、优惠码或邮件间隔是 OpenFunnel 读不懂的形式，这一项会被略过或保持关闭，报告里会写明是哪一项。",
-  "A part of your systeme.io account that can't be read no longer looks empty in the report.": "systeme.io 账户里读取不了的部分，在报告里不再显得是空的。"
+  "A part of your systeme.io account that can't be read no longer looks empty in the report.": "systeme.io 账户里读取不了的部分，在报告里不再显得是空的。",
+  "If systeme.io or a contact file says a person never confirmed their address, a free order placed with it no longer signs them up for your emails.": "如果 systeme.io 或联系人文件写明某人从未确认过自己的地址，用这个地址下的免费订单不会再让这个人订阅你的邮件。",
+  "Deleting a contact": "删除联系人",
+  "The name and the shipping address they typed at the checkout are erased too. Only the country stays on their orders.": "结账页上填写的姓名和收货地址也会一并删除，订单上只留下国家。"
 }

@@ -337,5 +337,8 @@
   "If systeme.io doesn't clearly say whether a person unsubscribed, or if a contact file gives them a status OpenFunnel doesn't know, they get no newsletter and no sequence until they sign up again.": "إذا لم توضّح systeme.io هل ألغى شخص اشتراكه، أو ورد له في ملف جهات الاتصال وضع لا يعرفه OpenFunnel، فلن تصله نشرات ولا سلاسل رسائل إلى أن يشترك من جديد.",
   "Contact files from more tools are understood: an unsubscribe column can hold a date or a reason, and a column about texts no longer counts for emails.": "صار البرنامج يفهم ملفات جهات الاتصال من أدوات أكثر: قد يحمل عمود إلغاء الاشتراك تاريخًا أو سببًا، ولم يعد العمود الخاص بالرسائل النصية يُحتسب على البريد.",
   "When systeme.io gives a price, a coupon code or an email's delay in a way OpenFunnel can't read, it's left out or turned off, and the report names it.": "إذا أعطت systeme.io سعرًا أو كود خصم أو مهلة رسالة بطريقة لا يستطيع OpenFunnel قراءتها، يُترك العنصر أو يبقى معطّلًا، ويذكره التقرير.",
-  "A part of your systeme.io account that can't be read no longer looks empty in the report.": "الجزء الذي تتعذّر قراءته من حسابك في systeme.io لم يعد يبدو فارغًا في التقرير."
+  "A part of your systeme.io account that can't be read no longer looks empty in the report.": "الجزء الذي تتعذّر قراءته من حسابك في systeme.io لم يعد يبدو فارغًا في التقرير.",
+  "If systeme.io or a contact file says a person never confirmed their address, a free order placed with it no longer signs them up for your emails.": "إذا ورد في systeme.io أو في ملف جهات الاتصال أن شخصًا لم يؤكد عنوانه قط، فإن طلبًا مجانيًا بهذا العنوان لم يعد يسجّله لتلقي رسائلك البريدية.",
+  "Deleting a contact": "حذف جهة اتصال",
+  "The name and the shipping address they typed at the checkout are erased too. Only the country stays on their orders.": "يُمحى أيضًا الاسم وعنوان الشحن المكتوبان في صفحة الدفع، ولا يبقى على الطلبات سوى البلد."
 }
