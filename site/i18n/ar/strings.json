@@ -332,5 +332,10 @@
   "Try it before you decide.": "جرّب قبل أن تقرّر.",
   "Buy something in the <1>demo funnel</1> with a test card, then put your own online.": "اشترِ شيئًا من <1>قمع المبيعات التجريبي</1> ببطاقة اختبار، ثم انشر قمعك أنت.",
   "Free": "مجاني",
-  "Open source. You pay your own host, email service and card fees.": "مفتوح المصدر. تدفع أنت ثمن الاستضافة وخدمة البريد ورسوم البطاقات."
+  "Open source. You pay your own host, email service and card fees.": "مفتوح المصدر. تدفع أنت ثمن الاستضافة وخدمة البريد ورسوم البطاقات.",
+  "Imports no longer guess who wants your emails": "الاستيراد لم يعد يخمّن من يريد رسائلك",
+  "If systeme.io doesn't clearly say whether a person unsubscribed, or if a contact file gives them a status OpenFunnel doesn't know, they get no newsletter and no sequence until they sign up again.": "إذا لم توضّح systeme.io هل ألغى شخص اشتراكه، أو ورد له في ملف جهات الاتصال وضع لا يعرفه OpenFunnel، فلن تصله نشرات ولا سلاسل رسائل إلى أن يشترك من جديد.",
+  "Contact files from more tools are understood: an unsubscribe column can hold a date or a reason, and a column about texts no longer counts for emails.": "صار البرنامج يفهم ملفات جهات الاتصال من أدوات أكثر: قد يحمل عمود إلغاء الاشتراك تاريخًا أو سببًا، ولم يعد العمود الخاص بالرسائل النصية يُحتسب على البريد.",
+  "When systeme.io gives a price, a coupon code or an email's delay in a way OpenFunnel can't read, it's left out or turned off, and the report names it.": "إذا أعطت systeme.io سعرًا أو كود خصم أو مهلة رسالة بطريقة لا يستطيع OpenFunnel قراءتها، يُترك العنصر أو يبقى معطّلًا، ويذكره التقرير.",
+  "A part of your systeme.io account that can't be read no longer looks empty in the report.": "الجزء الذي تتعذّر قراءته من حسابك في systeme.io لم يعد يبدو فارغًا في التقرير."
 }

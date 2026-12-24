@@ -332,5 +332,10 @@
   "Try it before you decide.": "फ़ैसला लेने से पहले आज़माकर देखें।",
   "Buy something in the <1>demo funnel</1> with a test card, then put your own online.": "<1>डेमो फ़नल</1> में टेस्ट कार्ड से कुछ खरीदकर देखें, फिर अपना फ़नल ऑनलाइन करें।",
   "Free": "मुफ़्त",
-  "Open source. You pay your own host, email service and card fees.": "ओपन सोर्स। होस्टिंग, ईमेल सर्विस और कार्ड फ़ीस का खर्च आपका।"
+  "Open source. You pay your own host, email service and card fees.": "ओपन सोर्स। होस्टिंग, ईमेल सर्विस और कार्ड फ़ीस का खर्च आपका।",
+  "Imports no longer guess who wants your emails": "इंपोर्ट अब अंदाज़ा नहीं लगाता कि आपके ईमेल किसे चाहिए",
+  "If systeme.io doesn't clearly say whether a person unsubscribed, or if a contact file gives them a status OpenFunnel doesn't know, they get no newsletter and no sequence until they sign up again.": "अगर systeme.io साफ़ नहीं बताता कि किसी ने अनसब्सक्राइब किया है या नहीं, या कॉन्टैक्ट फ़ाइल में ऐसा स्टेटस है जिसे OpenFunnel नहीं जानता, तो दोबारा सब्सक्राइब करने तक उस व्यक्ति को न न्यूज़लेटर जाता है, न ईमेल सीक्वेंस।",
+  "Contact files from more tools are understood: an unsubscribe column can hold a date or a reason, and a column about texts no longer counts for emails.": "अब ज़्यादा टूल्स की कॉन्टैक्ट फ़ाइलें समझी जाती हैं: अनसब्सक्राइब वाले कॉलम में तारीख या वजह हो सकती है, और SMS वाला कॉलम अब ईमेल पर लागू नहीं होता।",
+  "When systeme.io gives a price, a coupon code or an email's delay in a way OpenFunnel can't read, it's left out or turned off, and the report names it.": "जब systeme.io कोई कीमत, कूपन कोड या ईमेल का गैप ऐसे तरीके से देता है जिसे OpenFunnel पढ़ नहीं सकता, तो वह चीज़ छोड़ दी जाती है या बंद रहती है, और रिपोर्ट उसका नाम बताती है।",
+  "A part of your systeme.io account that can't be read no longer looks empty in the report.": "आपके systeme.io अकाउंट का जो हिस्सा पढ़ा नहीं जा सका, वह अब रिपोर्ट में खाली नहीं दिखता।"
 }

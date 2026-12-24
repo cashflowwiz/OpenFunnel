@@ -332,5 +332,10 @@
   "Try it before you decide.": "先试试，再决定。",
   "Buy something in the <1>demo funnel</1> with a test card, then put your own online.": "用测试卡在<1>演示漏斗</1>里买点东西，再让你自己的漏斗上线。",
   "Free": "免费",
-  "Open source. You pay your own host, email service and card fees.": "开源。主机、邮件服务和支付手续费由你自己付。"
+  "Open source. You pay your own host, email service and card fees.": "开源。主机、邮件服务和支付手续费由你自己付。",
+  "Imports no longer guess who wants your emails": "导入时不再猜测谁想收到你的邮件",
+  "If systeme.io doesn't clearly say whether a person unsubscribed, or if a contact file gives them a status OpenFunnel doesn't know, they get no newsletter and no sequence until they sign up again.": "如果 systeme.io 没有说清某人是否已退订，或者联系人文件里写着 OpenFunnel 不认识的状态，这个人在重新订阅之前，既不会收到群发邮件，也不会收到邮件序列。",
+  "Contact files from more tools are understood: an unsubscribe column can hold a date or a reason, and a column about texts no longer counts for emails.": "能看懂更多工具的联系人文件：退订那一列可以是日期或原因，关于短信的列也不再影响邮件。",
+  "When systeme.io gives a price, a coupon code or an email's delay in a way OpenFunnel can't read, it's left out or turned off, and the report names it.": "如果 systeme.io 给出的价格、优惠码或邮件间隔是 OpenFunnel 读不懂的形式，这一项会被略过或保持关闭，报告里会写明是哪一项。",
+  "A part of your systeme.io account that can't be read no longer looks empty in the report.": "systeme.io 账户里读取不了的部分，在报告里不再显得是空的。"
 }

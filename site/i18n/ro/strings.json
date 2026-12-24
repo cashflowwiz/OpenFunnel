@@ -332,5 +332,10 @@
   "Try it before you decide.": "Încearcă-l înainte să te hotărăști.",
   "Buy something in the <1>demo funnel</1> with a test card, then put your own online.": "Cumpără ceva în <1>funnelul demo</1> cu un card de test, apoi pune-l online pe al tău.",
   "Free": "Gratuit",
-  "Open source. You pay your own host, email service and card fees.": "Open source. Plătești tu găzduirea, serviciul de email și comisioanele de card."
+  "Open source. You pay your own host, email service and card fees.": "Open source. Plătești tu găzduirea, serviciul de email și comisioanele de card.",
+  "Imports no longer guess who wants your emails": "Importurile nu mai ghicesc cine îți vrea emailurile",
+  "If systeme.io doesn't clearly say whether a person unsubscribed, or if a contact file gives them a status OpenFunnel doesn't know, they get no newsletter and no sequence until they sign up again.": "Dacă systeme.io nu spune clar dacă cineva s-a dezabonat sau dacă un fișier de contacte îi dă un statut pe care OpenFunnel nu îl cunoaște, persoana nu primește newslettere și nici secvențe până nu se abonează din nou.",
+  "Contact files from more tools are understood: an unsubscribe column can hold a date or a reason, and a column about texts no longer counts for emails.": "Sunt înțelese fișierele de contacte din mai multe instrumente: o coloană de dezabonare poate conține o dată sau un motiv, iar o coloană despre SMS-uri nu mai contează pentru emailuri.",
+  "When systeme.io gives a price, a coupon code or an email's delay in a way OpenFunnel can't read, it's left out or turned off, and the report names it.": "Când systeme.io dă un preț, un cupon sau pauza unui email într-un fel pe care OpenFunnel nu îl poate citi, elementul e lăsat deoparte sau oprit, iar raportul îl numește.",
+  "A part of your systeme.io account that can't be read no longer looks empty in the report.": "O parte a contului tău systeme.io care nu poate fi citită nu mai pare goală în raport."
 }

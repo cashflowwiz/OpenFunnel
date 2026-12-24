@@ -332,5 +332,10 @@
   "Try it before you decide.": "Teste antes de decidir.",
   "Buy something in the <1>demo funnel</1> with a test card, then put your own online.": "Faça uma compra no <1>funil de demonstração</1> com um cartão de teste e depois coloque o seu no ar.",
   "Free": "Grátis",
-  "Open source. You pay your own host, email service and card fees.": "Open source. Você paga a hospedagem, o serviço de e-mail e as taxas do cartão."
+  "Open source. You pay your own host, email service and card fees.": "Open source. Você paga a hospedagem, o serviço de e-mail e as taxas do cartão.",
+  "Imports no longer guess who wants your emails": "As importações não adivinham mais quem quer seus e-mails",
+  "If systeme.io doesn't clearly say whether a person unsubscribed, or if a contact file gives them a status OpenFunnel doesn't know, they get no newsletter and no sequence until they sign up again.": "Se a systeme.io não diz com clareza se uma pessoa se descadastrou, ou se um arquivo de contatos traz um status que o OpenFunnel não conhece, ela não recebe newsletters nem sequências até se cadastrar de novo.",
+  "Contact files from more tools are understood: an unsubscribe column can hold a date or a reason, and a column about texts no longer counts for emails.": "Arquivos de contatos de mais ferramentas são entendidos: uma coluna de descadastro pode trazer uma data ou um motivo, e uma coluna sobre SMS não conta mais para os e-mails.",
+  "When systeme.io gives a price, a coupon code or an email's delay in a way OpenFunnel can't read, it's left out or turned off, and the report names it.": "Quando a systeme.io informa um preço, um cupom ou o intervalo de um e-mail de um jeito que o OpenFunnel não consegue ler, ele fica de fora ou desligado, e o relatório diz qual é.",
+  "A part of your systeme.io account that can't be read no longer looks empty in the report.": "Uma parte da sua conta da systeme.io que não pôde ser lida não parece mais vazia no relatório."
 }

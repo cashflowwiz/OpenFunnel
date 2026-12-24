@@ -332,5 +332,10 @@
   "Try it before you decide.": "Попробуйте, прежде чем решать.",
   "Buy something in the <1>demo funnel</1> with a test card, then put your own online.": "Купите что-нибудь в <1>демо-воронке</1>, оплатив тестовой картой, а потом запустите свою.",
   "Free": "Бесплатно",
-  "Open source. You pay your own host, email service and card fees.": "Открытый код. Вы платите за свой хостинг, отправку писем и комиссию за оплату картой."
+  "Open source. You pay your own host, email service and card fees.": "Открытый код. Вы платите за свой хостинг, отправку писем и комиссию за оплату картой.",
+  "Imports no longer guess who wants your emails": "Импорт больше не угадывает, кто хочет получать ваши письма",
+  "If systeme.io doesn't clearly say whether a person unsubscribed, or if a contact file gives them a status OpenFunnel doesn't know, they get no newsletter and no sequence until they sign up again.": "Если systeme.io не говорит ясно, отписался ли человек, или в файле контактов у него статус, которого OpenFunnel не знает, он не получает ни рассылок, ни цепочек писем, пока не подпишется снова.",
+  "Contact files from more tools are understood: an unsubscribe column can hold a date or a reason, and a column about texts no longer counts for emails.": "OpenFunnel понимает файлы контактов из большего числа сервисов: в столбце отписки может стоять дата или причина, а столбец про SMS больше не влияет на письма.",
+  "When systeme.io gives a price, a coupon code or an email's delay in a way OpenFunnel can't read, it's left out or turned off, and the report names it.": "Если systeme.io отдаёт цену, промокод или задержку письма в виде, который OpenFunnel не может прочитать, этот элемент не переносится или остаётся выключенным, а отчёт его называет.",
+  "A part of your systeme.io account that can't be read no longer looks empty in the report.": "Часть аккаунта systeme.io, которую не удалось прочитать, больше не выглядит в отчёте пустой."
 }

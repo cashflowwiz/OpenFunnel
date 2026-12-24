@@ -332,5 +332,10 @@
   "Try it before you decide.": "Karar vermeden önce deneyin.",
   "Buy something in the <1>demo funnel</1> with a test card, then put your own online.": "Test kartıyla <1>demo huniden</1> bir şey satın alın, sonra kendi huninizi yayına alın.",
   "Free": "Ücretsiz",
-  "Open source. You pay your own host, email service and card fees.": "Açık kaynak. Hosting, e-posta servisi ve kart komisyonu size ait."
+  "Open source. You pay your own host, email service and card fees.": "Açık kaynak. Hosting, e-posta servisi ve kart komisyonu size ait.",
+  "Imports no longer guess who wants your emails": "İçe aktarma, e-postalarınızı kimin istediğini artık tahmin etmiyor",
+  "If systeme.io doesn't clearly say whether a person unsubscribed, or if a contact file gives them a status OpenFunnel doesn't know, they get no newsletter and no sequence until they sign up again.": "systeme.io bir kişinin listeden çıkıp çıkmadığını açıkça söylemiyorsa ya da kişi dosyasında OpenFunnel'ın tanımadığı bir durum yazıyorsa, o kişi yeniden kaydolana kadar ne bülten ne de e-posta serisi alıyor.",
+  "Contact files from more tools are understood: an unsubscribe column can hold a date or a reason, and a column about texts no longer counts for emails.": "Daha çok aracın kişi dosyası anlaşılıyor: listeden çıkma sütununda bir tarih ya da bir neden yazabilir, SMS ile ilgili bir sütun da artık e-postalar için sayılmıyor.",
+  "When systeme.io gives a price, a coupon code or an email's delay in a way OpenFunnel can't read, it's left out or turned off, and the report names it.": "systeme.io bir fiyatı, bir kupon kodunu ya da bir e-postanın bekleme süresini OpenFunnel'ın okuyamadığı bir biçimde verirse, o öğe dışarıda bırakılıyor ya da kapalı kalıyor ve rapor adını veriyor.",
+  "A part of your systeme.io account that can't be read no longer looks empty in the report.": "systeme.io hesabınızın okunamayan bir bölümü raporda artık boş görünmüyor."
 }

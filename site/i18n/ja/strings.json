@@ -332,5 +332,10 @@
   "Try it before you decide.": "決める前に、試してみてください。",
   "Buy something in the <1>demo funnel</1> with a test card, then put your own online.": "テスト用カードで<1>デモファネル</1>の商品を購入してみてください。次は、自分のファネルを公開する番です。",
   "Free": "無料",
-  "Open source. You pay your own host, email service and card fees.": "オープンソース。サーバー、メール配信サービス、カード決済の手数料は自己負担です。"
+  "Open source. You pay your own host, email service and card fees.": "オープンソース。サーバー、メール配信サービス、カード決済の手数料は自己負担です。",
+  "Imports no longer guess who wants your emails": "メールを受け取りたい人を、インポートが推測しなくなりました",
+  "If systeme.io doesn't clearly say whether a person unsubscribed, or if a contact file gives them a status OpenFunnel doesn't know, they get no newsletter and no sequence until they sign up again.": "配信停止したかどうかがsysteme.ioではっきりしない人や、コンタクトのファイルにOpenFunnelの知らないステータスが書かれている人には、もう一度登録するまで、メルマガもステップメールも届きません。",
+  "Contact files from more tools are understood: an unsubscribe column can hold a date or a reason, and a column about texts no longer counts for emails.": "より多くのツールのコンタクトファイルを読み取れます。配信停止の列には日付や理由が入っていてもよく、SMSについての列はメールの扱いに影響しなくなりました。",
+  "When systeme.io gives a price, a coupon code or an email's delay in a way OpenFunnel can't read, it's left out or turned off, and the report names it.": "systeme.ioの価格、クーポンコード、メールの配信間隔がOpenFunnelに読み取れない形のときは、引き継がないか、オフのままにして、レポートに名前を載せます。",
+  "A part of your systeme.io account that can't be read no longer looks empty in the report.": "systeme.ioのアカウントで読み取れなかった部分が、レポートで空に見えることはなくなりました。"
 }

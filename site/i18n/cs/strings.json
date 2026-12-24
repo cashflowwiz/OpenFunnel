@@ -332,5 +332,10 @@
   "Try it before you decide.": "Vyzkoušejte si ho, než se rozhodnete.",
   "Buy something in the <1>demo funnel</1> with a test card, then put your own online.": "Kupte si něco v <1>ukázkovém trychtýři</1> testovací kartou a pak spusťte svůj vlastní.",
   "Free": "Zdarma",
-  "Open source. You pay your own host, email service and card fees.": "Open source. Platíte si hosting, e-mailovou službu a poplatky za platby kartou."
+  "Open source. You pay your own host, email service and card fees.": "Open source. Platíte si hosting, e-mailovou službu a poplatky za platby kartou.",
+  "Imports no longer guess who wants your emails": "Import už nehádá, kdo chce vaše e-maily",
+  "If systeme.io doesn't clearly say whether a person unsubscribed, or if a contact file gives them a status OpenFunnel doesn't know, they get no newsletter and no sequence until they sign up again.": "Když systeme.io jasně neříká, jestli se někdo odhlásil, nebo má v souboru s kontakty stav, který OpenFunnel nezná, nedostává newslettery ani sekvence, dokud se znovu nepřihlásí.",
+  "Contact files from more tools are understood: an unsubscribe column can hold a date or a reason, and a column about texts no longer counts for emails.": "OpenFunnel rozumí souborům s kontakty z více nástrojů: ve sloupci odhlášení může být datum nebo důvod a sloupec o SMS se už nepočítá pro e-maily.",
+  "When systeme.io gives a price, a coupon code or an email's delay in a way OpenFunnel can't read, it's left out or turned off, and the report names it.": "Když systeme.io uvede cenu, slevový kód nebo prodlevu e-mailu způsobem, který OpenFunnel neumí přečíst, položka se vynechá nebo zůstane vypnutá a souhrn ji uvede.",
+  "A part of your systeme.io account that can't be read no longer looks empty in the report.": "Část účtu systeme.io, kterou nejde přečíst, už v souhrnu nevypadá jako prázdná."
 }

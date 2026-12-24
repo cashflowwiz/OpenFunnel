@@ -332,5 +332,10 @@
   "Try it before you decide.": "Dùng thử trước khi quyết định.",
   "Buy something in the <1>demo funnel</1> with a test card, then put your own online.": "Mua thử trong <1>phễu demo</1> bằng thẻ test, rồi đưa phễu của bạn lên mạng.",
   "Free": "Miễn phí",
-  "Open source. You pay your own host, email service and card fees.": "Mã nguồn mở. Bạn trả tiền hosting, dịch vụ email và phí thẻ."
+  "Open source. You pay your own host, email service and card fees.": "Mã nguồn mở. Bạn trả tiền hosting, dịch vụ email và phí thẻ.",
+  "Imports no longer guess who wants your emails": "Nhập dữ liệu không còn đoán ai muốn nhận email của bạn",
+  "If systeme.io doesn't clearly say whether a person unsubscribed, or if a contact file gives them a status OpenFunnel doesn't know, they get no newsletter and no sequence until they sign up again.": "Nếu systeme.io không nói rõ một người đã hủy đăng ký hay chưa, hoặc file liên hệ ghi một trạng thái mà OpenFunnel không biết, người đó sẽ không nhận bản tin hay chuỗi email nào cho đến khi đăng ký lại.",
+  "Contact files from more tools are understood: an unsubscribe column can hold a date or a reason, and a column about texts no longer counts for emails.": "OpenFunnel hiểu được file liên hệ của nhiều công cụ hơn: cột hủy đăng ký có thể chứa ngày hoặc lý do, và cột về SMS không còn được tính cho email.",
+  "When systeme.io gives a price, a coupon code or an email's delay in a way OpenFunnel can't read, it's left out or turned off, and the report names it.": "Khi systeme.io đưa ra giá, mã giảm giá hoặc thời gian chờ của một email theo cách OpenFunnel không đọc được, mục đó được bỏ lại hoặc để tắt, và báo cáo ghi rõ tên nó.",
+  "A part of your systeme.io account that can't be read no longer looks empty in the report.": "Phần nào trong tài khoản systeme.io của bạn không đọc được thì báo cáo không còn hiện là trống."
 }

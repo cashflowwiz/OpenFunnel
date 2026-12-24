@@ -332,5 +332,10 @@
   "Try it before you decide.": "Coba dulu sebelum memutuskan.",
   "Buy something in the <1>demo funnel</1> with a test card, then put your own online.": "Beli sesuatu di <1>funnel demo</1> dengan kartu tes, lalu online-kan funnel Anda sendiri.",
   "Free": "Gratis",
-  "Open source. You pay your own host, email service and card fees.": "Open source. Hosting, layanan email, dan biaya kartu Anda bayar sendiri."
+  "Open source. You pay your own host, email service and card fees.": "Open source. Hosting, layanan email, dan biaya kartu Anda bayar sendiri.",
+  "Imports no longer guess who wants your emails": "Impor tidak lagi menebak siapa yang mau menerima email Anda",
+  "If systeme.io doesn't clearly say whether a person unsubscribed, or if a contact file gives them a status OpenFunnel doesn't know, they get no newsletter and no sequence until they sign up again.": "Kalau systeme.io tidak menyebut dengan jelas apakah seseorang sudah unsubscribe, atau file kontak memberinya status yang tidak dikenal OpenFunnel, orang itu tidak menerima newsletter maupun sequence sampai ia mendaftar lagi.",
+  "Contact files from more tools are understood: an unsubscribe column can hold a date or a reason, and a column about texts no longer counts for emails.": "File kontak dari lebih banyak tool kini dipahami: kolom unsubscribe boleh berisi tanggal atau alasan, dan kolom tentang SMS tidak lagi dihitung untuk email.",
+  "When systeme.io gives a price, a coupon code or an email's delay in a way OpenFunnel can't read, it's left out or turned off, and the report names it.": "Kalau systeme.io memberikan harga, kode kupon, atau jeda email dengan cara yang tidak bisa dibaca OpenFunnel, item itu ditinggalkan atau dinonaktifkan, dan laporan menyebutkannya.",
+  "A part of your systeme.io account that can't be read no longer looks empty in the report.": "Bagian akun systeme.io Anda yang tidak bisa dibaca tidak lagi tampak kosong di laporan."
 }
