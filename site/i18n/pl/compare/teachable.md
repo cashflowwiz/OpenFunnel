@@ -1,5 +1,5 @@
 ---
-source: d10f802ec6
+source: cc4cdc324c
 title: Darmowa alternatywa dla Teachable, open source | OpenFunnel
 h1: OpenFunnel vs Teachable
 description: OpenFunnel i Teachable obok siebie: prowizja 7,5%, limity produktów, kto rozlicza podatek od sprzedaży, co każde z nich robi lepiej i jak się przenieść.
@@ -71,7 +71,7 @@ Uważaj na kursantów z darmowym dostępem. Szkoły otwarte od 3 września 2026 
 
 - **Rozliczanie podatku.** Teachable nalicza, pobiera i odprowadza podatek od sprzedaży w 30 stanach USA, VAT w Europie i Wielkiej Brytanii oraz podobne podatki na ponad 20 innych rynkach. W OpenFunnelu to zadanie dla ciebie albo twojego biura rachunkowego.
 - **Aplikacje** na iPhone'a i Androida, z lekcjami, które działają offline.
-- **Quizy i certyfikaty.**
+- **Quizy, certyfikaty i lekcje odblokowywane stopniowo.**
 - **Hosting filmów.** Potrzebujesz serwisu takiego jak Vimeo, Bunny Stream lub YouTube.
 - **Zoom i Calendly** połączone z twoimi lekcjami i coachingiem.
 - **Interfejs w innych językach.** W OpenFunnelu to, co twoi klienci widzą wokół twoich własnych treści, jest na razie po angielsku: strona logowania, strona zamówienia, potwierdzenia zakupu i strefa kursanta.
@@ -107,4 +107,4 @@ Tak, po jednym, z wyjątkiem tych z produktów coachingowych.
 
 ## Źródła
 
-Strony Teachable, sprawdzone 19 i 24 grudnia 2026: [cennik](https://www.teachable.com/pricing), [języki](https://support.teachable.com/en/articles/11682512-how-do-i-translate-my-school), [języki strony zamówienia](https://support.teachable.com/en/articles/15646496-customize-your-checkout-page), [opłaty za korzystanie](https://www.teachable.com/legal/usage-fees), [opłaty transakcyjne](https://support.teachable.com/en/articles/15661316-understand-your-transaction-fees-and-bundles), [co zmieniło się z Teachable Payments](https://support.teachable.com/en/articles/15646505-from-teachable-pay-to-teachable-payments-what-s-changing), [podatki](https://support.teachable.com/en/articles/15663382-how-teachable-handles-tax), [eksport szkoły](https://support.teachable.com/en/articles/12053250-how-to-export-school-content-and-data) i [rezygnacja](https://support.teachable.com/en/articles/11682421-cancel-your-paid-school-plan). Teachable to znak towarowy swojego właściciela, a OpenFunnel nie jest z nim powiązany.
+Strony Teachable, sprawdzone 19 i 24 grudnia 2026: [cennik](https://www.teachable.com/pricing), [języki](https://support.teachable.com/en/articles/11682512-how-do-i-translate-my-school), [języki strony zamówienia](https://support.teachable.com/en/articles/15646496-customize-your-checkout-page), [lekcje odblokowywane stopniowo](https://support.teachable.com/en/articles/11682465-drip-content), [opłaty za korzystanie](https://www.teachable.com/legal/usage-fees), [opłaty transakcyjne](https://support.teachable.com/en/articles/15661316-understand-your-transaction-fees-and-bundles), [co zmieniło się z Teachable Payments](https://support.teachable.com/en/articles/15646505-from-teachable-pay-to-teachable-payments-what-s-changing), [podatki](https://support.teachable.com/en/articles/15663382-how-teachable-handles-tax), [eksport szkoły](https://support.teachable.com/en/articles/12053250-how-to-export-school-content-and-data) i [rezygnacja](https://support.teachable.com/en/articles/11682421-cancel-your-paid-school-plan). Teachable to znak towarowy swojego właściciela, a OpenFunnel nie jest z nim powiązany.

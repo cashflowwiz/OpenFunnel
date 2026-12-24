@@ -1,5 +1,5 @@
 ---
-source: 084c8c7a7f
+source: 5c83999d0a
 title: GoHighLevelの代替、無料のオープンソース | OpenFunnel
 h1: OpenFunnelとGoHighLevelの比較
 description: OpenFunnelとGoHighLevelを並べて比較。1つの事業向けか代理店向けか、メールとSMSを含めた実際の費用、それぞれの得意なこと、乗り換えの手順をまとめました。
@@ -74,7 +74,9 @@ OpenFunnelの金額は、[ExtraOrbital](https://extraorbital.dev/pricing)のア�
 - **カレンダーとパイプライン**。商談を段階ごとに動かして管理できます。
 - **AIエージェント**。チャットと電話に応答します。
 - **ウェビナーとA/Bテスト**
+- **小テスト、修了証、レッスンの段階公開**
 - **PayPal、ほかの決済サービス、税金**。税額は決済ページで計算されます。
+- **在庫管理と送料の設定**。商品を郵送する場合に関わります。
 - **トップページの選択**。OpenFunnelでは今のところ、自分のドメインを開くと会員サイトか、その販売ページが表示されます。
 - **英語以外の画面表示**。OpenFunnelでは今のところ、お客様が見る画面のうち、自分で書いた文章以外は英語です。ログインページ、決済ページ、購入明細、会員サイトがそうです。
 - **チャットと電話のサポート**。いちばん安いプランから受けられます。
@@ -108,4 +110,4 @@ OpenFunnelの金額は、[ExtraOrbital](https://extraorbital.dev/pricing)のア�
 
 ## 出典
 
-HighLevelの公式ページを、2026年12月19日と24日に確認しました。[料金](https://www.gohighlevel.com/pricing)、[対応言語](https://help.gohighlevel.com/support/solutions/articles/155000004907-internationalization-for-client-portal-child-apps)、[決済ページの対応言語](https://help.gohighlevel.com/support/solutions/articles/48000982605-business-profile-settings)、[トップページ](https://help.gohighlevel.com/support/solutions/articles/48001153720-how-to-set-up-root-domain-subdomain-for-funnels-websites)、[メールの料金](https://help.gohighlevel.com/support/solutions/articles/48001220605-what-is-lc-email-)、[SMSと通話の料金](https://help.gohighlevel.com/support/solutions/articles/48001223556)、[コンタクトの書き出し](https://help.gohighlevel.com/support/solutions/articles/48001238482-contacts-export-as-csv-upgrade)、[Webサイトの書き出し](https://help.gohighlevel.com/support/solutions/articles/155000007342-can-highlevel-websites-be-exported-)、[解約後のデータ](https://help.gohighlevel.com/support/solutions/articles/155000004281-what-happen-s-to-your-data-when-you-cancel-your-highlevel-subscription-)。HighLevelとGoHighLevelは権利者の商標です。OpenFunnelとは関係ありません。
+HighLevelの公式ページを、2026年12月19日と24日に確認しました。[料金](https://www.gohighlevel.com/pricing)、[対応言語](https://help.gohighlevel.com/support/solutions/articles/155000004907-internationalization-for-client-portal-child-apps)、[決済ページの対応言語](https://help.gohighlevel.com/support/solutions/articles/48000982605-business-profile-settings)、[トップページ](https://help.gohighlevel.com/support/solutions/articles/48001153720-how-to-set-up-root-domain-subdomain-for-funnels-websites)、[小テスト](https://help.gohighlevel.com/support/solutions/articles/48001224429-how-to-create-assessments-quizzes-for-membership-courses)、[修了証](https://help.gohighlevel.com/support/solutions/articles/155000001236-issue-certificates-on-course-completion)、[レッスンの段階公開](https://help.gohighlevel.com/support/solutions/articles/155000006758-course-preview-and-drip-scheduling-improvements)、[在庫管理](https://help.gohighlevel.com/support/solutions/articles/155000003435-how-to-use-the-inventory-management-features-for-your-online-store-in-highlevel)、[送料](https://help.gohighlevel.com/support/solutions/articles/155000002428-how-to-configure-shipping-delivery-rates-in-ecommerce-stores)、[メールの料金](https://help.gohighlevel.com/support/solutions/articles/48001220605-what-is-lc-email-)、[SMSと通話の料金](https://help.gohighlevel.com/support/solutions/articles/48001223556)、[コンタクトの書き出し](https://help.gohighlevel.com/support/solutions/articles/48001238482-contacts-export-as-csv-upgrade)、[Webサイトの書き出し](https://help.gohighlevel.com/support/solutions/articles/155000007342-can-highlevel-websites-be-exported-)、[解約後のデータ](https://help.gohighlevel.com/support/solutions/articles/155000004281-what-happen-s-to-your-data-when-you-cancel-your-highlevel-subscription-)。HighLevelとGoHighLevelは権利者の商標です。OpenFunnelとは関係ありません。

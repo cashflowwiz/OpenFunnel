@@ -1,5 +1,5 @@
 ---
-source: f3f4fbcf1f
+source: 32e6d58490
 title: Alternativa k SamCartu, zdarma a open source | OpenFunnel
 h1: OpenFunnel vs. SamCart
 description: Srovnání OpenFunnelu a SamCartu: order bumpy, upselly a affiliate program s tarifem za 199 USD i bez něj, kdo posílá e-maily a jak přejít.
@@ -70,10 +70,12 @@ Podíl z prodejů si SamCart dnes nebere. Podle svých podmínek ale může kdyk
 
 - **PayPal** a v tarifu za 199 USD i další platební brány.
 - **Daň z prodeje** spočítanou a vybranou pro USA, Kanadu, Austrálii, Velkou Británii a Evropu.
+- **Skladové zásoby a poplatky za dopravu**, pokud něco posíláte poštou.
 - **A/B testy.**
 - **Odložené platby** přes Klarnu, Affirm nebo Afterpay.
 - **Cesty s upselly, které se mění podle košíku.** V OpenFunnelu se řídí odpovědí ano, nebo ne.
 - **Šablony stránek a AI, která píše s vámi.**
+- **Kvízy a postupné uvolňování lekcí.**
 - **Volba úvodní stránky.** V OpenFunnelu vaše doména zatím otevírá členskou sekci nebo její prodejní stránku.
 - **Pokladnu v jiných jazycích.** V OpenFunnelu je to, co zákazníci vidí kolem vašich textů, zatím v angličtině: přihlašovací stránka, pokladna, potvrzení o platbě a členská sekce.
 - **Tým, který může vaše podnikání přestěhovat**, v individuálním tarifu.
@@ -107,4 +109,4 @@ Ano, pokud je připojený jako Stripe. SamPay používá samostatný účet Stri
 
 ## Zdroje
 
-Oficiální stránky SamCartu, stav k 19. a 24. prosinci 2026: [ceník](https://www.samcart.com/pricing), [jazyky pokladny](https://help.samcart.com/support/solutions/articles/60000666591-language-settings), [úvodní stránka](https://help.samcart.com/support/solutions/articles/60000650306-custom-domains), [co je v jednotlivých tarifech](https://help.samcart.com/support/solutions/articles/60001525818-a-guide-to-samcart-s-updated-plans), [platební služby](https://help.samcart.com/support/solutions/articles/60001643791-payment-processors-on-samcart), [podmínky](https://www.samcart.com/terms-and-conditions), [export objednávek](https://help.samcart.com/support/solutions/articles/60000650286-export-orders) a [zrušení účtu](https://help.samcart.com/support/solutions/articles/60001119291-how-to-cancel-in-app). SamCart je ochranná známka svého vlastníka a OpenFunnel s ním není nijak spojený.
+Oficiální stránky SamCartu, stav k 19. a 24. prosinci 2026: [ceník](https://www.samcart.com/pricing), [jazyky pokladny](https://help.samcart.com/support/solutions/articles/60000666591-language-settings), [úvodní stránka](https://help.samcart.com/support/solutions/articles/60000650306-custom-domains), [kvízy](https://help.samcart.com/support/solutions/articles/60000699962-quizzes), [postupné uvolňování lekcí](https://help.samcart.com/support/solutions/articles/60000700008-scheduling-your-units-lessons-drip-content-), [skladové zásoby](https://help.samcart.com/support/solutions/articles/60001321449-inventory), [poplatky za dopravu](https://help.samcart.com/support/solutions/articles/60000648132-shipping-for-physical-products), [co je v jednotlivých tarifech](https://help.samcart.com/support/solutions/articles/60001525818-a-guide-to-samcart-s-updated-plans), [platební služby](https://help.samcart.com/support/solutions/articles/60001643791-payment-processors-on-samcart), [podmínky](https://www.samcart.com/terms-and-conditions), [export objednávek](https://help.samcart.com/support/solutions/articles/60000650286-export-orders) a [zrušení účtu](https://help.samcart.com/support/solutions/articles/60001119291-how-to-cancel-in-app). SamCart je ochranná známka svého vlastníka a OpenFunnel s ním není nijak spojený.

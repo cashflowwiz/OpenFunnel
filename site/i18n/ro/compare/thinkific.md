@@ -1,5 +1,5 @@
 ---
-source: bad3027b29
+source: c159ccb753
 title: Alternativă la Thinkific, gratuită și open source | OpenFunnel
 h1: OpenFunnel vs Thinkific
 description: OpenFunnel și Thinkific, față în față: planuri de la 109 $ pe lună, comisionul cu propriul cont Stripe, ce face mai bine fiecare și cum te muți.
@@ -73,6 +73,7 @@ Thinkific nu ia nimic din vânzările făcute prin serviciul lor de plăți. Cu 
 ## Ce ai pierde
 
 - **Quizurile și certificările** pe care cursanții le cumpără, le păstrează și le reînnoiesc.
+- **Lecții deblocate treptat**, de exemplu câte una pe săptămână.
 - **Comenzile de grup**, în care o firmă cumpără locuri și le gestionează.
 - **Lecțiile live** prin Zoom, cu evidența prezenței.
 - **Aplicația mobilă.**
@@ -110,4 +111,4 @@ Nu. Cu Thinkific Payments, banii din vânzări ajung de obicei la banca ta după
 
 ## Surse
 
-Paginile Thinkific, consultate pe 19 decembrie 2026: [ghidul planurilor](https://www.thinkific.com/blog/which-thinkific-plan-for-you/), cu prețuri și limite, [întrebări și răspunsuri](https://www.thinkific.com/faq/), [Thinkific Payments](https://www.thinkific.com/features/thinkific-payments/), [aplicația cu brandul tău](https://www.thinkific.com/features/branded-mobile/), [certificările plătite](https://www.thinkific.com/updates/november-2026-product-updates/) și [termenii](https://www.thinkific.com/terms-of-service/). Thinkific este o marcă a proprietarului său, iar OpenFunnel nu are nicio legătură cu ea.
+Paginile Thinkific, consultate pe 19 și 24 decembrie 2026: [ghidul planurilor](https://www.thinkific.com/blog/which-thinkific-plan-for-you/), cu prețuri și limite, [întrebări și răspunsuri](https://www.thinkific.com/faq/), [lecții deblocate treptat](https://support.thinkific.com/hc/en-us/articles/360030741033-Drip-Schedule), [Thinkific Payments](https://www.thinkific.com/features/thinkific-payments/), [aplicația cu brandul tău](https://www.thinkific.com/features/branded-mobile/), [certificările plătite](https://www.thinkific.com/updates/november-2026-product-updates/) și [termenii](https://www.thinkific.com/terms-of-service/). Thinkific este o marcă a proprietarului său, iar OpenFunnel nu are nicio legătură cu ea.

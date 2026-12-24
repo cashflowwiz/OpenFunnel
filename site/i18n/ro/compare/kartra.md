@@ -1,5 +1,5 @@
 ---
-source: 1362a88499
+source: 63930e0e0e
 title: Alternativă la Kartra, gratuită și open source | OpenFunnel
 h1: OpenFunnel vs Kartra
 description: OpenFunnel și Kartra, față în față: ce se întâmplă peste limita de contacte, ce începe abia de la 229 $ pe lună, unde câștigă fiecare și cum te muți.
@@ -73,8 +73,11 @@ Ca să cobori la loc, trebuie mai întâi să te încadrezi din nou în planul m
 - **Testele A/B**, pe până la patru versiuni ale unei pagini și pe emailuri.
 - **Calendarul de programări**, de la 119 $ pe lună.
 - **PayPal, Square, Braintree și Authorize.net.**
+- **Costurile de livrare**, dacă trimiți ceva prin curier.
 - **Helpdeskul, chestionarele și quizurile.**
+- **Certificatele și lecțiile deblocate treptat.**
 - **Sute de șabloane** și campanii gata de încărcat.
+- **Alegerea paginii principale.** În OpenFunnel, domeniul tău deschide deocamdată zona de membri sau pagina ei de vânzare.
 - **Ecranele în alte limbi.** În OpenFunnel, ce văd clienții în jurul textelor tale este deocamdată în engleză: pagina de conectare, checkoutul, confirmările de plată și zona de membri.
 - **Găzduirea**, inclusiv a videoclipurilor.
 
@@ -108,4 +111,4 @@ Nu îl mai poți deschide după ce se termină perioada plătită, iar Kartra nu
 
 ## Surse
 
-Paginile Kartra, consultate pe 19 și 24 decembrie 2026: [planuri și prețuri](https://kartra.com/plans-and-pricing/), [limbi](https://support.kartra.com/en/articles/15368867-set-your-account-language), [comisionul de 5%](https://support.kartra.com/en/articles/15368884-understand-essentials-transaction-fees), [automatizări de bază și avansate](https://support.kartra.com/en/articles/15368689-basic-vs-advanced-automation), [order bumpuri](https://support.kartra.com/en/articles/15368574-bump-offers-explained), [exportul contactelor](https://support.kartra.com/en/articles/15368627-exporting-contacts), [anularea sau pauza](https://support.kartra.com/en/articles/15368877-freeze-or-cancel-your-account) și [termenii](https://kartra.com/terms-conditions/). Kartra este o marcă a proprietarului său, iar OpenFunnel nu are nicio legătură cu ea.
+Paginile Kartra, consultate pe 19 și 24 decembrie 2026: [planuri și prețuri](https://kartra.com/plans-and-pricing/), [limbi](https://support.kartra.com/en/articles/15368867-set-your-account-language), [certificate](https://support.kartra.com/en/articles/15368808-reward-users-with-completion-certificates), [lecții deblocate treptat](https://support.kartra.com/en/articles/15368741-guide-progress-and-pacing-in-your-membership), [costuri de livrare](https://support.kartra.com/en/articles/15368549-overview-product-settings), [pagina principală](https://support.kartra.com/en/articles/15368910-set-up-domain-index-and-404-error-pages), [comisionul de 5%](https://support.kartra.com/en/articles/15368884-understand-essentials-transaction-fees), [automatizări de bază și avansate](https://support.kartra.com/en/articles/15368689-basic-vs-advanced-automation), [order bumpuri](https://support.kartra.com/en/articles/15368574-bump-offers-explained), [exportul contactelor](https://support.kartra.com/en/articles/15368627-exporting-contacts), [anularea sau pauza](https://support.kartra.com/en/articles/15368877-freeze-or-cancel-your-account) și [termenii](https://kartra.com/terms-conditions/). Kartra este o marcă a proprietarului său, iar OpenFunnel nu are nicio legătură cu ea.

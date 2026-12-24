@@ -1,5 +1,5 @@
 ---
-source: a4b0162d85
+source: 086d8c81ad
 title: بديل Kajabi مجاني ومفتوح المصدر | OpenFunnel
 h1: مقارنة بين OpenFunnel وKajabi
 description: مقارنة بين OpenFunnel وKajabi: الأسعار حسب عدد جهات الاتصال، والرسوم على مبيعاتك، وما يتفوق فيه كل منهما، وكيف تنقل دوراتك إلى استضافتك.
@@ -71,6 +71,7 @@ from: ابتداءً من 179 دولارًا شهريًا
 - **تطبيق الهاتف.** لدى Kajabi تطبيق لطلابك في كل الباقات، وتبيع تطبيقًا آخر بعلامتك التجارية.
 - **الكوتشينج**، بجلسات يحجزها العملاء من التقويم.
 - **غرف الفيديو المباشرة** داخل المجتمع، مع تسجيلها.
+- **الاختبارات القصيرة والشهادات والدروس التي تُفتح تدريجيًا.**
 - **اختبارات A/B**، للصفحات وللرسائل البريدية.
 - **الدفع عبر PayPal، وضريبة المبيعات** المحسوبة في صفحة الدفع.
 - **البودكاست والنشرات البريدية والمدونة.**
@@ -105,4 +106,4 @@ from: ابتداءً من 179 دولارًا شهريًا
 
 ## المصادر
 
-صفحات Kajabi نفسها، كما قرأناها يومي 19 و24 ديسمبر 2026: [الباقات والحدود والرسوم](https://help.kajabi.com/en/articles/18440112-kajabi-plans-and-pricing)، و[اللغات](https://help.kajabi.com/en/articles/17174356-change-a-site-language)، و[الإضافات](https://help.kajabi.com/en/articles/18440115-kajabi-paid-extras)، و[حدود جهات الاتصال](https://help.kajabi.com/en/articles/17175292-understand-contact-usage-limits)، و[الأتمتة في كل باقة](https://help.kajabi.com/en/articles/17175196-compare-automations-on-each-kajabi-plan)، و[تصدير جهات الاتصال](https://help.kajabi.com/en/articles/17175324-export-contacts)، و[الإلغاء](https://help.kajabi.com/en/articles/17174343-cancel-a-kajabi-subscription). واسم Kajabi علامة تجارية مملوكة لصاحبها، ولا صلة بينها وبين OpenFunnel.
+صفحات Kajabi نفسها، كما قرأناها يومي 19 و24 ديسمبر 2026: [الباقات والحدود والرسوم](https://help.kajabi.com/en/articles/18440112-kajabi-plans-and-pricing)، و[اللغات](https://help.kajabi.com/en/articles/17174356-change-a-site-language)، و[الاختبارات القصيرة](https://help.kajabi.com/en/articles/17175391-view-and-grade-assessment-results)، و[الشهادات](https://help.kajabi.com/en/articles/17174484-course-completion-certificates)، و[الدروس التي تُفتح تدريجيًا](https://help.kajabi.com/en/articles/17174546-schedule-and-drip-content-in-courses)، و[الإضافات](https://help.kajabi.com/en/articles/18440115-kajabi-paid-extras)، و[حدود جهات الاتصال](https://help.kajabi.com/en/articles/17175292-understand-contact-usage-limits)، و[الأتمتة في كل باقة](https://help.kajabi.com/en/articles/17175196-compare-automations-on-each-kajabi-plan)، و[تصدير جهات الاتصال](https://help.kajabi.com/en/articles/17175324-export-contacts)، و[الإلغاء](https://help.kajabi.com/en/articles/17174343-cancel-a-kajabi-subscription). واسم Kajabi علامة تجارية مملوكة لصاحبها، ولا صلة بينها وبين OpenFunnel.

@@ -1,5 +1,5 @@
 ---
-source: e24b04c27f
+source: a379f42add
 title: ThriveCart 替代品：免费、开源 | OpenFunnel
 h1: OpenFunnel 与 ThriveCart 对比
 description: OpenFunnel 与 ThriveCart 逐项对比：一次付 495 美元还是每月 47 美元、哪些功能要 Pro+、邮件由谁来发，以及怎么把客户搬过来。
@@ -70,6 +70,7 @@ ThriveCart 不从销售里抽成，但有几个选项要收费：销售税 0.35%
 - **一次买断的价格**。OpenFunnel 不要钱，但主机费每个月都要付。
 - **PayPal**，连同 Pay Later 和 Venmo，还有 Authorize.net。
 - **销售税和增值税（VAT）**，结账时自动算好。
+- **库存和运费设置**，需要寄东西的话会用到。
 - **A/B 测试**，会自动留下胜出的版本。
 - **测验、证书和按时间解锁的课时**。
 - **自动给联盟客打款**，通过 PayPal。
@@ -105,4 +106,4 @@ OpenFunnel 免费、开源。决定之前，先试试[演示漏斗](/f/launch-wo
 
 ## 资料来源
 
-ThriveCart 自己的页面，查阅于 2026 年 12 月 19 日和 24 日：[套餐与价格](https://support.thrivecart.com/help/what-are-the-current-plan-tiers-and-subscription-options/)、[语言](https://support.thrivecart.com/help/setting-your-carts-language/)、[自定义翻译](https://support.thrivecart.com/help/creating-your-own-custom-language-translations/)、[费用](https://thrivecart.com/company/processorfees/)、[加价购](https://support.thrivecart.com/help/multiple-bumps-setup/)、[邮件工具](https://support.thrivecart.com/help/connecting-an-autoresponder/)、[导出数据](https://support.thrivecart.com/help/exporting-data-from-thrivecart/)、[订阅](https://support.thrivecart.com/help/how-subscriptions-are-processed-within-thrivecart/)。ThriveCart 是其所有者的商标，OpenFunnel 与它没有关联。
+ThriveCart 自己的页面，查阅于 2026 年 12 月 19 日和 24 日：[套餐与价格](https://support.thrivecart.com/help/what-are-the-current-plan-tiers-and-subscription-options/)、[语言](https://support.thrivecart.com/help/setting-your-carts-language/)、[自定义翻译](https://support.thrivecart.com/help/creating-your-own-custom-language-translations/)、[库存](https://support.thrivecart.com/help/scarcity-marketing-quantity-limits/)、[运费](https://support.thrivecart.com/help/setting-your-physical-fulfilment-shipping-options/)、[费用](https://thrivecart.com/company/processorfees/)、[加价购](https://support.thrivecart.com/help/multiple-bumps-setup/)、[邮件工具](https://support.thrivecart.com/help/connecting-an-autoresponder/)、[导出数据](https://support.thrivecart.com/help/exporting-data-from-thrivecart/)、[订阅](https://support.thrivecart.com/help/how-subscriptions-are-processed-within-thrivecart/)。ThriveCart 是其所有者的商标，OpenFunnel 与它没有关联。

@@ -1,5 +1,5 @@
 ---
-source: e24b04c27f
+source: a379f42add
 title: Alternativă la ThriveCart, gratuită și open source | OpenFunnel
 h1: OpenFunnel vs ThriveCart
 description: OpenFunnel și ThriveCart, față în față: 495 $ o dată sau 47 $ pe lună, pentru ce îți trebuie Pro+, cine trimite emailurile și cum îți muți clienții.
@@ -70,6 +70,7 @@ ThriveCart nu ia nimic din vânzările tale, dar câteva opțiuni se plătesc: �
 - **Un preț plătit o singură dată.** OpenFunnel nu costă nimic, dar găzduirea se plătește în fiecare lună.
 - **PayPal**, cu Pay Later și Venmo, și Authorize.net.
 - **Taxa pe vânzări și TVA-ul** calculate în checkout.
+- **Stocul și costurile de livrare**, dacă trimiți ceva prin curier.
 - **Testele A/B** care păstrează singure varianta câștigătoare.
 - **Quizurile, certificatele și lecțiile deblocate treptat.**
 - **Afiliații plătiți automat** prin PayPal.
@@ -105,4 +106,4 @@ OpenFunnel este gratuit și open source. Înainte să te hotărăști, încearc�
 
 ## Surse
 
-Paginile ThriveCart, consultate pe 19 și 24 decembrie 2026: [planuri și prețuri](https://support.thrivecart.com/help/what-are-the-current-plan-tiers-and-subscription-options/), [limbi](https://support.thrivecart.com/help/setting-your-carts-language/), [traduceri proprii](https://support.thrivecart.com/help/creating-your-own-custom-language-translations/), [comisioane](https://thrivecart.com/company/processorfees/), [order bumpuri](https://support.thrivecart.com/help/multiple-bumps-setup/), [instrumente de email](https://support.thrivecart.com/help/connecting-an-autoresponder/), [exportul datelor](https://support.thrivecart.com/help/exporting-data-from-thrivecart/) și [abonamente](https://support.thrivecart.com/help/how-subscriptions-are-processed-within-thrivecart/). ThriveCart este o marcă a proprietarului său, iar OpenFunnel nu are nicio legătură cu ea.
+Paginile ThriveCart, consultate pe 19 și 24 decembrie 2026: [planuri și prețuri](https://support.thrivecart.com/help/what-are-the-current-plan-tiers-and-subscription-options/), [limbi](https://support.thrivecart.com/help/setting-your-carts-language/), [traduceri proprii](https://support.thrivecart.com/help/creating-your-own-custom-language-translations/), [stoc](https://support.thrivecart.com/help/scarcity-marketing-quantity-limits/), [costuri de livrare](https://support.thrivecart.com/help/setting-your-physical-fulfilment-shipping-options/), [comisioane](https://thrivecart.com/company/processorfees/), [order bumpuri](https://support.thrivecart.com/help/multiple-bumps-setup/), [instrumente de email](https://support.thrivecart.com/help/connecting-an-autoresponder/), [exportul datelor](https://support.thrivecart.com/help/exporting-data-from-thrivecart/) și [abonamente](https://support.thrivecart.com/help/how-subscriptions-are-processed-within-thrivecart/). ThriveCart este o marcă a proprietarului său, iar OpenFunnel nu are nicio legătură cu ea.

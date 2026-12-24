@@ -72,10 +72,12 @@ SamCart takes no share of your sales today. Its terms let it add a fee, at any t
 
 - **PayPal**, and other processors on the $199 plan.
 - **Sales tax** worked out and collected for the United States, Canada, Australia, the United Kingdom and Europe.
+- **Stock and shipping fees**, if you send something by post.
 - **A/B tests.**
 - **Pay later** with Klarna, Affirm or Afterpay.
 - **Upsell paths that change with the cart.** OpenFunnel's follow a yes or a no.
 - **Page templates and an AI that writes with you.**
+- **Quizzes, and lessons released over time.**
 - **Choosing your home page.** In OpenFunnel, your domain opens the members area or its sales page for now.
 - **The checkout in other languages.** In OpenFunnel, what your customers see around your own words is in English for now: the login page, the checkout, the receipts and the members area.
 - **A team that can move your business over**, on its custom plan.
@@ -109,4 +111,4 @@ Yes, if it's connected as Stripe. SamPay works with a separate Stripe account op
 
 ## Sources
 
-SamCart's own pages, read on December 19 and 24, 2026: [pricing](https://www.samcart.com/pricing), [languages at the checkout](https://help.samcart.com/support/solutions/articles/60000666591-language-settings), [home page](https://help.samcart.com/support/solutions/articles/60000650306-custom-domains), [what each plan includes](https://help.samcart.com/support/solutions/articles/60001525818-a-guide-to-samcart-s-updated-plans), [payment services](https://help.samcart.com/support/solutions/articles/60001643791-payment-processors-on-samcart), [terms](https://www.samcart.com/terms-and-conditions), [exporting orders](https://help.samcart.com/support/solutions/articles/60000650286-export-orders) and [closing an account](https://help.samcart.com/support/solutions/articles/60001119291-how-to-cancel-in-app). SamCart is a trademark of its owner, and OpenFunnel isn't connected to it.
+SamCart's own pages, read on December 19 and 24, 2026: [pricing](https://www.samcart.com/pricing), [languages at the checkout](https://help.samcart.com/support/solutions/articles/60000666591-language-settings), [home page](https://help.samcart.com/support/solutions/articles/60000650306-custom-domains), [quizzes](https://help.samcart.com/support/solutions/articles/60000699962-quizzes), [lessons released over time](https://help.samcart.com/support/solutions/articles/60000700008-scheduling-your-units-lessons-drip-content-), [stock](https://help.samcart.com/support/solutions/articles/60001321449-inventory), [shipping fees](https://help.samcart.com/support/solutions/articles/60000648132-shipping-for-physical-products), [what each plan includes](https://help.samcart.com/support/solutions/articles/60001525818-a-guide-to-samcart-s-updated-plans), [payment services](https://help.samcart.com/support/solutions/articles/60001643791-payment-processors-on-samcart), [terms](https://www.samcart.com/terms-and-conditions), [exporting orders](https://help.samcart.com/support/solutions/articles/60000650286-export-orders) and [closing an account](https://help.samcart.com/support/solutions/articles/60001119291-how-to-cancel-in-app). SamCart is a trademark of its owner, and OpenFunnel isn't connected to it.

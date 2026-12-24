@@ -1,5 +1,5 @@
 ---
-source: d10f802ec6
+source: cc4cdc324c
 title: Alternativă la Teachable, gratuită și open source | OpenFunnel
 h1: OpenFunnel vs Teachable
 description: OpenFunnel și Teachable, față în față: comisionul de 7,5%, limita de produse, cine îți plătește taxa pe vânzări, ce face mai bine fiecare și cum te muți.
@@ -71,7 +71,7 @@ Atenție la cursanții care nu plătesc. Școlile deschise începând cu 3 septe
 
 - **Calculul și plata taxelor.** Teachable calculează, încasează și plătește taxa pe vânzări în 30 de state americane, TVA-ul în Europa și în Marea Britanie și taxe asemănătoare în peste 20 de alte piețe. Cu OpenFunnel, asta este treaba ta sau a contabilului tău.
 - **Aplicațiile** pentru iPhone și Android, cu lecții care merg și offline.
-- **Quizurile și certificatele.**
+- **Quizurile, certificatele și lecțiile deblocate treptat.**
 - **Găzduirea videoclipurilor.** Ți-ar trebui o platformă precum Vimeo, Bunny Stream sau YouTube.
 - **Zoom și Calendly** conectate la lecții și la coaching.
 - **Ecranele în alte limbi.** În OpenFunnel, ce văd clienții în jurul textelor tale este deocamdată în engleză: pagina de conectare, checkoutul, confirmările de plată și zona de membri.
@@ -107,4 +107,4 @@ Da, câte unul pe rând, în afară de cele din produsele de coaching.
 
 ## Surse
 
-Paginile Teachable, consultate pe 19 și 24 decembrie 2026: [prețuri](https://www.teachable.com/pricing), [limbi](https://support.teachable.com/en/articles/11682512-how-do-i-translate-my-school), [limbile din checkout](https://support.teachable.com/en/articles/15646496-customize-your-checkout-page), [costuri de utilizare](https://www.teachable.com/legal/usage-fees), [comisioane de tranzacție](https://support.teachable.com/en/articles/15661316-understand-your-transaction-fees-and-bundles), [ce s-a schimbat cu Teachable Payments](https://support.teachable.com/en/articles/15646505-from-teachable-pay-to-teachable-payments-what-s-changing), [taxe](https://support.teachable.com/en/articles/15663382-how-teachable-handles-tax), [exportul școlii](https://support.teachable.com/en/articles/12053250-how-to-export-school-content-and-data) și [anularea](https://support.teachable.com/en/articles/11682421-cancel-your-paid-school-plan). Teachable este o marcă a proprietarului său, iar OpenFunnel nu are nicio legătură cu ea.
+Paginile Teachable, consultate pe 19 și 24 decembrie 2026: [prețuri](https://www.teachable.com/pricing), [limbi](https://support.teachable.com/en/articles/11682512-how-do-i-translate-my-school), [limbile din checkout](https://support.teachable.com/en/articles/15646496-customize-your-checkout-page), [lecții deblocate treptat](https://support.teachable.com/en/articles/11682465-drip-content), [costuri de utilizare](https://www.teachable.com/legal/usage-fees), [comisioane de tranzacție](https://support.teachable.com/en/articles/15661316-understand-your-transaction-fees-and-bundles), [ce s-a schimbat cu Teachable Payments](https://support.teachable.com/en/articles/15646505-from-teachable-pay-to-teachable-payments-what-s-changing), [taxe](https://support.teachable.com/en/articles/15663382-how-teachable-handles-tax), [exportul școlii](https://support.teachable.com/en/articles/12053250-how-to-export-school-content-and-data) și [anularea](https://support.teachable.com/en/articles/11682421-cancel-your-paid-school-plan). Teachable este o marcă a proprietarului său, iar OpenFunnel nu are nicio legătură cu ea.

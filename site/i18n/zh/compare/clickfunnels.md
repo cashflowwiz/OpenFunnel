@@ -1,5 +1,5 @@
 ---
-source: e1b9d46957
+source: 4980f66015
 title: ClickFunnels 替代品：免费、开源 | OpenFunnel
 h1: OpenFunnel 与 ClickFunnels 对比
 description: OpenFunnel 与 ClickFunnels 逐项对比：套餐与限制、哪些功能要 197 或 297 美元起、各自的强项，以及怎么把联系人搬过来。
@@ -72,9 +72,12 @@ OpenFunnel 这一列是运行它的成本：[ExtraOrbital](https://extraorbital.
 
 - **漏斗里的 A/B 测试**。
 - **预约功能**，和 Google Calendar 或 Outlook 相连。
+- **销售管道**，也就是把商机一列一列往前推的看板。
 - **PayPal，以及结账时算好的销售税**。
 - **弃单提醒**，在那边要自己做成自动化。
 - **现成漏斗、网络研讨会漏斗和博客**。
+- **证书，以及按时间解锁的课时**。
+- **库存和运费设置**，需要寄东西的话会用到。
 - **在一处管理几个品牌**。OpenFunnel 一个域名跑一个网站，第二个品牌就要再装一套。
 - **自选首页**。在 OpenFunnel 里，目前打开你的域名，看到的是会员区或它的销售页。
 - **其他语言的界面**。在 OpenFunnel 里，除了你自己写的内容，客户看到的目前都是英文：登录页、结账页、收据和会员区。
@@ -109,4 +112,4 @@ OpenFunnel 这一列是运行它的成本：[ExtraOrbital](https://extraorbital.
 
 ## 资料来源
 
-ClickFunnels 自己的页面，查阅于 2026 年 12 月 19 日和 24 日：[价格](https://www.clickfunnels.com/pricing)、[结账页](https://support.myclickfunnels.com/docs/checkout-enable-users-to-complete-their-purchase/)、[语言](https://support.myclickfunnels.com/docs/navigating-the-teams-dashboard/)、[首页](https://support.myclickfunnels.com/docs/setting-funnel-as-the-domain-default-page/)、[套餐与限制](https://support.myclickfunnels.com/docs/clickfunnels-pricing)、[联盟计划](https://support.myclickfunnels.com/docs/affiliate-center-create-your-affiliate-program-in-clickfunnels)、[收款](https://support.myclickfunnels.com/docs/accepting-payments-introduction-to-payments-ai)、[导出联系人](https://support.myclickfunnels.com/docs/contacts-how-to-export-contacts)、[取消账户](https://support.myclickfunnels.com/docs/billing-cancel-a-clickfunnels-account)。ClickFunnels 是其所有者的商标，OpenFunnel 与它没有关联。
+ClickFunnels 自己的页面，查阅于 2026 年 12 月 19 日和 24 日：[价格](https://www.clickfunnels.com/pricing)、[结账页](https://support.myclickfunnels.com/docs/checkout-enable-users-to-complete-their-purchase/)、[语言](https://support.myclickfunnels.com/docs/navigating-the-teams-dashboard/)、[首页](https://support.myclickfunnels.com/docs/setting-funnel-as-the-domain-default-page/)、[销售管道](https://support.myclickfunnels.com/docs/how-to-create-and-manage-pipelines/)、[证书](https://support.myclickfunnels.com/docs/how-to-enable-and-manage-course-completion-certificates/)、[按时间解锁的课时](https://support.myclickfunnels.com/docs/courses-module-settings/)、[库存](https://support.myclickfunnels.com/docs/inventory/)、[运费](https://support.myclickfunnels.com/docs/shipping-shipping-overview/)、[套餐与限制](https://support.myclickfunnels.com/docs/clickfunnels-pricing)、[联盟计划](https://support.myclickfunnels.com/docs/affiliate-center-create-your-affiliate-program-in-clickfunnels)、[收款](https://support.myclickfunnels.com/docs/accepting-payments-introduction-to-payments-ai)、[导出联系人](https://support.myclickfunnels.com/docs/contacts-how-to-export-contacts)、[取消账户](https://support.myclickfunnels.com/docs/billing-cancel-a-clickfunnels-account)。ClickFunnels 是其所有者的商标，OpenFunnel 与它没有关联。

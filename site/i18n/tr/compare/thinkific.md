@@ -1,5 +1,5 @@
 ---
-source: bad3027b29
+source: c159ccb753
 title: Thinkific alternatifi: ücretsiz, açık kaynak | OpenFunnel
 h1: OpenFunnel ve Thinkific karşılaştırması
 description: OpenFunnel ve Thinkific yan yana: ayda 109 $'dan başlayan paketler, kendi Stripe hesabınızdaki kesinti, hangisi neyi daha iyi yapıyor, nasıl geçersiniz.
@@ -73,6 +73,7 @@ Thinkific, kendi ödeme servisiyle yapılan satışlardan bir şey almıyor. Ken
 ## Kaybedecekleriniz
 
 - **Quizler ve sertifika programları**; öğrenciler bu sertifikaları satın alıyor, saklıyor ve yeniliyor.
+- **Zamana yayılan dersler**, örneğin her hafta yeni bir ders.
 - **Grup siparişleri**: bir şirket kontenjan satın alıp kendisi yönetiyor.
 - **Canlı dersler**, Zoom üzerinden ve katılım takibiyle.
 - **Mobil uygulama.**
@@ -110,4 +111,4 @@ Hayır. Thinkific Payments ile satışların parası genellikle iki ya da üç i
 
 ## Kaynaklar
 
-Thinkific'in kendi sayfaları, erişim tarihi 19 Aralık 2026: fiyatlar ve sınırlarla birlikte [paket rehberi](https://www.thinkific.com/blog/which-thinkific-plan-for-you/), [sık sorulan sorular](https://www.thinkific.com/faq/), [Thinkific Payments](https://www.thinkific.com/features/thinkific-payments/), [markalı uygulama](https://www.thinkific.com/features/branded-mobile/), [ücretli sertifika programları](https://www.thinkific.com/updates/november-2026-product-updates/) ve [koşullar](https://www.thinkific.com/terms-of-service/). Thinkific, sahibinin ticari markasıdır; OpenFunnel'ın onunla bir bağlantısı yoktur.
+Thinkific'in kendi sayfaları, erişim tarihleri 19 ve 24 Aralık 2026: fiyatlar ve sınırlarla birlikte [paket rehberi](https://www.thinkific.com/blog/which-thinkific-plan-for-you/), [sık sorulan sorular](https://www.thinkific.com/faq/), [zamana yayılan dersler](https://support.thinkific.com/hc/en-us/articles/360030741033-Drip-Schedule), [Thinkific Payments](https://www.thinkific.com/features/thinkific-payments/), [markalı uygulama](https://www.thinkific.com/features/branded-mobile/), [ücretli sertifika programları](https://www.thinkific.com/updates/november-2026-product-updates/) ve [koşullar](https://www.thinkific.com/terms-of-service/). Thinkific, sahibinin ticari markasıdır; OpenFunnel'ın onunla bir bağlantısı yoktur.

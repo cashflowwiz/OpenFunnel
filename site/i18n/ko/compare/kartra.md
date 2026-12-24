@@ -1,5 +1,5 @@
 ---
-source: 1362a88499
+source: 63930e0e0e
 title: Kartra 대안, 무료 오픈소스 | OpenFunnel
 h1: OpenFunnel vs Kartra 비교
 description: OpenFunnel과 Kartra를 나란히 비교합니다. 연락처 한도를 넘으면 생기는 일, 월 229달러부터 열리는 기능, 각각의 강점, 옮기는 방법까지.
@@ -73,8 +73,11 @@ Kartra를 연간으로 결제하면 월 52달러, 99달러, 189달러, 429달러
 - **A/B 테스트**: 한 페이지를 네 가지 버전까지 비교할 수 있고, 이메일에서도 됩니다.
 - **예약 캘린더**: 월 119달러부터 쓸 수 있습니다.
 - **PayPal, Square, Braintree, Authorize.net**
+- **배송비 설정**: 배송하는 상품이 있을 때 필요합니다.
 - **헬프데스크, 설문, 퀴즈**
+- **수료증, 시간차로 공개되는 수업**
 - **수백 개의 템플릿**, 그리고 불러오기만 하면 되는 캠페인
+- **첫 화면 직접 고르기**: OpenFunnel에서는 아직 내 도메인을 열면 회원 전용 공간이나 그 판매 페이지가 나옵니다.
 - **다른 언어로 된 화면**: OpenFunnel에서 고객이 보는 화면은 내가 쓴 글을 빼면 아직 영어입니다. 로그인 페이지, 결제 페이지, 영수증, 회원 전용 공간이 그렇습니다.
 - **호스팅**, 영상 호스팅도 포함
 
@@ -108,4 +111,4 @@ Kartra를 연간으로 결제하면 월 52달러, 99달러, 189달러, 429달러
 
 ## 출처
 
-2026년 12월 19일과 24일에 확인한 Kartra의 공식 페이지입니다: [요금제와 가격](https://kartra.com/plans-and-pricing/), [지원 언어](https://support.kartra.com/en/articles/15368867-set-your-account-language), [5% 수수료](https://support.kartra.com/en/articles/15368884-understand-essentials-transaction-fees), [기본 자동화와 고급 자동화](https://support.kartra.com/en/articles/15368689-basic-vs-advanced-automation), [오더범프](https://support.kartra.com/en/articles/15368574-bump-offers-explained), [연락처 내보내기](https://support.kartra.com/en/articles/15368627-exporting-contacts), [해지와 일시 정지](https://support.kartra.com/en/articles/15368877-freeze-or-cancel-your-account), [약관](https://kartra.com/terms-conditions/). Kartra는 해당 소유자의 상표이며, OpenFunnel과는 관련이 없습니다.
+2026년 12월 19일과 24일에 확인한 Kartra의 공식 페이지입니다: [요금제와 가격](https://kartra.com/plans-and-pricing/), [지원 언어](https://support.kartra.com/en/articles/15368867-set-your-account-language), [수료증](https://support.kartra.com/en/articles/15368808-reward-users-with-completion-certificates), [시간차로 공개되는 수업](https://support.kartra.com/en/articles/15368741-guide-progress-and-pacing-in-your-membership), [배송비](https://support.kartra.com/en/articles/15368549-overview-product-settings), [첫 화면](https://support.kartra.com/en/articles/15368910-set-up-domain-index-and-404-error-pages), [5% 수수료](https://support.kartra.com/en/articles/15368884-understand-essentials-transaction-fees), [기본 자동화와 고급 자동화](https://support.kartra.com/en/articles/15368689-basic-vs-advanced-automation), [오더범프](https://support.kartra.com/en/articles/15368574-bump-offers-explained), [연락처 내보내기](https://support.kartra.com/en/articles/15368627-exporting-contacts), [해지와 일시 정지](https://support.kartra.com/en/articles/15368877-freeze-or-cancel-your-account), [약관](https://kartra.com/terms-conditions/). Kartra는 해당 소유자의 상표이며, OpenFunnel과는 관련이 없습니다.

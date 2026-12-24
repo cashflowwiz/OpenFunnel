@@ -1,5 +1,5 @@
 ---
-source: 084c8c7a7f
+source: 5c83999d0a
 title: بديل GoHighLevel مجاني ومفتوح المصدر | OpenFunnel
 h1: مقارنة بين OpenFunnel وGoHighLevel
 description: مقارنة بين OpenFunnel وGoHighLevel: نشاط تجاري واحد أم عملاء كثيرون، والتكلفة الحقيقية مع الرسائل البريدية والنصية، وأين يتفوق كل منهما، وكيف تنتقل.
@@ -74,7 +74,9 @@ from: ابتداءً من 97 دولارًا شهريًا، إضافة إلى ا�
 - **التقويمات، ومراحل الصفقات** حيث تنتقل الصفقة من مرحلة إلى التالية.
 - **وكلاء الذكاء الاصطناعي** الذين يردّون على المحادثات والمكالمات.
 - **الندوات الإلكترونية واختبارات A/B.**
+- **الاختبارات القصيرة والشهادات والدروس التي تُفتح تدريجيًا.**
 - **الدفع عبر PayPal وبوابات أخرى، والضريبة** المحسوبة في صفحة الدفع.
+- **المخزون ورسوم الشحن**، إن كنت تشحن شيئًا إلى المشتري.
 - **اختيار صفحتك الرئيسية.** في OpenFunnel، يفتح نطاقك في الوقت الحالي منطقة الأعضاء أو صفحة البيع الخاصة بها.
 - **واجهة بلغات أخرى.** في OpenFunnel، ما يراه عملاؤك حول نصوصك بالإنجليزية في الوقت الحالي: صفحة تسجيل الدخول، وصفحة الدفع، والإيصالات، ومنطقة الأعضاء.
 - **الدعم عبر المحادثة والهاتف**، من أول باقة.
@@ -108,4 +110,4 @@ from: ابتداءً من 97 دولارًا شهريًا، إضافة إلى ا�
 
 ## المصادر
 
-صفحات HighLevel نفسها، كما قرأناها يومي 19 و24 ديسمبر 2026: [الأسعار](https://www.gohighlevel.com/pricing)، و[اللغات](https://help.gohighlevel.com/support/solutions/articles/155000004907-internationalization-for-client-portal-child-apps)، و[لغات صفحة الدفع](https://help.gohighlevel.com/support/solutions/articles/48000982605-business-profile-settings)، و[الصفحة الرئيسية](https://help.gohighlevel.com/support/solutions/articles/48001153720-how-to-set-up-root-domain-subdomain-for-funnels-websites)، و[سعر الرسائل البريدية](https://help.gohighlevel.com/support/solutions/articles/48001220605-what-is-lc-email-)، و[سعر الرسائل النصية والمكالمات](https://help.gohighlevel.com/support/solutions/articles/48001223556)، و[تصدير جهات الاتصال](https://help.gohighlevel.com/support/solutions/articles/48001238482-contacts-export-as-csv-upgrade)، و[تصدير المواقع](https://help.gohighlevel.com/support/solutions/articles/155000007342-can-highlevel-websites-be-exported-)، و[البيانات بعد الإلغاء](https://help.gohighlevel.com/support/solutions/articles/155000004281-what-happen-s-to-your-data-when-you-cancel-your-highlevel-subscription-). والاسمان HighLevel وGoHighLevel علامتان تجاريتان مملوكتان لصاحبهما، ولا صلة بينهما وبين OpenFunnel.
+صفحات HighLevel نفسها، كما قرأناها يومي 19 و24 ديسمبر 2026: [الأسعار](https://www.gohighlevel.com/pricing)، و[اللغات](https://help.gohighlevel.com/support/solutions/articles/155000004907-internationalization-for-client-portal-child-apps)، و[لغات صفحة الدفع](https://help.gohighlevel.com/support/solutions/articles/48000982605-business-profile-settings)، و[الصفحة الرئيسية](https://help.gohighlevel.com/support/solutions/articles/48001153720-how-to-set-up-root-domain-subdomain-for-funnels-websites)، و[الاختبارات القصيرة](https://help.gohighlevel.com/support/solutions/articles/48001224429-how-to-create-assessments-quizzes-for-membership-courses)، و[الشهادات](https://help.gohighlevel.com/support/solutions/articles/155000001236-issue-certificates-on-course-completion)، و[الدروس التي تُفتح تدريجيًا](https://help.gohighlevel.com/support/solutions/articles/155000006758-course-preview-and-drip-scheduling-improvements)، و[المخزون](https://help.gohighlevel.com/support/solutions/articles/155000003435-how-to-use-the-inventory-management-features-for-your-online-store-in-highlevel)، و[رسوم الشحن](https://help.gohighlevel.com/support/solutions/articles/155000002428-how-to-configure-shipping-delivery-rates-in-ecommerce-stores)، و[سعر الرسائل البريدية](https://help.gohighlevel.com/support/solutions/articles/48001220605-what-is-lc-email-)، و[سعر الرسائل النصية والمكالمات](https://help.gohighlevel.com/support/solutions/articles/48001223556)، و[تصدير جهات الاتصال](https://help.gohighlevel.com/support/solutions/articles/48001238482-contacts-export-as-csv-upgrade)، و[تصدير المواقع](https://help.gohighlevel.com/support/solutions/articles/155000007342-can-highlevel-websites-be-exported-)، و[البيانات بعد الإلغاء](https://help.gohighlevel.com/support/solutions/articles/155000004281-what-happen-s-to-your-data-when-you-cancel-your-highlevel-subscription-). والاسمان HighLevel وGoHighLevel علامتان تجاريتان مملوكتان لصاحبهما، ولا صلة بينهما وبين OpenFunnel.

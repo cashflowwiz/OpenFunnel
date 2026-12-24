@@ -1,5 +1,5 @@
 ---
-source: bad3027b29
+source: c159ccb753
 title: Thinkific का मुफ़्त ओपन सोर्स विकल्प | OpenFunnel
 h1: OpenFunnel vs Thinkific
 description: OpenFunnel और Thinkific आमने-सामने: $109 महीने से शुरू होने वाले प्लान, अपने Stripe अकाउंट पर लगने वाली फ़ीस, कौन किस काम में बेहतर है, और शिफ़्ट कैसे करें।
@@ -73,6 +73,7 @@ Thinkific अपनी पेमेंट सर्विस से हुई �
 ## क्या छूट जाएगा
 
 - **क्विज़, और सर्टिफ़िकेशन**, जिन्हें स्टूडेंट खरीदते हैं, अपने पास रखते हैं और रिन्यू कराते हैं।
+- **धीरे-धीरे खुलने वाले लेसन**, यानी ड्रिप, जैसे एक लेसन के एक हफ़्ते बाद दूसरा।
 - **ग्रुप ऑर्डर**, जिनमें कंपनी सीटें खरीदती है और उन्हें खुद संभालती है।
 - Zoom पर **लाइव लेसन**, अटेंडेंस के साथ।
 - **मोबाइल ऐप।**
@@ -110,4 +111,4 @@ Thinkific Payments के साथ नहीं। अपना Stripe या P
 
 ## स्रोत
 
-Thinkific के अपने पेज, जो 19 दिसंबर 2026 को देखे गए: [प्लान की उसकी गाइड](https://www.thinkific.com/blog/which-thinkific-plan-for-you/), जिसमें कीमतें और लिमिट हैं, [उसके सवाल जवाब](https://www.thinkific.com/faq/), [Thinkific Payments](https://www.thinkific.com/features/thinkific-payments/), [आपके ब्रांड वाला ऐप](https://www.thinkific.com/features/branded-mobile/), [उसके पेड सर्टिफ़िकेशन](https://www.thinkific.com/updates/november-2026-product-updates/) और [उसकी शर्तें](https://www.thinkific.com/terms-of-service/)। Thinkific अपने मालिक का ट्रेडमार्क है, और OpenFunnel का उससे कोई संबंध नहीं है।
+Thinkific के अपने पेज, जो 19 और 24 दिसंबर 2026 को देखे गए: [प्लान की उसकी गाइड](https://www.thinkific.com/blog/which-thinkific-plan-for-you/), जिसमें कीमतें और लिमिट हैं, [उसके सवाल जवाब](https://www.thinkific.com/faq/), [धीरे-धीरे खुलने वाले लेसन](https://support.thinkific.com/hc/en-us/articles/360030741033-Drip-Schedule), [Thinkific Payments](https://www.thinkific.com/features/thinkific-payments/), [आपके ब्रांड वाला ऐप](https://www.thinkific.com/features/branded-mobile/), [उसके पेड सर्टिफ़िकेशन](https://www.thinkific.com/updates/november-2026-product-updates/) और [उसकी शर्तें](https://www.thinkific.com/terms-of-service/)। Thinkific अपने मालिक का ट्रेडमार्क है, और OpenFunnel का उससे कोई संबंध नहीं है।

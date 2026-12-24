@@ -1,5 +1,5 @@
 ---
-source: e24b04c27f
+source: a379f42add
 title: Phần mềm thay thế ThriveCart miễn phí, mã nguồn mở | OpenFunnel
 h1: So sánh OpenFunnel và ThriveCart
 description: OpenFunnel và ThriveCart đặt cạnh nhau: 495 USD một lần hay 47 USD mỗi tháng, những gì cần gói Pro+, bên nào lo gửi email, và cách chuyển khách hàng của bạn sang.
@@ -70,6 +70,7 @@ ThriveCart không lấy phần trăm doanh thu của bạn, nhưng vài tùy ch�
 - **Một mức giá chỉ trả một lần.** OpenFunnel không tốn tiền, nhưng tiền hosting thì tháng nào cũng phải trả.
 - **PayPal**, kèm Pay Later và Venmo, và Authorize.net.
 - **Thuế bán hàng và VAT** tính ngay ở trang thanh toán.
+- **Tồn kho và phí vận chuyển**, nếu bạn gửi hàng qua bưu điện.
 - **A/B test** tự giữ lại phiên bản thắng.
 - **Bài trắc nghiệm, chứng chỉ và bài học mở dần theo thời gian.**
 - **Cộng tác viên được trả tiền tự động** qua PayPal.
@@ -105,4 +106,4 @@ OpenFunnel miễn phí và là mã nguồn mở. Hãy thử [phễu demo](/f/lau
 
 ## Nguồn tham khảo
 
-Trang của chính ThriveCart, truy cập ngày 19 và 24/12/2026: [các gói và giá](https://support.thrivecart.com/help/what-are-the-current-plan-tiers-and-subscription-options/), [ngôn ngữ](https://support.thrivecart.com/help/setting-your-carts-language/), [bản dịch tự làm](https://support.thrivecart.com/help/creating-your-own-custom-language-translations/), [phí](https://thrivecart.com/company/processorfees/), [order bump](https://support.thrivecart.com/help/multiple-bumps-setup/), [công cụ email](https://support.thrivecart.com/help/connecting-an-autoresponder/), [xuất dữ liệu](https://support.thrivecart.com/help/exporting-data-from-thrivecart/) và [thuê bao](https://support.thrivecart.com/help/how-subscriptions-are-processed-within-thrivecart/). ThriveCart là nhãn hiệu của chủ sở hữu tương ứng, và OpenFunnel không liên quan gì đến họ.
+Trang của chính ThriveCart, truy cập ngày 19 và 24/12/2026: [các gói và giá](https://support.thrivecart.com/help/what-are-the-current-plan-tiers-and-subscription-options/), [ngôn ngữ](https://support.thrivecart.com/help/setting-your-carts-language/), [bản dịch tự làm](https://support.thrivecart.com/help/creating-your-own-custom-language-translations/), [tồn kho](https://support.thrivecart.com/help/scarcity-marketing-quantity-limits/), [phí vận chuyển](https://support.thrivecart.com/help/setting-your-physical-fulfilment-shipping-options/), [phí](https://thrivecart.com/company/processorfees/), [order bump](https://support.thrivecart.com/help/multiple-bumps-setup/), [công cụ email](https://support.thrivecart.com/help/connecting-an-autoresponder/), [xuất dữ liệu](https://support.thrivecart.com/help/exporting-data-from-thrivecart/) và [thuê bao](https://support.thrivecart.com/help/how-subscriptions-are-processed-within-thrivecart/). ThriveCart là nhãn hiệu của chủ sở hữu tương ứng, và OpenFunnel không liên quan gì đến họ.

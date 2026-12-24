@@ -1,5 +1,5 @@
 ---
-source: e1b9d46957
+source: 4980f66015
 title: Alternatief voor ClickFunnels, gratis en open source | OpenFunnel
 h1: OpenFunnel vs ClickFunnels
 description: OpenFunnel en ClickFunnels naast elkaar: pakketten en limieten, wat pas bij $ 197 of $ 297 begint, wie waar beter in is en hoe je je contacten overzet.
@@ -72,9 +72,12 @@ Geen van beide houdt iets in op je verkopen. De eigen betaaldienst van ClickFunn
 
 - **A/B-tests** binnen je funnels.
 - **Afspraken**, gekoppeld aan Google Agenda of Outlook.
+- **Salespipelines**, met deals die van de ene kolom naar de volgende schuiven.
 - **PayPal, en omzetbelasting** die in de checkout wordt berekend.
 - **Herinneringen bij een verlaten winkelwagen**, die je daar als automatisering bouwt.
 - **Kant-en-klare funnels, webinarfunnels en een blog.**
+- **Certificaten, en lessen die geleidelijk vrijkomen.**
+- **Voorraad en verzendkosten**, als je iets met de post verstuurt.
 - **Meerdere merken op één plek.** OpenFunnel draait één site op één domein, dus voor een tweede merk heb je een tweede installatie nodig.
 - **Je homepage kiezen.** In OpenFunnel opent je domein voorlopig de ledenomgeving of de salespagina daarvan.
 - **Schermen in andere talen.** In OpenFunnel is wat je klanten rond je eigen teksten zien voorlopig in het Engels: de inlogpagina, de checkout, de betaalbewijzen en de ledenomgeving.
@@ -109,4 +112,4 @@ Het kan minder, dus je hoeft ook minder te leren. ClickFunnels heeft meer templa
 
 ## Bronnen
 
-De eigen pagina's van ClickFunnels, bekeken op 19 en 24 december 2026: [prijzen](https://www.clickfunnels.com/pricing), [checkout](https://support.myclickfunnels.com/docs/checkout-enable-users-to-complete-their-purchase/), [talen](https://support.myclickfunnels.com/docs/navigating-the-teams-dashboard/), [homepage](https://support.myclickfunnels.com/docs/setting-funnel-as-the-domain-default-page/), [pakketten en limieten](https://support.myclickfunnels.com/docs/clickfunnels-pricing), [affiliateprogramma](https://support.myclickfunnels.com/docs/affiliate-center-create-your-affiliate-program-in-clickfunnels), [betalingen](https://support.myclickfunnels.com/docs/accepting-payments-introduction-to-payments-ai), [contacten exporteren](https://support.myclickfunnels.com/docs/contacts-how-to-export-contacts) en [opzeggen](https://support.myclickfunnels.com/docs/billing-cancel-a-clickfunnels-account). ClickFunnels is een merk van de rechthebbende, en OpenFunnel heeft er geen banden mee.
+De eigen pagina's van ClickFunnels, bekeken op 19 en 24 december 2026: [prijzen](https://www.clickfunnels.com/pricing), [checkout](https://support.myclickfunnels.com/docs/checkout-enable-users-to-complete-their-purchase/), [talen](https://support.myclickfunnels.com/docs/navigating-the-teams-dashboard/), [homepage](https://support.myclickfunnels.com/docs/setting-funnel-as-the-domain-default-page/), [salespipelines](https://support.myclickfunnels.com/docs/how-to-create-and-manage-pipelines/), [certificaten](https://support.myclickfunnels.com/docs/how-to-enable-and-manage-course-completion-certificates/), [lessen die geleidelijk vrijkomen](https://support.myclickfunnels.com/docs/courses-module-settings/), [voorraad](https://support.myclickfunnels.com/docs/inventory/), [verzendkosten](https://support.myclickfunnels.com/docs/shipping-shipping-overview/), [pakketten en limieten](https://support.myclickfunnels.com/docs/clickfunnels-pricing), [affiliateprogramma](https://support.myclickfunnels.com/docs/affiliate-center-create-your-affiliate-program-in-clickfunnels), [betalingen](https://support.myclickfunnels.com/docs/accepting-payments-introduction-to-payments-ai), [contacten exporteren](https://support.myclickfunnels.com/docs/contacts-how-to-export-contacts) en [opzeggen](https://support.myclickfunnels.com/docs/billing-cancel-a-clickfunnels-account). ClickFunnels is een merk van de rechthebbende, en OpenFunnel heeft er geen banden mee.

@@ -1,5 +1,5 @@
 ---
-source: a4b0162d85
+source: 086d8c81ad
 title: Phần mềm thay thế Kajabi miễn phí, mã nguồn mở | OpenFunnel
 h1: So sánh OpenFunnel và Kajabi
 description: OpenFunnel và Kajabi đặt cạnh nhau: giá theo số liên hệ, phí trên doanh thu, mỗi bên mạnh ở đâu, và cách chuyển khóa học của bạn sang.
@@ -71,6 +71,7 @@ Kajabi không lấy phần trăm doanh thu của bạn. Với Kajabi Payments, d
 - **Ứng dụng di động.** Kajabi có ứng dụng cho học viên ở mọi gói, và có bán ứng dụng mang thương hiệu của riêng bạn.
 - **Coaching**, với các buổi hẹn do khách tự đặt trên lịch.
 - **Phòng video trực tiếp** trong cộng đồng, có ghi hình lại.
+- **Bài trắc nghiệm, chứng chỉ và bài học mở dần theo thời gian.**
 - **A/B test**, cho cả trang và email.
 - **PayPal, và thuế bán hàng** tính ngay ở trang thanh toán.
 - **Podcast, bản tin và blog.**
@@ -105,4 +106,4 @@ Chỉ khi bạn còn trả tiền cho Kajabi. OpenFunnel không lưu trữ video
 
 ## Nguồn tham khảo
 
-Trang của chính Kajabi, truy cập ngày 19 và 24/12/2026: [các gói, giới hạn và phí](https://help.kajabi.com/en/articles/18440112-kajabi-plans-and-pricing), [ngôn ngữ](https://help.kajabi.com/en/articles/17174356-change-a-site-language), [phần mua thêm](https://help.kajabi.com/en/articles/18440115-kajabi-paid-extras), [giới hạn liên hệ](https://help.kajabi.com/en/articles/17175292-understand-contact-usage-limits), [kịch bản tự động theo từng gói](https://help.kajabi.com/en/articles/17175196-compare-automations-on-each-kajabi-plan), [xuất danh sách liên hệ](https://help.kajabi.com/en/articles/17175324-export-contacts) và [hủy gói](https://help.kajabi.com/en/articles/17174343-cancel-a-kajabi-subscription). Kajabi là nhãn hiệu của chủ sở hữu tương ứng, và OpenFunnel không liên quan gì đến họ.
+Trang của chính Kajabi, truy cập ngày 19 và 24/12/2026: [các gói, giới hạn và phí](https://help.kajabi.com/en/articles/18440112-kajabi-plans-and-pricing), [ngôn ngữ](https://help.kajabi.com/en/articles/17174356-change-a-site-language), [bài trắc nghiệm](https://help.kajabi.com/en/articles/17175391-view-and-grade-assessment-results), [chứng chỉ](https://help.kajabi.com/en/articles/17174484-course-completion-certificates), [bài học mở dần theo thời gian](https://help.kajabi.com/en/articles/17174546-schedule-and-drip-content-in-courses), [phần mua thêm](https://help.kajabi.com/en/articles/18440115-kajabi-paid-extras), [giới hạn liên hệ](https://help.kajabi.com/en/articles/17175292-understand-contact-usage-limits), [kịch bản tự động theo từng gói](https://help.kajabi.com/en/articles/17175196-compare-automations-on-each-kajabi-plan), [xuất danh sách liên hệ](https://help.kajabi.com/en/articles/17175324-export-contacts) và [hủy gói](https://help.kajabi.com/en/articles/17174343-cancel-a-kajabi-subscription). Kajabi là nhãn hiệu của chủ sở hữu tương ứng, và OpenFunnel không liên quan gì đến họ.

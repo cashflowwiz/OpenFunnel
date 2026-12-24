@@ -1,5 +1,5 @@
 ---
-source: d10f802ec6
+source: cc4cdc324c
 title: Teachable 替代品：免费、开源 | OpenFunnel
 h1: OpenFunnel 与 Teachable 对比
 description: OpenFunnel 与 Teachable 逐项对比：7.5% 的抽成、产品数量的限制、销售税由谁来缴、各自的强项，以及怎么搬家。
@@ -71,7 +71,7 @@ OpenFunnel 这一列是运行它的成本：[ExtraOrbital](https://extraorbital.
 
 - **有人替你办税**。Teachable 会计算并代收代缴美国 30 个州的销售税、欧洲和英国的增值税（VAT），以及另外 20 多个市场的类似税费。用 OpenFunnel，这些要你或你的会计来做。
 - **手机 App**，iPhone 和 Android 都有，课时可以离线看。
-- **测验和证书**。
+- **测验、证书和按时间解锁的课时**。
 - **视频托管**。你得另找一个平台，比如 Vimeo、Bunny Stream 或 YouTube。
 - **Zoom 和 Calendly**，可以接到课时和教练服务上。
 - **其他语言的界面**。在 OpenFunnel 里，除了你自己写的内容，客户看到的目前都是英文：登录页、结账页、收据和会员区。
@@ -107,4 +107,4 @@ OpenFunnel 就是一个，是给面向大众卖课的人做的。如果是中小
 
 ## 资料来源
 
-Teachable 自己的页面，查阅于 2026 年 12 月 19 日和 24 日：[价格](https://www.teachable.com/pricing)、[语言](https://support.teachable.com/en/articles/11682512-how-do-i-translate-my-school)、[结账页的语言](https://support.teachable.com/en/articles/15646496-customize-your-checkout-page)、[用量费](https://www.teachable.com/legal/usage-fees)、[交易费用](https://support.teachable.com/en/articles/15661316-understand-your-transaction-fees-and-bundles)、[改用 Teachable Payments 后的变化](https://support.teachable.com/en/articles/15646505-from-teachable-pay-to-teachable-payments-what-s-changing)、[税务](https://support.teachable.com/en/articles/15663382-how-teachable-handles-tax)、[导出学校数据](https://support.teachable.com/en/articles/12053250-how-to-export-school-content-and-data)、[取消套餐](https://support.teachable.com/en/articles/11682421-cancel-your-paid-school-plan)。Teachable 是其所有者的商标，OpenFunnel 与它没有关联。
+Teachable 自己的页面，查阅于 2026 年 12 月 19 日和 24 日：[价格](https://www.teachable.com/pricing)、[语言](https://support.teachable.com/en/articles/11682512-how-do-i-translate-my-school)、[结账页的语言](https://support.teachable.com/en/articles/15646496-customize-your-checkout-page)、[按时间解锁的课时](https://support.teachable.com/en/articles/11682465-drip-content)、[用量费](https://www.teachable.com/legal/usage-fees)、[交易费用](https://support.teachable.com/en/articles/15661316-understand-your-transaction-fees-and-bundles)、[改用 Teachable Payments 后的变化](https://support.teachable.com/en/articles/15646505-from-teachable-pay-to-teachable-payments-what-s-changing)、[税务](https://support.teachable.com/en/articles/15663382-how-teachable-handles-tax)、[导出学校数据](https://support.teachable.com/en/articles/12053250-how-to-export-school-content-and-data)、[取消套餐](https://support.teachable.com/en/articles/11682421-cancel-your-paid-school-plan)。Teachable 是其所有者的商标，OpenFunnel 与它没有关联。

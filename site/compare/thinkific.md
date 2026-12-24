@@ -75,6 +75,7 @@ Thinkific takes nothing on sales made through its own payment service. With your
 ## What you'd lose
 
 - **Quizzes, and certifications** that learners buy, keep and renew.
+- **Lessons released over time**, a week after another for instance.
 - **Group orders**, where a company buys seats and manages them.
 - **Live lessons** through Zoom, with attendance.
 - **The mobile app.**
@@ -112,4 +113,4 @@ No. With Thinkific Payments, sales usually reach your bank after two or three bu
 
 ## Sources
 
-Thinkific's own pages, read on December 19, 2026: [its guide to the plans](https://www.thinkific.com/blog/which-thinkific-plan-for-you/), with prices and limits, [its questions and answers](https://www.thinkific.com/faq/), [Thinkific Payments](https://www.thinkific.com/features/thinkific-payments/), [the branded app](https://www.thinkific.com/features/branded-mobile/), [its paid certifications](https://www.thinkific.com/updates/november-2026-product-updates/) and [its terms](https://www.thinkific.com/terms-of-service/). Thinkific is a trademark of its owner, and OpenFunnel isn't connected to it.
+Thinkific's own pages, read on December 19 and 24, 2026: [its guide to the plans](https://www.thinkific.com/blog/which-thinkific-plan-for-you/), with prices and limits, [its questions and answers](https://www.thinkific.com/faq/), [lessons released over time](https://support.thinkific.com/hc/en-us/articles/360030741033-Drip-Schedule), [Thinkific Payments](https://www.thinkific.com/features/thinkific-payments/), [the branded app](https://www.thinkific.com/features/branded-mobile/), [its paid certifications](https://www.thinkific.com/updates/november-2026-product-updates/) and [its terms](https://www.thinkific.com/terms-of-service/). Thinkific is a trademark of its owner, and OpenFunnel isn't connected to it.

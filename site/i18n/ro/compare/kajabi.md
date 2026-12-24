@@ -1,5 +1,5 @@
 ---
-source: a4b0162d85
+source: 086d8c81ad
 title: Alternativă la Kajabi, gratuită și open source | OpenFunnel
 h1: OpenFunnel vs Kajabi
 description: OpenFunnel și Kajabi, față în față: prețuri în funcție de contacte, comisioane din vânzări, ce face mai bine fiecare și cum îți muți cursurile.
@@ -71,6 +71,7 @@ Kajabi nu oprește nimic din vânzările tale. Cu serviciul lor, Kajabi Payments
 - **Aplicația mobilă.** Kajabi are una pentru cursanți în toate planurile și vinde separat una sub brandul tău.
 - **Coachingul**, cu ședințe pe care clienții le programează într-un calendar.
 - **Camerele video live** din comunitate, cu tot cu înregistrare.
+- **Quizurile, certificatele și lecțiile deblocate treptat.**
 - **Testele A/B**, pe pagini și pe emailuri.
 - **PayPal și taxa pe vânzări** calculată în checkout.
 - **Podcasturile, newsletterele vândute ca produs și blogul.**
@@ -105,4 +106,4 @@ Doar cât timp plătești Kajabi. OpenFunnel nu găzduiește videoclipuri, așa 
 
 ## Surse
 
-Paginile Kajabi, consultate pe 19 și 24 decembrie 2026: [planuri, limite și comisioane](https://help.kajabi.com/en/articles/18440112-kajabi-plans-and-pricing), [limbi](https://help.kajabi.com/en/articles/17174356-change-a-site-language), [opțiuni suplimentare](https://help.kajabi.com/en/articles/18440115-kajabi-paid-extras), [limite de contacte](https://help.kajabi.com/en/articles/17175292-understand-contact-usage-limits), [automatizările din fiecare plan](https://help.kajabi.com/en/articles/17175196-compare-automations-on-each-kajabi-plan), [exportul contactelor](https://help.kajabi.com/en/articles/17175324-export-contacts) și [anularea](https://help.kajabi.com/en/articles/17174343-cancel-a-kajabi-subscription). Kajabi este o marcă a proprietarului său, iar OpenFunnel nu are nicio legătură cu ea.
+Paginile Kajabi, consultate pe 19 și 24 decembrie 2026: [planuri, limite și comisioane](https://help.kajabi.com/en/articles/18440112-kajabi-plans-and-pricing), [limbi](https://help.kajabi.com/en/articles/17174356-change-a-site-language), [quizuri](https://help.kajabi.com/en/articles/17175391-view-and-grade-assessment-results), [certificate](https://help.kajabi.com/en/articles/17174484-course-completion-certificates), [lecții deblocate treptat](https://help.kajabi.com/en/articles/17174546-schedule-and-drip-content-in-courses), [opțiuni suplimentare](https://help.kajabi.com/en/articles/18440115-kajabi-paid-extras), [limite de contacte](https://help.kajabi.com/en/articles/17175292-understand-contact-usage-limits), [automatizările din fiecare plan](https://help.kajabi.com/en/articles/17175196-compare-automations-on-each-kajabi-plan), [exportul contactelor](https://help.kajabi.com/en/articles/17175324-export-contacts) și [anularea](https://help.kajabi.com/en/articles/17174343-cancel-a-kajabi-subscription). Kajabi este o marcă a proprietarului său, iar OpenFunnel nu are nicio legătură cu ea.

@@ -1,5 +1,5 @@
 ---
-source: a4b0162d85
+source: 086d8c81ad
 title: Kajabi 대안, 무료 오픈소스 | OpenFunnel
 h1: OpenFunnel vs Kajabi 비교
 description: OpenFunnel과 Kajabi를 나란히 비교합니다. 연락처 수에 따른 가격, 판매 수수료, 각각의 강점, 강의를 옮기는 방법까지 정리했습니다.
@@ -71,6 +71,7 @@ Kajabi는 판매액에서 몫을 떼지 않습니다. 자체 서비스인 Kajabi
 - **모바일 앱.** Kajabi는 모든 요금제에서 수강생용 앱을 제공하고, 내 브랜드를 단 앱도 판매합니다.
 - **코칭**: 고객이 캘린더에서 세션을 예약합니다.
 - **라이브 영상 룸**: 커뮤니티 안에서 열고, 녹화본도 남습니다.
+- **퀴즈, 수료증, 시간차로 공개되는 수업**
 - **A/B 테스트**: 페이지에서도 이메일에서도 할 수 있습니다.
 - **PayPal과 판매세**: 세금은 결제 페이지에서 계산해 줍니다.
 - **팟캐스트, 뉴스레터, 블로그**
@@ -105,4 +106,4 @@ Kajabi 요금을 내는 동안에만 가능합니다. OpenFunnel은 영상을 �
 
 ## 출처
 
-2026년 12월 19일과 24일에 확인한 Kajabi의 공식 페이지입니다: [요금제, 한도, 수수료](https://help.kajabi.com/en/articles/18440112-kajabi-plans-and-pricing), [지원 언어](https://help.kajabi.com/en/articles/17174356-change-a-site-language), [추가 상품](https://help.kajabi.com/en/articles/18440115-kajabi-paid-extras), [연락처 한도](https://help.kajabi.com/en/articles/17175292-understand-contact-usage-limits), [요금제별 자동화](https://help.kajabi.com/en/articles/17175196-compare-automations-on-each-kajabi-plan), [연락처 내보내기](https://help.kajabi.com/en/articles/17175324-export-contacts), [해지](https://help.kajabi.com/en/articles/17174343-cancel-a-kajabi-subscription). Kajabi는 해당 소유자의 상표이며, OpenFunnel과는 관련이 없습니다.
+2026년 12월 19일과 24일에 확인한 Kajabi의 공식 페이지입니다: [요금제, 한도, 수수료](https://help.kajabi.com/en/articles/18440112-kajabi-plans-and-pricing), [지원 언어](https://help.kajabi.com/en/articles/17174356-change-a-site-language), [퀴즈](https://help.kajabi.com/en/articles/17175391-view-and-grade-assessment-results), [수료증](https://help.kajabi.com/en/articles/17174484-course-completion-certificates), [시간차로 공개되는 수업](https://help.kajabi.com/en/articles/17174546-schedule-and-drip-content-in-courses), [추가 상품](https://help.kajabi.com/en/articles/18440115-kajabi-paid-extras), [연락처 한도](https://help.kajabi.com/en/articles/17175292-understand-contact-usage-limits), [요금제별 자동화](https://help.kajabi.com/en/articles/17175196-compare-automations-on-each-kajabi-plan), [연락처 내보내기](https://help.kajabi.com/en/articles/17175324-export-contacts), [해지](https://help.kajabi.com/en/articles/17174343-cancel-a-kajabi-subscription). Kajabi는 해당 소유자의 상표이며, OpenFunnel과는 관련이 없습니다.

@@ -1,5 +1,5 @@
 ---
-source: f3f4fbcf1f
+source: 32e6d58490
 title: Alternative à SamCart, gratuite et open source | OpenFunnel
 h1: OpenFunnel vs SamCart
 description: OpenFunnel et SamCart côte à côte : order bumps, upsells et affiliés avec ou sans la formule à 199 $, qui envoie les e-mails, et comment changer.
@@ -70,10 +70,12 @@ SamCart ne prend aucune part sur vos ventes aujourd'hui. Ses conditions lui perm
 
 - **PayPal**, et d'autres prestataires avec la formule à 199 $.
 - **Les taxes de vente** calculées et collectées pour les États-Unis, le Canada, l'Australie, le Royaume-Uni et l'Europe.
+- **Le stock et les frais de livraison**, si vous envoyez quelque chose par la poste.
 - **Les tests A/B.**
 - **Le paiement différé** avec Klarna, Affirm ou Afterpay.
 - **Des parcours d'upsell qui changent selon le panier.** Ceux d'OpenFunnel suivent un oui ou un non.
 - **Des modèles de pages, et une IA qui écrit avec vous.**
+- **Les quiz, et les leçons ouvertes au fil du temps.**
 - **Choisir votre page d'accueil.** Dans OpenFunnel, votre domaine ouvre pour l'instant l'espace membre ou sa page de vente.
 - **La page de paiement dans d'autres langues.** Dans OpenFunnel, ce que vos clients voient autour de vos textes est en anglais pour l'instant : la page de connexion, la page de paiement, les reçus et l'espace membre.
 - **Une équipe qui peut déménager votre activité**, avec sa formule sur mesure.
@@ -107,4 +109,4 @@ Oui, s'il est branché en tant que Stripe. SamPay marche avec un compte Stripe �
 
 ## Sources
 
-Les propres pages de SamCart, lues les 19 et 24 décembre 2026 : [prix](https://www.samcart.com/pricing), [langues de la page de paiement](https://help.samcart.com/support/solutions/articles/60000666591-language-settings), [page d'accueil](https://help.samcart.com/support/solutions/articles/60000650306-custom-domains), [ce que comprend chaque formule](https://help.samcart.com/support/solutions/articles/60001525818-a-guide-to-samcart-s-updated-plans), [services de paiement](https://help.samcart.com/support/solutions/articles/60001643791-payment-processors-on-samcart), [conditions](https://www.samcart.com/terms-and-conditions), [export des commandes](https://help.samcart.com/support/solutions/articles/60000650286-export-orders) et [fermeture d'un compte](https://help.samcart.com/support/solutions/articles/60001119291-how-to-cancel-in-app). SamCart est une marque de son propriétaire, et OpenFunnel n'a aucun lien avec lui.
+Les propres pages de SamCart, lues les 19 et 24 décembre 2026 : [prix](https://www.samcart.com/pricing), [langues de la page de paiement](https://help.samcart.com/support/solutions/articles/60000666591-language-settings), [page d'accueil](https://help.samcart.com/support/solutions/articles/60000650306-custom-domains), [quiz](https://help.samcart.com/support/solutions/articles/60000699962-quizzes), [les leçons ouvertes au fil du temps](https://help.samcart.com/support/solutions/articles/60000700008-scheduling-your-units-lessons-drip-content-), [stock](https://help.samcart.com/support/solutions/articles/60001321449-inventory), [frais de livraison](https://help.samcart.com/support/solutions/articles/60000648132-shipping-for-physical-products), [ce que comprend chaque formule](https://help.samcart.com/support/solutions/articles/60001525818-a-guide-to-samcart-s-updated-plans), [services de paiement](https://help.samcart.com/support/solutions/articles/60001643791-payment-processors-on-samcart), [conditions](https://www.samcart.com/terms-and-conditions), [export des commandes](https://help.samcart.com/support/solutions/articles/60000650286-export-orders) et [fermeture d'un compte](https://help.samcart.com/support/solutions/articles/60001119291-how-to-cancel-in-app). SamCart est une marque de son propriétaire, et OpenFunnel n'a aucun lien avec lui.

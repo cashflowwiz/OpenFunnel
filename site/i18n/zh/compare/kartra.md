@@ -1,5 +1,5 @@
 ---
-source: 1362a88499
+source: 63930e0e0e
 title: Kartra 替代品：免费、开源 | OpenFunnel
 h1: OpenFunnel 与 Kartra 对比
 description: OpenFunnel 与 Kartra 逐项对比：联系人超限会怎样、哪些功能要每月 229 美元起、各自强在哪里，以及怎么搬家。
@@ -73,8 +73,11 @@ Kartra 按年付，折合每月 52、99、189 和 429 美元。联系人不能�
 - **A/B 测试**，一个页面最多测四个版本，邮件也能测。
 - **预约日历**，每月 119 美元起。
 - **PayPal、Square、Braintree 和 Authorize.net**。
+- **运费设置**，需要寄东西的话会用到。
 - **客服工单系统、问卷和测验**。
+- **证书，以及按时间解锁的课时**。
 - **几百个模板**，还有可以直接载入的营销方案。
+- **自选首页**。在 OpenFunnel 里，目前打开你的域名，看到的是会员区或它的销售页。
 - **其他语言的界面**。在 OpenFunnel 里，除了你自己写的内容，客户看到的目前都是英文：登录页、结账页、收据和会员区。
 - **托管服务**，连视频也包括在内。
 
@@ -108,4 +111,4 @@ Kartra 按年付，折合每月 52、99、189 和 429 美元。联系人不能�
 
 ## 资料来源
 
-Kartra 自己的页面，查阅于 2026 年 12 月 19 日和 24 日：[套餐与价格](https://kartra.com/plans-and-pricing/)、[语言](https://support.kartra.com/en/articles/15368867-set-your-account-language)、[5% 的抽成](https://support.kartra.com/en/articles/15368884-understand-essentials-transaction-fees)、[基础与高级自动化](https://support.kartra.com/en/articles/15368689-basic-vs-advanced-automation)、[加价购](https://support.kartra.com/en/articles/15368574-bump-offers-explained)、[导出联系人](https://support.kartra.com/en/articles/15368627-exporting-contacts)、[取消或暂停](https://support.kartra.com/en/articles/15368877-freeze-or-cancel-your-account)、[条款](https://kartra.com/terms-conditions/)。Kartra 是其所有者的商标，OpenFunnel 与它没有关联。
+Kartra 自己的页面，查阅于 2026 年 12 月 19 日和 24 日：[套餐与价格](https://kartra.com/plans-and-pricing/)、[语言](https://support.kartra.com/en/articles/15368867-set-your-account-language)、[证书](https://support.kartra.com/en/articles/15368808-reward-users-with-completion-certificates)、[按时间解锁的课时](https://support.kartra.com/en/articles/15368741-guide-progress-and-pacing-in-your-membership)、[运费](https://support.kartra.com/en/articles/15368549-overview-product-settings)、[首页](https://support.kartra.com/en/articles/15368910-set-up-domain-index-and-404-error-pages)、[5% 的抽成](https://support.kartra.com/en/articles/15368884-understand-essentials-transaction-fees)、[基础与高级自动化](https://support.kartra.com/en/articles/15368689-basic-vs-advanced-automation)、[加价购](https://support.kartra.com/en/articles/15368574-bump-offers-explained)、[导出联系人](https://support.kartra.com/en/articles/15368627-exporting-contacts)、[取消或暂停](https://support.kartra.com/en/articles/15368877-freeze-or-cancel-your-account)、[条款](https://kartra.com/terms-conditions/)。Kartra 是其所有者的商标，OpenFunnel 与它没有关联。

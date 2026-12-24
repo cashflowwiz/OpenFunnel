@@ -1,5 +1,5 @@
 ---
-source: e24b04c27f
+source: a379f42add
 title: Alternativa a ThriveCart gratis y de código abierto | OpenFunnel
 h1: OpenFunnel vs ThriveCart
 description: OpenFunnel y ThriveCart frente a frente: 495 USD una sola vez o 47 USD al mes, qué exige Pro+, quién envía los emails y cómo migrar a tus clientes.
@@ -70,6 +70,7 @@ ThriveCart no se queda con nada de tus ventas, pero algunas opciones tienen su p
 - **Un precio que se paga una sola vez.** OpenFunnel no cuesta nada, pero su hosting se paga todos los meses.
 - **PayPal**, con Pay Later y Venmo, y Authorize.net.
 - **El impuesto sobre las ventas y el IVA** calculados en la página de pago.
+- **El stock y los gastos de envío**, si mandas un producto físico.
 - **Los tests A/B** que se quedan por sí solos con la versión ganadora.
 - **Los cuestionarios, los certificados y las lecciones que se abren poco a poco.**
 - **El pago automático a los afiliados** por PayPal.
@@ -105,4 +106,4 @@ OpenFunnel es gratis y de código abierto. Prueba el [embudo de demostración](/
 
 ## Fuentes
 
-Páginas oficiales de ThriveCart, consultadas el 19 y el 24 de diciembre de 2026: [planes y precios](https://support.thrivecart.com/help/what-are-the-current-plan-tiers-and-subscription-options/), [idiomas](https://support.thrivecart.com/help/setting-your-carts-language/), [traducciones propias](https://support.thrivecart.com/help/creating-your-own-custom-language-translations/), [comisiones](https://thrivecart.com/company/processorfees/), [order bumps](https://support.thrivecart.com/help/multiple-bumps-setup/), [herramientas de email](https://support.thrivecart.com/help/connecting-an-autoresponder/), [exportar datos](https://support.thrivecart.com/help/exporting-data-from-thrivecart/) y [suscripciones](https://support.thrivecart.com/help/how-subscriptions-are-processed-within-thrivecart/). ThriveCart es una marca de su propietario, y OpenFunnel no tiene ninguna relación con ella.
+Páginas oficiales de ThriveCart, consultadas el 19 y el 24 de diciembre de 2026: [planes y precios](https://support.thrivecart.com/help/what-are-the-current-plan-tiers-and-subscription-options/), [idiomas](https://support.thrivecart.com/help/setting-your-carts-language/), [traducciones propias](https://support.thrivecart.com/help/creating-your-own-custom-language-translations/), [stock](https://support.thrivecart.com/help/scarcity-marketing-quantity-limits/), [gastos de envío](https://support.thrivecart.com/help/setting-your-physical-fulfilment-shipping-options/), [comisiones](https://thrivecart.com/company/processorfees/), [order bumps](https://support.thrivecart.com/help/multiple-bumps-setup/), [herramientas de email](https://support.thrivecart.com/help/connecting-an-autoresponder/), [exportar datos](https://support.thrivecart.com/help/exporting-data-from-thrivecart/) y [suscripciones](https://support.thrivecart.com/help/how-subscriptions-are-processed-within-thrivecart/). ThriveCart es una marca de su propietario, y OpenFunnel no tiene ninguna relación con ella.

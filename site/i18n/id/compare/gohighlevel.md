@@ -1,5 +1,5 @@
 ---
-source: 084c8c7a7f
+source: 5c83999d0a
 title: Alternatif GoHighLevel gratis dan open source | OpenFunnel
 h1: OpenFunnel vs GoHighLevel
 description: Perbandingan OpenFunnel dan GoHighLevel: satu bisnis atau banyak klien, biaya sebenarnya dengan email dan SMS, siapa unggul di bagian mana, dan cara pindah.
@@ -74,7 +74,9 @@ Angka OpenFunnel mencakup $20 untuk akun [ExtraOrbital](https://extraorbital.dev
 - **Kalender, dan pipeline** tempat deal berpindah dari satu tahap ke tahap berikutnya.
 - **AI agent** yang menjawab chat dan telepon.
 - **Webinar dan A/B testing.**
+- **Kuis, sertifikat, dan materi yang terbuka bertahap.**
 - **PayPal, payment gateway lain, dan pajak** yang dihitung saat checkout.
+- **Stok dan ongkos kirim**, kalau ada barang yang dikirim.
 - **Memilih halaman utama sendiri.** Di OpenFunnel, domain Anda untuk saat ini membuka member area atau halaman penjualannya.
 - **Tampilan dalam bahasa lain.** Di OpenFunnel, tulisan bawaan yang dilihat pelanggan Anda untuk saat ini berbahasa Inggris: di halaman login, checkout, bukti pembayaran, dan member area.
 - **Support lewat chat dan telepon**, sejak paket pertama.
@@ -108,4 +110,4 @@ Bisa, dengan satu instalasi per klien. Tidak ada batas berapa kali Anda memasang
 
 ## Sumber
 
-Halaman resmi HighLevel, dicek pada 19 dan 24 Desember 2026: [harga](https://www.gohighlevel.com/pricing), [bahasa](https://help.gohighlevel.com/support/solutions/articles/155000004907-internationalization-for-client-portal-child-apps), [bahasa di checkout](https://help.gohighlevel.com/support/solutions/articles/48000982605-business-profile-settings), [halaman utama](https://help.gohighlevel.com/support/solutions/articles/48001153720-how-to-set-up-root-domain-subdomain-for-funnels-websites), [harga email](https://help.gohighlevel.com/support/solutions/articles/48001220605-what-is-lc-email-), [harga SMS dan telepon](https://help.gohighlevel.com/support/solutions/articles/48001223556), [ekspor kontak](https://help.gohighlevel.com/support/solutions/articles/48001238482-contacts-export-as-csv-upgrade), [ekspor website](https://help.gohighlevel.com/support/solutions/articles/155000007342-can-highlevel-websites-be-exported-), dan [data setelah berhenti](https://help.gohighlevel.com/support/solutions/articles/155000004281-what-happen-s-to-your-data-when-you-cancel-your-highlevel-subscription-). HighLevel dan GoHighLevel adalah merek dagang milik pemiliknya, dan OpenFunnel tidak berafiliasi dengannya.
+Halaman resmi HighLevel, dicek pada 19 dan 24 Desember 2026: [harga](https://www.gohighlevel.com/pricing), [bahasa](https://help.gohighlevel.com/support/solutions/articles/155000004907-internationalization-for-client-portal-child-apps), [bahasa di checkout](https://help.gohighlevel.com/support/solutions/articles/48000982605-business-profile-settings), [halaman utama](https://help.gohighlevel.com/support/solutions/articles/48001153720-how-to-set-up-root-domain-subdomain-for-funnels-websites), [kuis](https://help.gohighlevel.com/support/solutions/articles/48001224429-how-to-create-assessments-quizzes-for-membership-courses), [sertifikat](https://help.gohighlevel.com/support/solutions/articles/155000001236-issue-certificates-on-course-completion), [materi yang terbuka bertahap](https://help.gohighlevel.com/support/solutions/articles/155000006758-course-preview-and-drip-scheduling-improvements), [stok](https://help.gohighlevel.com/support/solutions/articles/155000003435-how-to-use-the-inventory-management-features-for-your-online-store-in-highlevel), [ongkos kirim](https://help.gohighlevel.com/support/solutions/articles/155000002428-how-to-configure-shipping-delivery-rates-in-ecommerce-stores), [harga email](https://help.gohighlevel.com/support/solutions/articles/48001220605-what-is-lc-email-), [harga SMS dan telepon](https://help.gohighlevel.com/support/solutions/articles/48001223556), [ekspor kontak](https://help.gohighlevel.com/support/solutions/articles/48001238482-contacts-export-as-csv-upgrade), [ekspor website](https://help.gohighlevel.com/support/solutions/articles/155000007342-can-highlevel-websites-be-exported-), dan [data setelah berhenti](https://help.gohighlevel.com/support/solutions/articles/155000004281-what-happen-s-to-your-data-when-you-cancel-your-highlevel-subscription-). HighLevel dan GoHighLevel adalah merek dagang milik pemiliknya, dan OpenFunnel tidak berafiliasi dengannya.

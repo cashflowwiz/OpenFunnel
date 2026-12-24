@@ -1,5 +1,5 @@
 ---
-source: d10f802ec6
+source: cc4cdc324c
 title: Teachable alternatifi: ücretsiz, açık kaynak | OpenFunnel
 h1: OpenFunnel ve Teachable karşılaştırması
 description: OpenFunnel ve Teachable yan yana: %7,5'lik kesinti, ürün sınırları, satış verginizi kim ödüyor, hangisi neyi daha iyi yapıyor, nasıl geçiş yaparsınız.
@@ -71,7 +71,7 @@ OpenFunnel sütunu, yazılımı çalıştırmanın maliyetini gösteriyor: [Extr
 
 - **Vergi işleri.** Teachable 30 ABD eyaletinde satış vergisini, Avrupa ve Birleşik Krallık'ta KDV'yi, 20'den fazla başka pazarda da benzer vergileri hesaplıyor, tahsil ediyor ve ödüyor. OpenFunnel'da bu iş size ya da muhasebecinize kalıyor.
 - iPhone ve Android **uygulamaları**, dersler çevrimdışı da açılıyor.
-- **Quizler ve sertifikalar.**
+- **Quizler, sertifikalar ve zamana yayılan dersler.**
 - **Video barındırma.** Vimeo, Bunny Stream ya da YouTube gibi bir servise ihtiyacınız olur.
 - **Zoom ve Calendly**, orada derslerinize ve koçluğunuza bağlanıyor.
 - **Başka dillerde arayüz.** OpenFunnel'da müşterilerinizin sizin metinlerinizin dışında gördükleri şimdilik İngilizce: giriş sayfası, ödeme sayfası, makbuzlar ve üye alanı.
@@ -107,4 +107,4 @@ Evet, tek tek; koçluk ürünlerindekiler hariç.
 
 ## Kaynaklar
 
-Teachable'ın kendi sayfaları, erişim tarihleri 19 ve 24 Aralık 2026: [fiyatlar](https://www.teachable.com/pricing), [diller](https://support.teachable.com/en/articles/11682512-how-do-i-translate-my-school), [ödeme sayfasının dilleri](https://support.teachable.com/en/articles/15646496-customize-your-checkout-page), [kullanım ücretleri](https://www.teachable.com/legal/usage-fees), [işlem ücretleri](https://support.teachable.com/en/articles/15661316-understand-your-transaction-fees-and-bundles), [Teachable Payments ile neler değişti](https://support.teachable.com/en/articles/15646505-from-teachable-pay-to-teachable-payments-what-s-changing), [vergiler](https://support.teachable.com/en/articles/15663382-how-teachable-handles-tax), [okulunuzu dışa aktarma](https://support.teachable.com/en/articles/12053250-how-to-export-school-content-and-data) ve [iptal](https://support.teachable.com/en/articles/11682421-cancel-your-paid-school-plan). Teachable, sahibinin ticari markasıdır; OpenFunnel'ın onunla bir bağlantısı yoktur.
+Teachable'ın kendi sayfaları, erişim tarihleri 19 ve 24 Aralık 2026: [fiyatlar](https://www.teachable.com/pricing), [diller](https://support.teachable.com/en/articles/11682512-how-do-i-translate-my-school), [ödeme sayfasının dilleri](https://support.teachable.com/en/articles/15646496-customize-your-checkout-page), [zamana yayılan dersler](https://support.teachable.com/en/articles/11682465-drip-content), [kullanım ücretleri](https://www.teachable.com/legal/usage-fees), [işlem ücretleri](https://support.teachable.com/en/articles/15661316-understand-your-transaction-fees-and-bundles), [Teachable Payments ile neler değişti](https://support.teachable.com/en/articles/15646505-from-teachable-pay-to-teachable-payments-what-s-changing), [vergiler](https://support.teachable.com/en/articles/15663382-how-teachable-handles-tax), [okulunuzu dışa aktarma](https://support.teachable.com/en/articles/12053250-how-to-export-school-content-and-data) ve [iptal](https://support.teachable.com/en/articles/11682421-cancel-your-paid-school-plan). Teachable, sahibinin ticari markasıdır; OpenFunnel'ın onunla bir bağlantısı yoktur.

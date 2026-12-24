@@ -1,5 +1,5 @@
 ---
-source: bad3027b29
+source: c159ccb753
 title: Thinkific 替代品：免费、开源 | OpenFunnel
 h1: OpenFunnel 与 Thinkific 对比
 description: OpenFunnel 与 Thinkific 逐项对比：每月 109 美元起的套餐、用自己的 Stripe 账户要加收多少、各自的强项，以及怎么搬家。
@@ -73,6 +73,7 @@ OpenFunnel 这一列是运行它的成本：[ExtraOrbital](https://extraorbital.
 ## 换过来会失去什么
 
 - **测验和认证**，认证可以由学员购买、保留和续期。
+- **课时按时间解锁**，比如每周放出一节。
 - **团队订单**，由企业购买名额并自己管理。
 - **直播课**，通过 Zoom 进行，带出勤记录。
 - **手机 App**。
@@ -110,4 +111,4 @@ OpenFunnel 就是一个，适合面向大众卖课的人。如果你做的是员
 
 ## 资料来源
 
-Thinkific 自己的页面，查阅于 2026 年 12 月 19 日：[套餐指南](https://www.thinkific.com/blog/which-thinkific-plan-for-you/)（含价格和限制）、[常见问题](https://www.thinkific.com/faq/)、[Thinkific Payments](https://www.thinkific.com/features/thinkific-payments/)、[自有品牌 App](https://www.thinkific.com/features/branded-mobile/)、[付费认证](https://www.thinkific.com/updates/november-2026-product-updates/)、[条款](https://www.thinkific.com/terms-of-service/)。Thinkific 是其所有者的商标，OpenFunnel 与它没有关联。
+Thinkific 自己的页面，查阅于 2026 年 12 月 19 日和 24 日：[套餐指南](https://www.thinkific.com/blog/which-thinkific-plan-for-you/)（含价格和限制）、[常见问题](https://www.thinkific.com/faq/)、[按时间解锁的课时](https://support.thinkific.com/hc/en-us/articles/360030741033-Drip-Schedule)、[Thinkific Payments](https://www.thinkific.com/features/thinkific-payments/)、[自有品牌 App](https://www.thinkific.com/features/branded-mobile/)、[付费认证](https://www.thinkific.com/updates/november-2026-product-updates/)、[条款](https://www.thinkific.com/terms-of-service/)。Thinkific 是其所有者的商标，OpenFunnel 与它没有关联。

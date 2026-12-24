@@ -1,5 +1,5 @@
 ---
-source: bad3027b29
+source: c159ccb753
 title: Alternativa k Thinkificu, zdarma a open source | OpenFunnel
 h1: OpenFunnel vs. Thinkific
 description: Srovnání OpenFunnelu a Thinkificu: tarify od 109 USD měsíčně, poplatek za vlastní účet Stripe, v čem je kdo lepší a jak přejít.
@@ -73,6 +73,7 @@ Z prodejů, které jdou přes jeho vlastní platební službu, si Thinkific nebe
 ## O co přijdete
 
 - **Kvízy a certifikace**, které si studenti kupují, uchovávají a obnovují.
+- **Postupné uvolňování lekcí**, třeba po jedné každý týden.
 - **Skupinové objednávky**, kde firma nakoupí místa a sama si je spravuje.
 - **Živé lekce** přes Zoom, i s docházkou.
 - **Mobilní aplikaci.**
@@ -110,4 +111,4 @@ Ne. S Thinkific Payments dorazí peníze z prodejů do banky obvykle za dva až 
 
 ## Zdroje
 
-Oficiální stránky Thinkificu, stav k 19. prosinci 2026: [průvodce tarify](https://www.thinkific.com/blog/which-thinkific-plan-for-you/) s cenami a limity, [otázky a odpovědi](https://www.thinkific.com/faq/), [Thinkific Payments](https://www.thinkific.com/features/thinkific-payments/), [aplikace s vlastní značkou](https://www.thinkific.com/features/branded-mobile/), [placené certifikace](https://www.thinkific.com/updates/november-2026-product-updates/) a [podmínky](https://www.thinkific.com/terms-of-service/). Thinkific je ochranná známka svého vlastníka a OpenFunnel s ním není nijak spojený.
+Oficiální stránky Thinkificu, stav k 19. a 24. prosinci 2026: [průvodce tarify](https://www.thinkific.com/blog/which-thinkific-plan-for-you/) s cenami a limity, [otázky a odpovědi](https://www.thinkific.com/faq/), [postupné uvolňování lekcí](https://support.thinkific.com/hc/en-us/articles/360030741033-Drip-Schedule), [Thinkific Payments](https://www.thinkific.com/features/thinkific-payments/), [aplikace s vlastní značkou](https://www.thinkific.com/features/branded-mobile/), [placené certifikace](https://www.thinkific.com/updates/november-2026-product-updates/) a [podmínky](https://www.thinkific.com/terms-of-service/). Thinkific je ochranná známka svého vlastníka a OpenFunnel s ním není nijak spojený.

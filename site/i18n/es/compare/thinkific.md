@@ -1,5 +1,5 @@
 ---
-source: bad3027b29
+source: c159ccb753
 title: Alternativa a Thinkific gratis y de código abierto | OpenFunnel
 h1: OpenFunnel vs Thinkific
 description: OpenFunnel y Thinkific frente a frente: planes desde 109 USD al mes, la comisión si usas tu propio Stripe, qué hace mejor cada uno y cómo migrar.
@@ -73,6 +73,7 @@ Thinkific no se queda con nada de las ventas que pasan por su propio servicio de
 ## Lo que pierdes
 
 - **Los cuestionarios, y las certificaciones** que los alumnos compran, conservan y renuevan.
+- **Lecciones que se abren poco a poco (drip)**, por ejemplo una por semana.
 - **Los pedidos para grupos**, en los que una empresa compra accesos y los gestiona.
 - **Las clases en vivo** por Zoom, con control de asistencia.
 - **La app móvil.**
@@ -110,4 +111,4 @@ No. Con Thinkific Payments, las ventas suelen llegar a tu banco después de dos 
 
 ## Fuentes
 
-Páginas oficiales de Thinkific, consultadas el 19 de diciembre de 2026: [su guía de los planes](https://www.thinkific.com/blog/which-thinkific-plan-for-you/), con precios y límites, [sus preguntas y respuestas](https://www.thinkific.com/faq/), [Thinkific Payments](https://www.thinkific.com/features/thinkific-payments/), [la app con tu marca](https://www.thinkific.com/features/branded-mobile/), [sus certificaciones de pago](https://www.thinkific.com/updates/november-2026-product-updates/) y [sus condiciones](https://www.thinkific.com/terms-of-service/). Thinkific es una marca de su propietario, y OpenFunnel no tiene ninguna relación con ella.
+Páginas oficiales de Thinkific, consultadas el 19 y el 24 de diciembre de 2026: [su guía de los planes](https://www.thinkific.com/blog/which-thinkific-plan-for-you/), con precios y límites, [sus preguntas y respuestas](https://www.thinkific.com/faq/), [lecciones que se abren poco a poco](https://support.thinkific.com/hc/en-us/articles/360030741033-Drip-Schedule), [Thinkific Payments](https://www.thinkific.com/features/thinkific-payments/), [la app con tu marca](https://www.thinkific.com/features/branded-mobile/), [sus certificaciones de pago](https://www.thinkific.com/updates/november-2026-product-updates/) y [sus condiciones](https://www.thinkific.com/terms-of-service/). Thinkific es una marca de su propietario, y OpenFunnel no tiene ninguna relación con ella.

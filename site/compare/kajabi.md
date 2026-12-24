@@ -73,6 +73,7 @@ Kajabi takes no share of your sales. With its own service, Kajabi Payments, card
 - **The mobile app.** Kajabi has one for your students on every plan, and sells one under your own brand.
 - **Coaching**, with sessions that clients book on a calendar.
 - **Live video rooms** inside the community, with the recording.
+- **Quizzes, certificates and lessons released over time.**
 - **A/B tests**, on pages and on emails.
 - **PayPal, and sales tax** worked out at the checkout.
 - **Podcasts, newsletters and a blog.**
@@ -107,4 +108,4 @@ Only while you pay for Kajabi. OpenFunnel doesn't host videos, so choose a video
 
 ## Sources
 
-Kajabi's own pages, read on December 19 and 24, 2026: [plans, limits and fees](https://help.kajabi.com/en/articles/18440112-kajabi-plans-and-pricing), [languages](https://help.kajabi.com/en/articles/17174356-change-a-site-language), [extras](https://help.kajabi.com/en/articles/18440115-kajabi-paid-extras), [contact limits](https://help.kajabi.com/en/articles/17175292-understand-contact-usage-limits), [automations by plan](https://help.kajabi.com/en/articles/17175196-compare-automations-on-each-kajabi-plan), [exporting contacts](https://help.kajabi.com/en/articles/17175324-export-contacts) and [canceling](https://help.kajabi.com/en/articles/17174343-cancel-a-kajabi-subscription). Kajabi is a trademark of its owner, and OpenFunnel isn't connected to it.
+Kajabi's own pages, read on December 19 and 24, 2026: [plans, limits and fees](https://help.kajabi.com/en/articles/18440112-kajabi-plans-and-pricing), [languages](https://help.kajabi.com/en/articles/17174356-change-a-site-language), [quizzes](https://help.kajabi.com/en/articles/17175391-view-and-grade-assessment-results), [certificates](https://help.kajabi.com/en/articles/17174484-course-completion-certificates), [lessons released over time](https://help.kajabi.com/en/articles/17174546-schedule-and-drip-content-in-courses), [extras](https://help.kajabi.com/en/articles/18440115-kajabi-paid-extras), [contact limits](https://help.kajabi.com/en/articles/17175292-understand-contact-usage-limits), [automations by plan](https://help.kajabi.com/en/articles/17175196-compare-automations-on-each-kajabi-plan), [exporting contacts](https://help.kajabi.com/en/articles/17175324-export-contacts) and [canceling](https://help.kajabi.com/en/articles/17174343-cancel-a-kajabi-subscription). Kajabi is a trademark of its owner, and OpenFunnel isn't connected to it.

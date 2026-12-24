@@ -1,5 +1,5 @@
 ---
-source: 1362a88499
+source: 63930e0e0e
 title: Alternativa k platformě Kartra, zdarma a open source | OpenFunnel
 h1: OpenFunnel vs. Kartra
 description: Srovnání OpenFunnelu a Kartry: co se stane po překročení limitu kontaktů, co začíná až na 229 USD měsíčně, kdo v čem vyhrává a jak přejít.
@@ -73,8 +73,11 @@ Když se chcete vrátit níž, musíte se nejdřív do menšího tarifu znovu ve
 - **A/B testy** až čtyř verzí stránky a také e-mailů.
 - **Rezervační kalendář**, od 119 USD měsíčně.
 - **PayPal, Square, Braintree a Authorize.net.**
+- **Poplatky za dopravu**, pokud něco posíláte poštou.
 - **Helpdesk, průzkumy a kvízy.**
+- **Certifikáty a postupné uvolňování lekcí.**
 - **Stovky šablon** a hotové kampaně, které stačí načíst.
+- **Volba úvodní stránky.** V OpenFunnelu vaše doména zatím otevírá členskou sekci nebo její prodejní stránku.
 - **Rozhraní v jiných jazycích.** V OpenFunnelu je to, co zákazníci vidí kolem vašich textů, zatím v angličtině: přihlašovací stránka, pokladna, potvrzení o platbě a členská sekce.
 - **Hosting**, včetně videí.
 
@@ -108,4 +111,4 @@ Po konci zaplaceného období už ho neotevřete a Kartra neslibuje, že ho ucho
 
 ## Zdroje
 
-Oficiální stránky Kartry, stav k 19. a 24. prosinci 2026: [tarify a ceny](https://kartra.com/plans-and-pricing/), [jazyky](https://support.kartra.com/en/articles/15368867-set-your-account-language), [poplatek 5 %](https://support.kartra.com/en/articles/15368884-understand-essentials-transaction-fees), [základní a pokročilé automatizace](https://support.kartra.com/en/articles/15368689-basic-vs-advanced-automation), [order bumpy](https://support.kartra.com/en/articles/15368574-bump-offers-explained), [export kontaktů](https://support.kartra.com/en/articles/15368627-exporting-contacts), [zrušení nebo pozastavení účtu](https://support.kartra.com/en/articles/15368877-freeze-or-cancel-your-account) a [podmínky](https://kartra.com/terms-conditions/). Kartra je ochranná známka svého vlastníka a OpenFunnel s ním není nijak spojený.
+Oficiální stránky Kartry, stav k 19. a 24. prosinci 2026: [tarify a ceny](https://kartra.com/plans-and-pricing/), [jazyky](https://support.kartra.com/en/articles/15368867-set-your-account-language), [certifikáty](https://support.kartra.com/en/articles/15368808-reward-users-with-completion-certificates), [postupné uvolňování lekcí](https://support.kartra.com/en/articles/15368741-guide-progress-and-pacing-in-your-membership), [poplatky za dopravu](https://support.kartra.com/en/articles/15368549-overview-product-settings), [úvodní stránka](https://support.kartra.com/en/articles/15368910-set-up-domain-index-and-404-error-pages), [poplatek 5 %](https://support.kartra.com/en/articles/15368884-understand-essentials-transaction-fees), [základní a pokročilé automatizace](https://support.kartra.com/en/articles/15368689-basic-vs-advanced-automation), [order bumpy](https://support.kartra.com/en/articles/15368574-bump-offers-explained), [export kontaktů](https://support.kartra.com/en/articles/15368627-exporting-contacts), [zrušení nebo pozastavení účtu](https://support.kartra.com/en/articles/15368877-freeze-or-cancel-your-account) a [podmínky](https://kartra.com/terms-conditions/). Kartra je ochranná známka svého vlastníka a OpenFunnel s ním není nijak spojený.

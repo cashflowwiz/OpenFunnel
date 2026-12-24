@@ -1,5 +1,5 @@
 ---
-source: bad3027b29
+source: c159ccb753
 title: Thinkific 대안, 무료 오픈소스 | OpenFunnel
 h1: OpenFunnel vs Thinkific 비교
 description: OpenFunnel과 Thinkific을 나란히 비교합니다. 월 109달러부터 시작하는 요금제, 내 Stripe 계정에 붙는 수수료, 각각의 강점, 옮기는 방법까지.
@@ -73,6 +73,7 @@ Thinkific은 자체 결제 서비스로 받은 판매에서는 아무것도 떼�
 ## 바꾸면 잃는 것
 
 - **퀴즈와 인증 과정**: 수강생이 인증 과정을 구매하고, 받은 인증을 보관하고 갱신할 수 있습니다.
+- **시간차로 공개되는 수업**: 예를 들어 일주일마다 하나씩 여는 방식입니다.
 - **단체 주문**: 회사가 수강권을 사서 직접 관리합니다.
 - **라이브 수업**: Zoom으로 하고, 출석도 확인합니다.
 - **모바일 앱**
@@ -110,4 +111,4 @@ Thinkific Payments를 쓰면 떼지 않습니다. 내 Stripe나 PayPal 계정을
 
 ## 출처
 
-2026년 12월 19일에 확인한 Thinkific의 공식 페이지입니다: 가격과 한도가 나온 [요금제 안내](https://www.thinkific.com/blog/which-thinkific-plan-for-you/), [자주 묻는 질문](https://www.thinkific.com/faq/), [Thinkific Payments](https://www.thinkific.com/features/thinkific-payments/), [내 브랜드 앱](https://www.thinkific.com/features/branded-mobile/), [유료 인증 과정](https://www.thinkific.com/updates/november-2026-product-updates/), [약관](https://www.thinkific.com/terms-of-service/). Thinkific은 해당 소유자의 상표이며, OpenFunnel과는 관련이 없습니다.
+2026년 12월 19일과 24일에 확인한 Thinkific의 공식 페이지입니다: 가격과 한도가 나온 [요금제 안내](https://www.thinkific.com/blog/which-thinkific-plan-for-you/), [자주 묻는 질문](https://www.thinkific.com/faq/), [시간차로 공개되는 수업](https://support.thinkific.com/hc/en-us/articles/360030741033-Drip-Schedule), [Thinkific Payments](https://www.thinkific.com/features/thinkific-payments/), [내 브랜드 앱](https://www.thinkific.com/features/branded-mobile/), [유료 인증 과정](https://www.thinkific.com/updates/november-2026-product-updates/), [약관](https://www.thinkific.com/terms-of-service/). Thinkific은 해당 소유자의 상표이며, OpenFunnel과는 관련이 없습니다.

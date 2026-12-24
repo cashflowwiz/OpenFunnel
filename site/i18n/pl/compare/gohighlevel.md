@@ -1,5 +1,5 @@
 ---
-source: 084c8c7a7f
+source: 5c83999d0a
 title: Darmowa alternatywa dla GoHighLevela, open source | OpenFunnel
 h1: OpenFunnel vs GoHighLevel
 description: OpenFunnel i GoHighLevel obok siebie: jedna firma czy wielu klientów, prawdziwy koszt razem z e-mailami i SMS-ami, kto w czym wygrywa i jak się przenieść.
@@ -74,7 +74,9 @@ Na koszt OpenFunnela składają się: 20 USD za konto [ExtraOrbital](https://ext
 - **Kalendarze i pipeline'y**, w których szanse sprzedaży przechodzą z etapu na etap.
 - **Agenci AI**, którzy odpowiadają na czacie i przez telefon.
 - **Webinary i testy A/B.**
+- **Quizy, certyfikaty i lekcje odblokowywane stopniowo.**
 - **PayPal, inni operatorzy płatności i podatek** naliczany na stronie zamówienia.
+- **Stany magazynowe i koszty wysyłki**, jeśli wysyłasz coś pocztą.
 - **Wybór strony głównej.** W OpenFunnelu twoja domena otwiera na razie strefę kursanta albo jej stronę sprzedażową.
 - **Interfejs w innych językach.** W OpenFunnelu to, co twoi klienci widzą wokół twoich własnych treści, jest na razie po angielsku: strona logowania, strona zamówienia, potwierdzenia zakupu i strefa kursanta.
 - **Pomoc na czacie i przez telefon**, już od pierwszego planu.
@@ -108,4 +110,4 @@ Tak, po jednej instalacji na klienta. Nic nie ogranicza liczby instalacji ani te
 
 ## Źródła
 
-Strony HighLevela, sprawdzone 19 i 24 grudnia 2026: [cennik](https://www.gohighlevel.com/pricing), [języki](https://help.gohighlevel.com/support/solutions/articles/155000004907-internationalization-for-client-portal-child-apps), [języki strony zamówienia](https://help.gohighlevel.com/support/solutions/articles/48000982605-business-profile-settings), [strona główna](https://help.gohighlevel.com/support/solutions/articles/48001153720-how-to-set-up-root-domain-subdomain-for-funnels-websites), [cena e-maili](https://help.gohighlevel.com/support/solutions/articles/48001220605-what-is-lc-email-), [cena SMS-ów i rozmów](https://help.gohighlevel.com/support/solutions/articles/48001223556), [eksport kontaktów](https://help.gohighlevel.com/support/solutions/articles/48001238482-contacts-export-as-csv-upgrade), [eksport stron](https://help.gohighlevel.com/support/solutions/articles/155000007342-can-highlevel-websites-be-exported-) i [dane po rezygnacji](https://help.gohighlevel.com/support/solutions/articles/155000004281-what-happen-s-to-your-data-when-you-cancel-your-highlevel-subscription-). HighLevel i GoHighLevel to znaki towarowe swojego właściciela, a OpenFunnel nie jest z nim powiązany.
+Strony HighLevela, sprawdzone 19 i 24 grudnia 2026: [cennik](https://www.gohighlevel.com/pricing), [języki](https://help.gohighlevel.com/support/solutions/articles/155000004907-internationalization-for-client-portal-child-apps), [języki strony zamówienia](https://help.gohighlevel.com/support/solutions/articles/48000982605-business-profile-settings), [strona główna](https://help.gohighlevel.com/support/solutions/articles/48001153720-how-to-set-up-root-domain-subdomain-for-funnels-websites), [quizy](https://help.gohighlevel.com/support/solutions/articles/48001224429-how-to-create-assessments-quizzes-for-membership-courses), [certyfikaty](https://help.gohighlevel.com/support/solutions/articles/155000001236-issue-certificates-on-course-completion), [lekcje odblokowywane stopniowo](https://help.gohighlevel.com/support/solutions/articles/155000006758-course-preview-and-drip-scheduling-improvements), [stany magazynowe](https://help.gohighlevel.com/support/solutions/articles/155000003435-how-to-use-the-inventory-management-features-for-your-online-store-in-highlevel), [koszty wysyłki](https://help.gohighlevel.com/support/solutions/articles/155000002428-how-to-configure-shipping-delivery-rates-in-ecommerce-stores), [cena e-maili](https://help.gohighlevel.com/support/solutions/articles/48001220605-what-is-lc-email-), [cena SMS-ów i rozmów](https://help.gohighlevel.com/support/solutions/articles/48001223556), [eksport kontaktów](https://help.gohighlevel.com/support/solutions/articles/48001238482-contacts-export-as-csv-upgrade), [eksport stron](https://help.gohighlevel.com/support/solutions/articles/155000007342-can-highlevel-websites-be-exported-) i [dane po rezygnacji](https://help.gohighlevel.com/support/solutions/articles/155000004281-what-happen-s-to-your-data-when-you-cancel-your-highlevel-subscription-). HighLevel i GoHighLevel to znaki towarowe swojego właściciela, a OpenFunnel nie jest z nim powiązany.

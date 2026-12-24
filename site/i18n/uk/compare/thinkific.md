@@ -1,5 +1,5 @@
 ---
-source: bad3027b29
+source: c159ccb753
 title: Безкоштовна альтернатива Thinkific з відкритим кодом | OpenFunnel
 h1: OpenFunnel і Thinkific: порівняння
 description: OpenFunnel і Thinkific поруч: тарифи від 109 $ на місяць, комісія за власний акаунт Stripe, у чому сильніший кожен і як перенести курси.
@@ -73,6 +73,7 @@ Thinkific нічого не бере з продажів через власни
 ## Що ви втратите
 
 - **Тести й сертифікацію**, яку учні купують, зберігають і поновлюють.
+- **Уроки, які відкриваються поступово**, наприклад по одному на тиждень.
 - **Групові замовлення**, коли компанія купує місця й керує ними.
 - **Живі уроки** через Zoom, з обліком відвідуваності.
 - **Мобільний застосунок.**
@@ -110,4 +111,4 @@ Thinkific нічого не бере з продажів через власни
 
 ## Джерела
 
-Власні сторінки Thinkific, переглянуті 19 грудня 2026 року: [його путівник тарифами](https://www.thinkific.com/blog/which-thinkific-plan-for-you/) з цінами та обмеженнями, [його запитання та відповіді](https://www.thinkific.com/faq/), [Thinkific Payments](https://www.thinkific.com/features/thinkific-payments/), [застосунок під вашим брендом](https://www.thinkific.com/features/branded-mobile/), [платна сертифікація](https://www.thinkific.com/updates/november-2026-product-updates/) і [його умови](https://www.thinkific.com/terms-of-service/). Thinkific — торговельна марка свого власника, і OpenFunnel із нею не пов'язаний.
+Власні сторінки Thinkific, переглянуті 19 і 24 грудня 2026 року: [його путівник тарифами](https://www.thinkific.com/blog/which-thinkific-plan-for-you/) з цінами та обмеженнями, [його запитання та відповіді](https://www.thinkific.com/faq/), [поступове відкриття уроків](https://support.thinkific.com/hc/en-us/articles/360030741033-Drip-Schedule), [Thinkific Payments](https://www.thinkific.com/features/thinkific-payments/), [застосунок під вашим брендом](https://www.thinkific.com/features/branded-mobile/), [платна сертифікація](https://www.thinkific.com/updates/november-2026-product-updates/) і [його умови](https://www.thinkific.com/terms-of-service/). Thinkific — торговельна марка свого власника, і OpenFunnel із нею не пов'язаний.

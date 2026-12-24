@@ -1,5 +1,5 @@
 ---
-source: bad3027b29
+source: c159ccb753
 title: Alternatief voor Thinkific, gratis en open source | OpenFunnel
 h1: OpenFunnel vs Thinkific
 description: OpenFunnel en Thinkific naast elkaar: pakketten vanaf $ 109 per maand, de kosten met je eigen Stripe-account, wie waar beter in is en hoe je overstapt.
@@ -73,6 +73,7 @@ Op verkopen via de eigen betaaldienst houdt Thinkific niets in. Gebruik je je ei
 ## Wat je inlevert
 
 - **Quizzen, en certificeringen** die cursisten kopen, behouden en verlengen.
+- **Lessen die geleidelijk vrijkomen**, bijvoorbeeld elke week een.
 - **Groepsbestellingen**, waarbij een bedrijf plaatsen koopt en zelf beheert.
 - **Live lessen** via Zoom, waarbij wordt bijgehouden wie er was.
 - **De mobiele app.**
@@ -110,4 +111,4 @@ Nee. Met Thinkific Payments staat het geld meestal na twee of drie werkdagen op 
 
 ## Bronnen
 
-De eigen pagina's van Thinkific, bekeken op 19 december 2026: [de gids over de pakketten](https://www.thinkific.com/blog/which-thinkific-plan-for-you/), met prijzen en limieten, [de vragen en antwoorden](https://www.thinkific.com/faq/), [Thinkific Payments](https://www.thinkific.com/features/thinkific-payments/), [de app onder je eigen merk](https://www.thinkific.com/features/branded-mobile/), [de betaalde certificeringen](https://www.thinkific.com/updates/november-2026-product-updates/) en [de voorwaarden](https://www.thinkific.com/terms-of-service/). Thinkific is een merk van de rechthebbende, en OpenFunnel heeft er geen banden mee.
+De eigen pagina's van Thinkific, bekeken op 19 en 24 december 2026: [de gids over de pakketten](https://www.thinkific.com/blog/which-thinkific-plan-for-you/), met prijzen en limieten, [de vragen en antwoorden](https://www.thinkific.com/faq/), [lessen die geleidelijk vrijkomen](https://support.thinkific.com/hc/en-us/articles/360030741033-Drip-Schedule), [Thinkific Payments](https://www.thinkific.com/features/thinkific-payments/), [de app onder je eigen merk](https://www.thinkific.com/features/branded-mobile/), [de betaalde certificeringen](https://www.thinkific.com/updates/november-2026-product-updates/) en [de voorwaarden](https://www.thinkific.com/terms-of-service/). Thinkific is een merk van de rechthebbende, en OpenFunnel heeft er geen banden mee.

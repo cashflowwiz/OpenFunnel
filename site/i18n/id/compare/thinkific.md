@@ -1,5 +1,5 @@
 ---
-source: bad3027b29
+source: c159ccb753
 title: Alternatif Thinkific gratis dan open source | OpenFunnel
 h1: OpenFunnel vs Thinkific
 description: Perbandingan OpenFunnel dan Thinkific: paket mulai $109 per bulan, biaya tambahan untuk akun Stripe sendiri, kelebihan masing-masing, dan cara pindah.
@@ -73,6 +73,7 @@ Thinkific tidak mengambil apa pun dari penjualan lewat layanan pembayarannya sen
 ## Yang Anda lepaskan
 
 - **Kuis, dan sertifikasi** yang dibeli, dimiliki, dan diperpanjang peserta.
+- **Materi yang terbuka bertahap**, misalnya satu setiap minggu.
 - **Pesanan grup**, yaitu perusahaan membeli kuota peserta dan mengelolanya sendiri.
 - **Kelas live** lewat Zoom, dengan daftar hadir.
 - **Aplikasi mobile.**
@@ -110,4 +111,4 @@ Tidak. Dengan Thinkific Payments, hasil penjualan biasanya masuk ke rekening ban
 
 ## Sumber
 
-Halaman resmi Thinkific, dicek pada 19 Desember 2026: [panduan memilih paket](https://www.thinkific.com/blog/which-thinkific-plan-for-you/), dengan harga dan batasannya, [tanya jawab](https://www.thinkific.com/faq/), [Thinkific Payments](https://www.thinkific.com/features/thinkific-payments/), [aplikasi dengan brand sendiri](https://www.thinkific.com/features/branded-mobile/), [sertifikasi berbayar](https://www.thinkific.com/updates/november-2026-product-updates/), dan [ketentuannya](https://www.thinkific.com/terms-of-service/). Thinkific adalah merek dagang milik pemiliknya, dan OpenFunnel tidak berafiliasi dengannya.
+Halaman resmi Thinkific, dicek pada 19 dan 24 Desember 2026: [panduan memilih paket](https://www.thinkific.com/blog/which-thinkific-plan-for-you/), dengan harga dan batasannya, [tanya jawab](https://www.thinkific.com/faq/), [materi yang terbuka bertahap](https://support.thinkific.com/hc/en-us/articles/360030741033-Drip-Schedule), [Thinkific Payments](https://www.thinkific.com/features/thinkific-payments/), [aplikasi dengan brand sendiri](https://www.thinkific.com/features/branded-mobile/), [sertifikasi berbayar](https://www.thinkific.com/updates/november-2026-product-updates/), dan [ketentuannya](https://www.thinkific.com/terms-of-service/). Thinkific adalah merek dagang milik pemiliknya, dan OpenFunnel tidak berafiliasi dengannya.

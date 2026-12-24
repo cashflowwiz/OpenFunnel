@@ -1,5 +1,5 @@
 ---
-source: bad3027b29
+source: c159ccb753
 title: Phần mềm thay thế Thinkific miễn phí, mã nguồn mở | OpenFunnel
 h1: So sánh OpenFunnel và Thinkific
 description: OpenFunnel và Thinkific đặt cạnh nhau: các gói từ 109 USD mỗi tháng, phí khi dùng tài khoản Stripe của bạn, mỗi bên mạnh ở đâu, và cách chuyển sang.
@@ -73,6 +73,7 @@ Thinkific không lấy gì trên các đơn hàng đi qua dịch vụ thanh toá
 ## Bạn mất gì
 
 - **Bài trắc nghiệm, và chứng chỉ** mà học viên mua, giữ và gia hạn.
+- **Bài học mở dần theo thời gian**, chẳng hạn mỗi tuần một bài.
 - **Đơn hàng theo nhóm**, khi một công ty mua nhiều suất học rồi tự quản lý.
 - **Buổi học live** qua Zoom, có điểm danh.
 - **Ứng dụng di động.**
@@ -110,4 +111,4 @@ Không. Với Thinkific Payments, tiền bán hàng thường về ngân hàng c
 
 ## Nguồn tham khảo
 
-Trang của chính Thinkific, truy cập ngày 19/12/2026: [hướng dẫn chọn gói](https://www.thinkific.com/blog/which-thinkific-plan-for-you/), có giá và giới hạn, [phần hỏi đáp](https://www.thinkific.com/faq/), [Thinkific Payments](https://www.thinkific.com/features/thinkific-payments/), [ứng dụng mang thương hiệu riêng](https://www.thinkific.com/features/branded-mobile/), [chứng chỉ có thu phí](https://www.thinkific.com/updates/november-2026-product-updates/) và [điều khoản](https://www.thinkific.com/terms-of-service/). Thinkific là nhãn hiệu của chủ sở hữu tương ứng, và OpenFunnel không liên quan gì đến họ.
+Trang của chính Thinkific, truy cập ngày 19 và 24/12/2026: [hướng dẫn chọn gói](https://www.thinkific.com/blog/which-thinkific-plan-for-you/), có giá và giới hạn, [phần hỏi đáp](https://www.thinkific.com/faq/), [bài học mở dần theo thời gian](https://support.thinkific.com/hc/en-us/articles/360030741033-Drip-Schedule), [Thinkific Payments](https://www.thinkific.com/features/thinkific-payments/), [ứng dụng mang thương hiệu riêng](https://www.thinkific.com/features/branded-mobile/), [chứng chỉ có thu phí](https://www.thinkific.com/updates/november-2026-product-updates/) và [điều khoản](https://www.thinkific.com/terms-of-service/). Thinkific là nhãn hiệu của chủ sở hữu tương ứng, và OpenFunnel không liên quan gì đến họ.

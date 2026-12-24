@@ -74,9 +74,12 @@ Neither takes a share of your sales. ClickFunnels' own payment service, Payments
 
 - **A/B tests** inside your funnels.
 - **Appointments**, tied to Google Calendar or Outlook.
+- **Sales pipelines**, with deals that move from one column to the next.
 - **PayPal, and sales tax** worked out at the checkout.
 - **Reminders for abandoned carts**, which you build there as an automation.
 - **Ready-made funnels, webinar funnels and a blog.**
+- **Certificates, and lessons released over time.**
+- **Stock and shipping fees**, if you send something by post.
 - **Several brands in one place.** OpenFunnel runs one site on one domain, so a second brand needs a second installation.
 - **Choosing your home page.** In OpenFunnel, your domain opens the members area or its sales page for now.
 - **Screens in other languages.** In OpenFunnel, what your customers see around your own words is in English for now: the login page, the checkout, the receipts and the members area.
@@ -111,4 +114,4 @@ It does less, so there's less to learn. ClickFunnels has more templates and more
 
 ## Sources
 
-ClickFunnels' own pages, read on December 19 and 24, 2026: [pricing](https://www.clickfunnels.com/pricing), [the checkout](https://support.myclickfunnels.com/docs/checkout-enable-users-to-complete-their-purchase/), [languages](https://support.myclickfunnels.com/docs/navigating-the-teams-dashboard/), [home page](https://support.myclickfunnels.com/docs/setting-funnel-as-the-domain-default-page/), [plans and limits](https://support.myclickfunnels.com/docs/clickfunnels-pricing), [affiliate program](https://support.myclickfunnels.com/docs/affiliate-center-create-your-affiliate-program-in-clickfunnels), [payments](https://support.myclickfunnels.com/docs/accepting-payments-introduction-to-payments-ai), [exporting contacts](https://support.myclickfunnels.com/docs/contacts-how-to-export-contacts) and [canceling](https://support.myclickfunnels.com/docs/billing-cancel-a-clickfunnels-account). ClickFunnels is a trademark of its owner, and OpenFunnel isn't connected to it.
+ClickFunnels' own pages, read on December 19 and 24, 2026: [pricing](https://www.clickfunnels.com/pricing), [the checkout](https://support.myclickfunnels.com/docs/checkout-enable-users-to-complete-their-purchase/), [languages](https://support.myclickfunnels.com/docs/navigating-the-teams-dashboard/), [home page](https://support.myclickfunnels.com/docs/setting-funnel-as-the-domain-default-page/), [sales pipelines](https://support.myclickfunnels.com/docs/how-to-create-and-manage-pipelines/), [certificates](https://support.myclickfunnels.com/docs/how-to-enable-and-manage-course-completion-certificates/), [lessons released over time](https://support.myclickfunnels.com/docs/courses-module-settings/), [stock](https://support.myclickfunnels.com/docs/inventory/), [shipping fees](https://support.myclickfunnels.com/docs/shipping-shipping-overview/), [plans and limits](https://support.myclickfunnels.com/docs/clickfunnels-pricing), [affiliate program](https://support.myclickfunnels.com/docs/affiliate-center-create-your-affiliate-program-in-clickfunnels), [payments](https://support.myclickfunnels.com/docs/accepting-payments-introduction-to-payments-ai), [exporting contacts](https://support.myclickfunnels.com/docs/contacts-how-to-export-contacts) and [canceling](https://support.myclickfunnels.com/docs/billing-cancel-a-clickfunnels-account). ClickFunnels is a trademark of its owner, and OpenFunnel isn't connected to it.
