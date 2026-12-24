@@ -1,5 +1,5 @@
 ---
-source: 8b351d2553
+source: 1362a88499
 title: Phần mềm thay thế Kartra miễn phí, mã nguồn mở | OpenFunnel
 h1: So sánh OpenFunnel và Kartra
 description: OpenFunnel và Kartra đặt cạnh nhau: điều gì xảy ra khi vượt giới hạn liên hệ, những gì chỉ có từ 229 USD mỗi tháng, bên nào hơn ở điểm nào, và cách chuyển sang.
@@ -43,6 +43,7 @@ Nhìn qua thì Kartra và OpenFunnel giống nhau: trang, phễu, trang thanh to
 | PayPal và các cổng thanh toán khác | Chưa có | Có |
 | Helpdesk, khảo sát và trắc nghiệm | Chưa có | Từ 229 USD/tháng |
 | Thuế bán hàng | Chưa có | Với mức thuế bạn tự nhập |
+| Giao diện bằng ngôn ngữ khác | Chưa có | 24 ngôn ngữ |
 
 ## Kartra giá bao nhiêu
 
@@ -74,6 +75,7 @@ Muốn hạ gói, trước hết bạn phải đưa số liên hệ về vừa v
 - **PayPal, Square, Braintree và Authorize.net.**
 - **Helpdesk, khảo sát và trắc nghiệm.**
 - **Hàng trăm mẫu có sẵn**, cùng các chiến dịch chỉ cần nạp vào là dùng được.
+- **Giao diện bằng ngôn ngữ khác.** Trong OpenFunnel, những gì khách hàng thấy xung quanh nội dung của bạn hiện chỉ có tiếng Anh: trang đăng nhập, trang thanh toán, biên nhận và khu vực thành viên.
 - **Hosting**, kể cả cho video.
 
 ## Cách chuyển từ Kartra sang
@@ -106,4 +108,4 @@ Hết kỳ đã trả tiền, bạn không mở được nội dung nữa, và K
 
 ## Nguồn tham khảo
 
-Trang của chính Kartra, truy cập ngày 19/12/2026: [các gói và giá](https://kartra.com/plans-and-pricing/), [mức phí 5%](https://support.kartra.com/en/articles/15368884-understand-essentials-transaction-fees), [tự động hóa cơ bản và nâng cao](https://support.kartra.com/en/articles/15368689-basic-vs-advanced-automation), [order bump](https://support.kartra.com/en/articles/15368574-bump-offers-explained), [xuất danh sách liên hệ](https://support.kartra.com/en/articles/15368627-exporting-contacts), [hủy hoặc tạm dừng](https://support.kartra.com/en/articles/15368877-freeze-or-cancel-your-account) và [điều khoản](https://kartra.com/terms-conditions/). Kartra là nhãn hiệu của chủ sở hữu tương ứng, và OpenFunnel không liên quan gì đến họ.
+Trang của chính Kartra, truy cập ngày 19 và 24/12/2026: [các gói và giá](https://kartra.com/plans-and-pricing/), [ngôn ngữ](https://support.kartra.com/en/articles/15368867-set-your-account-language), [mức phí 5%](https://support.kartra.com/en/articles/15368884-understand-essentials-transaction-fees), [tự động hóa cơ bản và nâng cao](https://support.kartra.com/en/articles/15368689-basic-vs-advanced-automation), [order bump](https://support.kartra.com/en/articles/15368574-bump-offers-explained), [xuất danh sách liên hệ](https://support.kartra.com/en/articles/15368627-exporting-contacts), [hủy hoặc tạm dừng](https://support.kartra.com/en/articles/15368877-freeze-or-cancel-your-account) và [điều khoản](https://kartra.com/terms-conditions/). Kartra là nhãn hiệu của chủ sở hữu tương ứng, và OpenFunnel không liên quan gì đến họ.

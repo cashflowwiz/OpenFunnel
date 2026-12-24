@@ -1,5 +1,5 @@
 ---
-source: 74e7ed8b3b
+source: 59895e7a79
 slug: communaute-en-ligne
 title: Communauté open source à côté de vos formations | OpenFunnel
 h1: Une communauté à côté de vos formations.
@@ -56,6 +56,7 @@ Les visiteurs qui ne sont pas membres voient une page avec votre vidéo, vos ima
 - **Des événements** avec un calendrier et des rappels.
 - **Des appels en direct** dans la communauté. Vous publiez un lien Zoom ou YouTube.
 - **Plusieurs communautés séparées** sur un même site.
+- **Des écrans dans d'autres langues.** Ce que vos clients voient autour de vos textes est en anglais pour l'instant.
 
 ## Questions
 

@@ -1,5 +1,5 @@
 ---
-source: 8b351d2553
+source: 1362a88499
 title: بديل Kartra مجاني ومفتوح المصدر | OpenFunnel
 h1: مقارنة بين OpenFunnel وKartra
 description: مقارنة بين OpenFunnel وKartra: ماذا يحدث حين تتجاوز حد جهات الاتصال، وما يبدأ من 229 دولارًا شهريًا، وأين يتفوق كل منهما، وكيف تنتقل.
@@ -43,6 +43,7 @@ from: ابتداءً من 59 دولارًا شهريًا و5% من المبيع�
 | PayPal وبوابات دفع أخرى | ليس بعد | نعم |
 | تذاكر الدعم والاستبيانات والاختبارات القصيرة | ليس بعد | ابتداءً من 229 دولارًا شهريًا |
 | ضريبة المبيعات | ليس بعد | بنسب تكتبها بنفسك |
+| واجهة بلغات أخرى | ليس بعد | 24 لغة |
 
 ## كم تكلّف Kartra
 
@@ -74,6 +75,7 @@ from: ابتداءً من 59 دولارًا شهريًا و5% من المبيع�
 - **الدفع عبر PayPal وSquare وBraintree وAuthorize.net.**
 - **تذاكر الدعم والاستبيانات والاختبارات القصيرة.**
 - **مئات القوالب**، وحملات جاهزة تضيفها إلى حسابك.
+- **واجهة بلغات أخرى.** في OpenFunnel، ما يراه عملاؤك حول نصوصك بالإنجليزية في الوقت الحالي: صفحة تسجيل الدخول، وصفحة الدفع، والإيصالات، ومنطقة الأعضاء.
 - **الاستضافة**، بما فيها استضافة الفيديو.
 
 ## كيف تنتقل من Kartra
@@ -106,4 +108,4 @@ from: ابتداءً من 59 دولارًا شهريًا و5% من المبيع�
 
 ## المصادر
 
-صفحات Kartra نفسها، كما قرأناها يوم 19 ديسمبر 2026: [الباقات والأسعار](https://kartra.com/plans-and-pricing/)، و[رسوم 5%](https://support.kartra.com/en/articles/15368884-understand-essentials-transaction-fees)، و[الأتمتة الأساسية والمتقدمة](https://support.kartra.com/en/articles/15368689-basic-vs-advanced-automation)، و[عروض Order Bump](https://support.kartra.com/en/articles/15368574-bump-offers-explained)، و[تصدير جهات الاتصال](https://support.kartra.com/en/articles/15368627-exporting-contacts)، و[الإلغاء أو الإيقاف المؤقت](https://support.kartra.com/en/articles/15368877-freeze-or-cancel-your-account)، و[الشروط](https://kartra.com/terms-conditions/). واسم Kartra علامة تجارية مملوكة لصاحبها، ولا صلة بينها وبين OpenFunnel.
+صفحات Kartra نفسها، كما قرأناها يومي 19 و24 ديسمبر 2026: [الباقات والأسعار](https://kartra.com/plans-and-pricing/)، و[اللغات](https://support.kartra.com/en/articles/15368867-set-your-account-language)، و[رسوم 5%](https://support.kartra.com/en/articles/15368884-understand-essentials-transaction-fees)، و[الأتمتة الأساسية والمتقدمة](https://support.kartra.com/en/articles/15368689-basic-vs-advanced-automation)، و[عروض Order Bump](https://support.kartra.com/en/articles/15368574-bump-offers-explained)، و[تصدير جهات الاتصال](https://support.kartra.com/en/articles/15368627-exporting-contacts)، و[الإلغاء أو الإيقاف المؤقت](https://support.kartra.com/en/articles/15368877-freeze-or-cancel-your-account)، و[الشروط](https://kartra.com/terms-conditions/). واسم Kartra علامة تجارية مملوكة لصاحبها، ولا صلة بينها وبين OpenFunnel.

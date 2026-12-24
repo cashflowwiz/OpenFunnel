@@ -1,5 +1,5 @@
 ---
-source: f45f5e73c5
+source: bad3027b29
 title: Darmowa alternatywa dla Thinkific, open source | OpenFunnel
 h1: OpenFunnel vs Thinkific
 description: OpenFunnel i Thinkific obok siebie: plany od 109 USD miesięcznie, dopłata za własne konto Stripe, co każde z nich robi lepiej i jak się przenieść.
@@ -46,6 +46,7 @@ Thinkific powstał z myślą o nauczaniu: ma kursy, lekcje na żywo, certyfikacj
 | Podatek od sprzedaży | Jeszcze nie | Płacony za ciebie w Stanach Zjednoczonych i Kanadzie |
 | PayPal | Jeszcze nie | Tak |
 | Hosting filmów | Nie, wklejasz link | Od 200 GB do 1000 GB transferu miesięcznie |
+| Interfejs w innych językach | Jeszcze nie | Tak, [długa lista](https://support.thinkific.com/hc/en-us/articles/360030725073-Change-Site-Language) |
 
 ## Ile kosztuje Thinkific
 
@@ -76,6 +77,7 @@ Thinkific nie pobiera nic od sprzedaży przez własną usługę płatniczą. Je�
 - **Lekcje na żywo** na Zoomie, z listą obecności.
 - **Aplikacja mobilna.**
 - **Podatek od sprzedaży** pobierany i odprowadzany w Stanach Zjednoczonych i Kanadzie oraz VAT naliczany w Europie.
+- **Interfejs w innych językach.** W OpenFunnelu to, co twoi klienci widzą wokół twoich własnych treści, jest na razie po angielsku: strona logowania, strona zamówienia, potwierdzenia zakupu i strefa kursanta.
 - **Hosting filmów** i zespół, który zajmuje się tym wszystkim.
 
 ## Jak przenieść się z Thinkific

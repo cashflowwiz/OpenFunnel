@@ -1,5 +1,5 @@
 ---
-source: 0c601cd302
+source: 94c937908a
 title: ClickFunnels 대안, 무료 오픈소스 | OpenFunnel
 h1: OpenFunnel vs ClickFunnels 비교
 description: OpenFunnel과 ClickFunnels를 나란히 비교합니다. 요금제와 한도, 197달러나 297달러부터 열리는 기능, 각각의 강점, 연락처를 옮기는 방법까지.
@@ -44,6 +44,7 @@ ClickFunnels는 퍼널, 결제 페이지, 이메일, 강의를 월 97달러부�
 | PayPal과 판매세 | 아직 없음 | 지원 |
 | 한 계정에 사이트 여러 개 | 설치 하나에 사이트 하나 | 워크스페이스 1개, 5개, 10개 |
 | 공개 API | 아직 없음 | 월 197달러부터 |
+| 다른 언어로 된 화면 | 아직 없음 | 결제 페이지, 문구를 직접 바꾸는 방식 |
 
 ## ClickFunnels 요금
 
@@ -75,6 +76,7 @@ OpenFunnel 금액은 운영하는 데 드는 비용입니다. [ExtraOrbital](htt
 - **장바구니 이탈 알림**: ClickFunnels에서는 자동화로 만듭니다.
 - **미리 만들어진 퍼널, 웨비나 퍼널, 블로그**
 - **여러 브랜드를 한곳에서 관리하기.** OpenFunnel은 도메인 하나에 사이트 하나입니다. 두 번째 브랜드는 따로 설치해야 합니다.
+- **다른 언어로 된 결제 페이지**: OpenFunnel에서 고객이 보는 화면은 내가 쓴 글을 빼면 아직 영어입니다. 로그인 페이지, 결제 페이지, 영수증, 회원 전용 공간이 그렇습니다.
 - **고객지원팀**, 그리고 신경 쓰지 않아도 되는 서버
 
 ## ClickFunnels에서 옮기는 방법
@@ -106,4 +108,4 @@ OpenFunnel 금액은 운영하는 데 드는 비용입니다. [ExtraOrbital](htt
 
 ## 출처
 
-2026년 12월 19일에 확인한 ClickFunnels의 공식 페이지입니다: [요금](https://www.clickfunnels.com/pricing), [요금제와 한도](https://support.myclickfunnels.com/docs/clickfunnels-pricing), [제휴 프로그램](https://support.myclickfunnels.com/docs/affiliate-center-create-your-affiliate-program-in-clickfunnels), [결제](https://support.myclickfunnels.com/docs/accepting-payments-introduction-to-payments-ai), [연락처 내보내기](https://support.myclickfunnels.com/docs/contacts-how-to-export-contacts), [해지](https://support.myclickfunnels.com/docs/billing-cancel-a-clickfunnels-account). ClickFunnels는 해당 소유자의 상표이며, OpenFunnel과는 관련이 없습니다.
+2026년 12월 19일과 24일에 확인한 ClickFunnels의 공식 페이지입니다: [요금](https://www.clickfunnels.com/pricing), [결제 페이지](https://support.myclickfunnels.com/docs/checkout-enable-users-to-complete-their-purchase/), [요금제와 한도](https://support.myclickfunnels.com/docs/clickfunnels-pricing), [제휴 프로그램](https://support.myclickfunnels.com/docs/affiliate-center-create-your-affiliate-program-in-clickfunnels), [결제](https://support.myclickfunnels.com/docs/accepting-payments-introduction-to-payments-ai), [연락처 내보내기](https://support.myclickfunnels.com/docs/contacts-how-to-export-contacts), [해지](https://support.myclickfunnels.com/docs/billing-cancel-a-clickfunnels-account). ClickFunnels는 해당 소유자의 상표이며, OpenFunnel과는 관련이 없습니다.

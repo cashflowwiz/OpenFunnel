@@ -1,5 +1,5 @@
 ---
-source: f45f5e73c5
+source: bad3027b29
 title: Alternatief voor Thinkific, gratis en open source | OpenFunnel
 h1: OpenFunnel vs Thinkific
 description: OpenFunnel en Thinkific naast elkaar: pakketten vanaf $ 109 per maand, de kosten met je eigen Stripe-account, wie waar beter in is en hoe je overstapt.
@@ -46,6 +46,7 @@ Thinkific is gemaakt om les te geven: cursussen, live lessen, certificeringen en
 | Omzetbelasting | Nog niet | Voor je afgedragen in de Verenigde Staten en Canada |
 | PayPal | Nog niet | Ja |
 | Videohosting | Nee, je plakt een link | 200 GB tot 1.000 GB dataverkeer per maand |
+| Schermen in andere talen | Nog niet | Ja, [een lange lijst](https://support.thinkific.com/hc/en-us/articles/360030725073-Change-Site-Language) |
 
 ## Wat Thinkific kost
 
@@ -76,6 +77,7 @@ Op verkopen via de eigen betaaldienst houdt Thinkific niets in. Gebruik je je ei
 - **Live lessen** via Zoom, waarbij wordt bijgehouden wie er was.
 - **De mobiele app.**
 - **Omzetbelasting** die in de Verenigde Staten en Canada wordt geïnd en afgedragen, en btw die in Europa wordt berekend.
+- **Schermen in andere talen.** In OpenFunnel is wat je klanten rond je eigen teksten zien voorlopig in het Engels: de inlogpagina, de checkout, de betaalbewijzen en de ledenomgeving.
 - **Videohosting**, en een team dat alles draaiend houdt.
 
 ## Zo stap je over van Thinkific

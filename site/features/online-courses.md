@@ -4,7 +4,7 @@ order: 12
 title: Open source online course platform, free | OpenFunnel
 h1: An online course platform you host yourself.
 description: Sell and host online courses for free: lessons, progress, comments and a members area, on your own site. Open source, unlimited courses and students.
-updated: 2026-12-19
+updated: 2026-12-24
 image: formation.webp
 alt: A course in OpenFunnel, with its sections, lessons and progress
 ---
@@ -50,6 +50,7 @@ Publish a lesson and choose to tell its students, in the members area, by email,
 - **Lessons released over time**, a week after another for instance.
 - **Hosting your videos.** You keep them on YouTube, Vimeo or another host, and paste the link.
 - **A mobile app.** The members area works in a phone's browser.
+- **Screens in other languages.** What your customers see around your own words is in English for now.
 
 ## Questions
 

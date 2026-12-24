@@ -1,5 +1,5 @@
 ---
-source: 1a67f6a72a
+source: 055110a302
 slug: piattaforma-corsi-online
 title: Piattaforma per corsi online, gratis e open source | OpenFunnel
 h1: Una piattaforma per corsi online, sul tuo hosting.
@@ -48,6 +48,7 @@ Quando pubblichi una lezione, puoi avvisare gli studenti del corso nell'area mem
 - **Lezioni a rilascio graduale**, per esempio una a settimana.
 - **Ospitare i tuoi video.** Li tieni su YouTube, Vimeo o un altro servizio, e incolli il link.
 - **Un'app.** L'area membri funziona nel browser del telefono.
+- **Schermate in altre lingue.** Quello che i tuoi clienti vedono intorno ai tuoi testi per ora è in inglese.
 
 ## Domande frequenti
 

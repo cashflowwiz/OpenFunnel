@@ -1,5 +1,5 @@
 ---
-source: 74e7ed8b3b
+source: 59895e7a79
 slug: community-online
 title: Piattaforma community open source per i tuoi corsi | OpenFunnel
 h1: Una community accanto ai tuoi corsi.
@@ -56,6 +56,7 @@ Trovi tutto nel [confronto completo con Skool](/compare/skool).
 - **Eventi** con calendario e promemoria.
 - **Call dal vivo** dentro la community. Pubblichi un link di Zoom o di YouTube.
 - **Più community separate** sullo stesso sito.
+- **Schermate in altre lingue.** Quello che i tuoi clienti vedono intorno ai tuoi testi per ora è in inglese.
 
 ## Domande frequenti
 

@@ -1,5 +1,5 @@
 ---
-source: 50cf88ff6f
+source: ad4f76d299
 slug: odeme-sayfasi-order-bump
 title: Order bump'lı ödeme sayfası, açık kaynak | OpenFunnel
 h1: Order bump'lı bir ödeme sayfası.
@@ -45,6 +45,7 @@ Alıcı, varsa [tek tıkla upsell](/features/one-click-upsells) teklifinizi, ard
 - **Satış vergisi ve KDV** hesabı ya da şirketiniz adına fatura.
 - Ödemeden önce **koşullarınız için onay kutusu**.
 - E-postasını yazıp çıkanlara **hatırlatma**.
+- **Başka dillerde arayüz.** Müşterilerinizin sizin metinlerinizin dışında gördükleri şimdilik İngilizce.
 
 ## Sık sorulan sorular
 

@@ -1,5 +1,5 @@
 ---
-source: 74e7ed8b3b
+source: 59895e7a79
 slug: comunitate-online
 title: Platformă de comunitate online, open source | OpenFunnel
 h1: O comunitate lângă cursurile tale.
@@ -56,6 +56,7 @@ Vizitatorii care nu sunt membri văd o pagină cu videoclipul tău, imaginile ta
 - **Evenimente** cu calendar și remindere.
 - **Apeluri live** în comunitate. Postezi un link de Zoom sau de YouTube.
 - **Mai multe comunități separate** pe același site.
+- **Ecrane în alte limbi.** Ce văd clienții în jurul textelor tale este deocamdată în engleză.
 
 ## Întrebări frecvente
 

@@ -49,6 +49,7 @@ Of the eleven platforms compared on this site, systeme.io is the only one with a
 | Certificates | Not yet | Yes |
 | Recorded webinars | Not yet | From $47 a month |
 | European VAT | Not yet | Added on digital products |
+| Screens in other languages | Not yet | In courses |
 
 ## Where the free plan stops
 

@@ -1,5 +1,5 @@
 ---
-source: 5829237a0a
+source: e24b04c27f
 title: ThriveCart 대안, 무료 오픈소스 | OpenFunnel
 h1: OpenFunnel vs ThriveCart 비교
 description: OpenFunnel과 ThriveCart를 나란히 비교합니다. 495달러 평생 이용권과 월 47달러 요금제, Pro+가 필요한 기능, 이메일 발송 방식, 고객을 옮기는 방법까지.
@@ -41,6 +41,7 @@ ThriveCart는 퍼널과 강의가 딸린 결제 페이지입니다. 월 47달러
 | A/B 테스트 | 아직 없음 | 결제 페이지 두 개를 비교 |
 | 제휴 파트너에게 자동 지급 | 아직 없음 | Pro+에서, PayPal로 |
 | 영상 호스팅 | 없음, 링크를 붙여 넣음 | 구독하면 100GB나 500GB |
+| 다른 언어로 된 화면 | 아직 없음 | 10개 언어 또는 직접 쓴 문구 |
 
 ## ThriveCart 요금
 
@@ -72,6 +73,7 @@ ThriveCart는 판매액에서 몫을 떼지 않지만, 돈을 받는 옵션이 �
 - **A/B 테스트**: 이긴 쪽을 알아서 남깁니다.
 - **퀴즈, 수료증, 시간차로 공개되는 수업**
 - **제휴 파트너 자동 지급**: PayPal로 나갑니다.
+- **다른 언어로 된 화면**: OpenFunnel에서 고객이 보는 화면은 내가 쓴 글을 빼면 아직 영어입니다. 로그인 페이지, 결제 페이지, 영수증, 회원 전용 공간이 그렇습니다.
 - **템플릿**, 그리고 운영을 모두 맡아 주는 팀
 
 ## ThriveCart에서 옮기는 방법
@@ -103,4 +105,4 @@ OpenFunnel이 무료 오픈소스입니다. 결정하기 전에 오더범프와 
 
 ## 출처
 
-2026년 12월 19일에 확인한 ThriveCart의 공식 페이지입니다: [요금제와 가격](https://support.thrivecart.com/help/what-are-the-current-plan-tiers-and-subscription-options/), [수수료](https://thrivecart.com/company/processorfees/), [오더범프](https://support.thrivecart.com/help/multiple-bumps-setup/), [이메일 툴](https://support.thrivecart.com/help/connecting-an-autoresponder/), [데이터 내보내기](https://support.thrivecart.com/help/exporting-data-from-thrivecart/), [구독](https://support.thrivecart.com/help/how-subscriptions-are-processed-within-thrivecart/). ThriveCart는 해당 소유자의 상표이며, OpenFunnel과는 관련이 없습니다.
+2026년 12월 19일과 24일에 확인한 ThriveCart의 공식 페이지입니다: [요금제와 가격](https://support.thrivecart.com/help/what-are-the-current-plan-tiers-and-subscription-options/), [지원 언어](https://support.thrivecart.com/help/setting-your-carts-language/), [직접 만드는 번역](https://support.thrivecart.com/help/creating-your-own-custom-language-translations/), [수수료](https://thrivecart.com/company/processorfees/), [오더범프](https://support.thrivecart.com/help/multiple-bumps-setup/), [이메일 툴](https://support.thrivecart.com/help/connecting-an-autoresponder/), [데이터 내보내기](https://support.thrivecart.com/help/exporting-data-from-thrivecart/), [구독](https://support.thrivecart.com/help/how-subscriptions-are-processed-within-thrivecart/). ThriveCart는 해당 소유자의 상표이며, OpenFunnel과는 관련이 없습니다.

@@ -1,5 +1,5 @@
 ---
-source: e1565d30a2
+source: a4838e5183
 title: Alternativa k systeme.io, open source a zdarma | OpenFunnel
 h1: OpenFunnel vs. systeme.io
 description: Srovnání OpenFunnelu a systeme.io: kde končí bezplatný tarif, kolik co opravdu stojí podle počtu kontaktů a jak si přenést svůj účet.
@@ -47,6 +47,7 @@ Z jedenácti platforem, které na tomto webu srovnáváme, má bezplatný tarif 
 | Certifikáty | Zatím ne | Ano |
 | Webináře ze záznamu | Zatím ne | Od 47 USD měsíčně |
 | Evropská DPH | Zatím ne | Připočítává se k digitálním produktům |
+| Rozhraní v jiných jazycích | Zatím ne | U kurzů |
 
 ## Kde končí bezplatný tarif
 

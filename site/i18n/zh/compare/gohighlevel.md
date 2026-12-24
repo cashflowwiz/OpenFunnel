@@ -1,5 +1,5 @@
 ---
-source: 13cdd65ec0
+source: 4d585d792d
 title: GoHighLevel 替代品：免费、开源 | OpenFunnel
 h1: OpenFunnel 与 GoHighLevel 对比
 description: OpenFunnel 与 GoHighLevel 逐项对比：管自己一家还是管很多客户、算上邮件和短信的真实成本、各自强在哪里，以及怎么搬家。
@@ -43,6 +43,7 @@ GoHighLevel 现在叫 HighLevel，是给代运营公司做的，在一处管理�
 | A/B 测试和网络研讨会 | 暂无 | 有 |
 | PayPal 和销售税 | 暂无 | 有 |
 | 手机 App | 暂无，用浏览器打开 | 有 |
+| 其他语言的界面 | 暂无 | 12 种语言，结账页 11 种 |
 
 ## GoHighLevel 要花多少钱
 
@@ -74,6 +75,7 @@ OpenFunnel 这一列包括 [ExtraOrbital](https://extraorbital.dev/pricing) 账�
 - **AI 智能体**，能回复聊天、接听电话。
 - **网络研讨会和 A/B 测试**。
 - **PayPal、其他支付渠道，以及结账时算好的税费**。
+- **其他语言的界面**。在 OpenFunnel 里，除了你自己写的内容，客户看到的目前都是英文：登录页、结账页、收据和会员区。
 - **在线聊天和电话客服**，最低的套餐就有。
 
 ## 怎么从 GoHighLevel 搬过来
@@ -105,4 +107,4 @@ OpenFunnel 这一列包括 [ExtraOrbital](https://extraorbital.dev/pricing) 账�
 
 ## 资料来源
 
-HighLevel 自己的页面，查阅于 2026 年 12 月 19 日：[价格](https://www.gohighlevel.com/pricing)、[邮件价格](https://help.gohighlevel.com/support/solutions/articles/48001220605-what-is-lc-email-)、[短信和电话价格](https://help.gohighlevel.com/support/solutions/articles/48001223556)、[导出联系人](https://help.gohighlevel.com/support/solutions/articles/48001238482-contacts-export-as-csv-upgrade)、[导出网站](https://help.gohighlevel.com/support/solutions/articles/155000007342-can-highlevel-websites-be-exported-)、[取消后的数据](https://help.gohighlevel.com/support/solutions/articles/155000004281-what-happen-s-to-your-data-when-you-cancel-your-highlevel-subscription-)。HighLevel 和 GoHighLevel 是其所有者的商标，OpenFunnel 与它没有关联。
+HighLevel 自己的页面，查阅于 2026 年 12 月 19 日和 24 日：[价格](https://www.gohighlevel.com/pricing)、[语言](https://help.gohighlevel.com/support/solutions/articles/155000004907-internationalization-for-client-portal-child-apps)、[结账页的语言](https://help.gohighlevel.com/support/solutions/articles/48000982605-business-profile-settings)、[邮件价格](https://help.gohighlevel.com/support/solutions/articles/48001220605-what-is-lc-email-)、[短信和电话价格](https://help.gohighlevel.com/support/solutions/articles/48001223556)、[导出联系人](https://help.gohighlevel.com/support/solutions/articles/48001238482-contacts-export-as-csv-upgrade)、[导出网站](https://help.gohighlevel.com/support/solutions/articles/155000007342-can-highlevel-websites-be-exported-)、[取消后的数据](https://help.gohighlevel.com/support/solutions/articles/155000004281-what-happen-s-to-your-data-when-you-cancel-your-highlevel-subscription-)。HighLevel 和 GoHighLevel 是其所有者的商标，OpenFunnel 与它没有关联。

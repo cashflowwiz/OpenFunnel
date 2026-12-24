@@ -1,5 +1,5 @@
 ---
-source: 13cdd65ec0
+source: 4d585d792d
 title: GoHighLevelの代替、無料のオープンソース | OpenFunnel
 h1: OpenFunnelとGoHighLevelの比較
 description: OpenFunnelとGoHighLevelを並べて比較。1つの事業向けか代理店向けか、メールとSMSを含めた実際の費用、それぞれの得意なこと、乗り換えの手順をまとめました。
@@ -43,6 +43,7 @@ GoHighLevel（現在の名称はHighLevel）は、たくさんのクライアン
 | A/Bテストとウェビナー | 未対応 | あり |
 | PayPalと売上税 | 未対応 | あり |
 | スマホアプリ | 未対応、ブラウザで使えます | あり |
+| 英語以外の画面表示 | 未対応 | 12言語、決済ページは11言語 |
 
 ## GoHighLevelの料金
 
@@ -74,6 +75,7 @@ OpenFunnelの金額は、[ExtraOrbital](https://extraorbital.dev/pricing)のア�
 - **AIエージェント**。チャットと電話に応答します。
 - **ウェビナーとA/Bテスト**
 - **PayPal、ほかの決済サービス、税金**。税額は決済ページで計算されます。
+- **英語以外の画面表示**。OpenFunnelでは今のところ、お客様が見る画面のうち、自分で書いた文章以外は英語です。ログインページ、決済ページ、購入明細、会員サイトがそうです。
 - **チャットと電話のサポート**。いちばん安いプランから受けられます。
 
 ## GoHighLevelから乗り換える手順
@@ -105,4 +107,4 @@ OpenFunnelの金額は、[ExtraOrbital](https://extraorbital.dev/pricing)のア�
 
 ## 出典
 
-HighLevelの公式ページを、2026年12月19日に確認しました。[料金](https://www.gohighlevel.com/pricing)、[メールの料金](https://help.gohighlevel.com/support/solutions/articles/48001220605-what-is-lc-email-)、[SMSと通話の料金](https://help.gohighlevel.com/support/solutions/articles/48001223556)、[コンタクトの書き出し](https://help.gohighlevel.com/support/solutions/articles/48001238482-contacts-export-as-csv-upgrade)、[Webサイトの書き出し](https://help.gohighlevel.com/support/solutions/articles/155000007342-can-highlevel-websites-be-exported-)、[解約後のデータ](https://help.gohighlevel.com/support/solutions/articles/155000004281-what-happen-s-to-your-data-when-you-cancel-your-highlevel-subscription-)。HighLevelとGoHighLevelは権利者の商標です。OpenFunnelとは関係ありません。
+HighLevelの公式ページを、2026年12月19日と24日に確認しました。[料金](https://www.gohighlevel.com/pricing)、[対応言語](https://help.gohighlevel.com/support/solutions/articles/155000004907-internationalization-for-client-portal-child-apps)、[決済ページの対応言語](https://help.gohighlevel.com/support/solutions/articles/48000982605-business-profile-settings)、[メールの料金](https://help.gohighlevel.com/support/solutions/articles/48001220605-what-is-lc-email-)、[SMSと通話の料金](https://help.gohighlevel.com/support/solutions/articles/48001223556)、[コンタクトの書き出し](https://help.gohighlevel.com/support/solutions/articles/48001238482-contacts-export-as-csv-upgrade)、[Webサイトの書き出し](https://help.gohighlevel.com/support/solutions/articles/155000007342-can-highlevel-websites-be-exported-)、[解約後のデータ](https://help.gohighlevel.com/support/solutions/articles/155000004281-what-happen-s-to-your-data-when-you-cancel-your-highlevel-subscription-)。HighLevelとGoHighLevelは権利者の商標です。OpenFunnelとは関係ありません。

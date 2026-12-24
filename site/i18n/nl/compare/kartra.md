@@ -1,5 +1,5 @@
 ---
-source: 8b351d2553
+source: 1362a88499
 title: Alternatief voor Kartra, gratis en open source | OpenFunnel
 h1: OpenFunnel vs Kartra
 description: OpenFunnel en Kartra naast elkaar: wat er gebeurt boven je contactlimiet, wat pas bij $ 229 per maand begint, wie waar beter in is en hoe je overstapt.
@@ -43,6 +43,7 @@ Op papier lijken Kartra en OpenFunnel op elkaar: pagina's, funnels, een checkout
 | PayPal en andere betaalproviders | Nog niet | Ja |
 | Helpdesk, enquêtes en quizzen | Nog niet | Vanaf $ 229 per maand |
 | Omzetbelasting | Nog niet | Met tarieven die je zelf invult |
+| Schermen in andere talen | Nog niet | 24 talen |
 
 ## Wat Kartra kost
 
@@ -74,6 +75,7 @@ Wil je weer omlaag, dan moet je eerst weer binnen het kleinere pakket passen. En
 - **PayPal, Square, Braintree en Authorize.net.**
 - **De helpdesk, enquêtes en quizzen.**
 - **Honderden templates**, en campagnes die je zo inlaadt.
+- **Schermen in andere talen.** In OpenFunnel is wat je klanten rond je eigen teksten zien voorlopig in het Engels: de inlogpagina, de checkout, de betaalbewijzen en de ledenomgeving.
 - **De hosting**, ook van je video's.
 
 ## Zo stap je over van Kartra
@@ -106,4 +108,4 @@ Na de betaalde periode kun je er niet meer bij, en Kartra belooft niet dat alles
 
 ## Bronnen
 
-De eigen pagina's van Kartra, bekeken op 19 december 2026: [pakketten en prijzen](https://kartra.com/plans-and-pricing/), [de 5% per verkoop](https://support.kartra.com/en/articles/15368884-understand-essentials-transaction-fees), [eenvoudige en geavanceerde automatiseringen](https://support.kartra.com/en/articles/15368689-basic-vs-advanced-automation), [order bumps](https://support.kartra.com/en/articles/15368574-bump-offers-explained), [contacten exporteren](https://support.kartra.com/en/articles/15368627-exporting-contacts), [opzeggen of pauzeren](https://support.kartra.com/en/articles/15368877-freeze-or-cancel-your-account) en [voorwaarden](https://kartra.com/terms-conditions/). Kartra is een merk van de rechthebbende, en OpenFunnel heeft er geen banden mee.
+De eigen pagina's van Kartra, bekeken op 19 en 24 december 2026: [pakketten en prijzen](https://kartra.com/plans-and-pricing/), [talen](https://support.kartra.com/en/articles/15368867-set-your-account-language), [de 5% per verkoop](https://support.kartra.com/en/articles/15368884-understand-essentials-transaction-fees), [eenvoudige en geavanceerde automatiseringen](https://support.kartra.com/en/articles/15368689-basic-vs-advanced-automation), [order bumps](https://support.kartra.com/en/articles/15368574-bump-offers-explained), [contacten exporteren](https://support.kartra.com/en/articles/15368627-exporting-contacts), [opzeggen of pauzeren](https://support.kartra.com/en/articles/15368877-freeze-or-cancel-your-account) en [voorwaarden](https://kartra.com/terms-conditions/). Kartra is een merk van de rechthebbende, en OpenFunnel heeft er geen banden mee.

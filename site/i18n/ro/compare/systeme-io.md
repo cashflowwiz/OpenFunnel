@@ -1,5 +1,5 @@
 ---
-source: e1565d30a2
+source: a4838e5183
 title: Alternativă la systeme.io, open source și gratuită | OpenFunnel
 h1: OpenFunnel vs systeme.io
 description: OpenFunnel și systeme.io, față în față: unde se oprește planul gratuit, cât costă de fapt în funcție de contacte și cum îți muți contul.
@@ -47,6 +47,7 @@ Dintre cele unsprezece platforme comparate pe acest site, systeme.io este singur
 | Certificate | Încă nu | Da |
 | Webinare înregistrate | Încă nu | De la 47 $ pe lună |
 | TVA european | Încă nu | Adăugat la produsele digitale |
+| Ecrane în alte limbi | Încă nu | La cursuri |
 
 ## Unde se oprește planul gratuit
 

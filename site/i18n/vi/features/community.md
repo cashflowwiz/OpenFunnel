@@ -1,5 +1,5 @@
 ---
-source: 74e7ed8b3b
+source: 59895e7a79
 slug: nen-tang-cong-dong
 title: Nền tảng cộng đồng mã nguồn mở cho khóa học | OpenFunnel
 h1: Cộng đồng ngay bên cạnh khóa học của bạn.
@@ -56,6 +56,7 @@ Khách chưa phải thành viên thấy một trang có video và hình ảnh c�
 - **Sự kiện** có lịch và lời nhắc.
 - **Gọi video trực tiếp** trong cộng đồng. Bạn đăng link Zoom hoặc YouTube.
 - **Nhiều cộng đồng tách biệt** trên cùng một website.
+- **Giao diện bằng ngôn ngữ khác.** Những gì khách hàng thấy xung quanh nội dung của bạn hiện chỉ có tiếng Anh.
 
 ## Câu hỏi thường gặp
 

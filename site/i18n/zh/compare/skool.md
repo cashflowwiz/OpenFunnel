@@ -1,5 +1,5 @@
 ---
-source: 9090a3e755
+source: 109ec3b852
 title: Skool 替代品：免费、开源 | OpenFunnel
 h1: OpenFunnel 与 Skool 对比
 description: OpenFunnel 与 Skool 逐项对比：10% 和 2.9% 的抽成、谁给你带来会员、两边的社群各能做什么，以及怎么搬过来。
@@ -41,6 +41,7 @@ Skool 把社群、课程和日历都放在它自己的网站上。OpenFunnel 在
 | 公开目录 | 没有 | 有，这些会员付的钱要抽 30% |
 | 手机 App | 暂无，用浏览器打开 | 有 |
 | 增值税（VAT） | 暂无 | 加在你的价格上，代收代缴 |
+| 其他语言的界面 | 暂无 | 11 种语言 |
 
 ## Skool 要花多少钱
 
@@ -74,6 +75,7 @@ OpenFunnel 这一列包括放在 [ExtraOrbital](https://extraorbital.dev/pricing
 - **手机 App**，以及它的通知。
 - **有人替你处理增值税（VAT）**。Skool 会把它加上，代收并代缴。
 - **视频托管**，两个套餐都包含。
+- **其他语言的界面**。在 OpenFunnel 里，除了你自己写的内容，客户看到的目前都是英文：登录页、结账页、收据和会员区。
 - **什么都不用管**。Skool 替你运维网站。OpenFunnel 网站[大约一分钟就能上线](/launch)，之后就是你自己的：主机费由你付，要更新也由你点一下按钮。
 
 ## 怎么从 Skool 搬过来
@@ -105,4 +107,4 @@ OpenFunnel 这一列包括放在 [ExtraOrbital](https://extraorbital.dev/pricing
 
 ## 资料来源
 
-Skool 自己的页面，查阅于 2026 年 12 月 19 日：[价格](https://www.skool.com/pricing)、[费用与打款](https://help.skool.com/article/86-subscriptions-faq)、[流量来源和 30% 的抽成](https://help.skool.com/article/226-traffic-sources)、[收费方式](https://help.skool.com/article/215-how-to-setup-pricing-for-the-group)、[复制课程](https://help.skool.com/article/199-how-to-duplicate-a-course-to-another-group)、[付款条款](https://help.skool.com/article/227-payment-terms-and-policy)。Skool 是其所有者的商标，OpenFunnel 与它没有关联。
+Skool 自己的页面，查阅于 2026 年 12 月 19 日和 24 日：[价格](https://www.skool.com/pricing)、[语言](https://help.skool.com/article/241-supported-languages-on-skool)、[费用与打款](https://help.skool.com/article/86-subscriptions-faq)、[流量来源和 30% 的抽成](https://help.skool.com/article/226-traffic-sources)、[收费方式](https://help.skool.com/article/215-how-to-setup-pricing-for-the-group)、[复制课程](https://help.skool.com/article/199-how-to-duplicate-a-course-to-another-group)、[付款条款](https://help.skool.com/article/227-payment-terms-and-policy)。Skool 是其所有者的商标，OpenFunnel 与它没有关联。

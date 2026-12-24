@@ -1,5 +1,5 @@
 ---
-source: 74e7ed8b3b
+source: 59895e7a79
 slug: topluluk-platformu
 title: Kurslar için açık kaynak topluluk platformu | OpenFunnel
 h1: Kurslarınızın yanında bir topluluk.
@@ -56,6 +56,7 @@ Bağlantı, video ya da ek dosya içeren bir üye gönderisi onayınızı bekler
 - Takvimi ve hatırlatmaları olan **etkinlikler**.
 - Topluluğun içinde **canlı görüşmeler**. Zoom ya da YouTube bağlantısı paylaşırsınız.
 - Tek sitede **birden çok ayrı topluluk**.
+- **Başka dillerde arayüz.** Müşterilerinizin sizin metinlerinizin dışında gördükleri şimdilik İngilizce.
 
 ## Sık sorulan sorular
 

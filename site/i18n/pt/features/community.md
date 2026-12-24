@@ -1,5 +1,5 @@
 ---
-source: 74e7ed8b3b
+source: 59895e7a79
 slug: plataforma-de-comunidade
 title: Plataforma de comunidade open source para cursos | OpenFunnel
 h1: Uma comunidade ao lado dos seus cursos.
@@ -56,6 +56,7 @@ Quem ainda não é membro vê uma página com o seu vídeo, suas imagens, o núm
 - **Eventos** com calendário e lembretes.
 - **Encontros ao vivo** dentro da comunidade. Você publica um link do Zoom ou do YouTube.
 - **Várias comunidades separadas** no mesmo site.
+- **Telas em outros idiomas.** O que os seus clientes veem além dos seus próprios textos está em inglês por enquanto.
 
 ## Perguntas frequentes
 

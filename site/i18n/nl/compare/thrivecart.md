@@ -1,5 +1,5 @@
 ---
-source: 5829237a0a
+source: e24b04c27f
 title: Alternatief voor ThriveCart, gratis en open source | OpenFunnel
 h1: OpenFunnel vs ThriveCart
 description: OpenFunnel en ThriveCart naast elkaar: eenmalig $ 495 of $ 47 per maand, waar je Pro+ voor nodig hebt, wie de e-mails verstuurt en hoe je je klanten overzet.
@@ -41,6 +41,7 @@ ThriveCart is een checkout met funnels en cursussen, die je huurt voor $ 47 per 
 | A/B-tests | Nog niet | Tussen twee checkouts |
 | Automatische uitbetaling aan affiliates | Nog niet | Via PayPal, bij Pro+ |
 | Videohosting | Nee, je plakt een link | 100 GB of 500 GB, met een abonnement |
+| Schermen in andere talen | Nog niet | 10 talen, of je eigen teksten |
 
 ## Wat ThriveCart kost
 
@@ -72,6 +73,7 @@ ThriveCart houdt niets in op je verkopen, maar een paar opties hebben een prijs:
 - **A/B-tests** die vanzelf met de winnaar doorgaan.
 - **Quizzen, certificaten en lessen die geleidelijk vrijkomen.**
 - **Affiliates die automatisch worden uitbetaald** via PayPal.
+- **Schermen in andere talen.** In OpenFunnel is wat je klanten rond je eigen teksten zien voorlopig in het Engels: de inlogpagina, de checkout, de betaalbewijzen en de ledenomgeving.
 - **Templates**, en een team dat alles draaiend houdt.
 
 ## Zo stap je over van ThriveCart
@@ -103,4 +105,4 @@ OpenFunnel is gratis en open source. Probeer de [demofunnel](/f/launch-workshop)
 
 ## Bronnen
 
-De eigen pagina's van ThriveCart, bekeken op 19 december 2026: [pakketten en prijzen](https://support.thrivecart.com/help/what-are-the-current-plan-tiers-and-subscription-options/), [kosten](https://thrivecart.com/company/processorfees/), [order bumps](https://support.thrivecart.com/help/multiple-bumps-setup/), [e-mailtools](https://support.thrivecart.com/help/connecting-an-autoresponder/), [gegevens exporteren](https://support.thrivecart.com/help/exporting-data-from-thrivecart/) en [abonnementen](https://support.thrivecart.com/help/how-subscriptions-are-processed-within-thrivecart/). ThriveCart is een merk van de rechthebbende, en OpenFunnel heeft er geen banden mee.
+De eigen pagina's van ThriveCart, bekeken op 19 en 24 december 2026: [pakketten en prijzen](https://support.thrivecart.com/help/what-are-the-current-plan-tiers-and-subscription-options/), [talen](https://support.thrivecart.com/help/setting-your-carts-language/), [eigen vertalingen](https://support.thrivecart.com/help/creating-your-own-custom-language-translations/), [kosten](https://thrivecart.com/company/processorfees/), [order bumps](https://support.thrivecart.com/help/multiple-bumps-setup/), [e-mailtools](https://support.thrivecart.com/help/connecting-an-autoresponder/), [gegevens exporteren](https://support.thrivecart.com/help/exporting-data-from-thrivecart/) en [abonnementen](https://support.thrivecart.com/help/how-subscriptions-are-processed-within-thrivecart/). ThriveCart is een merk van de rechthebbende, en OpenFunnel heeft er geen banden mee.

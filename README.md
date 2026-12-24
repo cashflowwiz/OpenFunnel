@@ -355,7 +355,7 @@ What is there, and what is not yet: **done**, **partly** or **to do**.
 - Several administrators: *Partly: all with the same rights.*
 - The interface in other languages, and pages that read from right to left: *To do.*
 
-**Compared with four paid platforms** (their own pricing pages and help centers, read on December 19, 2026; ranges go
+**Compared with four paid platforms** (their own pricing pages and help centers, read on December 19 and 24, 2026; ranges go
 from the smallest plan to the largest one). One page each, seven more platforms and the sources: https://openfunnel.org/#compare
 
 |  | OpenFunnel | systeme.io | ClickFunnels | SamCart | HighLevel |
@@ -375,6 +375,7 @@ from the smallest plan to the largest one). One page each, seven more platforms 
 | Booking calendar | Not yet | 1 to unlimited | Yes | Through Google Calendar or Calendly | Yes |
 | A/B tests | Not yet | 1 to unlimited | Yes | On the $199 plan | Yes |
 | PayPal | Not yet | Yes | Yes | Yes | Yes |
+| Screens in other languages | Not yet | In courses | The checkout, if you retype its words | The checkout only | 12 languages, 11 at the checkout |
 
 ### License
 
@@ -741,7 +742,7 @@ Ce qui est là, et ce qui n'y est pas encore : **fait**, **en partie** ou **à f
 - Plusieurs administrateurs : *En partie : tous avec les mêmes droits.*
 - L'interface dans d'autres langues, et les pages qui se lisent de droite à gauche : *À faire.*
 
-**Comparé à quatre plateformes payantes** (leurs propres pages de prix et leurs aides, lues le 19 décembre 2026 ; les
+**Comparé à quatre plateformes payantes** (leurs propres pages de prix et leurs aides, lues les 19 et 24 décembre 2026 ; les
 écarts vont de la plus petite formule à la plus grande). Une page pour chacune, sept autres plateformes et les sources :
 https://openfunnel.org/fr#compare
 
@@ -762,6 +763,7 @@ https://openfunnel.org/fr#compare
 | Agenda de rendez-vous | Pas encore | 1 à illimité | Oui | Par Google Agenda ou Calendly | Oui |
 | Tests A/B | Pas encore | 1 à illimité | Oui | Dans la formule à 199 $ | Oui |
 | PayPal | Pas encore | Oui | Oui | Oui | Oui |
+| Écrans dans d'autres langues | Pas encore | Dans les formations | La page de paiement, si vous réécrivez ses textes | La page de paiement seulement | 12 langues, 11 sur la page de paiement |
 
 ### Licence
 

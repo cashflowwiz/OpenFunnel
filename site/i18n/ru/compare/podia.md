@@ -1,5 +1,5 @@
 ---
-source: c8fdb84ced
+source: abf9b8273d
 title: Бесплатная альтернатива Podia с открытым кодом | OpenFunnel
 h1: OpenFunnel vs Podia
 description: Сравнение OpenFunnel и Podia: комиссия 5%, цена растущей базы подписчиков, у кого есть тесты, события и апсейлы в один клик и как переехать.
@@ -46,6 +46,7 @@ Podia собирает сайт, магазин, курсы, сообществ�
 | Письмо о брошенной корзине | Пока нет | Есть |
 | Блог | Пока нет | Есть |
 | Хостинг видео | Нет, вы вставляете ссылку | 500 или 1000 видео либо без ограничений |
+| Интерфейс на других языках | Пока нет | 12 языков |
 
 ## Сколько стоит Podia
 
@@ -80,6 +81,7 @@ Podia собирает сайт, магазин, курсы, сообществ�
 - **Налог с продаж**, который добавляется при оплате там, где вы зарегистрированы.
 - **PayPal**, от 99 $ в месяц, и оплата позже через Affirm, Klarna или Afterpay.
 - **Блог и автоматическое письмо** тем, кто ушёл со страницы оплаты.
+- **Интерфейс на других языках.** В OpenFunnel всё, что окружает ваши тексты, клиенты пока видят на английском: страницу входа, страницу оплаты, квитанции и закрытый раздел.
 - **Команда, которая вручную перенесёт ваши продукты**, бесплатно.
 
 ## Как переехать с Podia
@@ -112,4 +114,4 @@ Podia собирает сайт, магазин, курсы, сообществ�
 
 ## Источники
 
-Страницы самого сервиса Podia на 19 декабря 2026 года: [цены](https://www.podia.com/pricing), [лимиты тарифов](https://help.podia.com/en/articles/15350975-understanding-podia-plan-limits), [цены при оплате по месяцам](https://www.podia.com/podia-vs-skool), [апсейлы](https://help.podia.com/en/articles/11370406-offering-upsells), [API и вебхуки](https://help.podia.com/en/articles/11371075-does-podia-have-a-public-api-or-webhooks), [экспорт контактов](https://help.podia.com/en/articles/11370285-exporting-your-contacts) и [что происходит при отмене](https://help.podia.com/en/articles/11370476-what-happens-when-i-cancel-my-account). Podia — товарный знак своего владельца, и OpenFunnel с ним никак не связан.
+Страницы самого сервиса Podia на 19 и 24 декабря 2026 года: [цены](https://www.podia.com/pricing), [языки](https://help.podia.com/en/articles/11370274-setting-your-site-s-default-language), [лимиты тарифов](https://help.podia.com/en/articles/15350975-understanding-podia-plan-limits), [цены при оплате по месяцам](https://www.podia.com/podia-vs-skool), [апсейлы](https://help.podia.com/en/articles/11370406-offering-upsells), [API и вебхуки](https://help.podia.com/en/articles/11371075-does-podia-have-a-public-api-or-webhooks), [экспорт контактов](https://help.podia.com/en/articles/11370285-exporting-your-contacts) и [что происходит при отмене](https://help.podia.com/en/articles/11370476-what-happens-when-i-cancel-my-account). Podia — товарный знак своего владельца, и OpenFunnel с ним никак не связан.

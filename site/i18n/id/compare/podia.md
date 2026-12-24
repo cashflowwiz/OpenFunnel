@@ -1,5 +1,5 @@
 ---
-source: c8fdb84ced
+source: abf9b8273d
 title: Alternatif Podia gratis dan open source | OpenFunnel
 h1: OpenFunnel vs Podia
 description: Perbandingan OpenFunnel dan Podia: biaya transaksi 5%, biaya saat daftar email bertambah, siapa yang punya kuis, acara, atau upsell sekali klik, dan cara pindah.
@@ -46,6 +46,7 @@ Podia menyatukan website, toko, kursus, komunitas, dan email dalam satu tool yan
 | Email setelah checkout ditinggalkan | Belum | Ya |
 | Blog | Belum | Ya |
 | Hosting video | Tidak, Anda cukup menempelkan link | 500 atau 1.000 video, atau tanpa batas |
+| Tampilan dalam bahasa lain | Belum | 12 bahasa |
 
 ## Berapa biaya Podia
 
@@ -80,6 +81,7 @@ Angka OpenFunnel adalah biaya untuk menjalankannya: $20 untuk akun [ExtraOrbital
 - **Pajak penjualan** yang ditambahkan saat checkout di wilayah tempat Anda terdaftar.
 - **PayPal**, mulai $99 per bulan, dan paylater dengan Affirm, Klarna, atau Afterpay.
 - **Blog, dan email otomatis** ke orang yang meninggalkan checkout.
+- **Tampilan dalam bahasa lain.** Di OpenFunnel, tulisan bawaan yang dilihat pelanggan Anda untuk saat ini berbahasa Inggris: di halaman login, checkout, bukti pembayaran, dan member area.
 - **Tim yang memindahkan produk Anda secara manual**, gratis.
 
 ## Cara pindah dari Podia
@@ -112,4 +114,4 @@ Software OpenFunnel gratis dan open source. Yang Anda bayar adalah hosting dan e
 
 ## Sumber
 
-Halaman resmi Podia, dicek pada 19 Desember 2026: [harga](https://www.podia.com/pricing), [batas setiap paket](https://help.podia.com/en/articles/15350975-understanding-podia-plan-limits), [harga bulanan](https://www.podia.com/podia-vs-skool), [upsell](https://help.podia.com/en/articles/11370406-offering-upsells), [API dan webhook](https://help.podia.com/en/articles/11371075-does-podia-have-a-public-api-or-webhooks), [ekspor kontak](https://help.podia.com/en/articles/11370285-exporting-your-contacts), dan [yang terjadi kalau Anda berhenti](https://help.podia.com/en/articles/11370476-what-happens-when-i-cancel-my-account). Podia adalah merek dagang milik pemiliknya, dan OpenFunnel tidak berafiliasi dengannya.
+Halaman resmi Podia, dicek pada 19 dan 24 Desember 2026: [harga](https://www.podia.com/pricing), [bahasa](https://help.podia.com/en/articles/11370274-setting-your-site-s-default-language), [batas setiap paket](https://help.podia.com/en/articles/15350975-understanding-podia-plan-limits), [harga bulanan](https://www.podia.com/podia-vs-skool), [upsell](https://help.podia.com/en/articles/11370406-offering-upsells), [API dan webhook](https://help.podia.com/en/articles/11371075-does-podia-have-a-public-api-or-webhooks), [ekspor kontak](https://help.podia.com/en/articles/11370285-exporting-your-contacts), dan [yang terjadi kalau Anda berhenti](https://help.podia.com/en/articles/11370476-what-happens-when-i-cancel-my-account). Podia adalah merek dagang milik pemiliknya, dan OpenFunnel tidak berafiliasi dengannya.

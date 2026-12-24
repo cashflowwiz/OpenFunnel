@@ -1,5 +1,5 @@
 ---
-source: c8fdb84ced
+source: abf9b8273d
 title: Podia 대안, 무료 오픈소스 | OpenFunnel
 h1: OpenFunnel vs Podia 비교
 description: OpenFunnel과 Podia를 나란히 비교합니다. 5% 수수료, 구독자가 늘 때 드는 비용, 퀴즈와 이벤트, 원클릭 업셀이 어느 쪽에 있는지, 옮기는 방법까지.
@@ -46,6 +46,7 @@ Podia는 사이트, 스토어, 강의, 커뮤니티, 이메일을 간단한 툴 
 | 결제 페이지 이탈 후 보내는 이메일 | 아직 없음 | 지원 |
 | 블로그 | 아직 없음 | 지원 |
 | 영상 호스팅 | 없음, 링크를 붙여 넣음 | 영상 500개, 1,000개, 또는 무제한 |
+| 다른 언어로 된 화면 | 아직 없음 | 12개 언어 |
 
 ## Podia 요금
 
@@ -80,6 +81,7 @@ OpenFunnel 금액은 운영하는 데 드는 비용입니다. [ExtraOrbital](htt
 - **판매세**: 세금 등록을 한 지역이라면 결제 페이지에서 추가됩니다.
 - **PayPal**: 월 99달러부터 쓸 수 있고, Affirm, Klarna, Afterpay 후불 결제도 됩니다.
 - **블로그와 자동 이메일**: 이메일은 결제 페이지에서 나간 사람에게 자동으로 갑니다.
+- **다른 언어로 된 화면**: OpenFunnel에서 고객이 보는 화면은 내가 쓴 글을 빼면 아직 영어입니다. 로그인 페이지, 결제 페이지, 영수증, 회원 전용 공간이 그렇습니다.
 - **상품을 하나하나 옮겨 주는 팀**, 게다가 무료입니다.
 
 ## Podia에서 옮기는 방법
@@ -112,4 +114,4 @@ OpenFunnel 소프트웨어는 무료 오픈소스입니다. 호스팅과 이메�
 
 ## 출처
 
-2026년 12월 19일에 확인한 Podia의 공식 페이지입니다: [요금](https://www.podia.com/pricing), [요금제 한도](https://help.podia.com/en/articles/15350975-understanding-podia-plan-limits), [월 요금](https://www.podia.com/podia-vs-skool), [업셀](https://help.podia.com/en/articles/11370406-offering-upsells), [API와 웹훅](https://help.podia.com/en/articles/11371075-does-podia-have-a-public-api-or-webhooks), [연락처 내보내기](https://help.podia.com/en/articles/11370285-exporting-your-contacts), [해지하면 생기는 일](https://help.podia.com/en/articles/11370476-what-happens-when-i-cancel-my-account). Podia는 해당 소유자의 상표이며, OpenFunnel과는 관련이 없습니다.
+2026년 12월 19일과 24일에 확인한 Podia의 공식 페이지입니다: [요금](https://www.podia.com/pricing), [지원 언어](https://help.podia.com/en/articles/11370274-setting-your-site-s-default-language), [요금제 한도](https://help.podia.com/en/articles/15350975-understanding-podia-plan-limits), [월 요금](https://www.podia.com/podia-vs-skool), [업셀](https://help.podia.com/en/articles/11370406-offering-upsells), [API와 웹훅](https://help.podia.com/en/articles/11371075-does-podia-have-a-public-api-or-webhooks), [연락처 내보내기](https://help.podia.com/en/articles/11370285-exporting-your-contacts), [해지하면 생기는 일](https://help.podia.com/en/articles/11370476-what-happens-when-i-cancel-my-account). Podia는 해당 소유자의 상표이며, OpenFunnel과는 관련이 없습니다.

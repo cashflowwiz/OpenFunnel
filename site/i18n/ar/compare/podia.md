@@ -1,5 +1,5 @@
 ---
-source: c8fdb84ced
+source: abf9b8273d
 title: بديل Podia مجاني ومفتوح المصدر | OpenFunnel
 h1: مقارنة بين OpenFunnel وPodia
 description: مقارنة بين OpenFunnel وPodia: رسوم 5%، وتكلفة قائمة بريدية تكبر، ومن لديه اختبارات قصيرة أو فعاليات أو عروض Upsell بنقرة واحدة، وكيف تنتقل.
@@ -46,6 +46,7 @@ from: ابتداءً من 49 دولارًا شهريًا و5% من المبيع�
 | رسالة لمن غادر صفحة الدفع | ليس بعد | نعم |
 | المدونة | ليس بعد | نعم |
 | استضافة الفيديو | لا، تضع رابط الفيديو | 500 أو 1,000 فيديو، أو بلا حدود |
+| واجهة بلغات أخرى | ليس بعد | 12 لغة |
 
 ## كم تكلّف Podia
 
@@ -80,6 +81,7 @@ from: ابتداءً من 49 دولارًا شهريًا و5% من المبيع�
 - **ضريبة المبيعات** التي تُضاف في صفحة الدفع، في الأماكن التي أنت مسجّل فيها ضريبيًا.
 - **الدفع عبر PayPal**، ابتداءً من 99 دولارًا شهريًا، والدفع لاحقًا عبر Affirm أو Klarna أو Afterpay.
 - **المدونة، ورسالة بريدية تلقائية** لمن يغادر صفحة الدفع.
+- **واجهة بلغات أخرى.** في OpenFunnel، ما يراه عملاؤك حول نصوصك بالإنجليزية في الوقت الحالي: صفحة تسجيل الدخول، وصفحة الدفع، والإيصالات، ومنطقة الأعضاء.
 - **فريق ينقل منتجاتك يدويًا**، مجانًا.
 
 ## كيف تنتقل من Podia
@@ -112,4 +114,4 @@ from: ابتداءً من 49 دولارًا شهريًا و5% من المبيع�
 
 ## المصادر
 
-صفحات Podia نفسها، كما قرأناها يوم 19 ديسمبر 2026: [الأسعار](https://www.podia.com/pricing)، و[حدود الباقات](https://help.podia.com/en/articles/15350975-understanding-podia-plan-limits)، و[الأسعار الشهرية](https://www.podia.com/podia-vs-skool)، و[عروض Upsell](https://help.podia.com/en/articles/11370406-offering-upsells)، و[الواجهة البرمجية وإشعارات Webhook](https://help.podia.com/en/articles/11371075-does-podia-have-a-public-api-or-webhooks)، و[تصدير جهات الاتصال](https://help.podia.com/en/articles/11370285-exporting-your-contacts)، و[ما يحدث عند الإلغاء](https://help.podia.com/en/articles/11370476-what-happens-when-i-cancel-my-account). واسم Podia علامة تجارية مملوكة لصاحبها، ولا صلة بينها وبين OpenFunnel.
+صفحات Podia نفسها، كما قرأناها يومي 19 و24 ديسمبر 2026: [الأسعار](https://www.podia.com/pricing)، و[اللغات](https://help.podia.com/en/articles/11370274-setting-your-site-s-default-language)، و[حدود الباقات](https://help.podia.com/en/articles/15350975-understanding-podia-plan-limits)، و[الأسعار الشهرية](https://www.podia.com/podia-vs-skool)، و[عروض Upsell](https://help.podia.com/en/articles/11370406-offering-upsells)، و[الواجهة البرمجية وإشعارات Webhook](https://help.podia.com/en/articles/11371075-does-podia-have-a-public-api-or-webhooks)، و[تصدير جهات الاتصال](https://help.podia.com/en/articles/11370285-exporting-your-contacts)، و[ما يحدث عند الإلغاء](https://help.podia.com/en/articles/11370476-what-happens-when-i-cancel-my-account). واسم Podia علامة تجارية مملوكة لصاحبها، ولا صلة بينها وبين OpenFunnel.

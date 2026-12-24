@@ -1,5 +1,5 @@
 ---
-source: 75fd2b5e56
+source: d10f802ec6
 title: Alternatif Teachable gratis dan open source | OpenFunnel
 h1: OpenFunnel vs Teachable
 description: Perbandingan OpenFunnel dan Teachable: biaya transaksi 7,5%, batas jumlah produk, siapa yang menyetor pajak penjualan, kelebihan masing-masing, dan cara pindah.
@@ -43,6 +43,7 @@ Teachable mengurus hosting kursus, pembayaran, dan pajak penjualan Anda. OpenFun
 | Pajak penjualan dan PPN (VAT) | Belum | Dihitung, dipungut, dan disetorkan |
 | PayPal | Belum | Dengan akun Stripe Anda sendiri, untuk harga sekali bayar dalam dolar |
 | Hosting video | Tidak, Anda cukup menempelkan link | Sampai 1 TB |
+| Tampilan dalam bahasa lain | Belum | 11 bahasa, 34 di checkout |
 
 ## Berapa biaya Teachable
 
@@ -73,6 +74,7 @@ Hati-hati dengan peserta gratis. Akun yang dibuka sejak 3 September 2026 dikenai
 - **Kuis dan sertifikat.**
 - **Hosting video.** Anda perlu layanan seperti Vimeo, Bunny Stream, atau YouTube.
 - **Zoom dan Calendly** yang terhubung ke materi dan coaching Anda.
+- **Tampilan dalam bahasa lain.** Di OpenFunnel, tulisan bawaan yang dilihat pelanggan Anda untuk saat ini berbahasa Inggris: di halaman login, checkout, bukti pembayaran, dan member area.
 - **Support lewat email di semua paket**, dan server yang dikelola orang lain.
 
 ## Cara pindah dari Teachable
@@ -105,4 +107,4 @@ Bisa, satu per satu, kecuali video di produk coaching.
 
 ## Sumber
 
-Halaman resmi Teachable, dicek pada 19 Desember 2026: [harga](https://www.teachable.com/pricing), [biaya pemakaian](https://www.teachable.com/legal/usage-fees), [biaya transaksi](https://support.teachable.com/en/articles/15661316-understand-your-transaction-fees-and-bundles), [yang berubah dengan Teachable Payments](https://support.teachable.com/en/articles/15646505-from-teachable-pay-to-teachable-payments-what-s-changing), [pajak](https://support.teachable.com/en/articles/15663382-how-teachable-handles-tax), [ekspor isi akun](https://support.teachable.com/en/articles/12053250-how-to-export-school-content-and-data), dan [berhenti berlangganan](https://support.teachable.com/en/articles/11682421-cancel-your-paid-school-plan). Teachable adalah merek dagang milik pemiliknya, dan OpenFunnel tidak berafiliasi dengannya.
+Halaman resmi Teachable, dicek pada 19 dan 24 Desember 2026: [harga](https://www.teachable.com/pricing), [bahasa](https://support.teachable.com/en/articles/11682512-how-do-i-translate-my-school), [bahasa di checkout](https://support.teachable.com/en/articles/15646496-customize-your-checkout-page), [biaya pemakaian](https://www.teachable.com/legal/usage-fees), [biaya transaksi](https://support.teachable.com/en/articles/15661316-understand-your-transaction-fees-and-bundles), [yang berubah dengan Teachable Payments](https://support.teachable.com/en/articles/15646505-from-teachable-pay-to-teachable-payments-what-s-changing), [pajak](https://support.teachable.com/en/articles/15663382-how-teachable-handles-tax), [ekspor isi akun](https://support.teachable.com/en/articles/12053250-how-to-export-school-content-and-data), dan [berhenti berlangganan](https://support.teachable.com/en/articles/11682421-cancel-your-paid-school-plan). Teachable adalah merek dagang milik pemiliknya, dan OpenFunnel tidak berafiliasi dengannya.

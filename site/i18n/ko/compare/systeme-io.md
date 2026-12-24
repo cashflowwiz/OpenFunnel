@@ -1,5 +1,5 @@
 ---
-source: e1565d30a2
+source: a4838e5183
 title: systeme.io 대안, 무료 오픈소스 | OpenFunnel
 h1: OpenFunnel vs systeme.io 비교
 description: OpenFunnel과 systeme.io를 나란히 비교합니다. 무료 요금제의 한계, 연락처 수에 따른 실제 비용, 계정을 옮겨 오는 방법까지 정리했습니다.
@@ -47,6 +47,7 @@ from: 무료, 이후 월 17~97달러
 | 수료증 | 아직 없음 | 지원 |
 | 녹화 웨비나 | 아직 없음 | 월 47달러부터 |
 | 유럽 부가세(VAT) | 아직 없음 | 디지털 상품에 자동으로 추가 |
+| 다른 언어로 된 화면 | 아직 없음 | 강의에서 지원 |
 
 ## 무료 요금제는 어디까지인가
 

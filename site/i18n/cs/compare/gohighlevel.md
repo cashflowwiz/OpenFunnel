@@ -1,5 +1,5 @@
 ---
-source: 13cdd65ec0
+source: 4d585d792d
 title: Alternativa ke GoHighLevelu, zdarma a open source | OpenFunnel
 h1: OpenFunnel vs. GoHighLevel
 description: Srovnání OpenFunnelu a GoHighLevelu: jedna firma, nebo spousta klientů, skutečná cena s e-maily a SMS, kdo v čem vyhrává a jak přejít.
@@ -43,6 +43,7 @@ GoHighLevel, dnes už HighLevel, je dělaný pro agentury, které z jednoho mís
 | A/B testy a webináře | Zatím ne | Ano |
 | PayPal a daň z prodeje | Zatím ne | Ano |
 | Mobilní aplikace | Zatím ne, funguje v prohlížeči | Ano |
+| Rozhraní v jiných jazycích | Zatím ne | 12 jazyků, 11 v pokladně |
 
 ## Kolik stojí GoHighLevel
 
@@ -74,6 +75,7 @@ U OpenFunnelu počítáme 20 USD za účet [ExtraOrbital](https://extraorbital.d
 - **AI agenty**, kteří odpovídají v chatu a přijímají hovory.
 - **Webináře a A/B testy.**
 - **PayPal, další platební brány a daň** spočítanou rovnou v pokladně.
+- **Rozhraní v jiných jazycích.** V OpenFunnelu je to, co zákazníci vidí kolem vašich textů, zatím v angličtině: přihlašovací stránka, pokladna, potvrzení o platbě a členská sekce.
 - **Podporu na chatu a po telefonu**, od prvního tarifu.
 
 ## Jak přejít z GoHighLevelu
@@ -105,4 +107,4 @@ Ano, s jednou instalací na klienta. Nic neomezuje, kolik jich nainstalujete ani
 
 ## Zdroje
 
-Oficiální stránky HighLevelu, stav k 19. prosinci 2026: [ceník](https://www.gohighlevel.com/pricing), [cena e-mailů](https://help.gohighlevel.com/support/solutions/articles/48001220605-what-is-lc-email-), [cena SMS a hovorů](https://help.gohighlevel.com/support/solutions/articles/48001223556), [export kontaktů](https://help.gohighlevel.com/support/solutions/articles/48001238482-contacts-export-as-csv-upgrade), [export webů](https://help.gohighlevel.com/support/solutions/articles/155000007342-can-highlevel-websites-be-exported-) a [data po zrušení](https://help.gohighlevel.com/support/solutions/articles/155000004281-what-happen-s-to-your-data-when-you-cancel-your-highlevel-subscription-). HighLevel a GoHighLevel jsou ochranné známky svého vlastníka a OpenFunnel s ním není nijak spojený.
+Oficiální stránky HighLevelu, stav k 19. a 24. prosinci 2026: [ceník](https://www.gohighlevel.com/pricing), [jazyky](https://help.gohighlevel.com/support/solutions/articles/155000004907-internationalization-for-client-portal-child-apps), [jazyky pokladny](https://help.gohighlevel.com/support/solutions/articles/48000982605-business-profile-settings), [cena e-mailů](https://help.gohighlevel.com/support/solutions/articles/48001220605-what-is-lc-email-), [cena SMS a hovorů](https://help.gohighlevel.com/support/solutions/articles/48001223556), [export kontaktů](https://help.gohighlevel.com/support/solutions/articles/48001238482-contacts-export-as-csv-upgrade), [export webů](https://help.gohighlevel.com/support/solutions/articles/155000007342-can-highlevel-websites-be-exported-) a [data po zrušení](https://help.gohighlevel.com/support/solutions/articles/155000004281-what-happen-s-to-your-data-when-you-cancel-your-highlevel-subscription-). HighLevel a GoHighLevel jsou ochranné známky svého vlastníka a OpenFunnel s ním není nijak spojený.

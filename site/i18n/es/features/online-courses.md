@@ -1,5 +1,5 @@
 ---
-source: 1a67f6a72a
+source: 055110a302
 slug: plataforma-de-cursos-online
 title: Plataforma de cursos online gratis, de código abierto | OpenFunnel
 h1: Una plataforma de cursos online en tu propio hosting.
@@ -48,6 +48,7 @@ Al publicar una lección, puedes avisar a sus alumnos en el área de miembros, p
 - **Lecciones que se abren poco a poco (drip)**, por ejemplo una por semana.
 - **Alojar tus videos.** Los guardas en YouTube, Vimeo u otro servicio, y pegas el enlace.
 - **Una app móvil.** El área de miembros funciona en el navegador del teléfono.
+- **Pantallas en otros idiomas.** Lo que tus clientes ven alrededor de tus textos está en inglés por ahora.
 
 ## Preguntas frecuentes
 

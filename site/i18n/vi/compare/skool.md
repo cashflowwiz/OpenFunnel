@@ -1,5 +1,5 @@
 ---
-source: 9090a3e755
+source: 109ec3b852
 title: Phần mềm thay thế Skool miễn phí, mã nguồn mở | OpenFunnel
 h1: So sánh OpenFunnel và Skool
 description: OpenFunnel và Skool đặt cạnh nhau: mức phí 10% và 2,9%, ai mang thành viên đến cho bạn, mỗi bên làm được gì cho cộng đồng, và cách chuyển cộng đồng của bạn sang.
@@ -41,6 +41,7 @@ Skool gồm cộng đồng, khóa học và lịch sự kiện, tất cả nằm
 | Danh mục cộng đồng công khai | Không | Có, đổi lại 30% số tiền các thành viên đó trả |
 | Ứng dụng di động | Chưa có, chạy trên trình duyệt | Có |
 | VAT | Chưa có | Cộng vào giá của bạn, Skool thu và nộp |
+| Giao diện bằng ngôn ngữ khác | Chưa có | 11 ngôn ngữ |
 
 ## Skool giá bao nhiêu
 
@@ -74,6 +75,7 @@ Còn một khoản phí dễ bỏ sót. Với những thành viên do Skool tìm
 - **Ứng dụng di động**, kèm thông báo đẩy.
 - **Có người lo VAT thay bạn.** Skool cộng thuế vào giá, thu và nộp.
 - **Lưu trữ video**, có trong cả hai gói.
+- **Giao diện bằng ngôn ngữ khác.** Trong OpenFunnel, những gì khách hàng thấy xung quanh nội dung của bạn hiện chỉ có tiếng Anh: trang đăng nhập, trang thanh toán, biên nhận và khu vực thành viên.
 - **Không phải trông nom gì.** Skool vận hành website thay bạn. Website OpenFunnel [lên mạng sau khoảng một phút](/launch), rồi từ đó là của bạn: bạn trả tiền hosting, và bạn tự bấm nút cập nhật.
 
 ## Cách chuyển từ Skool sang
@@ -105,4 +107,4 @@ Có. Mỗi lượt thích từ thành viên khác là một điểm, có chín c
 
 ## Nguồn tham khảo
 
-Trang của chính Skool, truy cập ngày 19/12/2026: [bảng giá](https://www.skool.com/pricing), [phí và chi trả](https://help.skool.com/article/86-subscriptions-faq), [nguồn truy cập và phần 30%](https://help.skool.com/article/226-traffic-sources), [các cách thu tiền](https://help.skool.com/article/215-how-to-setup-pricing-for-the-group), [sao chép một khóa học](https://help.skool.com/article/199-how-to-duplicate-a-course-to-another-group) và [điều khoản thanh toán](https://help.skool.com/article/227-payment-terms-and-policy). Skool là nhãn hiệu của chủ sở hữu tương ứng, và OpenFunnel không liên quan gì đến họ.
+Trang của chính Skool, truy cập ngày 19 và 24/12/2026: [bảng giá](https://www.skool.com/pricing), [ngôn ngữ](https://help.skool.com/article/241-supported-languages-on-skool), [phí và chi trả](https://help.skool.com/article/86-subscriptions-faq), [nguồn truy cập và phần 30%](https://help.skool.com/article/226-traffic-sources), [các cách thu tiền](https://help.skool.com/article/215-how-to-setup-pricing-for-the-group), [sao chép một khóa học](https://help.skool.com/article/199-how-to-duplicate-a-course-to-another-group) và [điều khoản thanh toán](https://help.skool.com/article/227-payment-terms-and-policy). Skool là nhãn hiệu của chủ sở hữu tương ứng, và OpenFunnel không liên quan gì đến họ.

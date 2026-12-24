@@ -1,5 +1,5 @@
 ---
-source: 8b351d2553
+source: 1362a88499
 title: Alternative à Kartra, gratuite et open source | OpenFunnel
 h1: OpenFunnel vs Kartra
 description: OpenFunnel et Kartra côte à côte : ce qui se passe au-delà de votre limite de contacts, ce qui commence à 229 $ par mois, qui gagne où, et comment changer.
@@ -43,6 +43,7 @@ Sur le papier, Kartra et OpenFunnel se ressemblent : pages, tunnels, paiement, e
 | PayPal et autres prestataires | Pas encore | Oui |
 | Helpdesk, enquêtes et quiz | Pas encore | Dès 229 $ par mois |
 | Taxes de vente | Pas encore | Avec des taux que vous tapez |
+| Écrans dans d'autres langues | Pas encore | 24 langues |
 
 ## Ce que coûte Kartra
 
@@ -74,6 +75,7 @@ Pour redescendre, il faut d'abord rentrer de nouveau dans la formule plus petite
 - **PayPal, Square, Braintree et Authorize.net.**
 - **Le helpdesk, les enquêtes et les quiz.**
 - **Des centaines de modèles**, et des campagnes prêtes à charger.
+- **Des écrans dans d'autres langues.** Dans OpenFunnel, ce que vos clients voient autour de vos textes est en anglais pour l'instant : la page de connexion, la page de paiement, les reçus et l'espace membre.
 - **L'hébergement**, vidéos comprises.
 
 ## Comment quitter Kartra
@@ -106,4 +108,4 @@ Vous ne pouvez plus l'ouvrir une fois la période payée terminée, et Kartra ne
 
 ## Sources
 
-Les propres pages de Kartra, lues le 19 décembre 2026 : [formules et prix](https://kartra.com/plans-and-pricing/), [la commission de 5 %](https://support.kartra.com/en/articles/15368884-understand-essentials-transaction-fees), [automatisations de base et avancées](https://support.kartra.com/en/articles/15368689-basic-vs-advanced-automation), [order bumps](https://support.kartra.com/en/articles/15368574-bump-offers-explained), [export des contacts](https://support.kartra.com/en/articles/15368627-exporting-contacts), [résiliation ou pause](https://support.kartra.com/en/articles/15368877-freeze-or-cancel-your-account) et [conditions](https://kartra.com/terms-conditions/). Kartra est une marque de son propriétaire, et OpenFunnel n'a aucun lien avec lui.
+Les propres pages de Kartra, lues les 19 et 24 décembre 2026 : [formules et prix](https://kartra.com/plans-and-pricing/), [langues](https://support.kartra.com/en/articles/15368867-set-your-account-language), [la commission de 5 %](https://support.kartra.com/en/articles/15368884-understand-essentials-transaction-fees), [automatisations de base et avancées](https://support.kartra.com/en/articles/15368689-basic-vs-advanced-automation), [order bumps](https://support.kartra.com/en/articles/15368574-bump-offers-explained), [export des contacts](https://support.kartra.com/en/articles/15368627-exporting-contacts), [résiliation ou pause](https://support.kartra.com/en/articles/15368877-freeze-or-cancel-your-account) et [conditions](https://kartra.com/terms-conditions/). Kartra est une marque de son propriétaire, et OpenFunnel n'a aucun lien avec lui.

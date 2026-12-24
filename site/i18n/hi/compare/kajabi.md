@@ -1,5 +1,5 @@
 ---
-source: 6e31d46c19
+source: a4b0162d85
 title: Kajabi का मुफ़्त ओपन सोर्स विकल्प | OpenFunnel
 h1: OpenFunnel vs Kajabi
 description: OpenFunnel और Kajabi आमने-सामने: कॉन्टैक्ट के हिसाब से कीमतें, आपकी बिक्री पर फ़ीस, कौन किस काम में बेहतर है, और अपने कोर्स कैसे शिफ़्ट करें।
@@ -42,6 +42,7 @@ Kajabi में कोर्स, कोचिंग, ईमेल, पेज �
 | A/B टेस्ट | अभी नहीं | पेज और ईमेल के |
 | PayPal और सेल्स टैक्स | अभी नहीं | हाँ |
 | चेकआउट अधूरा छोड़ने पर ईमेल | अभी नहीं | हाँ |
+| दूसरी भाषाओं में स्क्रीन | अभी नहीं | 16 भाषाएँ |
 
 ## Kajabi का खर्च कितना है
 
@@ -73,6 +74,7 @@ Kajabi आपकी बिक्री में हिस्सा नहीं
 - **A/B टेस्ट**, पेज के भी और ईमेल के भी।
 - **PayPal, और सेल्स टैक्स**, जिसका हिसाब चेकआउट पर ही हो जाता है।
 - **पॉडकास्ट, न्यूज़लेटर और ब्लॉग।**
+- **दूसरी भाषाओं में स्क्रीन।** OpenFunnel में आपके लिखे टेक्स्ट को छोड़कर आपके ग्राहकों को जो कुछ दिखता है, वह फ़िलहाल अंग्रेज़ी में है: लॉग इन पेज, चेकआउट, रसीद और मेंबर्स एरिया।
 - **एक टीम, जो आपके लिए सब संभालती है।** OpenFunnel वाली साइट आपकी अपनी होती है: होस्टिंग का पैसा आप देते हैं, और अपडेट का बटन भी आप ही दबाते हैं।
 
 ## Kajabi से कैसे शिफ़्ट करें
@@ -103,4 +105,4 @@ Kajabi आपकी बिक्री में हिस्सा नहीं
 
 ## स्रोत
 
-Kajabi के अपने पेज, जो 19 दिसंबर 2026 को देखे गए: [प्लान, लिमिट और फ़ीस](https://help.kajabi.com/en/articles/18440112-kajabi-plans-and-pricing), [एक्स्ट्रा](https://help.kajabi.com/en/articles/18440115-kajabi-paid-extras), [कॉन्टैक्ट की लिमिट](https://help.kajabi.com/en/articles/17175292-understand-contact-usage-limits), [किस प्लान में कौन से ऑटोमेशन](https://help.kajabi.com/en/articles/17175196-compare-automations-on-each-kajabi-plan), [कॉन्टैक्ट एक्सपोर्ट करना](https://help.kajabi.com/en/articles/17175324-export-contacts) और [कैंसिल करना](https://help.kajabi.com/en/articles/17174343-cancel-a-kajabi-subscription)। Kajabi अपने मालिक का ट्रेडमार्क है, और OpenFunnel का उससे कोई संबंध नहीं है।
+Kajabi के अपने पेज, जो 19 और 24 दिसंबर 2026 को देखे गए: [प्लान, लिमिट और फ़ीस](https://help.kajabi.com/en/articles/18440112-kajabi-plans-and-pricing), [भाषाएँ](https://help.kajabi.com/en/articles/17174356-change-a-site-language), [एक्स्ट्रा](https://help.kajabi.com/en/articles/18440115-kajabi-paid-extras), [कॉन्टैक्ट की लिमिट](https://help.kajabi.com/en/articles/17175292-understand-contact-usage-limits), [किस प्लान में कौन से ऑटोमेशन](https://help.kajabi.com/en/articles/17175196-compare-automations-on-each-kajabi-plan), [कॉन्टैक्ट एक्सपोर्ट करना](https://help.kajabi.com/en/articles/17175324-export-contacts) और [कैंसिल करना](https://help.kajabi.com/en/articles/17174343-cancel-a-kajabi-subscription)। Kajabi अपने मालिक का ट्रेडमार्क है, और OpenFunnel का उससे कोई संबंध नहीं है।

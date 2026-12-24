@@ -1,5 +1,5 @@
 ---
-source: 50cf88ff6f
+source: ad4f76d299
 slug: checkout-order-bump
 title: Checkout com order bump, grátis e open source | OpenFunnel
 h1: Um checkout com order bump.
@@ -45,6 +45,7 @@ O comprador vê o seu [upsell de 1 clique](/features/one-click-upsells), se houv
 - **Imposto sobre vendas e IVA**, nem nota fiscal em nome da sua empresa.
 - **Uma caixinha para aceitar os seus termos** antes de pagar.
 - **Um lembrete** para quem digitou o e-mail e saiu.
+- **Telas em outros idiomas.** O que os seus clientes veem além dos seus próprios textos está em inglês por enquanto.
 
 ## Perguntas frequentes
 

@@ -1,5 +1,5 @@
 ---
-source: 13cdd65ec0
+source: 4d585d792d
 title: GoHighLevel का मुफ़्त ओपन सोर्स विकल्प | OpenFunnel
 h1: OpenFunnel vs GoHighLevel
 description: OpenFunnel और GoHighLevel आमने-सामने: एक बिज़नेस या कई क्लाइंट, ईमेल और SMS मिलाकर असली खर्च, कौन कहाँ जीतता है, और शिफ़्ट कैसे करें।
@@ -43,6 +43,7 @@ GoHighLevel, जिसका नाम अब HighLevel है, उन एजे
 | A/B टेस्ट और वेबिनार | अभी नहीं | हाँ |
 | PayPal और सेल्स टैक्स | अभी नहीं | हाँ |
 | मोबाइल ऐप | अभी नहीं, ब्राउज़र में चलता है | हाँ |
+| दूसरी भाषाओं में स्क्रीन | अभी नहीं | 12 भाषाएँ, चेकआउट पर 11 |
 
 ## GoHighLevel का खर्च कितना है
 
@@ -74,6 +75,7 @@ OpenFunnel वाले कॉलम में [ExtraOrbital](https://extraorbit
 - चैट और कॉल का जवाब देने वाले **AI एजेंट**।
 - **वेबिनार और A/B टेस्ट।**
 - **PayPal, दूसरे पेमेंट गेटवे, और टैक्स**, जिसका हिसाब चेकआउट पर ही हो जाता है।
+- **दूसरी भाषाओं में स्क्रीन।** OpenFunnel में आपके लिखे टेक्स्ट को छोड़कर आपके ग्राहकों को जो कुछ दिखता है, वह फ़िलहाल अंग्रेज़ी में है: लॉग इन पेज, चेकआउट, रसीद और मेंबर्स एरिया।
 - **चैट और फ़ोन पर सपोर्ट**, पहले ही प्लान से।
 
 ## GoHighLevel से कैसे शिफ़्ट करें
@@ -105,4 +107,4 @@ OpenFunnel वाले कॉलम में [ExtraOrbital](https://extraorbit
 
 ## स्रोत
 
-HighLevel के अपने पेज, जो 19 दिसंबर 2026 को देखे गए: [प्राइसिंग](https://www.gohighlevel.com/pricing), [ईमेल की कीमत](https://help.gohighlevel.com/support/solutions/articles/48001220605-what-is-lc-email-), [SMS और कॉल की कीमत](https://help.gohighlevel.com/support/solutions/articles/48001223556), [कॉन्टैक्ट एक्सपोर्ट करना](https://help.gohighlevel.com/support/solutions/articles/48001238482-contacts-export-as-csv-upgrade), [वेबसाइट एक्सपोर्ट करना](https://help.gohighlevel.com/support/solutions/articles/155000007342-can-highlevel-websites-be-exported-) और [कैंसिल करने के बाद डेटा](https://help.gohighlevel.com/support/solutions/articles/155000004281-what-happen-s-to-your-data-when-you-cancel-your-highlevel-subscription-)। HighLevel और GoHighLevel अपने मालिक के ट्रेडमार्क हैं, और OpenFunnel का उससे कोई संबंध नहीं है।
+HighLevel के अपने पेज, जो 19 और 24 दिसंबर 2026 को देखे गए: [प्राइसिंग](https://www.gohighlevel.com/pricing), [भाषाएँ](https://help.gohighlevel.com/support/solutions/articles/155000004907-internationalization-for-client-portal-child-apps), [चेकआउट की भाषाएँ](https://help.gohighlevel.com/support/solutions/articles/48000982605-business-profile-settings), [ईमेल की कीमत](https://help.gohighlevel.com/support/solutions/articles/48001220605-what-is-lc-email-), [SMS और कॉल की कीमत](https://help.gohighlevel.com/support/solutions/articles/48001223556), [कॉन्टैक्ट एक्सपोर्ट करना](https://help.gohighlevel.com/support/solutions/articles/48001238482-contacts-export-as-csv-upgrade), [वेबसाइट एक्सपोर्ट करना](https://help.gohighlevel.com/support/solutions/articles/155000007342-can-highlevel-websites-be-exported-) और [कैंसिल करने के बाद डेटा](https://help.gohighlevel.com/support/solutions/articles/155000004281-what-happen-s-to-your-data-when-you-cancel-your-highlevel-subscription-)। HighLevel और GoHighLevel अपने मालिक के ट्रेडमार्क हैं, और OpenFunnel का उससे कोई संबंध नहीं है।

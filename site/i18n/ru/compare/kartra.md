@@ -1,5 +1,5 @@
 ---
-source: 8b351d2553
+source: 1362a88499
 title: Бесплатная альтернатива Kartra с открытым кодом | OpenFunnel
 h1: OpenFunnel vs Kartra
 description: Сравнение OpenFunnel и Kartra: что бывает после лимита контактов, что открывается только от 229 $ в месяц, кто в чём сильнее и как переехать.
@@ -43,6 +43,7 @@ from: От 59 $ в месяц и 5% с продаж
 | PayPal и другие платёжные системы | Пока нет | Есть |
 | Хелпдеск, анкеты и квизы | Пока нет | От 229 $ в месяц |
 | Налог с продаж | Пока нет | По ставкам, которые вы вводите сами |
+| Интерфейс на других языках | Пока нет | 24 языка |
 
 ## Сколько стоит Kartra
 
@@ -74,6 +75,7 @@ from: От 59 $ в месяц и 5% с продаж
 - **PayPal, Square, Braintree и Authorize.net.**
 - **Хелпдеск, анкеты и квизы.**
 - **Сотни шаблонов** и готовые кампании, которые остаётся загрузить.
+- **Интерфейс на других языках.** В OpenFunnel всё, что окружает ваши тексты, клиенты пока видят на английском: страницу входа, страницу оплаты, квитанции и закрытый раздел.
 - **Хостинг**, в том числе для видео.
 
 ## Как переехать с Kartra
@@ -106,4 +108,4 @@ from: От 59 $ в месяц и 5% с продаж
 
 ## Источники
 
-Страницы самого сервиса Kartra на 19 декабря 2026 года: [тарифы и цены](https://kartra.com/plans-and-pricing/), [комиссия 5%](https://support.kartra.com/en/articles/15368884-understand-essentials-transaction-fees), [базовая и продвинутая автоматизация](https://support.kartra.com/en/articles/15368689-basic-vs-advanced-automation), [order bump](https://support.kartra.com/en/articles/15368574-bump-offers-explained), [экспорт контактов](https://support.kartra.com/en/articles/15368627-exporting-contacts), [отмена или пауза](https://support.kartra.com/en/articles/15368877-freeze-or-cancel-your-account) и [условия](https://kartra.com/terms-conditions/). Kartra — товарный знак своего владельца, и OpenFunnel с ним никак не связан.
+Страницы самого сервиса Kartra на 19 и 24 декабря 2026 года: [тарифы и цены](https://kartra.com/plans-and-pricing/), [языки](https://support.kartra.com/en/articles/15368867-set-your-account-language), [комиссия 5%](https://support.kartra.com/en/articles/15368884-understand-essentials-transaction-fees), [базовая и продвинутая автоматизация](https://support.kartra.com/en/articles/15368689-basic-vs-advanced-automation), [order bump](https://support.kartra.com/en/articles/15368574-bump-offers-explained), [экспорт контактов](https://support.kartra.com/en/articles/15368627-exporting-contacts), [отмена или пауза](https://support.kartra.com/en/articles/15368877-freeze-or-cancel-your-account) и [условия](https://kartra.com/terms-conditions/). Kartra — товарный знак своего владельца, и OpenFunnel с ним никак не связан.

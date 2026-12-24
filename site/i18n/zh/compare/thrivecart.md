@@ -1,5 +1,5 @@
 ---
-source: 5829237a0a
+source: e24b04c27f
 title: ThriveCart 替代品：免费、开源 | OpenFunnel
 h1: OpenFunnel 与 ThriveCart 对比
 description: OpenFunnel 与 ThriveCart 逐项对比：一次付 495 美元还是每月 47 美元、哪些功能要 Pro+、邮件由谁来发，以及怎么把客户搬过来。
@@ -41,6 +41,7 @@ ThriveCart 是带漏斗和课程的结账工具，可以每月 47 美元租用�
 | A/B 测试 | 暂无 | 比较两个结账页 |
 | 自动给联盟客打款 | 暂无 | 通过 PayPal，Pro+ 才有 |
 | 视频托管 | 没有，粘贴链接就行 | 100 GB 或 500 GB，订阅版才有 |
+| 其他语言的界面 | 暂无 | 10 种语言，也可以自己写 |
 
 ## ThriveCart 要花多少钱
 
@@ -72,6 +73,7 @@ ThriveCart 不从销售里抽成，但有几个选项要收费：销售税 0.35%
 - **A/B 测试**，会自动留下胜出的版本。
 - **测验、证书和按时间解锁的课时**。
 - **自动给联盟客打款**，通过 PayPal。
+- **其他语言的界面**。在 OpenFunnel 里，除了你自己写的内容，客户看到的目前都是英文：登录页、结账页、收据和会员区。
 - **现成模板**，以及替你打理一切的团队。
 
 ## 怎么从 ThriveCart 搬过来
@@ -103,4 +105,4 @@ OpenFunnel 免费、开源。决定之前，先试试[演示漏斗](/f/launch-wo
 
 ## 资料来源
 
-ThriveCart 自己的页面，查阅于 2026 年 12 月 19 日：[套餐与价格](https://support.thrivecart.com/help/what-are-the-current-plan-tiers-and-subscription-options/)、[费用](https://thrivecart.com/company/processorfees/)、[加价购](https://support.thrivecart.com/help/multiple-bumps-setup/)、[邮件工具](https://support.thrivecart.com/help/connecting-an-autoresponder/)、[导出数据](https://support.thrivecart.com/help/exporting-data-from-thrivecart/)、[订阅](https://support.thrivecart.com/help/how-subscriptions-are-processed-within-thrivecart/)。ThriveCart 是其所有者的商标，OpenFunnel 与它没有关联。
+ThriveCart 自己的页面，查阅于 2026 年 12 月 19 日和 24 日：[套餐与价格](https://support.thrivecart.com/help/what-are-the-current-plan-tiers-and-subscription-options/)、[语言](https://support.thrivecart.com/help/setting-your-carts-language/)、[自定义翻译](https://support.thrivecart.com/help/creating-your-own-custom-language-translations/)、[费用](https://thrivecart.com/company/processorfees/)、[加价购](https://support.thrivecart.com/help/multiple-bumps-setup/)、[邮件工具](https://support.thrivecart.com/help/connecting-an-autoresponder/)、[导出数据](https://support.thrivecart.com/help/exporting-data-from-thrivecart/)、[订阅](https://support.thrivecart.com/help/how-subscriptions-are-processed-within-thrivecart/)。ThriveCart 是其所有者的商标，OpenFunnel 与它没有关联。

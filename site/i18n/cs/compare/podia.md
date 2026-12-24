@@ -1,5 +1,5 @@
 ---
-source: c8fdb84ced
+source: abf9b8273d
 title: Alternativa k platformě Podia, zdarma a open source | OpenFunnel
 h1: OpenFunnel vs. Podia
 description: Srovnání platforem OpenFunnel a Podia: poplatek 5 %, cena rostoucího seznamu, kdo má kvízy, akce nebo upselly na jedno kliknutí a jak přejít.
@@ -46,6 +46,7 @@ Podia má web, obchod, kurzy, komunitu a e-maily v jednom jednoduchém nástroji
 | E-mail po opuštění pokladny | Zatím ne | Ano |
 | Blog | Zatím ne | Ano |
 | Hosting videí | Ne, vložíte odkaz | 500 nebo 1 000 videí, nebo bez limitu |
+| Rozhraní v jiných jazycích | Zatím ne | 12 jazyků |
 
 ## Kolik stojí Podia
 
@@ -80,6 +81,7 @@ U OpenFunnelu je to cena provozu: 20 USD za účet [ExtraOrbital](https://extrao
 - **Daň z prodeje** připočítanou v pokladně tam, kde jste registrovaní.
 - **PayPal**, od 99 USD měsíčně, a odložené platby přes Affirm, Klarnu nebo Afterpay.
 - **Blog a automatický e-mail** lidem, kteří odejdou z pokladny.
+- **Rozhraní v jiných jazycích.** V OpenFunnelu je to, co zákazníci vidí kolem vašich textů, zatím v angličtině: přihlašovací stránka, pokladna, potvrzení o platbě a členská sekce.
 - **Tým, který vaše produkty ručně přenese**, a to zdarma.
 
 ## Jak přejít z platformy Podia
@@ -112,4 +114,4 @@ Software OpenFunnel je zdarma a open source. Platíte hosting a e-maily. Pokud n
 
 ## Zdroje
 
-Oficiální stránky platformy Podia, stav k 19. prosinci 2026: [ceník](https://www.podia.com/pricing), [limity tarifů](https://help.podia.com/en/articles/15350975-understanding-podia-plan-limits), [měsíční ceny](https://www.podia.com/podia-vs-skool), [upselly](https://help.podia.com/en/articles/11370406-offering-upsells), [API a webhooky](https://help.podia.com/en/articles/11371075-does-podia-have-a-public-api-or-webhooks), [export kontaktů](https://help.podia.com/en/articles/11370285-exporting-your-contacts) a [co se stane po zrušení](https://help.podia.com/en/articles/11370476-what-happens-when-i-cancel-my-account). Podia je ochranná známka svého vlastníka a OpenFunnel s ním není nijak spojený.
+Oficiální stránky platformy Podia, stav k 19. a 24. prosinci 2026: [ceník](https://www.podia.com/pricing), [jazyky](https://help.podia.com/en/articles/11370274-setting-your-site-s-default-language), [limity tarifů](https://help.podia.com/en/articles/15350975-understanding-podia-plan-limits), [měsíční ceny](https://www.podia.com/podia-vs-skool), [upselly](https://help.podia.com/en/articles/11370406-offering-upsells), [API a webhooky](https://help.podia.com/en/articles/11371075-does-podia-have-a-public-api-or-webhooks), [export kontaktů](https://help.podia.com/en/articles/11370285-exporting-your-contacts) a [co se stane po zrušení](https://help.podia.com/en/articles/11370476-what-happens-when-i-cancel-my-account). Podia je ochranná známka svého vlastníka a OpenFunnel s ním není nijak spojený.

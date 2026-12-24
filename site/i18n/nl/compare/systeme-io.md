@@ -1,5 +1,5 @@
 ---
-source: e1565d30a2
+source: a4838e5183
 title: Alternatief voor systeme.io, gratis en open source | OpenFunnel
 h1: OpenFunnel vs systeme.io
 description: OpenFunnel en systeme.io naast elkaar: waar het gratis pakket ophoudt, wat het echt kost per aantal contacten en hoe je je account meeneemt.
@@ -47,6 +47,7 @@ Van de elf platforms die we op deze site vergelijken, is systeme.io het enige me
 | Certificaten | Nog niet | Ja |
 | Opgenomen webinars | Nog niet | Vanaf $ 47 per maand |
 | Europese btw | Nog niet | Komt erbij op digitale producten |
+| Schermen in andere talen | Nog niet | In cursussen |
 
 ## Waar het gratis pakket ophoudt
 

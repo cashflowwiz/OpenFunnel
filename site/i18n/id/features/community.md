@@ -1,5 +1,5 @@
 ---
-source: 74e7ed8b3b
+source: 59895e7a79
 slug: platform-komunitas-online
 title: Platform komunitas open source untuk kursus | OpenFunnel
 h1: Komunitas, satu tempat dengan kursus Anda.
@@ -56,6 +56,7 @@ Pengunjung yang belum menjadi member melihat halaman berisi video dan gambar And
 - **Acara** dengan kalender dan pengingat.
 - **Live call** di dalam komunitas. Sebagai gantinya, posting link Zoom atau YouTube.
 - **Beberapa komunitas terpisah** di satu website.
+- **Tampilan dalam bahasa lain.** Tulisan bawaan yang dilihat pelanggan Anda untuk saat ini berbahasa Inggris.
 
 ## Tanya jawab
 

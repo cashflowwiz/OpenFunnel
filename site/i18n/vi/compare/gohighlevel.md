@@ -1,5 +1,5 @@
 ---
-source: 13cdd65ec0
+source: 4d585d792d
 title: Phần mềm thay thế GoHighLevel miễn phí, mã nguồn mở | OpenFunnel
 h1: So sánh OpenFunnel và GoHighLevel
 description: OpenFunnel và GoHighLevel đặt cạnh nhau: một doanh nghiệp hay nhiều khách hàng, chi phí thật khi tính cả email và SMS, bên nào hơn ở điểm nào, và cách chuyển sang.
@@ -43,6 +43,7 @@ GoHighLevel, nay gọi là HighLevel, được làm cho các agency quản lý n
 | A/B test và webinar | Chưa có | Có |
 | PayPal và thuế bán hàng | Chưa có | Có |
 | Ứng dụng di động | Chưa có, chạy trên trình duyệt | Có |
+| Giao diện bằng ngôn ngữ khác | Chưa có | 12 ngôn ngữ, 11 ở trang thanh toán |
 
 ## GoHighLevel giá bao nhiêu
 
@@ -74,6 +75,7 @@ Cột OpenFunnel gồm 20 USD cho tài khoản [ExtraOrbital](https://extraorbit
 - **AI agent** trả lời tin nhắn và cuộc gọi.
 - **Webinar và A/B test.**
 - **PayPal, các cổng thanh toán khác, và thuế** tính ngay ở trang thanh toán.
+- **Giao diện bằng ngôn ngữ khác.** Trong OpenFunnel, những gì khách hàng thấy xung quanh nội dung của bạn hiện chỉ có tiếng Anh: trang đăng nhập, trang thanh toán, biên nhận và khu vực thành viên.
 - **Hỗ trợ qua chat và điện thoại**, ngay từ gói đầu tiên.
 
 ## Cách chuyển từ GoHighLevel sang
@@ -105,4 +107,4 @@ Không, chỉ có bản dùng thử 14 ngày. Hết hạn, tài khoản tự đ�
 
 ## Nguồn tham khảo
 
-Trang của chính HighLevel, truy cập ngày 19/12/2026: [bảng giá](https://www.gohighlevel.com/pricing), [giá email](https://help.gohighlevel.com/support/solutions/articles/48001220605-what-is-lc-email-), [giá SMS và cuộc gọi](https://help.gohighlevel.com/support/solutions/articles/48001223556), [xuất danh sách liên hệ](https://help.gohighlevel.com/support/solutions/articles/48001238482-contacts-export-as-csv-upgrade), [xuất website](https://help.gohighlevel.com/support/solutions/articles/155000007342-can-highlevel-websites-be-exported-) và [dữ liệu sau khi hủy](https://help.gohighlevel.com/support/solutions/articles/155000004281-what-happen-s-to-your-data-when-you-cancel-your-highlevel-subscription-). HighLevel và GoHighLevel là nhãn hiệu của chủ sở hữu tương ứng, và OpenFunnel không liên quan gì đến họ.
+Trang của chính HighLevel, truy cập ngày 19 và 24/12/2026: [bảng giá](https://www.gohighlevel.com/pricing), [ngôn ngữ](https://help.gohighlevel.com/support/solutions/articles/155000004907-internationalization-for-client-portal-child-apps), [ngôn ngữ của trang thanh toán](https://help.gohighlevel.com/support/solutions/articles/48000982605-business-profile-settings), [giá email](https://help.gohighlevel.com/support/solutions/articles/48001220605-what-is-lc-email-), [giá SMS và cuộc gọi](https://help.gohighlevel.com/support/solutions/articles/48001223556), [xuất danh sách liên hệ](https://help.gohighlevel.com/support/solutions/articles/48001238482-contacts-export-as-csv-upgrade), [xuất website](https://help.gohighlevel.com/support/solutions/articles/155000007342-can-highlevel-websites-be-exported-) và [dữ liệu sau khi hủy](https://help.gohighlevel.com/support/solutions/articles/155000004281-what-happen-s-to-your-data-when-you-cancel-your-highlevel-subscription-). HighLevel và GoHighLevel là nhãn hiệu của chủ sở hữu tương ứng, và OpenFunnel không liên quan gì đến họ.

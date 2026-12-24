@@ -1,5 +1,5 @@
 ---
-source: 6e31d46c19
+source: a4b0162d85
 title: بديل Kajabi مجاني ومفتوح المصدر | OpenFunnel
 h1: مقارنة بين OpenFunnel وKajabi
 description: مقارنة بين OpenFunnel وKajabi: الأسعار حسب عدد جهات الاتصال، والرسوم على مبيعاتك، وما يتفوق فيه كل منهما، وكيف تنقل دوراتك إلى استضافتك.
@@ -42,6 +42,7 @@ from: ابتداءً من 179 دولارًا شهريًا
 | اختبارات A/B | ليس بعد | للصفحات وللرسائل البريدية |
 | PayPal وضريبة المبيعات | ليس بعد | نعم |
 | رسائل لمن غادر صفحة الدفع | ليس بعد | نعم |
+| واجهة بلغات أخرى | ليس بعد | 16 لغة |
 
 ## كم تكلّف Kajabi
 
@@ -73,6 +74,7 @@ from: ابتداءً من 179 دولارًا شهريًا
 - **اختبارات A/B**، للصفحات وللرسائل البريدية.
 - **الدفع عبر PayPal، وضريبة المبيعات** المحسوبة في صفحة الدفع.
 - **البودكاست والنشرات البريدية والمدونة.**
+- **واجهة بلغات أخرى.** في OpenFunnel، ما يراه عملاؤك حول نصوصك بالإنجليزية في الوقت الحالي: صفحة تسجيل الدخول، وصفحة الدفع، والإيصالات، ومنطقة الأعضاء.
 - **فريق يشغّل المنصة بدلًا منك.** أما مع OpenFunnel فالموقع ملكك: تدفع ثمن استضافته، وتحدّثه بنفسك بضغطة زر.
 
 ## كيف تنتقل من Kajabi
@@ -103,4 +105,4 @@ from: ابتداءً من 179 دولارًا شهريًا
 
 ## المصادر
 
-صفحات Kajabi نفسها، كما قرأناها يوم 19 ديسمبر 2026: [الباقات والحدود والرسوم](https://help.kajabi.com/en/articles/18440112-kajabi-plans-and-pricing)، و[الإضافات](https://help.kajabi.com/en/articles/18440115-kajabi-paid-extras)، و[حدود جهات الاتصال](https://help.kajabi.com/en/articles/17175292-understand-contact-usage-limits)، و[الأتمتة في كل باقة](https://help.kajabi.com/en/articles/17175196-compare-automations-on-each-kajabi-plan)، و[تصدير جهات الاتصال](https://help.kajabi.com/en/articles/17175324-export-contacts)، و[الإلغاء](https://help.kajabi.com/en/articles/17174343-cancel-a-kajabi-subscription). واسم Kajabi علامة تجارية مملوكة لصاحبها، ولا صلة بينها وبين OpenFunnel.
+صفحات Kajabi نفسها، كما قرأناها يومي 19 و24 ديسمبر 2026: [الباقات والحدود والرسوم](https://help.kajabi.com/en/articles/18440112-kajabi-plans-and-pricing)، و[اللغات](https://help.kajabi.com/en/articles/17174356-change-a-site-language)، و[الإضافات](https://help.kajabi.com/en/articles/18440115-kajabi-paid-extras)، و[حدود جهات الاتصال](https://help.kajabi.com/en/articles/17175292-understand-contact-usage-limits)، و[الأتمتة في كل باقة](https://help.kajabi.com/en/articles/17175196-compare-automations-on-each-kajabi-plan)، و[تصدير جهات الاتصال](https://help.kajabi.com/en/articles/17175324-export-contacts)، و[الإلغاء](https://help.kajabi.com/en/articles/17174343-cancel-a-kajabi-subscription). واسم Kajabi علامة تجارية مملوكة لصاحبها، ولا صلة بينها وبين OpenFunnel.

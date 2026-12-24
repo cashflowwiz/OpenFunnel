@@ -1,5 +1,5 @@
 ---
-source: 0c601cd302
+source: 94c937908a
 title: ClickFunnelsの代替、無料オープンソース | OpenFunnel
 h1: OpenFunnelとClickFunnelsの比較
 description: OpenFunnelとClickFunnelsを並べて比較。プランと上限、197ドルや297ドルから使える機能、それぞれの得意なこと、コンタクトの移し方をまとめました。
@@ -44,6 +44,7 @@ ClickFunnelsは、ファネル、決済、メール、講座を月額97ドルか
 | PayPalと売上税 | 未対応 | あり |
 | 1つのアカウントで複数のサイト | 設置1回につき1サイト | ワークスペース1個、5個、10個 |
 | 公開API | 未対応 | 月額197ドルから |
+| 英語以外の画面表示 | 未対応 | 決済ページ（文言を自分で書き換え） |
 
 ## ClickFunnelsの料金
 
@@ -75,6 +76,7 @@ OpenFunnelの金額は、動かすのにかかる費用です。[ExtraOrbital](h
 - **カゴ落ちのリマインド**。ClickFunnelsでは自動化として作れます。
 - **既製のファネル、ウェビナー用のファネル、ブログ**
 - **複数ブランドの一元管理**。OpenFunnelは1つのドメインで1つのサイトを動かすので、2つ目のブランドにはもう1回設置が必要です。
+- **英語以外の決済ページ**。OpenFunnelでは今のところ、お客様が見る画面のうち、自分で書いた文章以外は英語です。ログインページ、決済ページ、購入明細、会員サイトがそうです。
 - **サポートチーム**と、自分で管理しなくてよいサーバー。
 
 ## ClickFunnelsから乗り換える手順
@@ -106,4 +108,4 @@ OpenFunnelの金額は、動かすのにかかる費用です。[ExtraOrbital](h
 
 ## 出典
 
-ClickFunnelsの公式ページを、2026年12月19日に確認しました。[料金](https://www.clickfunnels.com/pricing)、[プランと上限](https://support.myclickfunnels.com/docs/clickfunnels-pricing)、[アフィリエイトプログラム](https://support.myclickfunnels.com/docs/affiliate-center-create-your-affiliate-program-in-clickfunnels)、[決済](https://support.myclickfunnels.com/docs/accepting-payments-introduction-to-payments-ai)、[コンタクトの書き出し](https://support.myclickfunnels.com/docs/contacts-how-to-export-contacts)、[解約](https://support.myclickfunnels.com/docs/billing-cancel-a-clickfunnels-account)。ClickFunnelsは権利者の商標です。OpenFunnelとは関係ありません。
+ClickFunnelsの公式ページを、2026年12月19日と24日に確認しました。[料金](https://www.clickfunnels.com/pricing)、[決済ページ](https://support.myclickfunnels.com/docs/checkout-enable-users-to-complete-their-purchase/)、[プランと上限](https://support.myclickfunnels.com/docs/clickfunnels-pricing)、[アフィリエイトプログラム](https://support.myclickfunnels.com/docs/affiliate-center-create-your-affiliate-program-in-clickfunnels)、[決済](https://support.myclickfunnels.com/docs/accepting-payments-introduction-to-payments-ai)、[コンタクトの書き出し](https://support.myclickfunnels.com/docs/contacts-how-to-export-contacts)、[解約](https://support.myclickfunnels.com/docs/billing-cancel-a-clickfunnels-account)。ClickFunnelsは権利者の商標です。OpenFunnelとは関係ありません。

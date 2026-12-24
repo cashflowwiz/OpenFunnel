@@ -1,5 +1,5 @@
 ---
-source: 13cdd65ec0
+source: 4d585d792d
 title: بديل GoHighLevel مجاني ومفتوح المصدر | OpenFunnel
 h1: مقارنة بين OpenFunnel وGoHighLevel
 description: مقارنة بين OpenFunnel وGoHighLevel: نشاط تجاري واحد أم عملاء كثيرون، والتكلفة الحقيقية مع الرسائل البريدية والنصية، وأين يتفوق كل منهما، وكيف تنتقل.
@@ -43,6 +43,7 @@ from: ابتداءً من 97 دولارًا شهريًا، إضافة إلى ا�
 | اختبارات A/B والندوات الإلكترونية | ليس بعد | نعم |
 | PayPal وضريبة المبيعات | ليس بعد | نعم |
 | تطبيق للهاتف | ليس بعد، يعمل في المتصفح | نعم |
+| واجهة بلغات أخرى | ليس بعد | 12 لغة، و11 في صفحة الدفع |
 
 ## كم تكلّف GoHighLevel
 
@@ -74,6 +75,7 @@ from: ابتداءً من 97 دولارًا شهريًا، إضافة إلى ا�
 - **وكلاء الذكاء الاصطناعي** الذين يردّون على المحادثات والمكالمات.
 - **الندوات الإلكترونية واختبارات A/B.**
 - **الدفع عبر PayPal وبوابات أخرى، والضريبة** المحسوبة في صفحة الدفع.
+- **واجهة بلغات أخرى.** في OpenFunnel، ما يراه عملاؤك حول نصوصك بالإنجليزية في الوقت الحالي: صفحة تسجيل الدخول، وصفحة الدفع، والإيصالات، ومنطقة الأعضاء.
 - **الدعم عبر المحادثة والهاتف**، من أول باقة.
 
 ## كيف تنتقل من GoHighLevel
@@ -105,4 +107,4 @@ from: ابتداءً من 97 دولارًا شهريًا، إضافة إلى ا�
 
 ## المصادر
 
-صفحات HighLevel نفسها، كما قرأناها يوم 19 ديسمبر 2026: [الأسعار](https://www.gohighlevel.com/pricing)، و[سعر الرسائل البريدية](https://help.gohighlevel.com/support/solutions/articles/48001220605-what-is-lc-email-)، و[سعر الرسائل النصية والمكالمات](https://help.gohighlevel.com/support/solutions/articles/48001223556)، و[تصدير جهات الاتصال](https://help.gohighlevel.com/support/solutions/articles/48001238482-contacts-export-as-csv-upgrade)، و[تصدير المواقع](https://help.gohighlevel.com/support/solutions/articles/155000007342-can-highlevel-websites-be-exported-)، و[البيانات بعد الإلغاء](https://help.gohighlevel.com/support/solutions/articles/155000004281-what-happen-s-to-your-data-when-you-cancel-your-highlevel-subscription-). والاسمان HighLevel وGoHighLevel علامتان تجاريتان مملوكتان لصاحبهما، ولا صلة بينهما وبين OpenFunnel.
+صفحات HighLevel نفسها، كما قرأناها يومي 19 و24 ديسمبر 2026: [الأسعار](https://www.gohighlevel.com/pricing)، و[اللغات](https://help.gohighlevel.com/support/solutions/articles/155000004907-internationalization-for-client-portal-child-apps)، و[لغات صفحة الدفع](https://help.gohighlevel.com/support/solutions/articles/48000982605-business-profile-settings)، و[سعر الرسائل البريدية](https://help.gohighlevel.com/support/solutions/articles/48001220605-what-is-lc-email-)، و[سعر الرسائل النصية والمكالمات](https://help.gohighlevel.com/support/solutions/articles/48001223556)، و[تصدير جهات الاتصال](https://help.gohighlevel.com/support/solutions/articles/48001238482-contacts-export-as-csv-upgrade)، و[تصدير المواقع](https://help.gohighlevel.com/support/solutions/articles/155000007342-can-highlevel-websites-be-exported-)، و[البيانات بعد الإلغاء](https://help.gohighlevel.com/support/solutions/articles/155000004281-what-happen-s-to-your-data-when-you-cancel-your-highlevel-subscription-). والاسمان HighLevel وGoHighLevel علامتان تجاريتان مملوكتان لصاحبهما، ولا صلة بينهما وبين OpenFunnel.

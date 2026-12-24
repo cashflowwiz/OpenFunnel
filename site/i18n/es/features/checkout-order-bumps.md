@@ -1,5 +1,5 @@
 ---
-source: 50cf88ff6f
+source: ad4f76d299
 slug: order-bump-pagina-de-pago
 title: Página de pago con order bumps, de código abierto | OpenFunnel
 h1: Una página de pago con order bumps.
@@ -45,6 +45,7 @@ El comprador ve tu [upsell en un clic](/features/one-click-upsells), si tienes u
 - **Impuesto sobre las ventas e IVA**, y facturas a nombre de tu empresa.
 - **Una casilla para aceptar tus condiciones** antes de pagar.
 - **Un recordatorio** a quien escribió su email y se fue.
+- **Pantallas en otros idiomas.** Lo que tus clientes ven alrededor de tus textos está en inglés por ahora.
 
 ## Preguntas frecuentes
 

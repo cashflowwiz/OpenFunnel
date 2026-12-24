@@ -1,5 +1,5 @@
 ---
-source: 74e7ed8b3b
+source: 59895e7a79
 slug: community-plattform
 title: Community-Plattform für Online-Kurse, Open Source | OpenFunnel
 h1: Eine Community direkt neben deinen Kursen.
@@ -56,6 +56,7 @@ Wer noch kein Mitglied ist, sieht eine Seite mit deinem Video, deinen Bildern, d
 - **Events** mit Kalender und Erinnerungen.
 - **Live-Calls** direkt in der Community. Du postest einen Link zu Zoom oder YouTube.
 - **Mehrere getrennte Communitys** auf einer Website.
+- **Die Oberfläche in anderen Sprachen.** Alles, was deine Kunden rund um deine eigenen Texte sehen, ist vorerst auf Englisch.
 
 ## Häufige Fragen
 

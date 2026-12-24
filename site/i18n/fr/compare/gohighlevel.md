@@ -1,5 +1,5 @@
 ---
-source: 13cdd65ec0
+source: 4d585d792d
 title: Alternative à GoHighLevel, gratuite et open source | OpenFunnel
 h1: OpenFunnel vs GoHighLevel
 description: OpenFunnel et GoHighLevel côte à côte : une entreprise ou plusieurs clients, le vrai coût avec e-mails et SMS, qui gagne où, et comment changer.
@@ -43,6 +43,7 @@ GoHighLevel, qui s'appelle maintenant HighLevel, est fait pour les agences qui g
 | Tests A/B et webinaires | Pas encore | Oui |
 | PayPal et taxes de vente | Pas encore | Oui |
 | Application mobile | Pas encore, tout marche dans le navigateur | Oui |
+| Écrans dans d'autres langues | Pas encore | 12 langues, 11 sur la page de paiement |
 
 ## Ce que coûte GoHighLevel
 
@@ -74,6 +75,7 @@ Côté OpenFunnel, le calcul compte 20 $ pour un compte [ExtraOrbital](https://e
 - **Les agents IA** qui répondent aux messages et aux appels.
 - **Les webinaires et les tests A/B.**
 - **PayPal, d'autres prestataires, et les taxes** calculées au moment du paiement.
+- **Des écrans dans d'autres langues.** Dans OpenFunnel, ce que vos clients voient autour de vos textes est en anglais pour l'instant : la page de connexion, la page de paiement, les reçus et l'espace membre.
 - **Le support par chat et par téléphone**, dès la première formule.
 
 ## Comment quitter GoHighLevel
@@ -105,4 +107,4 @@ Oui, avec une installation par client. Rien ne limite le nombre d'installations 
 
 ## Sources
 
-Les propres pages de HighLevel, lues le 19 décembre 2026 : [prix](https://www.gohighlevel.com/pricing), [prix des e-mails](https://help.gohighlevel.com/support/solutions/articles/48001220605-what-is-lc-email-), [prix des SMS et des appels](https://help.gohighlevel.com/support/solutions/articles/48001223556), [export des contacts](https://help.gohighlevel.com/support/solutions/articles/48001238482-contacts-export-as-csv-upgrade), [export des sites](https://help.gohighlevel.com/support/solutions/articles/155000007342-can-highlevel-websites-be-exported-) et [données après la résiliation](https://help.gohighlevel.com/support/solutions/articles/155000004281-what-happen-s-to-your-data-when-you-cancel-your-highlevel-subscription-). HighLevel et GoHighLevel sont des marques de leur propriétaire, et OpenFunnel n'a aucun lien avec lui.
+Les propres pages de HighLevel, lues les 19 et 24 décembre 2026 : [prix](https://www.gohighlevel.com/pricing), [langues](https://help.gohighlevel.com/support/solutions/articles/155000004907-internationalization-for-client-portal-child-apps), [langues de la page de paiement](https://help.gohighlevel.com/support/solutions/articles/48000982605-business-profile-settings), [prix des e-mails](https://help.gohighlevel.com/support/solutions/articles/48001220605-what-is-lc-email-), [prix des SMS et des appels](https://help.gohighlevel.com/support/solutions/articles/48001223556), [export des contacts](https://help.gohighlevel.com/support/solutions/articles/48001238482-contacts-export-as-csv-upgrade), [export des sites](https://help.gohighlevel.com/support/solutions/articles/155000007342-can-highlevel-websites-be-exported-) et [données après la résiliation](https://help.gohighlevel.com/support/solutions/articles/155000004281-what-happen-s-to-your-data-when-you-cancel-your-highlevel-subscription-). HighLevel et GoHighLevel sont des marques de leur propriétaire, et OpenFunnel n'a aucun lien avec lui.

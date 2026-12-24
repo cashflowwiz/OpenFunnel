@@ -1,5 +1,5 @@
 ---
-source: 74e7ed8b3b
+source: 59895e7a79
 slug: online-komunita
 title: Open source platforma pro komunitu ke kurzům | OpenFunnel
 h1: Komunita hned vedle vašich kurzů.
@@ -56,6 +56,7 @@ Víc najdete v [podrobném srovnání se Skoolem](/compare/skool).
 - **Akce** s kalendářem a připomínkami.
 - **Živé hovory** přímo v komunitě. Vložíte do ní odkaz na Zoom nebo YouTube.
 - **Několik oddělených komunit** na jednom webu.
+- **Rozhraní v jiných jazycích.** To, co zákazníci vidí kolem vašich textů, je zatím v angličtině.
 
 ## Časté dotazy
 

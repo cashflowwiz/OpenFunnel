@@ -1,5 +1,5 @@
 ---
-source: e1565d30a2
+source: a4838e5183
 title: Darmowa alternatywa dla systeme.io, open source | OpenFunnel
 h1: OpenFunnel vs systeme.io
 description: OpenFunnel i systeme.io obok siebie: gdzie kończy się darmowy plan, ile to naprawdę kosztuje przy twojej liczbie kontaktów i jak przenieść swoje konto.
@@ -47,6 +47,7 @@ Z jedenastu platform porównanych na tej stronie tylko systeme.io ma darmowy pla
 | Certyfikaty | Jeszcze nie | Tak |
 | Webinary z nagrania | Jeszcze nie | Od 47 USD miesięcznie |
 | Europejski VAT | Jeszcze nie | Doliczany do produktów cyfrowych |
+| Interfejs w innych językach | Jeszcze nie | W kursach |
 
 ## Gdzie kończy się darmowy plan
 

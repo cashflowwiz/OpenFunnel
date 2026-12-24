@@ -1,5 +1,5 @@
 ---
-source: 75fd2b5e56
+source: d10f802ec6
 title: Alternativa ao Teachable, grátis e open source | OpenFunnel
 h1: OpenFunnel vs Teachable
 description: OpenFunnel e Teachable lado a lado: a taxa de 7,5%, os limites de produtos, quem paga o imposto sobre vendas, o que cada um faz melhor e como migrar.
@@ -43,6 +43,7 @@ O Teachable hospeda os seus cursos, recebe o pagamento e cuida do imposto sobre 
 | Imposto sobre vendas e IVA | Ainda não | Calculados, cobrados e pagos |
 | PayPal | Ainda não | Com a sua própria conta da Stripe, para pagamentos únicos em dólar |
 | Hospedagem de vídeos | Não, você cola um link | Até 1 TB |
+| Telas em outros idiomas | Ainda não | 11 idiomas, 34 no checkout |
 
 ## Quanto custa o Teachable
 
@@ -73,6 +74,7 @@ Fique de olho nos alunos gratuitos. As escolas abertas desde 3 de setembro de 20
 - **Quizzes e certificados.**
 - **Hospedagem de vídeos.** Você vai precisar de um serviço como o Vimeo, o Bunny Stream ou o YouTube.
 - **Zoom e Calendly** conectados às suas aulas e às suas mentorias.
+- **Telas em outros idiomas.** No OpenFunnel, o que os seus clientes veem além dos seus próprios textos está em inglês por enquanto: a página de login, o checkout, os recibos e a área de membros.
 - **Suporte por e-mail em todos os planos**, e outra pessoa cuidando dos servidores.
 
 ## Como migrar do Teachable
@@ -105,4 +107,4 @@ Sim, um de cada vez, menos os que estão em produtos de mentoria.
 
 ## Fontes
 
-Páginas do próprio Teachable, consultadas em 19 de dezembro de 2026: [preços](https://www.teachable.com/pricing), [taxas de uso](https://www.teachable.com/legal/usage-fees), [taxas de transação](https://support.teachable.com/en/articles/15661316-understand-your-transaction-fees-and-bundles), [o que mudou com o Teachable Payments](https://support.teachable.com/en/articles/15646505-from-teachable-pay-to-teachable-payments-what-s-changing), [impostos](https://support.teachable.com/en/articles/15663382-how-teachable-handles-tax), [exportação da escola](https://support.teachable.com/en/articles/12053250-how-to-export-school-content-and-data) e [cancelamento](https://support.teachable.com/en/articles/11682421-cancel-your-paid-school-plan). Teachable é uma marca de seu proprietário, e o OpenFunnel não tem ligação com ela.
+Páginas do próprio Teachable, consultadas em 19 e 24 de dezembro de 2026: [preços](https://www.teachable.com/pricing), [idiomas](https://support.teachable.com/en/articles/11682512-how-do-i-translate-my-school), [idiomas do checkout](https://support.teachable.com/en/articles/15646496-customize-your-checkout-page), [taxas de uso](https://www.teachable.com/legal/usage-fees), [taxas de transação](https://support.teachable.com/en/articles/15661316-understand-your-transaction-fees-and-bundles), [o que mudou com o Teachable Payments](https://support.teachable.com/en/articles/15646505-from-teachable-pay-to-teachable-payments-what-s-changing), [impostos](https://support.teachable.com/en/articles/15663382-how-teachable-handles-tax), [exportação da escola](https://support.teachable.com/en/articles/12053250-how-to-export-school-content-and-data) e [cancelamento](https://support.teachable.com/en/articles/11682421-cancel-your-paid-school-plan). Teachable é uma marca de seu proprietário, e o OpenFunnel não tem ligação com ela.

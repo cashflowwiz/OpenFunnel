@@ -1,5 +1,5 @@
 ---
-source: 8b351d2553
+source: 1362a88499
 title: Kartra 대안, 무료 오픈소스 | OpenFunnel
 h1: OpenFunnel vs Kartra 비교
 description: OpenFunnel과 Kartra를 나란히 비교합니다. 연락처 한도를 넘으면 생기는 일, 월 229달러부터 열리는 기능, 각각의 강점, 옮기는 방법까지.
@@ -43,6 +43,7 @@ Kartra와 OpenFunnel은 겉보기에 비슷합니다. 페이지, 퍼널, 결제 
 | PayPal과 다른 결제 대행사 | 아직 없음 | 지원 |
 | 헬프데스크, 설문, 퀴즈 | 아직 없음 | 월 229달러부터 |
 | 판매세 | 아직 없음 | 직접 입력한 세율로 |
+| 다른 언어로 된 화면 | 아직 없음 | 24개 언어 |
 
 ## Kartra 요금
 
@@ -74,6 +75,7 @@ Kartra를 연간으로 결제하면 월 52달러, 99달러, 189달러, 429달러
 - **PayPal, Square, Braintree, Authorize.net**
 - **헬프데스크, 설문, 퀴즈**
 - **수백 개의 템플릿**, 그리고 불러오기만 하면 되는 캠페인
+- **다른 언어로 된 화면**: OpenFunnel에서 고객이 보는 화면은 내가 쓴 글을 빼면 아직 영어입니다. 로그인 페이지, 결제 페이지, 영수증, 회원 전용 공간이 그렇습니다.
 - **호스팅**, 영상 호스팅도 포함
 
 ## Kartra에서 옮기는 방법
@@ -106,4 +108,4 @@ Kartra를 연간으로 결제하면 월 52달러, 99달러, 189달러, 429달러
 
 ## 출처
 
-2026년 12월 19일에 확인한 Kartra의 공식 페이지입니다: [요금제와 가격](https://kartra.com/plans-and-pricing/), [5% 수수료](https://support.kartra.com/en/articles/15368884-understand-essentials-transaction-fees), [기본 자동화와 고급 자동화](https://support.kartra.com/en/articles/15368689-basic-vs-advanced-automation), [오더범프](https://support.kartra.com/en/articles/15368574-bump-offers-explained), [연락처 내보내기](https://support.kartra.com/en/articles/15368627-exporting-contacts), [해지와 일시 정지](https://support.kartra.com/en/articles/15368877-freeze-or-cancel-your-account), [약관](https://kartra.com/terms-conditions/). Kartra는 해당 소유자의 상표이며, OpenFunnel과는 관련이 없습니다.
+2026년 12월 19일과 24일에 확인한 Kartra의 공식 페이지입니다: [요금제와 가격](https://kartra.com/plans-and-pricing/), [지원 언어](https://support.kartra.com/en/articles/15368867-set-your-account-language), [5% 수수료](https://support.kartra.com/en/articles/15368884-understand-essentials-transaction-fees), [기본 자동화와 고급 자동화](https://support.kartra.com/en/articles/15368689-basic-vs-advanced-automation), [오더범프](https://support.kartra.com/en/articles/15368574-bump-offers-explained), [연락처 내보내기](https://support.kartra.com/en/articles/15368627-exporting-contacts), [해지와 일시 정지](https://support.kartra.com/en/articles/15368877-freeze-or-cancel-your-account), [약관](https://kartra.com/terms-conditions/). Kartra는 해당 소유자의 상표이며, OpenFunnel과는 관련이 없습니다.

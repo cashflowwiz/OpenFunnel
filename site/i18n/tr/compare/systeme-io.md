@@ -1,5 +1,5 @@
 ---
-source: e1565d30a2
+source: a4838e5183
 title: systeme.io alternatifi: açık kaynak ve ücretsiz | OpenFunnel
 h1: OpenFunnel ve systeme.io karşılaştırması
 description: OpenFunnel ve systeme.io yan yana: ücretsiz paket nerede bitiyor, kişi sayısına göre gerçek maliyet ne, hesabınızı OpenFunnel'a nasıl taşırsınız.
@@ -47,6 +47,7 @@ Bu sitede karşılaştırılan on bir platformdan yalnızca systeme.io'nun ücre
 | Sertifika | Henüz yok | Var |
 | Kayıttan webinar | Henüz yok | Ayda 47 $'dan itibaren |
 | Avrupa KDV'si | Henüz yok | Dijital ürünlere eklenir |
+| Başka dillerde arayüz | Henüz yok | Kurslarda |
 
 ## Ücretsiz paket nerede bitiyor
 

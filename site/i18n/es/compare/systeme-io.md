@@ -1,5 +1,5 @@
 ---
-source: e1565d30a2
+source: a4838e5183
 title: Alternativa a systeme.io de código abierto y gratis | OpenFunnel
 h1: OpenFunnel vs systeme.io
 description: OpenFunnel y systeme.io frente a frente: hasta dónde llega el plan gratis, cuánto cuestan de verdad según tus contactos y cómo traer tu cuenta.
@@ -47,6 +47,7 @@ De las once plataformas que se comparan en este sitio, systeme.io es la única c
 | Certificados | Aún no | Sí |
 | Webinars grabados | Aún no | Desde 47 USD al mes |
 | IVA europeo | Aún no | Se añade a los productos digitales |
+| Pantallas en otros idiomas | Aún no | En los cursos |
 
 ## Hasta dónde llega el plan gratis
 

@@ -1,5 +1,5 @@
 ---
-source: f45f5e73c5
+source: bad3027b29
 title: Thinkific 대안, 무료 오픈소스 | OpenFunnel
 h1: OpenFunnel vs Thinkific 비교
 description: OpenFunnel과 Thinkific을 나란히 비교합니다. 월 109달러부터 시작하는 요금제, 내 Stripe 계정에 붙는 수수료, 각각의 강점, 옮기는 방법까지.
@@ -46,6 +46,7 @@ Thinkific은 가르치는 일에 맞춘 툴입니다. 강의와 라이브 수업
 | 판매세 | 아직 없음 | 미국과 캐나다에서 대신 납부 |
 | PayPal | 아직 없음 | 지원 |
 | 영상 호스팅 | 없음, 링크를 붙여 넣음 | 한 달 트래픽 200GB~1,000GB |
+| 다른 언어로 된 화면 | 아직 없음 | 지원, [언어 목록](https://support.thinkific.com/hc/en-us/articles/360030725073-Change-Site-Language) |
 
 ## Thinkific 요금
 
@@ -76,6 +77,7 @@ Thinkific은 자체 결제 서비스로 받은 판매에서는 아무것도 떼�
 - **라이브 수업**: Zoom으로 하고, 출석도 확인합니다.
 - **모바일 앱**
 - **판매세**: 미국과 캐나다에서 걷고 납부해 주며, 유럽의 부가세(VAT)도 계산해 줍니다.
+- **다른 언어로 된 화면**: OpenFunnel에서 고객이 보는 화면은 내가 쓴 글을 빼면 아직 영어입니다. 로그인 페이지, 결제 페이지, 영수증, 회원 전용 공간이 그렇습니다.
 - **영상 호스팅**, 그리고 모든 것을 돌려 주는 팀
 
 ## Thinkific에서 옮기는 방법

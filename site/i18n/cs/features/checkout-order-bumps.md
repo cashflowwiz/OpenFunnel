@@ -1,5 +1,5 @@
 ---
-source: 50cf88ff6f
+source: ad4f76d299
 slug: pokladna-order-bump
 title: Order bump a pokladna, open source software | OpenFunnel
 h1: Pokladna s order bumpy.
@@ -45,6 +45,7 @@ Zákazník uvidí váš [upsell na jedno kliknutí](/features/one-click-upsells)
 - **Daň z prodeje a DPH** a také faktury s údaji vaší firmy.
 - **Políčko pro souhlas s obchodními podmínkami** před zaplacením.
 - **Připomínka** lidem, kteří zadali e-mail a odešli.
+- **Rozhraní v jiných jazycích.** To, co zákazníci vidí kolem vašich textů, je zatím v angličtině.
 
 ## Časté dotazy
 

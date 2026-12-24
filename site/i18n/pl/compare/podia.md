@@ -1,5 +1,5 @@
 ---
-source: c8fdb84ced
+source: abf9b8273d
 title: Darmowa alternatywa dla platformy Podia, open source | OpenFunnel
 h1: OpenFunnel vs Podia
 description: OpenFunnel i Podia obok siebie: prowizja 5%, koszt rosnącej listy mailingowej, gdzie znajdziesz quizy, wydarzenia i upselle jednym kliknięciem oraz jak się przenieść.
@@ -46,6 +46,7 @@ Podia łączy stronę, sklep, kursy, społeczność i e-maile w jednym prostym n
 | E-mail po porzuconym zamówieniu | Jeszcze nie | Tak |
 | Blog | Jeszcze nie | Tak |
 | Hosting filmów | Nie, wklejasz link | 500 lub 1000 filmów albo bez limitu |
+| Interfejs w innych językach | Jeszcze nie | 12 języków |
 
 ## Ile kosztuje Podia
 
@@ -80,6 +81,7 @@ Na koszt OpenFunnela składają się: 20 USD za konto [ExtraOrbital](https://ext
 - **Podatek od sprzedaży** doliczany na stronie zamówienia tam, gdzie masz rejestrację podatkową.
 - **PayPal**, od 99 USD miesięcznie, oraz płatności odroczone przez Affirm, Klarnę lub Afterpay.
 - **Blog i automatyczny e-mail** do osób, które porzuciły stronę zamówienia.
+- **Interfejs w innych językach.** W OpenFunnelu to, co twoi klienci widzą wokół twoich własnych treści, jest na razie po angielsku: strona logowania, strona zamówienia, potwierdzenia zakupu i strefa kursanta.
 - **Zespół, który ręcznie przeniesie twoje produkty**, za darmo.
 
 ## Jak przenieść się z Podii
@@ -112,4 +114,4 @@ OpenFunnel jest darmowy i open source. Płacisz za hosting i e-maile. Jeśli nie
 
 ## Źródła
 
-Strony Podii, sprawdzone 19 grudnia 2026: [cennik](https://www.podia.com/pricing), [limity planów](https://help.podia.com/en/articles/15350975-understanding-podia-plan-limits), [ceny miesięczne](https://www.podia.com/podia-vs-skool), [upselle](https://help.podia.com/en/articles/11370406-offering-upsells), [API i webhooki](https://help.podia.com/en/articles/11371075-does-podia-have-a-public-api-or-webhooks), [eksport kontaktów](https://help.podia.com/en/articles/11370285-exporting-your-contacts) i [co się dzieje po rezygnacji](https://help.podia.com/en/articles/11370476-what-happens-when-i-cancel-my-account). Podia to znak towarowy swojego właściciela, a OpenFunnel nie jest z nim powiązany.
+Strony Podii, sprawdzone 19 i 24 grudnia 2026: [cennik](https://www.podia.com/pricing), [języki](https://help.podia.com/en/articles/11370274-setting-your-site-s-default-language), [limity planów](https://help.podia.com/en/articles/15350975-understanding-podia-plan-limits), [ceny miesięczne](https://www.podia.com/podia-vs-skool), [upselle](https://help.podia.com/en/articles/11370406-offering-upsells), [API i webhooki](https://help.podia.com/en/articles/11371075-does-podia-have-a-public-api-or-webhooks), [eksport kontaktów](https://help.podia.com/en/articles/11370285-exporting-your-contacts) i [co się dzieje po rezygnacji](https://help.podia.com/en/articles/11370476-what-happens-when-i-cancel-my-account). Podia to znak towarowy swojego właściciela, a OpenFunnel nie jest z nim powiązany.

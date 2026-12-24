@@ -1,5 +1,5 @@
 ---
-source: e1565d30a2
+source: a4838e5183
 title: Phần mềm thay thế systeme.io miễn phí, mã nguồn mở | OpenFunnel
 h1: So sánh OpenFunnel và systeme.io
 description: OpenFunnel và systeme.io đặt cạnh nhau: gói miễn phí dừng ở đâu, chi phí thật theo số liên hệ, và cách chuyển cả tài khoản của bạn sang.
@@ -47,6 +47,7 @@ Trong mười một nền tảng được so sánh trên website này, chỉ sys
 | Chứng chỉ | Chưa có | Có |
 | Webinar ghi sẵn | Chưa có | Từ 47 USD/tháng |
 | VAT châu Âu | Chưa có | Tự cộng vào sản phẩm số |
+| Giao diện bằng ngôn ngữ khác | Chưa có | Trong khóa học |
 
 ## Gói miễn phí dừng ở đâu
 

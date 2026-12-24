@@ -1,5 +1,5 @@
 ---
-source: 5829237a0a
+source: e24b04c27f
 title: Alternativa k ThriveCartu, zdarma a open source | OpenFunnel
 h1: OpenFunnel vs. ThriveCart
 description: Srovnání OpenFunnelu a ThriveCartu: 495 USD jednorázově, nebo 47 USD měsíčně, co vyžaduje Pro+, kdo posílá e-maily a jak přenést zákazníky.
@@ -41,6 +41,7 @@ ThriveCart je pokladna s trychtýři a kurzy, kterou si můžete pronajmout za 4
 | A/B testy | Zatím ne | Mezi dvěma pokladnami |
 | Automatické vyplácení partnerů | Zatím ne | Přes PayPal, v Pro+ |
 | Hosting videí | Ne, vložíte odkaz | 100 nebo 500 GB, s měsíčním tarifem |
+| Rozhraní v jiných jazycích | Zatím ne | 10 jazyků nebo vlastní texty |
 
 ## Kolik stojí ThriveCart
 
@@ -72,6 +73,7 @@ Podíl z prodejů si ThriveCart nebere, ale několik doplňků něco stojí: 0,3
 - **A/B testy**, které si vítěznou verzi nechají samy.
 - **Kvízy, certifikáty a postupné uvolňování lekcí.**
 - **Automatické vyplácení partnerů** přes PayPal.
+- **Rozhraní v jiných jazycích.** V OpenFunnelu je to, co zákazníci vidí kolem vašich textů, zatím v angličtině: přihlašovací stránka, pokladna, potvrzení o platbě a členská sekce.
 - **Šablony** a tým, který se o všechno stará.
 
 ## Jak přejít z ThriveCartu
@@ -103,4 +105,4 @@ OpenFunnel je zdarma a open source. Než se rozhodnete, vyzkoušejte si [ukázko
 
 ## Zdroje
 
-Oficiální stránky ThriveCartu, stav k 19. prosinci 2026: [tarify a ceny](https://support.thrivecart.com/help/what-are-the-current-plan-tiers-and-subscription-options/), [poplatky](https://thrivecart.com/company/processorfees/), [order bumpy](https://support.thrivecart.com/help/multiple-bumps-setup/), [e-mailové nástroje](https://support.thrivecart.com/help/connecting-an-autoresponder/), [export dat](https://support.thrivecart.com/help/exporting-data-from-thrivecart/) a [předplatné](https://support.thrivecart.com/help/how-subscriptions-are-processed-within-thrivecart/). ThriveCart je ochranná známka svého vlastníka a OpenFunnel s ním není nijak spojený.
+Oficiální stránky ThriveCartu, stav k 19. a 24. prosinci 2026: [tarify a ceny](https://support.thrivecart.com/help/what-are-the-current-plan-tiers-and-subscription-options/), [jazyky](https://support.thrivecart.com/help/setting-your-carts-language/), [vlastní překlady](https://support.thrivecart.com/help/creating-your-own-custom-language-translations/), [poplatky](https://thrivecart.com/company/processorfees/), [order bumpy](https://support.thrivecart.com/help/multiple-bumps-setup/), [e-mailové nástroje](https://support.thrivecart.com/help/connecting-an-autoresponder/), [export dat](https://support.thrivecart.com/help/exporting-data-from-thrivecart/) a [předplatné](https://support.thrivecart.com/help/how-subscriptions-are-processed-within-thrivecart/). ThriveCart je ochranná známka svého vlastníka a OpenFunnel s ním není nijak spojený.

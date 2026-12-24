@@ -1,5 +1,5 @@
 ---
-source: c8fdb84ced
+source: abf9b8273d
 title: Podia 替代品：免费、开源 | OpenFunnel
 h1: OpenFunnel 与 Podia 对比
 description: OpenFunnel 与 Podia 逐项对比：5% 的抽成、邮件名单变长要多花多少钱、谁有测验、活动或一键追加销售，以及怎么搬家。
@@ -46,6 +46,7 @@ Podia 把网站、商店、课程、社群和邮件放进一个简单的工具�
 | 弃单之后的邮件 | 暂无 | 有 |
 | 博客 | 暂无 | 有 |
 | 视频托管 | 没有，粘贴链接就行 | 500 或 1,000 个视频，或不限 |
+| 其他语言的界面 | 暂无 | 12 种语言 |
 
 ## Podia 要花多少钱
 
@@ -80,6 +81,7 @@ OpenFunnel 这一列是运行它需要的费用：[ExtraOrbital](https://extraor
 - **销售税**，在你登记过的地方，结账时自动加上。
 - **PayPal**，每月 99 美元起，还有 Affirm、Klarna 或 Afterpay 的先买后付。
 - **博客，以及弃单后自动发出的邮件**。
+- **其他语言的界面**。在 OpenFunnel 里，除了你自己写的内容，客户看到的目前都是英文：登录页、结账页、收据和会员区。
 - **人工帮你把产品搬进去的团队**，不收费。
 
 ## 怎么从 Podia 搬过来
@@ -112,4 +114,4 @@ OpenFunnel 的软件免费、开源，你要付的是主机费和邮件费。如
 
 ## 资料来源
 
-Podia 自己的页面，查阅于 2026 年 12 月 19 日：[价格](https://www.podia.com/pricing)、[套餐限制](https://help.podia.com/en/articles/15350975-understanding-podia-plan-limits)、[月付价格](https://www.podia.com/podia-vs-skool)、[追加销售](https://help.podia.com/en/articles/11370406-offering-upsells)、[API 和 Webhook](https://help.podia.com/en/articles/11371075-does-podia-have-a-public-api-or-webhooks)、[导出联系人](https://help.podia.com/en/articles/11370285-exporting-your-contacts)、[取消账户会怎样](https://help.podia.com/en/articles/11370476-what-happens-when-i-cancel-my-account)。Podia 是其所有者的商标，OpenFunnel 与它没有关联。
+Podia 自己的页面，查阅于 2026 年 12 月 19 日和 24 日：[价格](https://www.podia.com/pricing)、[语言](https://help.podia.com/en/articles/11370274-setting-your-site-s-default-language)、[套餐限制](https://help.podia.com/en/articles/15350975-understanding-podia-plan-limits)、[月付价格](https://www.podia.com/podia-vs-skool)、[追加销售](https://help.podia.com/en/articles/11370406-offering-upsells)、[API 和 Webhook](https://help.podia.com/en/articles/11371075-does-podia-have-a-public-api-or-webhooks)、[导出联系人](https://help.podia.com/en/articles/11370285-exporting-your-contacts)、[取消账户会怎样](https://help.podia.com/en/articles/11370476-what-happens-when-i-cancel-my-account)。Podia 是其所有者的商标，OpenFunnel 与它没有关联。

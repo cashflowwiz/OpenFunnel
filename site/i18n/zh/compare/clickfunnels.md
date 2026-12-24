@@ -1,5 +1,5 @@
 ---
-source: 0c601cd302
+source: 94c937908a
 title: ClickFunnels 替代品：免费、开源 | OpenFunnel
 h1: OpenFunnel 与 ClickFunnels 对比
 description: OpenFunnel 与 ClickFunnels 逐项对比：套餐与限制、哪些功能要 197 或 297 美元起、各自的强项，以及怎么把联系人搬过来。
@@ -44,6 +44,7 @@ ClickFunnels 把漏斗、结账页、邮件和课程租给你，每月 97 美元
 | PayPal 和销售税 | 暂无 | 有 |
 | 一个账户多个网站 | 每次安装一个网站 | 1、5 或 10 个工作区 |
 | 公开 API | 暂无 | 每月 197 美元起 |
+| 其他语言的界面 | 暂无 | 结账页，需自己改写文字 |
 
 ## ClickFunnels 要花多少钱
 
@@ -75,6 +76,7 @@ OpenFunnel 这一列是运行它的成本：[ExtraOrbital](https://extraorbital.
 - **弃单提醒**，在那边要自己做成自动化。
 - **现成漏斗、网络研讨会漏斗和博客**。
 - **在一处管理几个品牌**。OpenFunnel 一个域名跑一个网站，第二个品牌就要再装一套。
+- **其他语言的结账页**。在 OpenFunnel 里，除了你自己写的内容，客户看到的目前都是英文：登录页、结账页、收据和会员区。
 - **客服团队**，以及不用你操心的服务器。
 
 ## 怎么从 ClickFunnels 搬过来
@@ -106,4 +108,4 @@ OpenFunnel 这一列是运行它的成本：[ExtraOrbital](https://extraorbital.
 
 ## 资料来源
 
-ClickFunnels 自己的页面，查阅于 2026 年 12 月 19 日：[价格](https://www.clickfunnels.com/pricing)、[套餐与限制](https://support.myclickfunnels.com/docs/clickfunnels-pricing)、[联盟计划](https://support.myclickfunnels.com/docs/affiliate-center-create-your-affiliate-program-in-clickfunnels)、[收款](https://support.myclickfunnels.com/docs/accepting-payments-introduction-to-payments-ai)、[导出联系人](https://support.myclickfunnels.com/docs/contacts-how-to-export-contacts)、[取消账户](https://support.myclickfunnels.com/docs/billing-cancel-a-clickfunnels-account)。ClickFunnels 是其所有者的商标，OpenFunnel 与它没有关联。
+ClickFunnels 自己的页面，查阅于 2026 年 12 月 19 日和 24 日：[价格](https://www.clickfunnels.com/pricing)、[结账页](https://support.myclickfunnels.com/docs/checkout-enable-users-to-complete-their-purchase/)、[套餐与限制](https://support.myclickfunnels.com/docs/clickfunnels-pricing)、[联盟计划](https://support.myclickfunnels.com/docs/affiliate-center-create-your-affiliate-program-in-clickfunnels)、[收款](https://support.myclickfunnels.com/docs/accepting-payments-introduction-to-payments-ai)、[导出联系人](https://support.myclickfunnels.com/docs/contacts-how-to-export-contacts)、[取消账户](https://support.myclickfunnels.com/docs/billing-cancel-a-clickfunnels-account)。ClickFunnels 是其所有者的商标，OpenFunnel 与它没有关联。

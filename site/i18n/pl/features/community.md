@@ -1,5 +1,5 @@
 ---
-source: 74e7ed8b3b
+source: 59895e7a79
 slug: platforma-dla-spolecznosci
 title: Platforma dla społeczności i kursów, open source | OpenFunnel
 h1: Społeczność tuż obok twoich kursów.
@@ -56,6 +56,7 @@ Więcej szczegółów znajdziesz w [pełnym porównaniu ze Skoolem](/compare/sko
 - **Wydarzenia** z kalendarzem i przypomnieniami.
 - **Spotkania na żywo** w samej społeczności. Wrzucasz link do Zooma lub YouTube.
 - **Kilka osobnych społeczności** na jednej stronie.
+- **Interfejs w innych językach.** To, co twoi klienci widzą wokół twoich własnych treści, jest na razie po angielsku.
 
 ## Pytania i odpowiedzi
 

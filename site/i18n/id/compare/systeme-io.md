@@ -1,5 +1,5 @@
 ---
-source: e1565d30a2
+source: a4838e5183
 title: Alternatif systeme.io open source dan gratis | OpenFunnel
 h1: OpenFunnel vs systeme.io
 description: Perbandingan OpenFunnel dan systeme.io: sampai mana paket gratisnya, biaya sebenarnya menurut jumlah kontak, dan cara memindahkan akun Anda ke OpenFunnel.
@@ -47,6 +47,7 @@ Dari sebelas platform yang dibandingkan di website ini, hanya systeme.io yang pu
 | Sertifikat | Belum | Ya |
 | Webinar rekaman | Belum | Mulai $47 per bulan |
 | PPN Eropa (VAT) | Belum | Ditambahkan untuk produk digital |
+| Tampilan dalam bahasa lain | Belum | Di kursus |
 
 ## Sampai mana paket gratisnya
 

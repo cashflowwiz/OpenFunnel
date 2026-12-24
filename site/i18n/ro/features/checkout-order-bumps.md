@@ -1,5 +1,5 @@
 ---
-source: 50cf88ff6f
+source: ad4f76d299
 slug: checkout-order-bump
 title: Checkout cu order bump, gratuit și open source | OpenFunnel
 h1: Un checkout cu order bump.
@@ -45,6 +45,7 @@ Cumpărătorul vede [upsellul cu un clic](/features/one-click-upsells), dacă ai
 - **TVA și taxa pe vânzări** sau facturi emise de firma ta.
 - **O bifă pentru acceptarea termenilor** înainte de plată.
 - **Un reminder** pentru cei care și-au scris emailul și au plecat.
+- **Ecrane în alte limbi.** Ce văd clienții în jurul textelor tale este deocamdată în engleză.
 
 ## Întrebări frecvente
 

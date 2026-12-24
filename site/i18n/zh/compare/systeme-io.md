@@ -1,5 +1,5 @@
 ---
-source: e1565d30a2
+source: a4838e5183
 title: systeme.io 替代品：开源、免费 | OpenFunnel
 h1: OpenFunnel 与 systeme.io 对比
 description: OpenFunnel 与 systeme.io 逐项对比：免费套餐到哪里为止、按联系人数量算的真实成本，以及怎么把账户搬过来。
@@ -47,6 +47,7 @@ from: 免费起步，之后每月 17 到 97 美元
 | 证书 | 暂无 | 有 |
 | 录播网络研讨会 | 暂无 | 每月 47 美元起 |
 | 欧洲增值税（VAT） | 暂无 | 卖数字产品时自动加上 |
+| 其他语言的界面 | 暂无 | 课程支持 |
 
 ## 免费套餐到哪里为止
 

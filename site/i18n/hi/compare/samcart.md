@@ -1,5 +1,5 @@
 ---
-source: ac4f124083
+source: d779ff33c9
 title: SamCart का मुफ़्त ओपन सोर्स विकल्प | OpenFunnel
 h1: OpenFunnel vs SamCart
 description: OpenFunnel और SamCart आमने-सामने: ऑर्डर बंप, अपसेल और एफ़िलिएट, $199 वाले प्लान के साथ या उसके बिना, ईमेल कौन भेजता है, और शिफ़्ट कैसे करें।
@@ -42,6 +42,7 @@ SamCart एक चेकआउट है, जिसके साथ सेल्
 | A/B टेस्ट | अभी नहीं | $199 महीने वाले प्लान से |
 | टाइम स्लॉट बुक करना | अभी नहीं | Google Calendar या Calendly से |
 | Klarna या Affirm से बाद में पेमेंट | अभी नहीं | हाँ |
+| दूसरी भाषाओं में स्क्रीन | अभी नहीं | सिर्फ़ चेकआउट |
 
 ## SamCart का खर्च कितना है
 
@@ -73,6 +74,7 @@ SamCart आज आपकी बिक्री में हिस्सा न�
 - Klarna, Affirm या Afterpay से **बाद में पेमेंट**।
 - **अपसेल के रास्ते, जो कार्ट के हिसाब से बदलते हैं।** OpenFunnel में रास्ता सिर्फ़ हाँ या नहीं से तय होता है।
 - **पेज टेम्पलेट, और साथ में लिखने वाला AI।**
+- **दूसरी भाषाओं में चेकआउट।** OpenFunnel में आपके लिखे टेक्स्ट को छोड़कर आपके ग्राहकों को जो कुछ दिखता है, वह फ़िलहाल अंग्रेज़ी में है: लॉग इन पेज, चेकआउट, रसीद और मेंबर्स एरिया।
 - **एक टीम, जो आपका बिज़नेस शिफ़्ट कर सकती है**, उसके कस्टम प्लान पर।
 
 ## SamCart से कैसे शिफ़्ट करें
@@ -104,4 +106,4 @@ OpenFunnel का सॉफ़्टवेयर मुफ़्त और ओ�
 
 ## स्रोत
 
-SamCart के अपने पेज, जो 19 दिसंबर 2026 को देखे गए: [प्राइसिंग](https://www.samcart.com/pricing), [किस प्लान में क्या है](https://help.samcart.com/support/solutions/articles/60001525818-a-guide-to-samcart-s-updated-plans), [पेमेंट सर्विस](https://help.samcart.com/support/solutions/articles/60001643791-payment-processors-on-samcart), [शर्तें](https://www.samcart.com/terms-and-conditions), [ऑर्डर एक्सपोर्ट करना](https://help.samcart.com/support/solutions/articles/60000650286-export-orders) और [अकाउंट बंद करना](https://help.samcart.com/support/solutions/articles/60001119291-how-to-cancel-in-app)। SamCart अपने मालिक का ट्रेडमार्क है, और OpenFunnel का उससे कोई संबंध नहीं है।
+SamCart के अपने पेज, जो 19 और 24 दिसंबर 2026 को देखे गए: [प्राइसिंग](https://www.samcart.com/pricing), [चेकआउट की भाषाएँ](https://help.samcart.com/support/solutions/articles/60000666591-language-settings), [किस प्लान में क्या है](https://help.samcart.com/support/solutions/articles/60001525818-a-guide-to-samcart-s-updated-plans), [पेमेंट सर्विस](https://help.samcart.com/support/solutions/articles/60001643791-payment-processors-on-samcart), [शर्तें](https://www.samcart.com/terms-and-conditions), [ऑर्डर एक्सपोर्ट करना](https://help.samcart.com/support/solutions/articles/60000650286-export-orders) और [अकाउंट बंद करना](https://help.samcart.com/support/solutions/articles/60001119291-how-to-cancel-in-app)। SamCart अपने मालिक का ट्रेडमार्क है, और OpenFunnel का उससे कोई संबंध नहीं है।

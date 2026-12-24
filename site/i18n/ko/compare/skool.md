@@ -1,5 +1,5 @@
 ---
-source: 9090a3e755
+source: 109ec3b852
 title: Skool 대안, 무료 오픈소스 | OpenFunnel
 h1: OpenFunnel vs Skool 비교
 description: OpenFunnel과 Skool을 나란히 비교합니다. 10%와 2.9% 수수료, 회원이 들어오는 경로, 커뮤니티마다 할 수 있는 일, 옮기는 방법까지 정리했습니다.
@@ -41,6 +41,7 @@ Skool은 커뮤니티와 강의, 캘린더를 자기 사이트 한곳에 모은 
 | 공개 디렉터리 | 없음 | 지원, 그렇게 온 회원이 내는 돈의 30% |
 | 모바일 앱 | 아직 없음, 브라우저에서 이용 | 지원 |
 | 부가세(VAT) | 아직 없음 | 내 가격에 더해 걷고 납부 |
+| 다른 언어로 된 화면 | 아직 없음 | 11개 언어 |
 
 ## Skool 요금
 
@@ -74,6 +75,7 @@ OpenFunnel 금액은 [ExtraOrbital](https://extraorbital.dev/pricing) 호스팅 
 - **모바일 앱**, 그리고 앱 알림
 - **대신 처리해 주는 부가세(VAT).** Skool이 더하고, 걷고, 납부합니다.
 - **영상 호스팅**: 두 요금제에 모두 포함되어 있습니다.
+- **다른 언어로 된 화면**: OpenFunnel에서 고객이 보는 화면은 내가 쓴 글을 빼면 아직 영어입니다. 로그인 페이지, 결제 페이지, 영수증, 회원 전용 공간이 그렇습니다.
 - **신경 쓸 것이 없는 편리함.** 사이트 운영은 Skool이 대신해 줍니다. OpenFunnel 사이트는 [약 1분이면 온라인에 올라가지만](/launch), 그다음부터는 내 몫입니다. 호스팅비도 직접 내고 업데이트 버튼도 직접 눌러야 합니다.
 
 ## Skool에서 옮기는 방법
@@ -105,4 +107,4 @@ OpenFunnel 금액은 [ExtraOrbital](https://extraorbital.dev/pricing) 호스팅 
 
 ## 출처
 
-2026년 12월 19일에 확인한 Skool의 공식 페이지입니다: [요금](https://www.skool.com/pricing), [수수료와 지급](https://help.skool.com/article/86-subscriptions-faq), [유입 경로와 30% 몫](https://help.skool.com/article/226-traffic-sources), [요금을 받는 방법](https://help.skool.com/article/215-how-to-setup-pricing-for-the-group), [강의 복사](https://help.skool.com/article/199-how-to-duplicate-a-course-to-another-group), [결제 약관](https://help.skool.com/article/227-payment-terms-and-policy). Skool은 해당 소유자의 상표이며, OpenFunnel과는 관련이 없습니다.
+2026년 12월 19일과 24일에 확인한 Skool의 공식 페이지입니다: [요금](https://www.skool.com/pricing), [지원 언어](https://help.skool.com/article/241-supported-languages-on-skool), [수수료와 지급](https://help.skool.com/article/86-subscriptions-faq), [유입 경로와 30% 몫](https://help.skool.com/article/226-traffic-sources), [요금을 받는 방법](https://help.skool.com/article/215-how-to-setup-pricing-for-the-group), [강의 복사](https://help.skool.com/article/199-how-to-duplicate-a-course-to-another-group), [결제 약관](https://help.skool.com/article/227-payment-terms-and-policy). Skool은 해당 소유자의 상표이며, OpenFunnel과는 관련이 없습니다.

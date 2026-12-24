@@ -1,5 +1,5 @@
 ---
-source: 8b351d2553
+source: 1362a88499
 title: Alternatif Kartra gratis dan open source | OpenFunnel
 h1: OpenFunnel vs Kartra
 description: Perbandingan OpenFunnel dan Kartra: yang terjadi kalau batas kontak terlewati, fitur yang baru ada mulai $229 per bulan, siapa unggul di bagian mana, dan cara pindah.
@@ -43,6 +43,7 @@ Di atas kertas, Kartra dan OpenFunnel mirip: halaman, funnel, checkout, email, k
 | PayPal dan payment gateway lain | Belum | Ya |
 | Helpdesk, survei, dan kuis | Belum | Mulai $229 per bulan |
 | Pajak penjualan | Belum | Dengan tarif yang Anda isi sendiri |
+| Tampilan dalam bahasa lain | Belum | 24 bahasa |
 
 ## Berapa biaya Kartra
 
@@ -74,6 +75,7 @@ Untuk turun lagi, isi akun Anda harus muat dulu di paket yang lebih kecil. Dan k
 - **PayPal, Square, Braintree, dan Authorize.net.**
 - **Helpdesk, survei, dan kuis.**
 - **Ratusan template**, dan kampanye siap pakai.
+- **Tampilan dalam bahasa lain.** Di OpenFunnel, tulisan bawaan yang dilihat pelanggan Anda untuk saat ini berbahasa Inggris: di halaman login, checkout, bukti pembayaran, dan member area.
 - **Hosting**, termasuk untuk video.
 
 ## Cara pindah dari Kartra
@@ -106,4 +108,4 @@ Setelah periode yang dibayar berakhir, Anda tidak bisa membukanya lagi, dan Kart
 
 ## Sumber
 
-Halaman resmi Kartra, dicek pada 19 Desember 2026: [paket dan harga](https://kartra.com/plans-and-pricing/), [biaya transaksi 5%](https://support.kartra.com/en/articles/15368884-understand-essentials-transaction-fees), [otomatisasi dasar dan lanjutan](https://support.kartra.com/en/articles/15368689-basic-vs-advanced-automation), [order bump](https://support.kartra.com/en/articles/15368574-bump-offers-explained), [ekspor kontak](https://support.kartra.com/en/articles/15368627-exporting-contacts), [berhenti atau menjeda akun](https://support.kartra.com/en/articles/15368877-freeze-or-cancel-your-account), dan [ketentuan](https://kartra.com/terms-conditions/). Kartra adalah merek dagang milik pemiliknya, dan OpenFunnel tidak berafiliasi dengannya.
+Halaman resmi Kartra, dicek pada 19 dan 24 Desember 2026: [paket dan harga](https://kartra.com/plans-and-pricing/), [bahasa](https://support.kartra.com/en/articles/15368867-set-your-account-language), [biaya transaksi 5%](https://support.kartra.com/en/articles/15368884-understand-essentials-transaction-fees), [otomatisasi dasar dan lanjutan](https://support.kartra.com/en/articles/15368689-basic-vs-advanced-automation), [order bump](https://support.kartra.com/en/articles/15368574-bump-offers-explained), [ekspor kontak](https://support.kartra.com/en/articles/15368627-exporting-contacts), [berhenti atau menjeda akun](https://support.kartra.com/en/articles/15368877-freeze-or-cancel-your-account), dan [ketentuan](https://kartra.com/terms-conditions/). Kartra adalah merek dagang milik pemiliknya, dan OpenFunnel tidak berafiliasi dengannya.

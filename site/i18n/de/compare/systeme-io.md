@@ -1,5 +1,5 @@
 ---
-source: e1565d30a2
+source: a4838e5183
 title: systeme.io-Alternative: kostenlos und Open Source | OpenFunnel
 h1: OpenFunnel vs. systeme.io
 description: OpenFunnel und systeme.io im Vergleich: wo der kostenlose Tarif endet, was du je nach Kontaktzahl wirklich zahlst und wie du dein Konto mitnimmst.
@@ -47,6 +47,7 @@ Von den elf Plattformen, die wir auf dieser Website vergleichen, hat nur systeme
 | Zertifikate | Noch nicht | Ja |
 | Aufgezeichnete Webinare | Noch nicht | Ab 47 $ im Monat |
 | Europäische Umsatzsteuer | Noch nicht | Wird auf digitale Produkte aufgeschlagen |
+| Oberfläche in anderen Sprachen | Noch nicht | In Kursen |
 
 ## Wo der kostenlose Tarif endet
 

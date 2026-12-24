@@ -1,5 +1,5 @@
 ---
-source: 8b351d2553
+source: 1362a88499
 title: Kartra alternatifi: ücretsiz, açık kaynak | OpenFunnel
 h1: OpenFunnel ve Kartra karşılaştırması
 description: OpenFunnel ve Kartra yan yana: kişi sınırını aşınca ne oluyor, ayda 229 $'lık paketle neler başlıyor, kim nerede önde, nasıl geçiş yaparsınız.
@@ -43,6 +43,7 @@ Kartra ve OpenFunnel kâğıt üzerinde birbirine benziyor: sayfalar, satış hu
 | PayPal ve diğer ödeme altyapıları | Henüz yok | Var |
 | Destek masası, anket ve quiz | Henüz yok | Ayda 229 $'dan itibaren |
 | Satış vergisi | Henüz yok | Sizin girdiğiniz oranlarla |
+| Başka dillerde arayüz | Henüz yok | 24 dil |
 
 ## Kartra fiyatları
 
@@ -74,6 +75,7 @@ Alt pakete dönmek için önce o paketin sınırlarına yeniden sığmanız gere
 - **PayPal, Square, Braintree ve Authorize.net.**
 - **Destek masası, anketler ve quizler.**
 - **Yüzlerce şablon** ve yüklemeye hazır kampanyalar.
+- **Başka dillerde arayüz.** OpenFunnel'da müşterilerinizin sizin metinlerinizin dışında gördükleri şimdilik İngilizce: giriş sayfası, ödeme sayfası, makbuzlar ve üye alanı.
 - **Hazır hosting**, videolar dahil.
 
 ## Kartra'dan nasıl geçersiniz
@@ -106,4 +108,4 @@ Hayır. Fiyat sayfasında hâlâ adı geçse de yardım merkezi bu özelliğin k
 
 ## Kaynaklar
 
-Kartra'nın kendi sayfaları, erişim tarihi 19 Aralık 2026: [paketler ve fiyatlar](https://kartra.com/plans-and-pricing/), [%5'lik kesinti](https://support.kartra.com/en/articles/15368884-understand-essentials-transaction-fees), [temel ve gelişmiş otomasyonlar](https://support.kartra.com/en/articles/15368689-basic-vs-advanced-automation), [order bump'lar](https://support.kartra.com/en/articles/15368574-bump-offers-explained), [kişileri dışa aktarma](https://support.kartra.com/en/articles/15368627-exporting-contacts), [iptal ya da dondurma](https://support.kartra.com/en/articles/15368877-freeze-or-cancel-your-account) ve [koşullar](https://kartra.com/terms-conditions/). Kartra, sahibinin ticari markasıdır; OpenFunnel'ın onunla bir bağlantısı yoktur.
+Kartra'nın kendi sayfaları, erişim tarihleri 19 ve 24 Aralık 2026: [paketler ve fiyatlar](https://kartra.com/plans-and-pricing/), [diller](https://support.kartra.com/en/articles/15368867-set-your-account-language), [%5'lik kesinti](https://support.kartra.com/en/articles/15368884-understand-essentials-transaction-fees), [temel ve gelişmiş otomasyonlar](https://support.kartra.com/en/articles/15368689-basic-vs-advanced-automation), [order bump'lar](https://support.kartra.com/en/articles/15368574-bump-offers-explained), [kişileri dışa aktarma](https://support.kartra.com/en/articles/15368627-exporting-contacts), [iptal ya da dondurma](https://support.kartra.com/en/articles/15368877-freeze-or-cancel-your-account) ve [koşullar](https://kartra.com/terms-conditions/). Kartra, sahibinin ticari markasıdır; OpenFunnel'ın onunla bir bağlantısı yoktur.

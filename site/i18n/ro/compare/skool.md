@@ -1,5 +1,5 @@
 ---
-source: 9090a3e755
+source: 109ec3b852
 title: Alternativă la Skool, gratuită și open source | OpenFunnel
 h1: OpenFunnel vs Skool
 description: OpenFunnel și Skool, față în față: comisioanele de 10% și 2,9%, cine îți aduce membrii, ce poate face fiecare comunitate și cum o muți pe a ta.
@@ -41,6 +41,7 @@ Skool înseamnă o comunitate, cursuri și un calendar, toate pe site-ul lor. Op
 | Catalog public | Nu | Da, pentru 30% din ce plătesc membrii aduși de el |
 | Aplicație mobilă | Încă nu, merge în browser | Da |
 | TVA | Încă nu | Adăugat la prețul tău, încasat și plătit de ei |
+| Ecrane în alte limbi | Încă nu | 11 limbi |
 
 ## Cât costă Skool
 
@@ -74,6 +75,7 @@ Mai există un comision ușor de trecut cu vederea. Skool păstrează 30% din ce
 - **Aplicația mobilă** și notificările ei.
 - **TVA-ul rezolvat în locul tău.** Skool îl adaugă, îl încasează și îl plătește.
 - **Găzduirea videoclipurilor**, inclusă în ambele planuri.
+- **Ecranele în alte limbi.** În OpenFunnel, ce văd clienții în jurul textelor tale este deocamdată în engleză: pagina de conectare, checkoutul, confirmările de plată și zona de membri.
 - **Un site de care nu trebuie să te ocupi.** Skool îl administrează în locul tău. Un site OpenFunnel este [online în circa un minut](/launch), apoi este al tău: tu îi plătești găzduirea și tu apeși pe butonul care îl actualizează.
 
 ## Cum te muți de pe Skool
@@ -105,4 +107,4 @@ Da. Fiecare like primit de la alt membru aduce un punct. Ai nouă niveluri, căr
 
 ## Surse
 
-Paginile Skool, consultate pe 19 decembrie 2026: [prețuri](https://www.skool.com/pricing), [comisioane și plăți către creatori](https://help.skool.com/article/86-subscriptions-faq), [sursele de trafic și partea de 30%](https://help.skool.com/article/226-traffic-sources), [feluri de a încasa](https://help.skool.com/article/215-how-to-setup-pricing-for-the-group), [copierea unui curs](https://help.skool.com/article/199-how-to-duplicate-a-course-to-another-group) și [condițiile de plată](https://help.skool.com/article/227-payment-terms-and-policy). Skool este o marcă a proprietarului său, iar OpenFunnel nu are nicio legătură cu ea.
+Paginile Skool, consultate pe 19 și 24 decembrie 2026: [prețuri](https://www.skool.com/pricing), [limbi](https://help.skool.com/article/241-supported-languages-on-skool), [comisioane și plăți către creatori](https://help.skool.com/article/86-subscriptions-faq), [sursele de trafic și partea de 30%](https://help.skool.com/article/226-traffic-sources), [feluri de a încasa](https://help.skool.com/article/215-how-to-setup-pricing-for-the-group), [copierea unui curs](https://help.skool.com/article/199-how-to-duplicate-a-course-to-another-group) și [condițiile de plată](https://help.skool.com/article/227-payment-terms-and-policy). Skool este o marcă a proprietarului său, iar OpenFunnel nu are nicio legătură cu ea.

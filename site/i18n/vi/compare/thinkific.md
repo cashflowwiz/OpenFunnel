@@ -1,5 +1,5 @@
 ---
-source: f45f5e73c5
+source: bad3027b29
 title: Phần mềm thay thế Thinkific miễn phí, mã nguồn mở | OpenFunnel
 h1: So sánh OpenFunnel và Thinkific
 description: OpenFunnel và Thinkific đặt cạnh nhau: các gói từ 109 USD mỗi tháng, phí khi dùng tài khoản Stripe của bạn, mỗi bên mạnh ở đâu, và cách chuyển sang.
@@ -46,6 +46,7 @@ Thinkific được làm ra để giảng dạy: khóa học, buổi học live, 
 | Thuế bán hàng | Chưa có | Nộp thay bạn tại Mỹ và Canada |
 | PayPal | Chưa có | Có |
 | Lưu trữ video | Không, bạn dán link | Băng thông 200 GB đến 1.000 GB mỗi tháng |
+| Giao diện bằng ngôn ngữ khác | Chưa có | Có, [danh sách dài](https://support.thinkific.com/hc/en-us/articles/360030725073-Change-Site-Language) |
 
 ## Thinkific giá bao nhiêu
 
@@ -76,6 +77,7 @@ Thinkific không lấy gì trên các đơn hàng đi qua dịch vụ thanh toá
 - **Buổi học live** qua Zoom, có điểm danh.
 - **Ứng dụng di động.**
 - **Thuế bán hàng** được thu và nộp thay bạn tại Mỹ và Canada, còn VAT được tính sẵn ở châu Âu.
+- **Giao diện bằng ngôn ngữ khác.** Trong OpenFunnel, những gì khách hàng thấy xung quanh nội dung của bạn hiện chỉ có tiếng Anh: trang đăng nhập, trang thanh toán, biên nhận và khu vực thành viên.
 - **Lưu trữ video** và một đội ngũ vận hành tất cả.
 
 ## Cách chuyển từ Thinkific sang

@@ -1,5 +1,5 @@
 ---
-source: 74e7ed8b3b
+source: 59895e7a79
 slug: online-community-platform
 title: Communityplatform voor je cursus, open source | OpenFunnel
 h1: Een community naast je cursussen.
@@ -56,6 +56,7 @@ Bezoekers die geen lid zijn, zien een pagina met je video, je afbeeldingen, het 
 - **Evenementen** met een kalender en herinneringen.
 - **Live calls** in de community. Je plaatst zelf een link naar Zoom of YouTube.
 - **Meerdere losse community's** op één site.
+- **Schermen in andere talen.** Wat je klanten rond je eigen teksten zien, is voorlopig in het Engels.
 
 ## Veelgestelde vragen
 

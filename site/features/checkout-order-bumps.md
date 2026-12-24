@@ -4,7 +4,7 @@ order: 3
 title: Order bumps and checkout, open source | OpenFunnel
 h1: A checkout with order bumps.
 description: Add an order bump to your checkout for free. OpenFunnel puts a choice of prices, add-ons and discount codes on one page, through your own Stripe or Whop.
-updated: 2026-12-19
+updated: 2026-12-24
 image: caisse.webp
 alt: The OpenFunnel checkout, with two ways to pay and an order bump
 ---
@@ -47,6 +47,7 @@ Buyers see your [one-click upsell](/features/one-click-upsells) if you have one,
 - **Sales tax and VAT**, or invoices in your company's name.
 - **A box to accept your terms** before paying.
 - **A reminder** to people who typed their email and left.
+- **Screens in other languages.** What your customers see around your own words is in English for now.
 
 ## Questions
 

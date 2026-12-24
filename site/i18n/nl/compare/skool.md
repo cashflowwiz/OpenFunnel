@@ -1,5 +1,5 @@
 ---
-source: 9090a3e755
+source: 109ec3b852
 title: Alternatief voor Skool, gratis en open source | OpenFunnel
 h1: OpenFunnel vs Skool
 description: OpenFunnel en Skool naast elkaar: de 10% en 2,9% per verkoop, wie de leden aanbrengt, wat elke community kan en hoe je de jouwe overzet.
@@ -41,6 +41,7 @@ Skool is een community, cursussen en een kalender, allemaal op de site van Skool
 | Openbare gids | Nee | Ja, voor 30% van wat die leden betalen |
 | Mobiele app | Nog niet, het werkt in de browser | Ja |
 | Btw | Nog niet | Komt boven op je prijs, wordt geïnd en afgedragen |
+| Schermen in andere talen | Nog niet | 11 talen |
 
 ## Wat Skool kost
 
@@ -74,6 +75,7 @@ Eén kostenpost zie je makkelijk over het hoofd. Vindt Skool leden voor je, dan 
 - **De mobiele app**, met de meldingen.
 - **Btw die voor je wordt geregeld.** Skool telt de btw bij je prijs op, int die en draagt die af.
 - **Videohosting**, die bij beide pakketten zit.
+- **Schermen in andere talen.** In OpenFunnel is wat je klanten rond je eigen teksten zien voorlopig in het Engels: de inlogpagina, de checkout, de betaalbewijzen en de ledenomgeving.
 - **Er geen omkijken naar hebben.** Skool houdt de site voor je draaiend. Een OpenFunnel-site staat [in ongeveer een minuut online](/launch), en is daarna van jou: je betaalt de hosting, en je drukt zelf op de knop om hem bij te werken.
 
 ## Zo stap je over van Skool
@@ -105,4 +107,4 @@ Ja. Eén like van een ander lid is één punt, er zijn negen niveaus die je zelf
 
 ## Bronnen
 
-De eigen pagina's van Skool, bekeken op 19 december 2026: [prijzen](https://www.skool.com/pricing), [kosten en uitbetalingen](https://help.skool.com/article/86-subscriptions-faq), [herkomst van leden en de 30%](https://help.skool.com/article/226-traffic-sources), [manieren om te laten betalen](https://help.skool.com/article/215-how-to-setup-pricing-for-the-group), [een cursus kopiëren](https://help.skool.com/article/199-how-to-duplicate-a-course-to-another-group) en [betalingsvoorwaarden](https://help.skool.com/article/227-payment-terms-and-policy). Skool is een merk van de rechthebbende, en OpenFunnel heeft er geen banden mee.
+De eigen pagina's van Skool, bekeken op 19 en 24 december 2026: [prijzen](https://www.skool.com/pricing), [talen](https://help.skool.com/article/241-supported-languages-on-skool), [kosten en uitbetalingen](https://help.skool.com/article/86-subscriptions-faq), [herkomst van leden en de 30%](https://help.skool.com/article/226-traffic-sources), [manieren om te laten betalen](https://help.skool.com/article/215-how-to-setup-pricing-for-the-group), [een cursus kopiëren](https://help.skool.com/article/199-how-to-duplicate-a-course-to-another-group) en [betalingsvoorwaarden](https://help.skool.com/article/227-payment-terms-and-policy). Skool is een merk van de rechthebbende, en OpenFunnel heeft er geen banden mee.

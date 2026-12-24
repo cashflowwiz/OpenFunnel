@@ -1,5 +1,5 @@
 ---
-source: 1a67f6a72a
+source: 055110a302
 slug: platforma-pro-online-kurzy
 title: Platforma pro online kurzy zdarma, open source | OpenFunnel
 h1: Platforma pro online kurzy na vašem vlastním hostingu.
@@ -48,6 +48,7 @@ Při zveřejnění lekce si zvolíte, jestli o ní dát studentům vědět: v č
 - **Postupné uvolňování lekcí**, třeba po jedné každý týden.
 - **Hosting videí.** Necháte je na YouTube, Vimeu nebo u jiné služby a vložíte odkaz.
 - **Mobilní aplikace.** Členská sekce funguje v prohlížeči telefonu.
+- **Rozhraní v jiných jazycích.** To, co zákazníci vidí kolem vašich textů, je zatím v angličtině.
 
 ## Časté dotazy
 

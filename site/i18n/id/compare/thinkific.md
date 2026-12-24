@@ -1,5 +1,5 @@
 ---
-source: f45f5e73c5
+source: bad3027b29
 title: Alternatif Thinkific gratis dan open source | OpenFunnel
 h1: OpenFunnel vs Thinkific
 description: Perbandingan OpenFunnel dan Thinkific: paket mulai $109 per bulan, biaya tambahan untuk akun Stripe sendiri, kelebihan masing-masing, dan cara pindah.
@@ -46,6 +46,7 @@ Thinkific dibuat untuk mengajar: kursus, kelas live, sertifikasi, dan pesanan un
 | Pajak penjualan | Belum | Disetorkan untuk Anda di Amerika Serikat dan Kanada |
 | PayPal | Belum | Ya |
 | Hosting video | Tidak, Anda cukup menempelkan link | Trafik 200 GB sampai 1.000 GB per bulan |
+| Tampilan dalam bahasa lain | Belum | Ya, [daftarnya panjang](https://support.thinkific.com/hc/en-us/articles/360030725073-Change-Site-Language) |
 
 ## Berapa biaya Thinkific
 
@@ -76,6 +77,7 @@ Thinkific tidak mengambil apa pun dari penjualan lewat layanan pembayarannya sen
 - **Kelas live** lewat Zoom, dengan daftar hadir.
 - **Aplikasi mobile.**
 - **Pajak penjualan** yang dipungut dan disetorkan di Amerika Serikat dan Kanada, dan PPN (VAT) yang dihitung di Eropa.
+- **Tampilan dalam bahasa lain.** Di OpenFunnel, tulisan bawaan yang dilihat pelanggan Anda untuk saat ini berbahasa Inggris: di halaman login, checkout, bukti pembayaran, dan member area.
 - **Hosting video**, dan tim yang menjalankan semuanya.
 
 ## Cara pindah dari Thinkific

@@ -1,5 +1,5 @@
 ---
-source: 8b351d2553
+source: 1362a88499
 title: Kartra 替代品：免费、开源 | OpenFunnel
 h1: OpenFunnel 与 Kartra 对比
 description: OpenFunnel 与 Kartra 逐项对比：联系人超限会怎样、哪些功能要每月 229 美元起、各自强在哪里，以及怎么搬家。
@@ -43,6 +43,7 @@ from: 每月 59 美元起，另抽销售额的 5%
 | PayPal 和其他支付渠道 | 暂无 | 有 |
 | 客服工单系统、问卷和测验 | 暂无 | 每月 229 美元起 |
 | 销售税 | 暂无 | 税率要自己填 |
+| 其他语言的界面 | 暂无 | 24 种语言 |
 
 ## Kartra 要花多少钱
 
@@ -74,6 +75,7 @@ Kartra 按年付，折合每月 52、99、189 和 429 美元。联系人不能�
 - **PayPal、Square、Braintree 和 Authorize.net**。
 - **客服工单系统、问卷和测验**。
 - **几百个模板**，还有可以直接载入的营销方案。
+- **其他语言的界面**。在 OpenFunnel 里，除了你自己写的内容，客户看到的目前都是英文：登录页、结账页、收据和会员区。
 - **托管服务**，连视频也包括在内。
 
 ## 怎么从 Kartra 搬过来
@@ -106,4 +108,4 @@ Kartra 按年付，折合每月 52、99、189 和 429 美元。联系人不能�
 
 ## 资料来源
 
-Kartra 自己的页面，查阅于 2026 年 12 月 19 日：[套餐与价格](https://kartra.com/plans-and-pricing/)、[5% 的抽成](https://support.kartra.com/en/articles/15368884-understand-essentials-transaction-fees)、[基础与高级自动化](https://support.kartra.com/en/articles/15368689-basic-vs-advanced-automation)、[加价购](https://support.kartra.com/en/articles/15368574-bump-offers-explained)、[导出联系人](https://support.kartra.com/en/articles/15368627-exporting-contacts)、[取消或暂停](https://support.kartra.com/en/articles/15368877-freeze-or-cancel-your-account)、[条款](https://kartra.com/terms-conditions/)。Kartra 是其所有者的商标，OpenFunnel 与它没有关联。
+Kartra 自己的页面，查阅于 2026 年 12 月 19 日和 24 日：[套餐与价格](https://kartra.com/plans-and-pricing/)、[语言](https://support.kartra.com/en/articles/15368867-set-your-account-language)、[5% 的抽成](https://support.kartra.com/en/articles/15368884-understand-essentials-transaction-fees)、[基础与高级自动化](https://support.kartra.com/en/articles/15368689-basic-vs-advanced-automation)、[加价购](https://support.kartra.com/en/articles/15368574-bump-offers-explained)、[导出联系人](https://support.kartra.com/en/articles/15368627-exporting-contacts)、[取消或暂停](https://support.kartra.com/en/articles/15368877-freeze-or-cancel-your-account)、[条款](https://kartra.com/terms-conditions/)。Kartra 是其所有者的商标，OpenFunnel 与它没有关联。

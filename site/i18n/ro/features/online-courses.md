@@ -1,5 +1,5 @@
 ---
-source: 1a67f6a72a
+source: 055110a302
 slug: platforma-cursuri-online
 title: Platformă de cursuri online gratuită, open source | OpenFunnel
 h1: O platformă de cursuri online găzduită de tine.
@@ -48,6 +48,7 @@ Publici o lecție și alegi cum îi anunți pe cursanți: în zona de membri, pe
 - **Lecții deblocate treptat**, de exemplu câte una pe săptămână.
 - **Găzduirea videoclipurilor.** Le ții pe YouTube, Vimeo sau pe altă platformă și pui linkul.
 - **O aplicație mobilă.** Zona de membri merge în browserul telefonului.
+- **Ecrane în alte limbi.** Ce văd clienții în jurul textelor tale este deocamdată în engleză.
 
 ## Întrebări frecvente
 

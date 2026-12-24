@@ -4,7 +4,7 @@ order: 13
 title: Open source community platform for courses | OpenFunnel
 h1: A community next to your courses.
 description: Give your members a feed, polls, private messages, points and leaderboards on your own site. A free, open source community platform with no member limit.
-updated: 2026-12-19
+updated: 2026-12-24
 image: communaute.webp
 alt: The community feed in OpenFunnel, with a poll, images and likes
 ---
@@ -58,6 +58,7 @@ Visitors who aren't members see a page with your video, your images, the number 
 - **Events** with a calendar and reminders.
 - **Live calls** inside the community. You post a Zoom or YouTube link.
 - **Several separate communities** on one site.
+- **Screens in other languages.** What your customers see around your own words is in English for now.
 
 ## Questions
 
