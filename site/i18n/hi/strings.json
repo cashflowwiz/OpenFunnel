@@ -346,5 +346,10 @@
   "An affiliate's PayPal address and link are erased too. What they earned stays in your records, without their name.": "एफ़िलिएट का PayPal एड्रेस और लिंक भी मिट जाता है। उसने जो कमाया, वह बिना नाम के आपके रिकॉर्ड में रहता है।",
   "Orders, commissions and exports now say *Deleted contact* instead of a made-up address.": "ऑर्डर, कमीशन और एक्सपोर्ट में अब किसी बनावटी एड्रेस की जगह *Deleted contact* दिखता है।",
   "Refunding someone you deleted no longer adds a member who doesn't exist.": "डिलीट किए गए व्यक्ति को रिफ़ंड करने पर अब कोई ऐसा मेंबर नहीं जुड़ता जो है ही नहीं।",
-  "When you act on several contacts at once and it can't be done, the page now says why, and keeps your selection.": "जब कई कॉन्टैक्ट पर एक साथ कोई काम नहीं हो पाता, तो पेज अब उसकी वजह बताता है और आपका चुनाव बना रहता है।"
+  "When you act on several contacts at once and it can't be done, the page now says why, and keeps your selection.": "जब कई कॉन्टैक्ट पर एक साथ कोई काम नहीं हो पाता, तो पेज अब उसकी वजह बताता है और आपका चुनाव बना रहता है।",
+  "Disputes and deleted courses": "डिस्प्यूट और डिलीट किए गए कोर्स",
+  "When you lose a dispute on one payment of a subscription, the subscription now ends. Before, your customer lost access and was still charged.": "जब आप सब्सक्रिप्शन के किसी पेमेंट का डिस्प्यूट हार जाते हैं, तो अब सब्सक्रिप्शन भी खत्म हो जाता है। पहले ग्राहक का एक्सेस बंद हो जाता था, पर उसके पैसे कटते रहते थे।",
+  "If you've lost one before, find that customer in *Sales*, then *Subscriptions*, and end what's still running.": "अगर आप पहले कोई डिस्प्यूट हार चुके हैं, तो उस ग्राहक को *Sales* और फिर *Subscriptions* में ढूँढें, और जो अब भी चल रहा है उसे खत्म करें।",
+  "While a dispute is open, the order now says that access is closed and that the subscription still runs.": "जब तक डिस्प्यूट का फ़ैसला नहीं आता, ऑर्डर में अब लिखा रहता है कि एक्सेस बंद है और सब्सक्रिप्शन चल रहा है।",
+  "The box where you delete a course now tells you to end its subscriptions first.": "जहाँ आप कोर्स डिलीट करते हैं, वहाँ अब लिखा है कि पहले उसके सब्सक्रिप्शन खत्म करें।"
 }

@@ -346,5 +346,10 @@
   "An affiliate's PayPal address and link are erased too. What they earned stays in your records, without their name.": "Se șterg și adresa de PayPal, și linkul unui afiliat. Ce a câștigat rămâne în evidențele tale, fără numele lui.",
   "Orders, commissions and exports now say *Deleted contact* instead of a made-up address.": "Comenzile, comisioanele și exporturile arată acum *Deleted contact* în locul unei adrese inventate.",
   "Refunding someone you deleted no longer adds a member who doesn't exist.": "Rambursarea unei persoane șterse nu mai adaugă un membru care nu există.",
-  "When you act on several contacts at once and it can't be done, the page now says why, and keeps your selection.": "Când o acțiune pe mai multe contacte deodată nu se poate face, pagina spune acum de ce și îți păstrează selecția."
+  "When you act on several contacts at once and it can't be done, the page now says why, and keeps your selection.": "Când o acțiune pe mai multe contacte deodată nu se poate face, pagina spune acum de ce și îți păstrează selecția.",
+  "Disputes and deleted courses": "Contestații și cursuri șterse",
+  "When you lose a dispute on one payment of a subscription, the subscription now ends. Before, your customer lost access and was still charged.": "Când pierzi o contestație la o plată dintr-un abonament, abonamentul se oprește acum. Înainte, clientul pierdea accesul, dar i se luau bani în continuare.",
+  "If you've lost one before, find that customer in *Sales*, then *Subscriptions*, and end what's still running.": "Dacă ai mai pierdut vreuna, caută clientul în *Sales*, apoi *Subscriptions*, și oprește ce încă mai e activ.",
+  "While a dispute is open, the order now says that access is closed and that the subscription still runs.": "Cât timp o contestație e deschisă, comanda arată acum că accesul e închis și că abonamentul continuă.",
+  "The box where you delete a course now tells you to end its subscriptions first.": "Acolo unde ștergi un curs scrie acum să îi oprești mai întâi abonamentele."
 }

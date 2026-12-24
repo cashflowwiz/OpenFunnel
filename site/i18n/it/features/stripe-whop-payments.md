@@ -1,5 +1,5 @@
 ---
-source: 422880f881
+source: 6b6ae720a4
 slug: pagamenti-stripe-whop
 title: Vendere online con il tuo account Stripe o Whop | OpenFunnel
 h1: Il tuo account Stripe o Whop, e nessuna commissione in più.
@@ -29,7 +29,7 @@ Commissioni lette sulle pagine dei prezzi di [Stripe](https://stripe.com/pricing
 ## Cosa gestisce al posto tuo
 
 - **Rimborsi.** Puoi rimborsare un ordine, tutto o in parte, da OpenFunnel oppure da Stripe o da Whop. In ogni caso si aggiornano l'ordine, l'accesso e la [commissione dell'affiliato](/features/affiliate-program).
-- **Contestazioni.** Quando se ne apre una, l'accesso si chiude. Se la vinci, torna; se la perdi, la vendita risulta rimborsata.
+- **Contestazioni.** Quando se ne apre una, l'accesso si chiude. Se la vinci, torna. Se la perdi, il pagamento risulta rimborsato e l'abbonamento termina. Finché la banca non decide, i pagamenti successivi vengono comunque addebitati, a meno che tu non termini l'abbonamento.
 - **Pagamenti rifiutati.** Il cliente riceve un link per cambiare carta, e il pagamento viene ritentato.
 - **Messaggi in ritardo.** A volte Stripe e Whop mandano lo stesso messaggio due volte, o nell'ordine sbagliato. Niente viene contato o aperto due volte.
 
@@ -54,7 +54,7 @@ No, e non esiste una versione a pagamento che la prenda. Alcune piattaforme lo f
 
 ### Posso passare dall'uno all'altro?
 
-Sì, in *Offers*. I nuovi ordini vanno sull'account che scegli, e un ordine già pagato resta su quello che l'ha incassato: rimborsi e rinnovi continuano a funzionare.
+Sì, in *Sales*, poi *Payments*. I nuovi ordini vanno sull'account che scegli, e un ordine già pagato resta su quello che l'ha incassato: rimborsi e rinnovi continuano a funzionare.
 
 ### Si possono usare altri servizi di pagamento?
 

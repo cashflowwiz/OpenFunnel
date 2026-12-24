@@ -346,5 +346,10 @@
   "An affiliate's PayPal address and link are erased too. What they earned stays in your records, without their name.": "Znikają też adres PayPal i link partnera. To, co zarobił, zostaje w twoich rozliczeniach, już bez nazwiska.",
   "Orders, commissions and exports now say *Deleted contact* instead of a made-up address.": "Zamówienia, prowizje i eksporty pokazują teraz *Deleted contact* zamiast zmyślonego adresu.",
   "Refunding someone you deleted no longer adds a member who doesn't exist.": "Zwrot pieniędzy usuniętej osobie nie dodaje już członka, który nie istnieje.",
-  "When you act on several contacts at once and it can't be done, the page now says why, and keeps your selection.": "Gdy czegoś nie da się zrobić na kilku kontaktach naraz, strona mówi teraz dlaczego i zachowuje zaznaczenie."
+  "When you act on several contacts at once and it can't be done, the page now says why, and keeps your selection.": "Gdy czegoś nie da się zrobić na kilku kontaktach naraz, strona mówi teraz dlaczego i zachowuje zaznaczenie.",
+  "Disputes and deleted courses": "Spory i usunięte kursy",
+  "When you lose a dispute on one payment of a subscription, the subscription now ends. Before, your customer lost access and was still charged.": "Gdy przegrasz spór o jedną z płatności za subskrypcję, subskrypcja teraz się kończy. Wcześniej klient tracił dostęp, ale pieniądze dalej były od niego pobierane.",
+  "If you've lost one before, find that customer in *Sales*, then *Subscriptions*, and end what's still running.": "Jeśli zdarzyło ci się już przegrać spór, znajdź tego klienta w *Sales*, potem *Subscriptions*, i zakończ to, co jeszcze trwa.",
+  "While a dispute is open, the order now says that access is closed and that the subscription still runs.": "Dopóki spór trwa, zamówienie pokazuje teraz, że dostęp jest zamknięty, a subskrypcja nadal działa.",
+  "The box where you delete a course now tells you to end its subscriptions first.": "Przy usuwaniu kursu jest teraz informacja, żeby najpierw zakończyć jego subskrypcje."
 }

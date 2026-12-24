@@ -1,5 +1,5 @@
 ---
-source: 422880f881
+source: 6b6ae720a4
 slug: zahlungen-stripe-whop
 title: Mit eigenem Stripe- oder Whop-Konto verkaufen | OpenFunnel
 h1: Dein eigenes Stripe- oder Whop-Konto, ohne Aufschlag.
@@ -29,7 +29,7 @@ Gebühren laut den Preisseiten von [Stripe](https://stripe.com/pricing) und [Who
 ## Was dir abgenommen wird
 
 - **Rückerstattungen.** Erstatte eine Bestellung ganz oder teilweise, in OpenFunnel oder bei Stripe oder Whop. Bestellung, Zugang und [Affiliate-Provision](/features/affiliate-program) werden in jedem Fall angepasst.
-- **Angefochtene Zahlungen.** Sobald eine Zahlung angefochten wird, ist der Zugang gesperrt. Gewinnst du, öffnet er sich wieder. Verlierst du, zählt der Verkauf als erstattet.
+- **Angefochtene Zahlungen.** Sobald eine Zahlung angefochten wird, ist der Zugang gesperrt. Gewinnst du, öffnet er sich wieder. Verlierst du, zählt die Zahlung als erstattet, und das Abo endet. Bis die Bank entscheidet, werden die nächsten Zahlungen weiter abgebucht, es sei denn, du beendest das Abo.
 - **Abgelehnte Zahlungen.** Der Kunde bekommt einen Link, um seine Karte zu ändern, und die Zahlung wird noch einmal versucht.
 - **Verspätete Meldungen.** Stripe und Whop schicken dieselbe Meldung manchmal doppelt oder in der falschen Reihenfolge. Trotzdem wird nichts zweimal gezählt oder freigeschaltet.
 
@@ -54,7 +54,7 @@ Nein, und es gibt auch keine Bezahlversion, in der das anders wäre. Manche Plat
 
 ### Kann ich zwischen Stripe und Whop wechseln?
 
-Ja, unter *Offers*. Neue Bestellungen gehen an das Konto, das du auswählst. Eine schon bezahlte Bestellung bleibt bei dem Konto, über das sie lief, damit Rückerstattungen und Verlängerungen weiter funktionieren.
+Ja, unter *Sales*, dann *Payments*. Neue Bestellungen gehen an das Konto, das du auswählst. Eine schon bezahlte Bestellung bleibt bei dem Konto, über das sie lief, damit Rückerstattungen und Verlängerungen weiter funktionieren.
 
 ### Gehen auch andere Zahlungsanbieter?
 

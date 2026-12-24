@@ -346,5 +346,10 @@
   "An affiliate's PayPal address and link are erased too. What they earned stays in your records, without their name.": "제휴 파트너의 PayPal 주소와 링크도 함께 지워집니다. 벌어들인 커미션은 이름 없이 기록에 남습니다.",
   "Orders, commissions and exports now say *Deleted contact* instead of a made-up address.": "주문, 커미션, 내보낸 파일에는 이제 지어낸 주소 대신 *Deleted contact*가 표시됩니다.",
   "Refunding someone you deleted no longer adds a member who doesn't exist.": "삭제한 사람에게 환불할 때 실제로 없는 회원이 생기던 문제를 고쳤습니다.",
-  "When you act on several contacts at once and it can't be done, the page now says why, and keeps your selection.": "여러 연락처를 한꺼번에 처리할 수 없을 때, 이제 페이지가 이유를 알려 주고 선택도 그대로 유지합니다."
+  "When you act on several contacts at once and it can't be done, the page now says why, and keeps your selection.": "여러 연락처를 한꺼번에 처리할 수 없을 때, 이제 페이지가 이유를 알려 주고 선택도 그대로 유지합니다.",
+  "Disputes and deleted courses": "결제 분쟁과 강의 삭제",
+  "When you lose a dispute on one payment of a subscription, the subscription now ends. Before, your customer lost access and was still charged.": "구독 결제에 대한 분쟁에서 지면 이제 구독도 종료됩니다. 예전에는 고객이 이용 권한을 잃은 뒤에도 결제가 계속 빠져나갔습니다.",
+  "If you've lost one before, find that customer in *Sales*, then *Subscriptions*, and end what's still running.": "전에 분쟁에서 진 적이 있다면 *Sales*의 *Subscriptions*에서 그 고객을 찾아 아직 진행 중인 구독을 종료하세요.",
+  "While a dispute is open, the order now says that access is closed and that the subscription still runs.": "분쟁이 끝나기 전까지, 이제 주문에 이용 권한은 닫혀 있고 구독은 진행 중이라고 표시됩니다.",
+  "The box where you delete a course now tells you to end its subscriptions first.": "강의를 삭제하는 곳에서 이제 그 강의의 구독부터 종료하라고 알려 줍니다."
 }

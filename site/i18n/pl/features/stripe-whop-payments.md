@@ -1,5 +1,5 @@
 ---
-source: 422880f881
+source: 6b6ae720a4
 slug: platnosci-stripe-whop
 title: Sprzedawaj przez własne konto Stripe lub Whop | OpenFunnel
 h1: Twoje własne konto Stripe lub Whop, bez dodatkowej prowizji.
@@ -29,7 +29,7 @@ Opłaty z cenników [Stripe](https://stripe.com/pricing) i [Whop](https://docs.w
 ## Co OpenFunnel załatwia za ciebie
 
 - **Zwroty.** Całość lub część zamówienia zwracasz w OpenFunnelu, Stripe albo Whop. Zamówienie, dostęp i [prowizja partnera](/features/affiliate-program) zmieniają się za każdym razem tak samo.
-- **Spory.** Dostęp zamyka się, gdy klient otworzy spór. Jeśli wygrasz, wraca, a jeśli przegrasz, sprzedaż liczy się jako zwrócona.
+- **Spory.** Dostęp zamyka się, gdy klient otworzy spór. Jeśli wygrasz, wraca. Jeśli przegrasz, płatność liczy się jako zwrócona, a subskrypcja się kończy. Dopóki bank nie zdecyduje, kolejne płatności są nadal pobierane, chyba że zakończysz subskrypcję.
 - **Odrzucone płatności.** Klient dostaje link do zmiany karty, a płatność jest ponawiana.
 - **Spóźnione powiadomienia.** Stripe i Whop czasem wysyłają to samo powiadomienie dwa razy albo w złej kolejności. Nic nie zostanie przez to policzone ani otwarte podwójnie.
 
@@ -54,7 +54,7 @@ Nie, nie ma też płatnej wersji, która by to robiła. Niektóre platformy pobi
 
 ### Czy mogę przejść z jednego na drugie?
 
-Tak, w *Offers*. Nowe zamówienia idą przez konto, które wybierzesz, a zamówienie już opłacone zostaje przy tym, które przyjęło płatność, więc zwroty i odnowienia dalej działają.
+Tak, w *Sales*, potem *Payments*. Nowe zamówienia idą przez konto, które wybierzesz, a zamówienie już opłacone zostaje przy tym, które przyjęło płatność, więc zwroty i odnowienia dalej działają.
 
 ### Czy działają też inni operatorzy płatności?
 

@@ -4,7 +4,7 @@ order: 6
 title: Sell with your own Stripe or Whop account | OpenFunnel
 h1: Your own Stripe or Whop account, and no fee added.
 description: Plug in your own Stripe or Whop account: the money goes straight to you. Refunds, disputes and failed payments are handled, and access follows on its own.
-updated: 2026-12-19
+updated: 2026-12-24
 image: tableau.webp
 alt: The OpenFunnel dashboard, with revenue, orders and subscriptions
 ---
@@ -31,7 +31,7 @@ Fees read on the price pages of [Stripe](https://stripe.com/pricing) and [Whop](
 ## What is handled for you
 
 - **Refunds.** Refund all or part of an order from OpenFunnel, or from Stripe or Whop. The order, the access and the [affiliate commission](/features/affiliate-program) follow either way.
-- **Disputes.** Access closes when a dispute opens. It comes back if you win, and the sale counts as refunded if you lose.
+- **Disputes.** Access closes when a dispute opens. It comes back if you win. If you lose, the payment counts as refunded and the subscription ends. While the bank decides, the next payments are still charged, unless you end the subscription.
 - **Refused payments.** The customer gets a link to change their card, and the payment is tried again.
 - **Late messages.** Stripe and Whop sometimes send the same message twice or in the wrong order. Nothing is counted or opened twice.
 
@@ -56,7 +56,7 @@ No, and there's no paid version that would. Some platforms do on their smaller p
 
 ### Can I change from one to the other?
 
-Yes, in *Offers*. New orders go to the account you choose, and an order already paid stays with the one that took it, so refunds and renewals keep working.
+Yes, in *Sales*, then *Payments*. New orders go to the account you choose, and an order already paid stays with the one that took it, so refunds and renewals keep working.
 
 ### Do you support other payment providers?
 

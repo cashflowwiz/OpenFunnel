@@ -346,5 +346,10 @@
   "An affiliate's PayPal address and link are erased too. What they earned stays in your records, without their name.": "Spariscono anche l'indirizzo PayPal e il link di un affiliato. Quello che ha guadagnato resta nei tuoi conti, senza il suo nome.",
   "Orders, commissions and exports now say *Deleted contact* instead of a made-up address.": "Ordini, commissioni ed esportazioni ora mostrano *Deleted contact* al posto di un indirizzo inventato.",
   "Refunding someone you deleted no longer adds a member who doesn't exist.": "Rimborsare una persona eliminata non aggiunge più un membro che non esiste.",
-  "When you act on several contacts at once and it can't be done, the page now says why, and keeps your selection.": "Quando un'azione su più contatti insieme non è possibile, ora la pagina dice perché e mantiene la tua selezione."
+  "When you act on several contacts at once and it can't be done, the page now says why, and keeps your selection.": "Quando un'azione su più contatti insieme non è possibile, ora la pagina dice perché e mantiene la tua selezione.",
+  "Disputes and deleted courses": "Contestazioni e corsi eliminati",
+  "When you lose a dispute on one payment of a subscription, the subscription now ends. Before, your customer lost access and was still charged.": "Quando perdi una contestazione su un pagamento di un abbonamento, ora l'abbonamento termina. Prima il cliente perdeva l'accesso e continuava a ricevere addebiti.",
+  "If you've lost one before, find that customer in *Sales*, then *Subscriptions*, and end what's still running.": "Se ne hai già persa una, cerca quel cliente in *Sales*, poi *Subscriptions*, e termina quello che è ancora attivo.",
+  "While a dispute is open, the order now says that access is closed and that the subscription still runs.": "Finché una contestazione è aperta, ora l'ordine dice che l'accesso è chiuso e che l'abbonamento è ancora attivo.",
+  "The box where you delete a course now tells you to end its subscriptions first.": "Il riquadro per eliminare un corso ora ti dice di terminare prima i suoi abbonamenti."
 }

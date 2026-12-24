@@ -346,5 +346,10 @@
   "An affiliate's PayPal address and link are erased too. What they earned stays in your records, without their name.": "联盟客的 PayPal 邮箱和专属链接也会一并删除。他赚到的佣金仍留在你的记录里，但不再有姓名。",
   "Orders, commissions and exports now say *Deleted contact* instead of a made-up address.": "订单、佣金和导出文件现在显示 *Deleted contact*，不再是一个编出来的邮箱地址。",
   "Refunding someone you deleted no longer adds a member who doesn't exist.": "给已删除的人退款，不会再多出一个并不存在的会员。",
-  "When you act on several contacts at once and it can't be done, the page now says why, and keeps your selection.": "对多个联系人一起操作却无法完成时，页面现在会说明原因，并保留你的选择。"
+  "When you act on several contacts at once and it can't be done, the page now says why, and keeps your selection.": "对多个联系人一起操作却无法完成时，页面现在会说明原因，并保留你的选择。",
+  "Disputes and deleted courses": "拒付争议和删除课程",
+  "When you lose a dispute on one payment of a subscription, the subscription now ends. Before, your customer lost access and was still charged.": "订阅的某笔付款发生拒付争议，如果你输了，订阅现在会一并终止。以前，客户失去了权限，却仍然继续被扣款。",
+  "If you've lost one before, find that customer in *Sales*, then *Subscriptions*, and end what's still running.": "如果你以前输过，请在 *Sales* 的 *Subscriptions* 里找到那位客户，把还在扣款的订阅终止掉。",
+  "While a dispute is open, the order now says that access is closed and that the subscription still runs.": "争议还没有结果时，订单里现在会写明权限已关闭、订阅仍在继续。",
+  "The box where you delete a course now tells you to end its subscriptions first.": "删除课程的地方，现在会提醒你先终止它的订阅。"
 }

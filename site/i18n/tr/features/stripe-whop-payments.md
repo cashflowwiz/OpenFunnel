@@ -1,5 +1,5 @@
 ---
-source: 422880f881
+source: 6b6ae720a4
 slug: stripe-whop-odeme
 title: Kendi Stripe ya da Whop hesabınızla satış | OpenFunnel
 h1: Kendi Stripe ya da Whop hesabınız, ek kesinti yok.
@@ -29,7 +29,7 @@ Komisyon oranları [Stripe](https://stripe.com/pricing) ve [Whop](https://docs.w
 ## Sizin için halledilenler
 
 - **İadeler.** Siparişin tamamını ya da bir kısmını OpenFunnel'dan, Stripe'tan ya da Whop'tan iade edin. Her durumda sipariş, erişim ve [satış ortağı komisyonu](/features/affiliate-program) buna göre güncellenir.
-- **Ödeme itirazları (chargeback).** İtiraz açılınca erişim kapanır. Kazanırsanız geri açılır, kaybederseniz satış iade edilmiş sayılır.
+- **Ödeme itirazları (chargeback).** İtiraz açılınca erişim kapanır. Kazanırsanız geri açılır. Kaybederseniz ödeme iade edilmiş sayılır ve abonelik sonlanır. Banka karar verene kadar, siz aboneliği sonlandırmadıkça sonraki ödemeler çekilmeye devam eder.
 - **Reddedilen ödemeler.** Müşteriye kartını değiştirebileceği bir bağlantı gider, ödeme yeniden denenir.
 - **Geç gelen bildirimler.** Stripe ve Whop bazen aynı bildirimi iki kez ya da yanlış sırayla gönderir. Hiçbir şey iki kez sayılmaz, iki kez açılmaz.
 
@@ -54,7 +54,7 @@ Hayır, komisyon alan ücretli bir sürümü de yok. Bazı platformlar küçük 
 
 ### Birinden diğerine geçebilir miyim?
 
-Evet, *Offers* bölümünden. Yeni siparişler seçtiğiniz hesaba gider, ödenmiş bir sipariş ise ödemeyi alan hesapta kalır. Böylece iadeler ve yenilemeler çalışmaya devam eder.
+Evet, *Sales*, ardından *Payments* bölümünden. Yeni siparişler seçtiğiniz hesaba gider, ödenmiş bir sipariş ise ödemeyi alan hesapta kalır. Böylece iadeler ve yenilemeler çalışmaya devam eder.
 
 ### Başka ödeme sağlayıcılarını destekliyor musunuz?
 

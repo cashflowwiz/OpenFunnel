@@ -346,5 +346,10 @@
   "An affiliate's PayPal address and link are erased too. What they earned stays in your records, without their name.": "Alamat PayPal dan link seorang afiliator ikut terhapus. Komisi yang sudah ia dapat tetap ada di catatan Anda, tanpa namanya.",
   "Orders, commissions and exports now say *Deleted contact* instead of a made-up address.": "Pesanan, komisi, dan file ekspor kini menampilkan *Deleted contact*, bukan lagi alamat rekaan.",
   "Refunding someone you deleted no longer adds a member who doesn't exist.": "Refund untuk orang yang sudah Anda hapus tidak lagi menambah member yang tidak ada.",
-  "When you act on several contacts at once and it can't be done, the page now says why, and keeps your selection.": "Kalau suatu tindakan tidak bisa dilakukan ke beberapa kontak sekaligus, halaman kini menjelaskan alasannya dan pilihan Anda tidak hilang."
+  "When you act on several contacts at once and it can't be done, the page now says why, and keeps your selection.": "Kalau suatu tindakan tidak bisa dilakukan ke beberapa kontak sekaligus, halaman kini menjelaskan alasannya dan pilihan Anda tidak hilang.",
+  "Disputes and deleted courses": "Sengketa dan kursus yang dihapus",
+  "When you lose a dispute on one payment of a subscription, the subscription now ends. Before, your customer lost access and was still charged.": "Kalau Anda kalah dalam sengketa atas satu pembayaran langganan, langganannya kini berakhir. Dulu pelanggan kehilangan akses, tetapi tetap ditagih.",
+  "If you've lost one before, find that customer in *Sales*, then *Subscriptions*, and end what's still running.": "Kalau Anda pernah kalah dalam sengketa, cari pelanggan itu di *Sales*, lalu *Subscriptions*, dan akhiri yang masih berjalan.",
+  "While a dispute is open, the order now says that access is closed and that the subscription still runs.": "Selama sengketa masih terbuka, pesanan kini menunjukkan bahwa aksesnya ditutup dan langganannya masih berjalan.",
+  "The box where you delete a course now tells you to end its subscriptions first.": "Kotak untuk menghapus kursus kini meminta Anda mengakhiri langganannya lebih dulu."
 }

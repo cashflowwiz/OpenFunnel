@@ -1,5 +1,5 @@
 ---
-source: 422880f881
+source: 6b6ae720a4
 slug: pagamentos-stripe-whop
 title: Venda com a sua conta da Stripe ou da Whop | OpenFunnel
 h1: Sua própria conta da Stripe ou da Whop, sem taxa extra.
@@ -29,7 +29,7 @@ Taxas consultadas nas páginas de preços da [Stripe](https://stripe.com/pricing
 ## O que já vem resolvido
 
 - **Reembolsos.** Reembolse um pedido inteiro ou só uma parte, pelo OpenFunnel, pela Stripe ou pela Whop. O pedido, o acesso e a [comissão do afiliado](/features/affiliate-program) acompanham em todos os casos.
-- **Chargebacks.** O acesso é encerrado quando o cliente contesta a compra no cartão. Ele volta se você ganhar, e a venda conta como reembolsada se você perder.
+- **Chargebacks.** O acesso é encerrado quando o cliente contesta a compra no cartão. Ele volta se você ganhar. Se você perder, o pagamento conta como reembolsado e a assinatura é encerrada. Enquanto o banco decide, os próximos pagamentos continuam sendo cobrados, a menos que você encerre a assinatura.
 - **Pagamentos recusados.** O cliente recebe um link para trocar o cartão, e a cobrança é tentada de novo.
 - **Mensagens atrasadas.** Às vezes a Stripe e a Whop enviam a mesma mensagem duas vezes, ou fora de ordem. Nada é contado nem liberado em dobro.
 
@@ -54,7 +54,7 @@ Não, e não existe uma versão paga que cobre. Algumas plataformas cobram nos p
 
 ### Posso trocar de uma para a outra?
 
-Sim, em *Offers*. Os novos pedidos vão para a conta que você escolher, e um pedido já pago fica com a que recebeu, para que reembolsos e renovações continuem funcionando.
+Sim, em *Sales*, depois *Payments*. Os novos pedidos vão para a conta que você escolher, e um pedido já pago fica com a que recebeu, para que reembolsos e renovações continuem funcionando.
 
 ### Dá para usar outro gateway de pagamento?
 

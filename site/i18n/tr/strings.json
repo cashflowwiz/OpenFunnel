@@ -346,5 +346,10 @@
   "An affiliate's PayPal address and link are erased too. What they earned stays in your records, without their name.": "Satış ortağının PayPal adresi ve bağlantısı da siliniyor. Kazandığı tutar, adı olmadan kayıtlarınızda kalıyor.",
   "Orders, commissions and exports now say *Deleted contact* instead of a made-up address.": "Siparişler, komisyonlar ve dışa aktarılan dosyalar artık uydurma bir adres yerine *Deleted contact* gösteriyor.",
   "Refunding someone you deleted no longer adds a member who doesn't exist.": "Sildiğiniz birine iade yapmak artık var olmayan bir üye eklemiyor.",
-  "When you act on several contacts at once and it can't be done, the page now says why, and keeps your selection.": "Aynı anda birden fazla kişiyle bir işlem yapılamadığında sayfa artık nedenini söylüyor ve seçiminizi koruyor."
+  "When you act on several contacts at once and it can't be done, the page now says why, and keeps your selection.": "Aynı anda birden fazla kişiyle bir işlem yapılamadığında sayfa artık nedenini söylüyor ve seçiminizi koruyor.",
+  "Disputes and deleted courses": "Ödeme itirazları ve silinen kurslar",
+  "When you lose a dispute on one payment of a subscription, the subscription now ends. Before, your customer lost access and was still charged.": "Bir abonelik ödemesine yapılan itirazı kaybettiğinizde abonelik artık sonlanıyor. Önceden müşteri erişimini kaybediyor, ama ödemeler çekilmeye devam ediyordu.",
+  "If you've lost one before, find that customer in *Sales*, then *Subscriptions*, and end what's still running.": "Daha önce bir itirazı kaybettiyseniz o müşteriyi *Sales*, ardından *Subscriptions* bölümünde bulun ve hâlâ süren aboneliği sonlandırın.",
+  "While a dispute is open, the order now says that access is closed and that the subscription still runs.": "İtiraz sonuçlanana kadar sipariş artık erişimin kapalı olduğunu ve aboneliğin sürdüğünü gösteriyor.",
+  "The box where you delete a course now tells you to end its subscriptions first.": "Kurs silme kutusu artık önce aboneliklerini sonlandırmanızı söylüyor."
 }

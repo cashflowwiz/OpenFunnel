@@ -1,5 +1,5 @@
 ---
-source: 422880f881
+source: 6b6ae720a4
 slug: plati-stripe-whop
 title: Vinde online cu contul tău Stripe sau Whop | OpenFunnel
 h1: Contul tău Stripe sau Whop, fără comision în plus.
@@ -29,7 +29,7 @@ Comisioanele sunt cele de pe paginile de prețuri [Stripe](https://stripe.com/pr
 ## Ce se rezolvă fără tine
 
 - **Rambursările.** Rambursezi o comandă, în întregime sau în parte, din OpenFunnel, din Stripe sau din Whop. De oriunde ai face-o, se actualizează comanda, accesul și [comisionul de afiliere](/features/affiliate-program).
-- **Contestațiile.** Accesul se închide când un client contestă plata la bancă. Revine dacă ai câștig de cauză, iar dacă pierzi, vânzarea se consideră rambursată.
+- **Contestațiile.** Accesul se închide când un client contestă plata la bancă. Revine dacă ai câștig de cauză. Dacă pierzi, plata se consideră rambursată și abonamentul se oprește. Până decide banca, următoarele plăți se încasează în continuare, dacă nu oprești abonamentul.
 - **Plățile refuzate.** Clientul primește un link ca să-și schimbe cardul, iar plata se încearcă din nou.
 - **Mesajele întârziate.** Stripe și Whop trimit uneori același mesaj de două ori sau în ordine greșită. Chiar și așa, nimic nu se numără și nu se deschide de două ori.
 
@@ -54,7 +54,7 @@ Nu, și nici nu există o versiune cu plată care să ia. Unele platforme iau, �
 
 ### Pot trece de la unul la celălalt?
 
-Da, în *Offers*. Comenzile noi merg în contul ales de tine, iar o comandă deja plătită rămâne la cel care a încasat-o, așa că rambursările și reînnoirile funcționează în continuare.
+Da, în *Sales*, apoi *Payments*. Comenzile noi merg în contul ales de tine, iar o comandă deja plătită rămâne la cel care a încasat-o, așa că rambursările și reînnoirile funcționează în continuare.
 
 ### Merge și cu alți procesatori de plăți?
 

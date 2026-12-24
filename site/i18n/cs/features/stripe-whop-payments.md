@@ -1,5 +1,5 @@
 ---
-source: 422880f881
+source: 6b6ae720a4
 slug: platby-stripe-whop
 title: Prodávejte přes vlastní účet Stripe nebo Whop | OpenFunnel
 h1: Váš vlastní účet Stripe nebo Whop, bez poplatku navíc.
@@ -29,7 +29,7 @@ Poplatky podle ceníků [Stripe](https://stripe.com/pricing) a [Whopu](https://d
 ## Co vyřídí za vás
 
 - **Vrácení peněz.** Peníze za celou objednávku nebo za její část vrátíte z OpenFunnelu, ze Stripe i z Whopu. Objednávka, přístup a [affiliate provize](/features/affiliate-program) se pokaždé samy upraví.
-- **Spory.** Když zákazník platbu napadne u banky (chargeback), přístup se zavře. Pokud spor vyhrajete, znovu se otevře. Pokud ho prohrajete, prodej se počítá jako vrácený.
+- **Spory.** Když zákazník platbu napadne u banky (chargeback), přístup se zavře. Pokud spor vyhrajete, znovu se otevře. Pokud ho prohrajete, platba se počítá jako vrácená a předplatné skončí. Než banka rozhodne, další platby se strhávají dál, pokud předplatné neukončíte.
 - **Zamítnuté platby.** Zákazník dostane odkaz na změnu karty a platba se zkusí znovu.
 - **Opožděné zprávy.** Stripe i Whop občas pošlou stejnou zprávu dvakrát nebo ve špatném pořadí. Nic se přesto nezapočítá ani neotevře dvakrát.
 
@@ -54,7 +54,7 @@ Ne. Neexistuje ani placená verze, která by si ji brala. Některé platformy si
 
 ### Můžu přejít z jednoho na druhý?
 
-Ano, v *Offers*. Nové objednávky půjdou na účet, který vyberete. Už zaplacená objednávka zůstane u toho, přes který prošla, takže vracení peněz i obnovení fungují dál.
+Ano, v *Sales*, pak *Payments*. Nové objednávky půjdou na účet, který vyberete. Už zaplacená objednávka zůstane u toho, přes který prošla, takže vracení peněz i obnovení fungují dál.
 
 ### Podporujete i jiné platební brány?
 

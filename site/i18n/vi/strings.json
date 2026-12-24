@@ -346,5 +346,10 @@
   "An affiliate's PayPal address and link are erased too. What they earned stays in your records, without their name.": "Địa chỉ PayPal và link của cộng tác viên cũng bị xóa. Số tiền họ kiếm được vẫn còn trong sổ sách của bạn, không kèm tên.",
   "Orders, commissions and exports now say *Deleted contact* instead of a made-up address.": "Đơn hàng, hoa hồng và file xuất ra giờ ghi *Deleted contact* thay vì một địa chỉ bịa ra.",
   "Refunding someone you deleted no longer adds a member who doesn't exist.": "Hoàn tiền cho người bạn đã xóa không còn tạo thêm một thành viên không có thật.",
-  "When you act on several contacts at once and it can't be done, the page now says why, and keeps your selection.": "Khi không thể thao tác với nhiều liên hệ cùng lúc, trang giờ sẽ nói rõ lý do và giữ nguyên lựa chọn của bạn."
+  "When you act on several contacts at once and it can't be done, the page now says why, and keeps your selection.": "Khi không thể thao tác với nhiều liên hệ cùng lúc, trang giờ sẽ nói rõ lý do và giữ nguyên lựa chọn của bạn.",
+  "Disputes and deleted courses": "Tranh chấp và khóa học đã xóa",
+  "When you lose a dispute on one payment of a subscription, the subscription now ends. Before, your customer lost access and was still charged.": "Khi bạn thua tranh chấp về một lần thanh toán của thuê bao, thuê bao đó giờ sẽ dừng lại. Trước đây, khách mất quyền truy cập mà vẫn bị trừ tiền.",
+  "If you've lost one before, find that customer in *Sales*, then *Subscriptions*, and end what's still running.": "Nếu bạn từng thua tranh chấp, hãy tìm khách đó trong *Sales*, rồi *Subscriptions*, và dừng những gì còn đang chạy.",
+  "While a dispute is open, the order now says that access is closed and that the subscription still runs.": "Khi tranh chấp còn chưa xong, đơn hàng giờ ghi rõ quyền truy cập đã đóng và thuê bao vẫn đang chạy.",
+  "The box where you delete a course now tells you to end its subscriptions first.": "Chỗ xóa khóa học giờ nhắc bạn dừng các thuê bao của khóa học đó trước."
 }

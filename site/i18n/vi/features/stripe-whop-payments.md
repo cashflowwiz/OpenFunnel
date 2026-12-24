@@ -1,5 +1,5 @@
 ---
-source: 422880f881
+source: 6b6ae720a4
 slug: thanh-toan-stripe-whop
 title: Bán hàng qua tài khoản Stripe hoặc Whop của bạn | OpenFunnel
 h1: Tài khoản Stripe hoặc Whop của chính bạn, không thu thêm phí.
@@ -29,7 +29,7 @@ Mức phí theo trang giá của [Stripe](https://stripe.com/pricing) và [Whop]
 ## Những việc OpenFunnel lo giúp bạn
 
 - **Hoàn tiền.** Hoàn lại toàn bộ hoặc một phần đơn hàng ngay trong OpenFunnel, hoặc từ Stripe hay Whop. Làm ở đâu thì đơn hàng, quyền truy cập và [hoa hồng affiliate](/features/affiliate-program) cũng tự cập nhật theo.
-- **Tranh chấp.** Quyền truy cập đóng lại khi có tranh chấp. Nếu bạn thắng, quyền được mở lại; nếu thua, đơn hàng tính là đã hoàn tiền.
+- **Tranh chấp.** Quyền truy cập đóng lại khi có tranh chấp. Nếu bạn thắng, quyền được mở lại. Nếu thua, khoản thanh toán tính là đã hoàn tiền và thuê bao dừng lại. Trong lúc ngân hàng xem xét, các lần thanh toán sau vẫn bị trừ tiền, trừ khi bạn dừng thuê bao.
 - **Thanh toán bị từ chối.** Khách nhận link để đổi thẻ, và khoản thanh toán được thử lại.
 - **Thông báo đến trễ.** Đôi khi Stripe và Whop gửi cùng một thông báo hai lần hoặc sai thứ tự. Không có gì bị tính hay mở hai lần.
 
@@ -54,7 +54,7 @@ Không, và cũng không có bản trả phí nào làm vậy. Một số nền 
 
 ### Tôi đổi từ bên này sang bên kia được không?
 
-Được, trong *Offers*. Đơn mới đi vào tài khoản bạn chọn, còn đơn đã trả vẫn ở bên đã thu tiền, nên hoàn tiền và gia hạn vẫn chạy bình thường.
+Được, trong *Sales*, rồi *Payments*. Đơn mới đi vào tài khoản bạn chọn, còn đơn đã trả vẫn ở bên đã thu tiền, nên hoàn tiền và gia hạn vẫn chạy bình thường.
 
 ### Có hỗ trợ cổng thanh toán khác không?
 
