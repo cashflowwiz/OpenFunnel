@@ -46,6 +46,7 @@ Of the eleven platforms compared on this site, systeme.io is the only one with a
 | Not yet in OpenFunnel | | |
 | PayPal | Not yet | Yes |
 | Calendar, A/B tests, blog | Not yet | On every plan |
+| Certificates | Not yet | Yes |
 | Recorded webinars | Not yet | From $47 a month |
 | European VAT | Not yet | Added on digital products |
 
@@ -90,6 +91,8 @@ So systeme.io costs less up to 5,000 contacts. At 10,000 the two are close, and 
 - **PayPal**, and processors such as Razorpay, Flutterwave and Mercado Pago.
 - **The booking calendar, A/B tests and blog**, which it has on every plan.
 - **Recorded webinars**, from $47 a month.
+- **Certificates, and lessons released over time.**
+- **Course screens in other languages.** In OpenFunnel, what your customers see around your own words is in English for now: the login page, the checkout, the receipts and the members area.
 - **VAT** added by itself on digital products sold in Europe.
 - **A team that moves you in for free**, with a yearly plan or the $97 one.
 
@@ -102,6 +105,7 @@ systeme.io lets you create a key for other tools, on every plan. OpenFunnel read
 3. **Read what was found**: what comes over, what to check and what stays there. Nothing has been added yet.
 4. **Say yes.** You can close the page while it works. systeme.io limits how fast an account can be read, so a large one takes longer.
 5. **Check, then publish.** The report lists each thing to look at, with a link to it. When you're done, delete the key in systeme.io.
+6. **Move your domain.** Connect it to your OpenFunnel site, and the links to your old pages open the new ones.
 
 Courses and pages arrive offline, automations arrive turned off, and nobody gets an email. People who unsubscribed stay unsubscribed. Import again on the day you switch: the people who joined in between are added, and nothing comes twice.
 
@@ -110,10 +114,10 @@ Courses and pages arrive offline, automations arrive turned off, and nobody gets
 | | Comes over | Left for you |
 | --- | --- | --- |
 | Contacts | Name, email, phone, tags, fields, sign-up date, and who unsubscribed | Phone numbers without a country code |
-| Courses | Title, description, image, modules, lesson titles, and the students who have the whole course | The video and the text of each lesson, and the students who have part of a course |
-| Products | Prices, subscriptions, payment plans, trials, coupon codes, and the courses, tags and files they open | Stock, shipping fees and product images |
+| Courses | Title, description, image, modules, lesson titles, and the students who have the whole course | The video and the text of each lesson, the students who have part of a course, certificates, and reminders to students |
+| Products | Prices, subscriptions, payment plans, trials, coupon codes, and the courses, tags and files they open | Stock, shipping fees, product images and confirmation emails |
 | Funnels | Every step and its page, with the order forms and their add-ons | Pop-ups, countdowns and buttons to check, custom code, background images |
-| Emails | Campaigns with their delays and sending hours, and newsletters you haven't sent | The layout of emails made with the visual editor |
+| Emails | Campaigns with their delays and sending hours, and newsletters you haven't sent | The layout of emails made with the visual editor, the sender's name and address, and the date of planned newsletters |
 | Automations | Rules, with the triggers and actions that OpenFunnel has too | Workflows |
 
 Each page is read at its public address, so it has to be online. Its text, images, videos, buttons, forms and questions become OpenFunnel blocks, in the same order and the same columns, up to three side by side. Images keep their size, and sections their background color. Fonts, text colors and boxes follow OpenFunnel's style, and all the buttons on a page share one color.
@@ -126,7 +130,8 @@ The import leaves these where they are, so plan for them before you close the ac
 - **Students' progress.** In *Assets*, then *Courses*, then *Students*, *Export to CSV* gives it to you. In OpenFunnel, everyone starts with no finished lesson.
 - **Running subscriptions.** Look in your Stripe account. The ones you find there can open your course in OpenFunnel from their next payment: enter their Stripe product ID in the course.
 - **Files and videos you uploaded.** Your pages and offers use the copies stored there until you move them. The report lists the files of your courses and products, with a link to download each one.
-- **Community posts, blog articles, affiliates and bookings.**
+- **Connections with other tools**, such as Zapier. Set them up again in OpenFunnel.
+- **Community posts, lesson comments, blog articles, affiliates, bookings and statistics.**
 
 When you cancel your plan, you keep it until the next billing date, then the account goes back to the free plan. If it holds more than the free plan allows, it gets restricted.
 
@@ -154,4 +159,4 @@ No. The ones who have a whole course find it here with the same email address. T
 
 ## Sources
 
-systeme.io's own pages, read on December 19, 2026: [prices and limits](https://systeme.io/pricing), [terms, with the cap on sales](https://systeme.io/terms-and-conditions), [what happens past a limit](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted), [exporting contacts](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list), [refunds](https://help.systeme.io/article/259-how-to-refund-a-customer), [white label](https://systeme.io/white-label) and [what its API shares](https://developer.systeme.io/reference/api). systeme.io is a trademark of its owner, and OpenFunnel isn't connected to it.
+systeme.io's own pages, read on December 19 and 24, 2026: [prices and limits](https://systeme.io/pricing), [terms, with the cap on sales](https://systeme.io/terms-and-conditions), [what happens past a limit](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted), [exporting contacts](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list), [refunds](https://help.systeme.io/article/259-how-to-refund-a-customer), [certificates](https://help.systeme.io/article/3031-how-to-provide-your-students-with-a-certificate-of-completion), [lessons released over time](https://help.systeme.io/article/301-what-is-the-difference-between-full-drip-content-access-and-partial-access-type), [course settings](https://help.systeme.io/article/275-how-to-manage-your-course-settings-and-theme), [white label](https://systeme.io/white-label) and [what its API shares](https://developer.systeme.io/reference/api). systeme.io is a trademark of its owner, and OpenFunnel isn't connected to it.

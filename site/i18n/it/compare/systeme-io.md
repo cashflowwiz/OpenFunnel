@@ -1,5 +1,5 @@
 ---
-source: f514a751b7
+source: e1565d30a2
 title: Alternativa a systeme.io, gratis e open source | OpenFunnel
 h1: OpenFunnel vs systeme.io
 description: OpenFunnel e systeme.io a confronto: dove si ferma il piano gratuito, quanto costa davvero in base ai contatti e come portare qui il tuo account.
@@ -44,6 +44,7 @@ Delle undici piattaforme messe a confronto su questo sito, systeme.io è l'unica
 | Cosa manca ancora a OpenFunnel | | |
 | PayPal | Non ancora | Sì |
 | Calendario, test A/B, blog | Non ancora | In tutti i piani |
+| Certificati | Non ancora | Sì |
 | Webinar registrati | Non ancora | Da 47 $ al mese |
 | IVA europea | Non ancora | Aggiunta sui prodotti digitali |
 
@@ -88,6 +89,8 @@ Quindi systeme.io costa meno fino a 5.000 contatti. A 10.000 la differenza è mi
 - **PayPal**, e servizi di pagamento come Razorpay, Flutterwave e Mercado Pago.
 - **Il calendario appuntamenti, i test A/B e il blog**, che systeme.io ha in tutti i piani.
 - **I webinar registrati**, da 47 $ al mese.
+- **I certificati e le lezioni a rilascio graduale.**
+- **Le schermate dei corsi in altre lingue.** In OpenFunnel, quello che i tuoi clienti vedono intorno ai tuoi testi per ora è in inglese: la pagina di accesso, il checkout, le ricevute e l'area membri.
 - **L'IVA** che si aggiunge da sola ai prodotti digitali venduti in Europa.
 - **Un team che ti fa il trasloco gratis**, con un piano annuale o con quello da 97 $.
 
@@ -100,6 +103,7 @@ systeme.io ti permette di creare una chiave per altri strumenti, con qualsiasi p
 3. **Leggi cosa ha trovato**: cosa arriva, cosa va controllato e cosa resta lì. A questo punto non è ancora stato aggiunto niente.
 4. **Dai l'ok.** Puoi chiudere la pagina mentre l'importazione va avanti. systeme.io limita la velocità con cui si può leggere un account, quindi per uno grande ci vuole più tempo.
 5. **Controlla, poi pubblica.** Il report elenca tutto quello che c'è da guardare, con un link per ogni cosa. Quando hai finito, elimina la chiave in systeme.io.
+6. **Sposta il tuo dominio.** Collegalo al tuo sito OpenFunnel, e i link alle vecchie pagine aprono quelle nuove.
 
 Corsi e pagine arrivano offline, le automazioni arrivano disattivate, e nessuno riceve email. Chi si era disiscritto resta disiscritto. Il giorno in cui passi a OpenFunnel, rifai l'importazione: si aggiungono le persone arrivate nel frattempo, senza doppioni.
 
@@ -108,10 +112,10 @@ Corsi e pagine arrivano offline, le automazioni arrivano disattivate, e nessuno 
 | | Viene importato | Resta da fare a te |
 | --- | --- | --- |
 | Contatti | Nome, email, telefono, tag, campi, data di iscrizione, e chi si è disiscritto | I numeri di telefono senza prefisso internazionale |
-| Corsi | Titolo, descrizione, immagine, moduli, titoli delle lezioni, e gli studenti che hanno il corso completo | Il video e il testo di ogni lezione, e gli studenti che hanno solo una parte di un corso |
-| Prodotti | Prezzi, abbonamenti, pagamenti a rate, prove, codici coupon, e i corsi, i tag e i file collegati | Scorte, spese di spedizione e immagini dei prodotti |
+| Corsi | Titolo, descrizione, immagine, moduli, titoli delle lezioni, e gli studenti che hanno il corso completo | Il video e il testo di ogni lezione, gli studenti che hanno solo una parte di un corso, i certificati e i promemoria agli studenti |
+| Prodotti | Prezzi, abbonamenti, pagamenti a rate, prove, codici coupon, e i corsi, i tag e i file collegati | Scorte, spese di spedizione, immagini dei prodotti ed email di conferma |
 | Funnel | Ogni passaggio con la sua pagina, compresi i moduli d'ordine e i loro order bump | Pop-up, conti alla rovescia e pulsanti da controllare, codice personalizzato, immagini di sfondo |
-| Email | Le campagne, con i loro intervalli e orari di invio, e le newsletter che non hai ancora inviato | L'impaginazione delle email fatte con l'editor visuale |
+| Email | Le campagne, con i loro intervalli e orari di invio, e le newsletter che non hai ancora inviato | L'impaginazione delle email fatte con l'editor visuale, il nome e l'indirizzo del mittente, e la data delle newsletter programmate |
 | Automazioni | Le regole, con i trigger e le azioni che ha anche OpenFunnel | I workflow |
 
 Ogni pagina viene letta al suo indirizzo pubblico, quindi deve essere online. Testi, immagini, video, pulsanti, moduli e domande diventano blocchi di OpenFunnel, nello stesso ordine e nelle stesse colonne, al massimo tre affiancate. Le immagini mantengono le loro dimensioni e le sezioni il loro colore di sfondo. Font, colori del testo e riquadri seguono lo stile di OpenFunnel, e tutti i pulsanti di una pagina hanno lo stesso colore.
@@ -124,7 +128,8 @@ Queste cose l'importazione le lascia dove sono: pensaci prima di chiudere l'acco
 - **I progressi degli studenti.** Li scarichi in *Assets*, poi *Courses*, poi *Students*, con *Export to CSV*. In OpenFunnel tutti ripartono senza nessuna lezione completata.
 - **Gli abbonamenti in corso.** Guarda nel tuo account Stripe. Quelli che trovi lì possono aprire il tuo corso in OpenFunnel dal prossimo pagamento: inserisci nel corso l'ID del loro prodotto Stripe.
 - **I file e i video che hai caricato.** Le tue pagine e le tue offerte usano le copie salvate su systeme.io, finché non le sposti. Il report elenca i file dei tuoi corsi e dei tuoi prodotti, ognuno con il link per scaricarlo.
-- **I post della community, gli articoli del blog, gli affiliati e le prenotazioni.**
+- **I collegamenti con altri strumenti**, come Zapier. Configurali di nuovo in OpenFunnel.
+- **I post della community, i commenti alle lezioni, gli articoli del blog, gli affiliati, le prenotazioni e le statistiche.**
 
 Quando disdici il piano, lo mantieni fino al prossimo addebito, poi l'account torna al piano gratuito. Se contiene più di quanto il piano gratuito permette, viene limitato.
 
@@ -152,4 +157,4 @@ No. Chi ha un corso completo lo ritrova su OpenFunnel con lo stesso indirizzo em
 
 ## Fonti
 
-Le pagine di systeme.io, lette il 19 dicembre 2026: [prezzi e limiti](https://systeme.io/pricing), [condizioni d'uso, con il tetto alle vendite](https://systeme.io/terms-and-conditions), [cosa succede oltre un limite](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted), [esportazione dei contatti](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list), [rimborsi](https://help.systeme.io/article/259-how-to-refund-a-customer), [white label](https://systeme.io/white-label) e [i dati che fornisce la sua API](https://developer.systeme.io/reference/api). systeme.io è un marchio del suo proprietario, con cui OpenFunnel non ha alcun legame.
+Le pagine di systeme.io, lette il 19 e il 24 dicembre 2026: [prezzi e limiti](https://systeme.io/pricing), [condizioni d'uso, con il tetto alle vendite](https://systeme.io/terms-and-conditions), [cosa succede oltre un limite](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted), [esportazione dei contatti](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list), [rimborsi](https://help.systeme.io/article/259-how-to-refund-a-customer), [certificati](https://help.systeme.io/article/3031-how-to-provide-your-students-with-a-certificate-of-completion), [lezioni a rilascio graduale](https://help.systeme.io/article/301-what-is-the-difference-between-full-drip-content-access-and-partial-access-type), [impostazioni di un corso](https://help.systeme.io/article/275-how-to-manage-your-course-settings-and-theme), [white label](https://systeme.io/white-label) e [i dati che fornisce la sua API](https://developer.systeme.io/reference/api). systeme.io è un marchio del suo proprietario, con cui OpenFunnel non ha alcun legame.

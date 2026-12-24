@@ -1,5 +1,5 @@
 ---
-source: f514a751b7
+source: e1565d30a2
 title: Phần mềm thay thế systeme.io miễn phí, mã nguồn mở | OpenFunnel
 h1: So sánh OpenFunnel và systeme.io
 description: OpenFunnel và systeme.io đặt cạnh nhau: gói miễn phí dừng ở đâu, chi phí thật theo số liên hệ, và cách chuyển cả tài khoản của bạn sang.
@@ -44,6 +44,7 @@ Trong mười một nền tảng được so sánh trên website này, chỉ sys
 | OpenFunnel chưa có | | |
 | PayPal | Chưa có | Có |
 | Lịch đặt hẹn, A/B test, blog | Chưa có | Có ở mọi gói |
+| Chứng chỉ | Chưa có | Có |
 | Webinar ghi sẵn | Chưa có | Từ 47 USD/tháng |
 | VAT châu Âu | Chưa có | Tự cộng vào sản phẩm số |
 
@@ -88,6 +89,8 @@ Vậy là systeme.io rẻ hơn cho đến mức 5.000 liên hệ. Ở mức 10.0
 - **PayPal**, và các cổng thanh toán như Razorpay, Flutterwave hay Mercado Pago.
 - **Lịch đặt hẹn, A/B test và blog**, có sẵn ở mọi gói.
 - **Webinar ghi sẵn**, từ 47 USD mỗi tháng.
+- **Chứng chỉ, và bài học mở dần theo thời gian.**
+- **Màn hình khóa học bằng ngôn ngữ khác.** Trong OpenFunnel, những gì khách hàng thấy xung quanh nội dung của bạn hiện chỉ có tiếng Anh: trang đăng nhập, trang thanh toán, biên nhận và khu vực thành viên.
 - **VAT** tự động cộng vào sản phẩm số bán ở châu Âu.
 - **Đội ngũ chuyển dữ liệu giúp bạn miễn phí**, khi mua gói năm hoặc gói 97 USD.
 
@@ -100,6 +103,7 @@ Gói nào của systeme.io cũng cho bạn tạo khóa API để dùng với cô
 3. **Xem kết quả**: những gì chuyển sang được, những gì cần kiểm tra và những gì ở lại bên đó. Lúc này vẫn chưa có gì được thêm vào.
 4. **Đồng ý.** Bạn có thể đóng trang trong lúc OpenFunnel làm việc. systeme.io giới hạn tốc độ đọc một tài khoản, nên tài khoản lớn sẽ mất nhiều thời gian hơn.
 5. **Kiểm tra, rồi xuất bản.** Báo cáo liệt kê từng thứ cần xem lại, kèm link dẫn đến đó. Xong việc, hãy xóa khóa API bên systeme.io.
+6. **Chuyển tên miền.** Kết nối tên miền với website OpenFunnel của bạn, và link đến các trang cũ sẽ mở trang mới.
 
 Khóa học và trang chuyển sang ở trạng thái chưa xuất bản, kịch bản tự động thì đang tắt, và không ai nhận email nào. Ai đã hủy đăng ký thì vẫn giữ nguyên trạng thái đó. Đến ngày chuyển hẳn, hãy nhập lại lần nữa: những người mới tham gia trong khoảng thời gian đó sẽ được thêm vào, và không có gì bị trùng.
 
@@ -108,10 +112,10 @@ Khóa học và trang chuyển sang ở trạng thái chưa xuất bản, kịch
 | | Chuyển sang được | Bạn tự làm tiếp |
 | --- | --- | --- |
 | Liên hệ | Tên, email, số điện thoại, tag, các trường thông tin, ngày đăng ký, và ai đã hủy đăng ký | Số điện thoại thiếu mã quốc gia |
-| Khóa học | Tên, mô tả, hình ảnh, các chương, tiêu đề bài học, và những học viên có quyền vào cả khóa | Video và phần chữ của từng bài học, và những học viên chỉ có quyền vào một phần khóa học |
-| Sản phẩm | Giá, thuê bao, trả góp, dùng thử, mã giảm giá, cùng các khóa học, tag và file đi kèm | Số lượng tồn kho, phí vận chuyển và hình ảnh sản phẩm |
+| Khóa học | Tên, mô tả, hình ảnh, các chương, tiêu đề bài học, và những học viên có quyền vào cả khóa | Video và phần chữ của từng bài học, những học viên chỉ có quyền vào một phần khóa học, chứng chỉ, và lời nhắc cho học viên |
+| Sản phẩm | Giá, thuê bao, trả góp, dùng thử, mã giảm giá, cùng các khóa học, tag và file đi kèm | Số lượng tồn kho, phí vận chuyển, hình ảnh sản phẩm và email xác nhận |
 | Phễu | Mọi bước, trang của từng bước, cùng form đặt hàng và các món mua kèm | Popup, đồng hồ đếm ngược và nút bấm cần kiểm tra lại, mã chèn riêng, ảnh nền |
-| Email | Các chiến dịch, kèm thời gian chờ và khung giờ gửi, và những bản tin bạn chưa gửi | Bố cục của các email làm bằng trình soạn thảo trực quan |
+| Email | Các chiến dịch, kèm thời gian chờ và khung giờ gửi, và những bản tin bạn chưa gửi | Bố cục của các email làm bằng trình soạn thảo trực quan, tên và địa chỉ người gửi, và ngày gửi của những bản tin đã lên lịch |
 | Kịch bản tự động | Các quy tắc có sự kiện kích hoạt và hành động mà OpenFunnel cũng có | Workflow |
 
 OpenFunnel đọc từng trang ở địa chỉ công khai, nên trang đó phải đang online. Chữ, hình ảnh, video, nút bấm, form và câu hỏi trên trang trở thành các khối của OpenFunnel, đúng thứ tự và đúng số cột, tối đa ba cột cạnh nhau. Hình ảnh giữ nguyên kích thước, mỗi phần giữ nguyên màu nền. Phông chữ, màu chữ và khung thì theo kiểu của OpenFunnel, và mọi nút bấm trên một trang có cùng một màu.
@@ -124,7 +128,8 @@ Những thứ sau không được chuyển sang, nên hãy lo liệu trước kh
 - **Tiến độ của học viên.** Trong *Assets*, rồi *Courses*, rồi *Students*, nút *Export to CSV* cho bạn dữ liệu này. Sang OpenFunnel, ai cũng bắt đầu lại, chưa bài nào được tính là học xong.
 - **Thuê bao đang chạy.** Xem trong tài khoản Stripe của bạn. Thuê bao nào có ở đó thì mở được khóa học trong OpenFunnel từ lần thanh toán kế tiếp: nhập ID sản phẩm Stripe của thuê bao đó vào khóa học.
 - **File và video bạn đã tải lên.** Trang và offer của bạn vẫn dùng bản lưu bên đó cho đến khi bạn chuyển đi. Báo cáo liệt kê các file của khóa học và sản phẩm, kèm link để tải từng file về.
-- **Bài đăng trong cộng đồng, bài blog, cộng tác viên và lịch hẹn.**
+- **Kết nối với công cụ khác**, như Zapier. Hãy thiết lập lại trong OpenFunnel.
+- **Bài đăng trong cộng đồng, bình luận bài học, bài blog, cộng tác viên, lịch hẹn và số liệu thống kê.**
 
 Khi hủy gói, bạn còn dùng được đến ngày thanh toán kế tiếp, rồi tài khoản quay về gói miễn phí. Nếu đang chứa nhiều hơn mức gói miễn phí cho phép, tài khoản sẽ bị hạn chế.
 
@@ -152,4 +157,4 @@ Không. Ai đang có quyền vào cả khóa học thì sang đây vẫn thấy 
 
 ## Nguồn tham khảo
 
-Trang của chính systeme.io, truy cập ngày 19/12/2026: [giá và giới hạn](https://systeme.io/pricing), [điều khoản, có nêu trần doanh thu](https://systeme.io/terms-and-conditions), [điều gì xảy ra khi vượt giới hạn](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted), [xuất danh sách liên hệ](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list), [hoàn tiền](https://help.systeme.io/article/259-how-to-refund-a-customer), [white label](https://systeme.io/white-label) và [những gì API của họ chia sẻ](https://developer.systeme.io/reference/api). systeme.io là nhãn hiệu của chủ sở hữu tương ứng, và OpenFunnel không liên quan gì đến họ.
+Trang của chính systeme.io, truy cập ngày 19 và 24/12/2026: [giá và giới hạn](https://systeme.io/pricing), [điều khoản, có nêu trần doanh thu](https://systeme.io/terms-and-conditions), [điều gì xảy ra khi vượt giới hạn](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted), [xuất danh sách liên hệ](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list), [hoàn tiền](https://help.systeme.io/article/259-how-to-refund-a-customer), [chứng chỉ](https://help.systeme.io/article/3031-how-to-provide-your-students-with-a-certificate-of-completion), [bài học mở dần theo thời gian](https://help.systeme.io/article/301-what-is-the-difference-between-full-drip-content-access-and-partial-access-type), [cài đặt khóa học](https://help.systeme.io/article/275-how-to-manage-your-course-settings-and-theme), [white label](https://systeme.io/white-label) và [những gì API của họ chia sẻ](https://developer.systeme.io/reference/api). systeme.io là nhãn hiệu của chủ sở hữu tương ứng, và OpenFunnel không liên quan gì đến họ.

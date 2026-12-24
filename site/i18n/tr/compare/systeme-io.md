@@ -1,5 +1,5 @@
 ---
-source: f514a751b7
+source: e1565d30a2
 title: systeme.io alternatifi: açık kaynak ve ücretsiz | OpenFunnel
 h1: OpenFunnel ve systeme.io karşılaştırması
 description: OpenFunnel ve systeme.io yan yana: ücretsiz paket nerede bitiyor, kişi sayısına göre gerçek maliyet ne, hesabınızı OpenFunnel'a nasıl taşırsınız.
@@ -44,6 +44,7 @@ Bu sitede karşılaştırılan on bir platformdan yalnızca systeme.io'nun ücre
 | OpenFunnel'da henüz olmayanlar | | |
 | PayPal | Henüz yok | Var |
 | Takvim, A/B testi, blog | Henüz yok | Her pakette |
+| Sertifika | Henüz yok | Var |
 | Kayıttan webinar | Henüz yok | Ayda 47 $'dan itibaren |
 | Avrupa KDV'si | Henüz yok | Dijital ürünlere eklenir |
 
@@ -88,6 +89,8 @@ Yani 5.000 kişiye kadar systeme.io daha ucuz. 10.000 kişide ikisi birbirine ya
 - **PayPal** ve Razorpay, Flutterwave, Mercado Pago gibi ödeme altyapıları.
 - Orada her pakette olan **randevu takvimi, A/B testleri ve blog**.
 - **Kayıttan webinar**, orada ayda 47 $'dan itibaren.
+- **Sertifikalar ve zamana yayılan dersler.**
+- **Başka dillerde kurs ekranları.** OpenFunnel'da müşterilerinizin sizin metinlerinizin dışında gördükleri şimdilik İngilizce: giriş sayfası, ödeme sayfası, makbuzlar ve üye alanı.
 - Avrupa'da satılan dijital ürünlere kendiliğinden eklenen **KDV**.
 - **Geçişi sizin için ücretsiz yapan bir ekip**, yıllık paketlerde ya da 97 $'lık pakette.
 
@@ -100,6 +103,7 @@ systeme.io, başka araçlar için bir anahtar oluşturmanıza her pakette izin v
 3. **Bulunanları inceleyin**: neler aktarılacak, nelere bakmanız gerekiyor, neler orada kalacak. Buraya kadar sitenize hiçbir şey eklenmez.
 4. **Onaylayın.** Aktarım sürerken sayfayı kapatabilirsiniz. systeme.io bir hesabın ne hızla okunabileceğini sınırlıyor, bu yüzden büyük hesaplar daha uzun sürer.
 5. **Kontrol edin, sonra yayınlayın.** Rapor, bakmanız gereken her şeyi bağlantısıyla birlikte listeler. İşiniz bitince systeme.io'daki anahtarı silin.
+6. **Alan adınızı taşıyın.** Onu OpenFunnel sitenize bağlayın; eski sayfalarınızın bağlantıları yenilerini açar.
 
 Kurslar ve sayfalar yayınlanmamış, otomasyonlar kapalı olarak gelir, kimseye e-posta gitmez. Listeden çıkmış olanlar listenin dışında kalır. Geçiş yapacağınız gün yeniden aktarın: arada katılanlar eklenir, hiçbir şey iki kez gelmez.
 
@@ -108,10 +112,10 @@ Kurslar ve sayfalar yayınlanmamış, otomasyonlar kapalı olarak gelir, kimseye
 | | Aktarılan | Size kalan |
 | --- | --- | --- |
 | Kişiler | Ad, e-posta, telefon, etiketler, alanlar, kayıt tarihi ve kimin listeden çıktığı | Ülke kodu olmayan telefon numaraları |
-| Kurslar | Başlık, açıklama, görsel, modüller, ders başlıkları ve kursun tamamına erişimi olan öğrenciler | Her dersin videosu ve metni, kursun bir kısmına erişimi olan öğrenciler |
-| Ürünler | Fiyatlar, abonelikler, taksitli ödemeler, denemeler, kupon kodları; ürünle birlikte verilen kurslar, etiketler ve dosyalar | Stok, kargo ücretleri ve ürün görselleri |
+| Kurslar | Başlık, açıklama, görsel, modüller, ders başlıkları ve kursun tamamına erişimi olan öğrenciler | Her dersin videosu ve metni, kursun bir kısmına erişimi olan öğrenciler, sertifikalar ve öğrencilere giden hatırlatmalar |
+| Ürünler | Fiyatlar, abonelikler, taksitli ödemeler, denemeler, kupon kodları; ürünle birlikte verilen kurslar, etiketler ve dosyalar | Stok, kargo ücretleri, ürün görselleri ve onay e-postaları |
 | Satış hunileri | Her adım ve sayfası, sipariş formları ve ek ürünleriyle birlikte | Kontrol edilecek pop-up, geri sayım ve butonlar; özel kod, arka plan görselleri |
-| E-postalar | Bekleme süreleri ve gönderim saatleriyle kampanyalar, henüz göndermediğiniz bültenler | Görsel editörle hazırlanan e-postaların düzeni |
+| E-postalar | Bekleme süreleri ve gönderim saatleriyle kampanyalar, henüz göndermediğiniz bültenler | Görsel editörle hazırlanan e-postaların düzeni, gönderenin adı ve adresi, planlanmış bültenlerin tarihi |
 | Otomasyonlar | Tetikleyicisi ve işlemi OpenFunnel'da da bulunan kurallar | İş akışları (workflow) |
 
 Her sayfa herkese açık adresinden okunur, bu yüzden yayında olması gerekir. Metinler, görseller, videolar, butonlar, formlar ve sorular aynı sırayla ve aynı sütunlarla, yan yana en fazla üç sütun olacak şekilde OpenFunnel bloklarına dönüşür. Görsellerin boyutu ve bölümlerin arka plan rengi korunur. Yazı tipleri, metin renkleri ve kutular OpenFunnel'ın stiline uyar; bir sayfadaki bütün butonlar aynı renkte olur.
@@ -124,7 +128,8 @@ Aktarım bunlara dokunmaz, o yüzden hesabı kapatmadan önce her biri için bir
 - **Öğrencilerin ilerlemesi.** *Assets*, *Courses*, ardından *Students* bölümündeki *Export to CSV* bunu size verir. OpenFunnel'da herkes sıfırdan başlar, hiçbir ders bitmiş görünmez.
 - **Süren abonelikler.** Stripe hesabınıza bakın. Orada bulduğunuz abonelikler, bir sonraki ödemelerinden itibaren OpenFunnel'daki kursunuzu açabilir: bunun için Stripe ürün kimliklerini (ID) kursa girin.
 - **Yüklediğiniz dosyalar ve videolar.** Siz taşıyana kadar sayfalarınız ve teklifleriniz orada duran kopyaları kullanır. Rapor, kurslarınızın ve ürünlerinizin dosyalarını indirme bağlantılarıyla birlikte listeler.
-- **Topluluk gönderileri, blog yazıları, satış ortakları ve randevular.**
+- Zapier gibi **diğer araçlarla bağlantılar**. Bunları OpenFunnel'da yeniden kurun.
+- **Topluluk gönderileri, ders yorumları, blog yazıları, satış ortakları, randevular ve istatistikler.**
 
 İptal ettiğiniz paket bir sonraki fatura tarihine kadar sürer, sonra hesap ücretsiz pakete döner. Hesapta ücretsiz paketin izin verdiğinden fazlası varsa hesap kısıtlanır.
 
@@ -152,4 +157,4 @@ Hayır. Bir kursun tamamına erişimi olanlar, aynı e-posta adresiyle girince k
 
 ## Kaynaklar
 
-systeme.io'nun kendi sayfaları, erişim tarihi 19 Aralık 2026: [fiyatlar ve sınırlar](https://systeme.io/pricing), [satış sınırını içeren koşullar](https://systeme.io/terms-and-conditions), [sınır aşılınca ne olduğu](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted), [kişileri dışa aktarma](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list), [iadeler](https://help.systeme.io/article/259-how-to-refund-a-customer), [beyaz etiket](https://systeme.io/white-label) ve [API'sinin paylaştıkları](https://developer.systeme.io/reference/api). systeme.io, sahibinin ticari markasıdır; OpenFunnel'ın onunla bir bağlantısı yoktur.
+systeme.io'nun kendi sayfaları, erişim tarihleri 19 ve 24 Aralık 2026: [fiyatlar ve sınırlar](https://systeme.io/pricing), [satış sınırını içeren koşullar](https://systeme.io/terms-and-conditions), [sınır aşılınca ne olduğu](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted), [kişileri dışa aktarma](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list), [iadeler](https://help.systeme.io/article/259-how-to-refund-a-customer), [sertifikalar](https://help.systeme.io/article/3031-how-to-provide-your-students-with-a-certificate-of-completion), [zamana yayılan dersler](https://help.systeme.io/article/301-what-is-the-difference-between-full-drip-content-access-and-partial-access-type), [kurs ayarları](https://help.systeme.io/article/275-how-to-manage-your-course-settings-and-theme), [beyaz etiket](https://systeme.io/white-label) ve [API'sinin paylaştıkları](https://developer.systeme.io/reference/api). systeme.io, sahibinin ticari markasıdır; OpenFunnel'ın onunla bir bağlantısı yoktur.

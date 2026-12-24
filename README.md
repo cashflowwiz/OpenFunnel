@@ -242,9 +242,14 @@ These payments show in *Courses › Outside sales*; funnel orders are in *Sales*
 3. Look at what was found, then confirm. It runs in the background (see 5), at the speed systeme.io allows for your plan.
 
 The key is only used to read. Pages are read at their public address, so they have to be online. Courses and pages arrive
-offline, automations turned off, and importing again adds nothing twice. systeme.io doesn't share the video and the text of
-lessons, and the import leaves out students' progress, past orders, running subscriptions, workflows, community posts, blog
-articles, affiliates and bookings. [What comes over, item by item](https://openfunnel.org/compare/systeme-io).
+offline, automations turned off, and importing again adds nothing twice.
+
+Once `SITE_URL` is the domain you had there, the links to your old pages open the new ones. The page at the root of the domain
+opens there again too, unless you turn on the members' sales page.
+
+systeme.io doesn't share the video and the text of lessons. The import leaves out students' progress, certificates, past orders,
+running subscriptions, workflows, community posts, lesson comments, blog articles, affiliates, bookings, statistics and
+connections with other tools. [What comes over, item by item](https://openfunnel.org/compare/systeme-io).
 
 #### Other tools
 
@@ -620,10 +625,15 @@ Ces paiements se lisent dans *Courses › Outside sales* ; les commandes des tun
    à votre forfait.
 
 La clé ne sert qu'à lire. Les pages se lisent à leur adresse publique : elles doivent être en ligne. Les formations et les pages
-arrivent hors ligne, les automatisations éteintes, et recommencer n'ajoute rien en double. systeme.io ne donne ni la vidéo ni le
-texte des leçons, et la reprise laisse de côté la progression des élèves, les commandes passées, les abonnements en cours, les
-workflows, les messages de la communauté, les articles de blog, les affiliés et les rendez-vous.
-[Ce qui est repris, élément par élément](https://openfunnel.org/compare/systeme-io) (en anglais).
+arrivent hors ligne, les automatisations éteintes, et recommencer n'ajoute rien en double.
+
+Une fois que `SITE_URL` est le domaine que vous aviez là-bas, les liens vers vos anciennes pages ouvrent les nouvelles. La page
+qui s'ouvrait à la racine du domaine s'y ouvre encore, sauf si vous allumez la page de vente de l'espace membre.
+
+systeme.io ne donne ni la vidéo ni le texte des leçons. La reprise laisse de côté la progression des élèves, les certificats, les
+commandes passées, les abonnements en cours, les workflows, les messages de la communauté, les commentaires des leçons, les
+articles de blog, les affiliés, les rendez-vous, les statistiques et les connexions avec d'autres outils.
+[Ce qui est repris, élément par élément](https://openfunnel.org/fr/comparatif/systeme-io).
 
 #### D'autres outils
 
