@@ -210,6 +210,7 @@
   "Security, explained": "Zabezpečení srozumitelně",
   "A page about [the six levels of security](https://openfunnel.org/features/security) that protect a site, and answers to the most common questions at the bottom of the home page.": "Stránka o [šesti úrovních zabezpečení](https://openfunnel.org/features/security), které chrání web, a odpovědi na nejčastější dotazy dole na úvodní stránce.",
   "The login page now answers the same thing for every address, however many codes are tried. After five wrong codes, it used to give away that an address had an account.": "Přihlašovací stránka teď odpovídá u každé adresy stejně, bez ohledu na to, kolik kódů někdo vyzkouší. Dřív po pěti chybných kódech prozradila, že k adrese patří účet.",
+  "The screens of the software can now be seen in eighteen designs. OpenFunnel comes with the first one, and the code is yours to restyle.": "Obrazovky programu si teď můžete prohlédnout v osmnácti vzhledech. OpenFunnel se dodává s tím prvním a v kódu si ho můžete upravit po svém.",
   "Videos in dark mode": "Videa v tmavém režimu",
   "No more white bars around a video wider than 16:9.": "Kolem videa širšího než 16:9 už nejsou bílé pruhy.",
   "OpenFunnel is out": "OpenFunnel je venku",

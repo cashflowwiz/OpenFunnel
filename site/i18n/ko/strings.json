@@ -211,6 +211,7 @@
   "Security, explained": "알기 쉬운 보안 설명",
   "A page about [the six levels of security](https://openfunnel.org/features/security) that protect a site, and answers to the most common questions at the bottom of the home page.": "사이트를 지키는 [6단계 보안](https://openfunnel.org/features/security)을 설명하는 페이지를 만들고, 메인 페이지 아래쪽에 자주 묻는 질문과 답을 올렸습니다.",
   "The login page now answers the same thing for every address, however many codes are tried. After five wrong codes, it used to give away that an address had an account.": "이제 로그인 페이지는 코드를 몇 번 입력해 보든 모든 이메일 주소에 똑같이 답합니다. 전에는 코드를 다섯 번 틀리면 그 이메일 주소로 가입한 계정이 있다는 사실이 드러났습니다.",
+  "The screens of the software can now be seen in eighteen designs. OpenFunnel comes with the first one, and the code is yours to restyle.": "이제 프로그램 화면을 열여덟 가지 디자인으로 볼 수 있습니다. OpenFunnel에는 첫 번째 디자인이 들어 있고, 코드에서 마음대로 바꿀 수 있습니다.",
   "The whole site in twenty languages.": "사이트 전체를 20개 언어로 볼 수 있습니다.",
   "Videos in dark mode": "다크 모드에서 보는 영상",
   "No more white bars around a video wider than 16:9.": "16:9보다 넓은 영상 둘레에 더 이상 흰 띠가 생기지 않습니다.",

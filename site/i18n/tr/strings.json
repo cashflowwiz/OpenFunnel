@@ -210,6 +210,7 @@
   "Security, explained": "Sade bir dille güvenlik",
   "A page about [the six levels of security](https://openfunnel.org/features/security) that protect a site, and answers to the most common questions at the bottom of the home page.": "Bir siteyi koruyan [altı güvenlik katmanını](https://openfunnel.org/features/security) anlatan bir sayfa, ana sayfanın altında da en sık sorulan soruların yanıtları.",
   "The login page now answers the same thing for every address, however many codes are tried. After five wrong codes, it used to give away that an address had an account.": "Giriş sayfası artık her adrese aynı yanıtı veriyor, kaç kod denenirse denensin. Eskiden beş yanlış koddan sonra, o adresin bir hesabı olduğu anlaşılıyordu.",
+  "The screens of the software can now be seen in eighteen designs. OpenFunnel comes with the first one, and the code is yours to restyle.": "Yazılımın ekranları artık on sekiz tasarımla görülebiliyor. OpenFunnel ilk tasarımla gelir; kodda görünümü dilediğiniz gibi değiştirebilirsiniz.",
   "Videos in dark mode": "Koyu temada videolar",
   "No more white bars around a video wider than 16:9.": "16:9'dan geniş videoların çevresinde artık beyaz şerit yok.",
   "OpenFunnel is out": "OpenFunnel yayında",

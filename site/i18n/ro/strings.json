@@ -210,6 +210,7 @@
   "Security, explained": "Securitatea, pe înțelesul tuturor",
   "A page about [the six levels of security](https://openfunnel.org/features/security) that protect a site, and answers to the most common questions at the bottom of the home page.": "O pagină despre [cele șase niveluri de securitate](https://openfunnel.org/features/security) care protejează un site, plus răspunsurile la cele mai frecvente întrebări, în partea de jos a paginii principale.",
   "The login page now answers the same thing for every address, however many codes are tried. After five wrong codes, it used to give away that an address had an account.": "Pagina de conectare răspunde acum la fel pentru orice adresă, oricâte coduri s-ar încerca. Înainte, după cinci coduri greșite, lăsa să se vadă că o adresă are cont.",
+  "The screens of the software can now be seen in eighteen designs. OpenFunnel comes with the first one, and the code is yours to restyle.": "Ecranele programului se văd acum în optsprezece stiluri. OpenFunnel vine cu primul, iar în cod îl poți schimba cum vrei.",
   "Videos in dark mode": "Videoclipuri în modul întunecat",
   "No more white bars around a video wider than 16:9.": "Fără benzi albe în jurul unui videoclip mai lat de 16:9.",
   "OpenFunnel is out": "OpenFunnel s-a lansat",

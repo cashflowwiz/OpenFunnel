@@ -175,6 +175,7 @@
   "Security, explained": "セキュリティをわかりやすく解説",
   "A page about [the six levels of security](https://openfunnel.org/features/security) that protect a site, and answers to the most common questions at the bottom of the home page.": "サイトを守る[6層のセキュリティ](https://openfunnel.org/features/security)のページを追加しました。トップページの一番下では、よくある質問に答えています。",
   "The login page now answers the same thing for every address, however many codes are tried. After five wrong codes, it used to give away that an address had an account.": "ログインページでは、どのアドレスでも、コードを何回試しても、同じメッセージが表示されるようになりました。これまでは、5回間違えると、そのアドレスにアカウントがあることがわかってしまいました。",
+  "The screens of the software can now be seen in eighteen designs. OpenFunnel comes with the first one, and the code is yours to restyle.": "ソフトの画面を18種類のデザインで見られるようになりました。OpenFunnelに付いてくるのは最初のデザインで、コードを変えれば見た目は自由に作り変えられます。",
   "Launch from your browser": "ブラウザだけでサイトを開設できるようになりました",
   "[The launch page](https://openfunnel.org/launch) puts your own site online: type a name, allow access to your ExtraOrbital account, and it's ready in about a minute. No terminal, nothing to install.": "[開設ページ](https://openfunnel.org/launch)から、自分のサイトを公開できます。名前を入力し、ExtraOrbitalアカウントへのアクセスを許可すれば、約1分で完成です。コマンド操作もインストールも不要です。",
   "The same page updates your site later. Your content, your members and your settings stay.": "あとからサイトを更新するときも、同じページを使います。コンテンツ、会員、設定はそのまま残ります。",

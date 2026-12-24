@@ -210,6 +210,7 @@
   "Security, explained": "把安全讲明白",
   "A page about [the six levels of security](https://openfunnel.org/features/security) that protect a site, and answers to the most common questions at the bottom of the home page.": "新增了一个页面，介绍网站的[六层安全防护](https://openfunnel.org/features/security)。首页底部也有了常见问题的解答。",
   "The login page now answers the same thing for every address, however many codes are tried. After five wrong codes, it used to give away that an address had an account.": "现在，不管试多少次验证码，登录页对每个邮箱的回应都一样。以前输错五次之后，就能看出这个邮箱有账户。",
+  "The screens of the software can now be seen in eighteen designs. OpenFunnel comes with the first one, and the code is yours to restyle.": "现在可以用十八种设计查看软件的界面。OpenFunnel 自带第一种，你也可以在代码里随意改成自己的样子。",
   "Videos in dark mode": "深色模式下的视频",
   "No more white bars around a video wider than 16:9.": "比 16:9 更宽的视频，四周不再有白边。",
   "OpenFunnel is out": "OpenFunnel 发布了",

@@ -271,6 +271,7 @@
   "Security, explained": "La sécurité, expliquée",
   "A page about [the six levels of security](https://openfunnel.org/features/security) that protect a site, and answers to the most common questions at the bottom of the home page.": "Une page sur [les six niveaux de sécurité](https://openfunnel.org/features/security) qui protègent un site, et les réponses aux questions les plus courantes en bas de la page d'accueil.",
   "The login page now answers the same thing for every address, however many codes are tried. After five wrong codes, it used to give away that an address had an account.": "La page de connexion répond maintenant la même chose à toutes les adresses, quel que soit le nombre de codes essayés. Avant, après cinq codes faux, elle laissait deviner qu'une adresse avait un compte.",
+  "The screens of the software can now be seen in eighteen designs. OpenFunnel comes with the first one, and the code is yours to restyle.": "Les écrans du logiciel s'affichent maintenant dans dix-huit designs. OpenFunnel est livré avec le premier, et le code est à vous pour en changer.",
   "Security": "Sécurité",
   "No card number on your site, no password to steal, encrypted keys, and a database that's yours alone.": "Aucun numéro de carte sur votre site, aucun mot de passe à voler, des clés chiffrées et une base de données à vous seul.",
   "Coming soon": "Bientôt",

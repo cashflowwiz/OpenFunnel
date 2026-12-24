@@ -210,6 +210,7 @@
   "Security, explained": "Sicherheit, einfach erklärt",
   "A page about [the six levels of security](https://openfunnel.org/features/security) that protect a site, and answers to the most common questions at the bottom of the home page.": "Eine Seite über [die sechs Sicherheitsebenen](https://openfunnel.org/features/security), die eine Website schützen, und unten auf der Startseite Antworten auf die häufigsten Fragen.",
   "The login page now answers the same thing for every address, however many codes are tried. After five wrong codes, it used to give away that an address had an account.": "Die Login-Seite antwortet jetzt bei jeder Adresse gleich, egal wie viele Codes jemand ausprobiert. Vorher verriet sie nach fünf falschen Codes, dass es zu einer Adresse ein Konto gibt.",
+  "The screens of the software can now be seen in eighteen designs. OpenFunnel comes with the first one, and the code is yours to restyle.": "Die Ansichten der Software gibt es jetzt in achtzehn Designs. OpenFunnel kommt mit dem ersten, und im Code kannst du alles umgestalten.",
   "Videos in dark mode": "Videos im Dark Mode",
   "No more white bars around a video wider than 16:9.": "Keine weißen Balken mehr um Videos, die breiter als 16:9 sind.",
   "OpenFunnel is out": "OpenFunnel ist da",

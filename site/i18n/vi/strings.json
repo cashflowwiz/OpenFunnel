@@ -210,6 +210,7 @@
   "Security, explained": "Giải thích dễ hiểu về bảo mật",
   "A page about [the six levels of security](https://openfunnel.org/features/security) that protect a site, and answers to the most common questions at the bottom of the home page.": "Một trang về [sáu lớp bảo mật](https://openfunnel.org/features/security) bảo vệ website, và phần trả lời những câu hỏi thường gặp nhất ở cuối trang chủ.",
   "The login page now answers the same thing for every address, however many codes are tried. After five wrong codes, it used to give away that an address had an account.": "Trang đăng nhập nay trả lời giống nhau với mọi địa chỉ, dù có thử bao nhiêu mã. Trước đây, sau năm lần nhập sai mã, trang để lộ rằng địa chỉ đó có tài khoản.",
+  "The screens of the software can now be seen in eighteen designs. OpenFunnel comes with the first one, and the code is yours to restyle.": "Giờ đây có thể xem các màn hình của phần mềm trong mười tám thiết kế. OpenFunnel đi kèm thiết kế đầu tiên, và bạn có thể sửa mã nguồn để đổi giao diện theo ý mình.",
   "Videos in dark mode": "Video ở chế độ tối",
   "No more white bars around a video wider than 16:9.": "Không còn dải trắng quanh video rộng hơn 16:9.",
   "OpenFunnel is out": "OpenFunnel ra mắt",
