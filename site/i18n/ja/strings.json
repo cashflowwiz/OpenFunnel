@@ -352,5 +352,9 @@
   "If you've lost one before, find that customer in *Sales*, then *Subscriptions*, and end what's still running.": "以前に認められたことがあるなら、*Sales*の*Subscriptions*でそのお客様を探し、まだ続いているものを終了してください。",
   "While a dispute is open, the order now says that access is closed and that the subscription still runs.": "チャージバックの結果が出るまで、注文には、アクセス権が停止中でサブスクは継続中であることが表示されるようになりました。",
   "The box where you delete a course now tells you to end its subscriptions first.": "講座を削除する欄に、先にサブスクを終了するよう案内が表示されるようになりました。",
-  "Removing a product that opens every course, or the access an invitation link gave, now asks you first and says who loses it.": "すべての講座を開く商品や、招待リンクで渡したアクセス権を取り消すとき、先に確認が表示され、誰がアクセスできなくなるかがわかるようになりました。"
+  "Removing a product that opens every course, or the access an invitation link gave, now asks you first and says who loses it.": "すべての講座を開く商品や、招待リンクで渡したアクセス権を取り消すとき、先に確認が表示され、誰がアクセスできなくなるかがわかるようになりました。",
+  "Offers made after an order come over from systeme.io": "注文直後のオファーもsysteme.ioから引き継げます",
+  "The page of an offer made right after an order now comes over. Before, the order form came over in its place. If you've imported one, delete the funnel in OpenFunnel and import again.": "注文の直後に見せるオファーのページも移されるようになりました。以前は、その場所に注文フォームが入っていました。すでに取り込んでいる場合は、OpenFunnelでそのファネルを削除して、もう一度取り込んでください。",
+  "What a pop-up showed now comes over once, where its first button was. The other buttons lead to it.": "ポップアップの中身は、最初のボタンがあった場所に一度だけ入るようになりました。ほかのボタンを押すと、そこへ移動します。",
+  "Pictures in a gallery stay side by side, the words written above a question become its label, and sections keep the background color people see.": "ギャラリーの画像は横に並んだままになり、質問の上に書かれた言葉はその項目名になり、セクションは見えていたとおりの背景色を保ちます。"
 }

@@ -352,5 +352,9 @@
   "If you've lost one before, find that customer in *Sales*, then *Subscriptions*, and end what's still running.": "如果你以前输过，请在 *Sales* 的 *Subscriptions* 里找到那位客户，把还在扣款的订阅终止掉。",
   "While a dispute is open, the order now says that access is closed and that the subscription still runs.": "争议还没有结果时，订单里现在会写明权限已关闭、订阅仍在继续。",
   "The box where you delete a course now tells you to end its subscriptions first.": "删除课程的地方，现在会提醒你先终止它的订阅。",
-  "Removing a product that opens every course, or the access an invitation link gave, now asks you first and says who loses it.": "移除能打开全部课程的产品，或收回邀请链接给出的权限时，现在会先请你确认，并说明谁会失去权限。"
+  "Removing a product that opens every course, or the access an invitation link gave, now asks you first and says who loses it.": "移除能打开全部课程的产品，或收回邀请链接给出的权限时，现在会先请你确认，并说明谁会失去权限。",
+  "Offers made after an order come over from systeme.io": "下单后的优惠页也能从 systeme.io 搬过来",
+  "The page of an offer made right after an order now comes over. Before, the order form came over in its place. If you've imported one, delete the funnel in OpenFunnel and import again.": "客户刚下单后看到的优惠页，现在也会搬过来。以前，搬到它位置上的是下单表单。如果你已经导入过，请在 OpenFunnel 里删除那个漏斗，再重新导入。",
+  "What a pop-up showed now comes over once, where its first button was. The other buttons lead to it.": "弹窗里的内容现在只搬过来一次，放在它第一个按钮的位置。其他按钮会跳到那里。",
+  "Pictures in a gallery stay side by side, the words written above a question become its label, and sections keep the background color people see.": "图库里的图片仍然并排显示，写在问题上方的文字会成为它的名称，各个区块保留访客看到的背景颜色。"
 }

@@ -352,5 +352,9 @@
   "If you've lost one before, find that customer in *Sales*, then *Subscriptions*, and end what's still running.": "Pokud jste už nějaký spor prohráli, najděte toho zákazníka v *Sales*, pak *Subscriptions*, a ukončete, co ještě běží.",
   "While a dispute is open, the order now says that access is closed and that the subscription still runs.": "Dokud spor trvá, objednávka teď ukazuje, že přístup je zavřený a předplatné běží dál.",
   "The box where you delete a course now tells you to end its subscriptions first.": "Tam, kde mažete kurz, teď stojí, že máte nejdřív ukončit jeho předplatná.",
-  "Removing a product that opens every course, or the access an invitation link gave, now asks you first and says who loses it.": "Když odeberete produkt, který otevírá všechny kurzy, nebo přístup z odkazu s pozvánkou, stránka se teď nejdřív zeptá a řekne, kdo o něj přijde."
+  "Removing a product that opens every course, or the access an invitation link gave, now asks you first and says who loses it.": "Když odeberete produkt, který otevírá všechny kurzy, nebo přístup z odkazu s pozvánkou, stránka se teď nejdřív zeptá a řekne, kdo o něj přijde.",
+  "Offers made after an order come over from systeme.io": "Nabídky po objednávce se přenesou ze systeme.io",
+  "The page of an offer made right after an order now comes over. Before, the order form came over in its place. If you've imported one, delete the funnel in OpenFunnel and import again.": "Stránka nabídky hned po objednávce se teď přenese také. Dřív se na jejím místě objevil objednávkový formulář. Pokud jste už takovou importovali, smažte trychtýř v OpenFunnel a spusťte import znovu.",
+  "What a pop-up showed now comes over once, where its first button was. The other buttons lead to it.": "Obsah vyskakovacího okna se teď přenese jednou, na místo jeho prvního tlačítka. Ostatní tlačítka na něj vedou.",
+  "Pictures in a gallery stay side by side, the words written above a question become its label, and sections keep the background color people see.": "Obrázky v galerii zůstávají vedle sebe, slova napsaná nad otázkou se stanou jejím popiskem a sekce si nechají barvu pozadí, kterou lidé vidí."
 }

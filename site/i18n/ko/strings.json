@@ -352,5 +352,9 @@
   "If you've lost one before, find that customer in *Sales*, then *Subscriptions*, and end what's still running.": "전에 분쟁에서 진 적이 있다면 *Sales*의 *Subscriptions*에서 그 고객을 찾아 아직 진행 중인 구독을 종료하세요.",
   "While a dispute is open, the order now says that access is closed and that the subscription still runs.": "분쟁이 끝나기 전까지, 이제 주문에 이용 권한은 닫혀 있고 구독은 진행 중이라고 표시됩니다.",
   "The box where you delete a course now tells you to end its subscriptions first.": "강의를 삭제하는 곳에서 이제 그 강의의 구독부터 종료하라고 알려 줍니다.",
-  "Removing a product that opens every course, or the access an invitation link gave, now asks you first and says who loses it.": "모든 강의를 여는 상품이나 초대 링크로 준 이용 권한을 없앨 때, 이제 먼저 확인을 묻고 누가 권한을 잃는지 알려 줍니다."
+  "Removing a product that opens every course, or the access an invitation link gave, now asks you first and says who loses it.": "모든 강의를 여는 상품이나 초대 링크로 준 이용 권한을 없앨 때, 이제 먼저 확인을 묻고 누가 권한을 잃는지 알려 줍니다.",
+  "Offers made after an order come over from systeme.io": "주문 직후에 보여 주는 제안도 systeme.io에서 넘어옵니다",
+  "The page of an offer made right after an order now comes over. Before, the order form came over in its place. If you've imported one, delete the funnel in OpenFunnel and import again.": "주문 직후에 보여 주는 제안 페이지도 이제 넘어옵니다. 전에는 그 자리에 주문서가 들어갔습니다. 이미 가져왔다면 OpenFunnel에서 그 퍼널을 삭제하고 다시 가져오세요.",
+  "What a pop-up showed now comes over once, where its first button was. The other buttons lead to it.": "팝업에 있던 내용은 이제 첫 번째 버튼이 있던 자리에 한 번만 넘어옵니다. 다른 버튼을 누르면 그곳으로 이동합니다.",
+  "Pictures in a gallery stay side by side, the words written above a question become its label, and sections keep the background color people see.": "갤러리 이미지는 나란히 놓인 그대로이고, 질문 위에 쓴 글은 그 질문의 제목이 되며, 섹션은 사람들이 보는 배경색을 그대로 유지합니다."
 }
