@@ -356,5 +356,13 @@
   "Offers made after an order come over from systeme.io": "주문 직후에 보여 주는 제안도 systeme.io에서 넘어옵니다",
   "The page of an offer made right after an order now comes over. Before, the order form came over in its place. If you've imported one, delete the funnel in OpenFunnel and import again.": "주문 직후에 보여 주는 제안 페이지도 이제 넘어옵니다. 전에는 그 자리에 주문서가 들어갔습니다. 이미 가져왔다면 OpenFunnel에서 그 퍼널을 삭제하고 다시 가져오세요.",
   "What a pop-up showed now comes over once, where its first button was. The other buttons lead to it.": "팝업에 있던 내용은 이제 첫 번째 버튼이 있던 자리에 한 번만 넘어옵니다. 다른 버튼을 누르면 그곳으로 이동합니다.",
-  "Pictures in a gallery stay side by side, the words written above a question become its label, and sections keep the background color people see.": "갤러리 이미지는 나란히 놓인 그대로이고, 질문 위에 쓴 글은 그 질문의 제목이 되며, 섹션은 사람들이 보는 배경색을 그대로 유지합니다."
+  "Pictures in a gallery stay side by side, the words written above a question become its label, and sections keep the background color people see.": "갤러리 이미지는 나란히 놓인 그대로이고, 질문 위에 쓴 글은 그 질문의 제목이 되며, 섹션은 사람들이 보는 배경색을 그대로 유지합니다.",
+  "Phone numbers are read the way each country writes them": "전화번호를 나라마다 쓰는 방식 그대로 읽습니다",
+  "In 24 countries, like Ivory Coast, Benin, Russia and the Dominican Republic, a number typed on your forms the way people write it there was saved wrong, and texts couldn't reach the person. It's now right in every country.": "코트디부아르, 베냉, 러시아, 도미니카 공화국 등 24개국에서는 그곳에서 쓰는 방식대로 양식에 입력한 번호가 잘못 저장되어 문자가 본인에게 가지 않았습니다. 이제 모든 나라에서 제대로 저장됩니다.",
+  "If you have contacts there, check the numbers they gave before today.": "그 나라에 연락처가 있다면 오늘 이전에 남긴 번호를 확인하세요.",
+  "Imports now understand numbers without their \"+\", like 33612345678, the way systeme.io keeps them.": "이제 가져오기가 33612345678처럼 \"+\"가 없는 번호도 이해합니다. systeme.io는 번호를 이렇게 보관합니다.",
+  "The systeme.io import understands more of your account": "systeme.io 가져오기가 계정을 더 많이 이해합니다",
+  "A rule that gives access to a community now comes over.": "커뮤니티 이용 권한을 주는 규칙도 이제 넘어옵니다.",
+  "The report names the lessons, courses, funnels and rules you had turned off there.": "보고서에 그곳에서 꺼 두었던 수업, 강의, 퍼널, 규칙의 이름이 나옵니다.",
+  "When systeme.io describes someone's access to a course in a way OpenFunnel doesn't know, the whole course no longer opens, and the report names the person.": "systeme.io가 어떤 사람의 강의 이용 권한을 OpenFunnel이 모르는 방식으로 알려 주면, 이제 강의 전체가 열리지 않고 보고서에 그 사람이 나옵니다."
 }

@@ -356,5 +356,13 @@
   "Offers made after an order come over from systeme.io": "العروض التي تظهر بعد الطلب تنتقل من systeme.io",
   "The page of an offer made right after an order now comes over. Before, the order form came over in its place. If you've imported one, delete the funnel in OpenFunnel and import again.": "صفحة العرض الذي يظهر بعد الطلب مباشرةً تُنقل الآن أيضًا. كان نموذج الطلب يأتي في مكانها من قبل. إن كنت قد استوردت واحدة، فاحذف قمع المبيعات في OpenFunnel ثم أعد الاستيراد.",
   "What a pop-up showed now comes over once, where its first button was. The other buttons lead to it.": "ما كانت تعرضه النافذة المنبثقة يُنقل الآن مرة واحدة، في مكان زرّها الأول. وتقود الأزرار الأخرى إليه.",
-  "Pictures in a gallery stay side by side, the words written above a question become its label, and sections keep the background color people see.": "صور المعرض تبقى جنبًا إلى جنب، والكلمات المكتوبة فوق سؤال تصبح تسميته، وتحتفظ الأقسام بلون الخلفية الذي يراه الناس."
+  "Pictures in a gallery stay side by side, the words written above a question become its label, and sections keep the background color people see.": "صور المعرض تبقى جنبًا إلى جنب، والكلمات المكتوبة فوق سؤال تصبح تسميته، وتحتفظ الأقسام بلون الخلفية الذي يراه الناس.",
+  "Phone numbers are read the way each country writes them": "أرقام الهاتف تُقرأ كما يكتبها كل بلد",
+  "In 24 countries, like Ivory Coast, Benin, Russia and the Dominican Republic, a number typed on your forms the way people write it there was saved wrong, and texts couldn't reach the person. It's now right in every country.": "في 24 بلدًا، مثل ساحل العاج وبنين وروسيا وجمهورية الدومينيكان، كان الرقم المكتوب في نماذجك بالطريقة المتّبعة هناك يُحفظ خطأً، فلا تصل الرسائل النصية إلى صاحبه. أما الآن فيُحفظ صحيحًا في كل البلدان.",
+  "If you have contacts there, check the numbers they gave before today.": "إن كانت لديك جهات اتصال هناك، فراجع الأرقام التي أعطتها قبل اليوم.",
+  "Imports now understand numbers without their \"+\", like 33612345678, the way systeme.io keeps them.": "يفهم الاستيراد الآن الأرقام التي ينقصها \"+\"، مثل 33612345678، كما يحتفظ بها systeme.io.",
+  "The systeme.io import understands more of your account": "الاستيراد من systeme.io يفهم حسابك أكثر",
+  "A rule that gives access to a community now comes over.": "القاعدة التي تمنح الوصول إلى مجتمع تنتقل الآن.",
+  "The report names the lessons, courses, funnels and rules you had turned off there.": "يذكر التقرير الدروس والدورات وأقماع المبيعات والقواعد التي كنت قد أوقفتها هناك.",
+  "When systeme.io describes someone's access to a course in a way OpenFunnel doesn't know, the whole course no longer opens, and the report names the person.": "عندما يصف systeme.io وصول شخص إلى دورة بطريقة لا يعرفها OpenFunnel، لم تعد الدورة كلها تُفتح، ويذكر التقرير هذا الشخص."
 }

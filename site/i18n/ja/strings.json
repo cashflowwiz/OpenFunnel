@@ -356,5 +356,13 @@
   "Offers made after an order come over from systeme.io": "注文直後のオファーもsysteme.ioから引き継げます",
   "The page of an offer made right after an order now comes over. Before, the order form came over in its place. If you've imported one, delete the funnel in OpenFunnel and import again.": "注文の直後に見せるオファーのページも移されるようになりました。以前は、その場所に注文フォームが入っていました。すでに取り込んでいる場合は、OpenFunnelでそのファネルを削除して、もう一度取り込んでください。",
   "What a pop-up showed now comes over once, where its first button was. The other buttons lead to it.": "ポップアップの中身は、最初のボタンがあった場所に一度だけ入るようになりました。ほかのボタンを押すと、そこへ移動します。",
-  "Pictures in a gallery stay side by side, the words written above a question become its label, and sections keep the background color people see.": "ギャラリーの画像は横に並んだままになり、質問の上に書かれた言葉はその項目名になり、セクションは見えていたとおりの背景色を保ちます。"
+  "Pictures in a gallery stay side by side, the words written above a question become its label, and sections keep the background color people see.": "ギャラリーの画像は横に並んだままになり、質問の上に書かれた言葉はその項目名になり、セクションは見えていたとおりの背景色を保ちます。",
+  "Phone numbers are read the way each country writes them": "電話番号を、それぞれの国の書き方どおりに読み取ります",
+  "In 24 countries, like Ivory Coast, Benin, Russia and the Dominican Republic, a number typed on your forms the way people write it there was saved wrong, and texts couldn't reach the person. It's now right in every country.": "コートジボワール、ベナン、ロシア、ドミニカ共和国など24か国では、その国の書き方でフォームに入力された番号が間違って保存され、SMSが本人に届きませんでした。今はどの国でも正しく保存されます。",
+  "If you have contacts there, check the numbers they gave before today.": "これらの国にコンタクトがいる場合は、今日より前に入力された番号を確認してください。",
+  "Imports now understand numbers without their \"+\", like 33612345678, the way systeme.io keeps them.": "33612345678のように\"+\"のない番号も、インポートで読み取れるようになりました。systeme.ioはこの形で番号を保存しています。",
+  "The systeme.io import understands more of your account": "systeme.ioのインポートが、アカウントの内容をより多く読み取れるようになりました",
+  "A rule that gives access to a community now comes over.": "コミュニティへのアクセスを与えるルールも移されるようになりました。",
+  "The report names the lessons, courses, funnels and rules you had turned off there.": "レポートには、systeme.ioでオフにしていたレッスン、講座、ファネル、ルールの名前が載ります。",
+  "When systeme.io describes someone's access to a course in a way OpenFunnel doesn't know, the whole course no longer opens, and the report names the person.": "systeme.ioで、ある人の講座へのアクセスがOpenFunnelの知らない形で書かれているときは、講座全体が開かなくなり、レポートにその人が載ります。"
 }

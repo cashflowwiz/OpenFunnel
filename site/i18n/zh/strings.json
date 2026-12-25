@@ -356,5 +356,13 @@
   "Offers made after an order come over from systeme.io": "下单后的优惠页也能从 systeme.io 搬过来",
   "The page of an offer made right after an order now comes over. Before, the order form came over in its place. If you've imported one, delete the funnel in OpenFunnel and import again.": "客户刚下单后看到的优惠页，现在也会搬过来。以前，搬到它位置上的是下单表单。如果你已经导入过，请在 OpenFunnel 里删除那个漏斗，再重新导入。",
   "What a pop-up showed now comes over once, where its first button was. The other buttons lead to it.": "弹窗里的内容现在只搬过来一次，放在它第一个按钮的位置。其他按钮会跳到那里。",
-  "Pictures in a gallery stay side by side, the words written above a question become its label, and sections keep the background color people see.": "图库里的图片仍然并排显示，写在问题上方的文字会成为它的名称，各个区块保留访客看到的背景颜色。"
+  "Pictures in a gallery stay side by side, the words written above a question become its label, and sections keep the background color people see.": "图库里的图片仍然并排显示，写在问题上方的文字会成为它的名称，各个区块保留访客看到的背景颜色。",
+  "Phone numbers are read the way each country writes them": "按各国的写法来读电话号码",
+  "In 24 countries, like Ivory Coast, Benin, Russia and the Dominican Republic, a number typed on your forms the way people write it there was saved wrong, and texts couldn't reach the person. It's now right in every country.": "在科特迪瓦、贝宁、俄罗斯、多米尼加共和国等 24 个国家，访客按当地写法在你的表单里填的号码会被存错，短信也就送不到本人。现在所有国家的号码都能正确保存。",
+  "If you have contacts there, check the numbers they gave before today.": "如果你有这些国家的联系人，请检查他们在今天之前留下的号码。",
+  "Imports now understand numbers without their \"+\", like 33612345678, the way systeme.io keeps them.": "导入时现在也能看懂没有\"+\"的号码，例如 33612345678，systeme.io 就是这样保存的。",
+  "The systeme.io import understands more of your account": "从 systeme.io 导入时，能看懂你账户里更多的内容",
+  "A rule that gives access to a community now comes over.": "让人进入社群的规则，现在也会搬过来。",
+  "The report names the lessons, courses, funnels and rules you had turned off there.": "报告会列出你在那边关闭的课时、课程、漏斗和规则。",
+  "When systeme.io describes someone's access to a course in a way OpenFunnel doesn't know, the whole course no longer opens, and the report names the person.": "如果 systeme.io 用 OpenFunnel 不认识的方式描述某人的课程权限，整门课程不再打开，报告也会列出这个人。"
 }

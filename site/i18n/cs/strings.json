@@ -356,5 +356,13 @@
   "Offers made after an order come over from systeme.io": "Nabídky po objednávce se přenesou ze systeme.io",
   "The page of an offer made right after an order now comes over. Before, the order form came over in its place. If you've imported one, delete the funnel in OpenFunnel and import again.": "Stránka nabídky hned po objednávce se teď přenese také. Dřív se na jejím místě objevil objednávkový formulář. Pokud jste už takovou importovali, smažte trychtýř v OpenFunnel a spusťte import znovu.",
   "What a pop-up showed now comes over once, where its first button was. The other buttons lead to it.": "Obsah vyskakovacího okna se teď přenese jednou, na místo jeho prvního tlačítka. Ostatní tlačítka na něj vedou.",
-  "Pictures in a gallery stay side by side, the words written above a question become its label, and sections keep the background color people see.": "Obrázky v galerii zůstávají vedle sebe, slova napsaná nad otázkou se stanou jejím popiskem a sekce si nechají barvu pozadí, kterou lidé vidí."
+  "Pictures in a gallery stay side by side, the words written above a question become its label, and sections keep the background color people see.": "Obrázky v galerii zůstávají vedle sebe, slova napsaná nad otázkou se stanou jejím popiskem a sekce si nechají barvu pozadí, kterou lidé vidí.",
+  "Phone numbers are read the way each country writes them": "Telefonní čísla se čtou tak, jak je píše každá země",
+  "In 24 countries, like Ivory Coast, Benin, Russia and the Dominican Republic, a number typed on your forms the way people write it there was saved wrong, and texts couldn't reach the person. It's now right in every country.": "Ve 24 zemích, například v Pobřeží slonoviny, Beninu, Rusku a Dominikánské republice, se číslo zadané ve vašich formulářích tak, jak se tam píše, uložilo špatně a SMS k člověku nedorazily. Teď je správně v každé zemi.",
+  "If you have contacts there, check the numbers they gave before today.": "Pokud tam máte kontakty, zkontrolujte čísla, která zadaly před dneškem.",
+  "Imports now understand numbers without their \"+\", like 33612345678, the way systeme.io keeps them.": "Importy teď rozumějí i číslům bez \"+\", jako 33612345678, tak jak je uchovává systeme.io.",
+  "The systeme.io import understands more of your account": "Import ze systeme.io rozumí vašemu účtu lépe",
+  "A rule that gives access to a community now comes over.": "Pravidlo, které dává přístup do komunity, se teď přenese.",
+  "The report names the lessons, courses, funnels and rules you had turned off there.": "Souhrn jmenuje lekce, kurzy, trychtýře a pravidla, které jste tam měli vypnuté.",
+  "When systeme.io describes someone's access to a course in a way OpenFunnel doesn't know, the whole course no longer opens, and the report names the person.": "Když systeme.io popíše něčí přístup ke kurzu způsobem, který OpenFunnel nezná, neotevře se už celý kurz a souhrn toho člověka jmenuje."
 }
