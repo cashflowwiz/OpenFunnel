@@ -319,6 +319,7 @@ What is there, and what is not yet: **done**, **partly** or **to do**.
 - Drag-and-drop editor, drafts, version history, phone preview, duplicate a funnel: *Done.*
 - Ready-made funnels for a free guide and for a sale: *Done.* More page templates: *To do.*
 - A/B tests between two versions of a page: *To do.*
+- An image shown when a page is shared, surveys, audio players: *To do.*
 - Evergreen webinars: *To do.*
 - A blog: *To do.*
 - A different domain for each funnel: *To do; the whole app answers on one address.*
@@ -711,6 +712,7 @@ Ce qui est là, et ce qui n'y est pas encore : **fait**, **en partie** ou **à f
 - Éditeur en glisser-déposer, brouillons, historique, aperçu téléphone, tunnel à dupliquer : *Fait.*
 - Tunnels tout prêts pour un guide gratuit et pour une vente : *Fait.* D'autres modèles de pages : *À faire.*
 - Tests A/B entre deux versions d'une page : *À faire.*
+- Une image affichée quand une page est partagée, des sondages, des lecteurs audio : *À faire.*
 - Webinaires en continu : *À faire.*
 - Un blog : *À faire.*
 - Un domaine différent pour chaque tunnel : *À faire ; toute l'application répond à une seule adresse.*

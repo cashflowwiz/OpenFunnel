@@ -4,7 +4,7 @@ order: 1
 title: Open source landing page builder, free | OpenFunnel
 h1: A landing page builder you own.
 description: A free, open source landing page builder you host yourself. Drag blocks, publish at your own address, keep every version. No limit on pages or visitors.
-updated: 2026-12-24
+updated: 2026-12-25
 image: editeur.webp
 alt: The OpenFunnel page editor, with a sales page open
 ---
@@ -42,7 +42,7 @@ Drag blocks onto a page, publish it at your own address, and change it whenever 
 
 ## Found on Google only if you want it
 
-A page stays hidden from search engines until you open it. When you do, you write its title and description for Google yourself. That way a checkout or a thank-you page never shows up in a search by accident.
+A page stays hidden from search engines until you open it. When you do, you write its title and description for Google yourself. That way a checkout or a thank-you page never shows up in a search by accident. Pages brought over from systeme.io keep the setting they had there, except upsells, downsells and thank-you pages, which stay hidden.
 
 ## What it doesn't do yet
 

@@ -1,5 +1,5 @@
 ---
-source: 11da50f607
+source: 890aec1cf5
 title: Phần mềm thay thế systeme.io miễn phí, mã nguồn mở | OpenFunnel
 h1: So sánh OpenFunnel và systeme.io
 description: OpenFunnel và systeme.io đặt cạnh nhau: gói miễn phí dừng ở đâu, chi phí thật theo số liên hệ, và cách chuyển cả tài khoản của bạn sang.
@@ -122,13 +122,13 @@ Khóa học và trang chuyển sang ở trạng thái chưa xuất bản, kịch
 | Khóa học | Tên, mô tả, hình ảnh, các chương, tiêu đề bài học, và những học viên có quyền vào cả khóa | Video và phần chữ của từng bài học, những học viên chỉ có quyền vào một phần khóa học, bài trắc nghiệm, bài tập, chứng chỉ, và lời nhắc cho học viên |
 | Cộng đồng | Tên, hình ảnh và thành viên | Chủ đề, bài đăng và bình luận |
 | Sản phẩm | Hình ảnh, số lượng tồn kho, giá, thuê bao, trả góp, dùng thử, mã giảm giá, cùng các khóa học, tag và file đi kèm | Phí vận chuyển, tồn kho của từng kích cỡ hoặc màu, các hình ảnh còn lại, email xác nhận, dòng chữ trên sao kê thẻ và tag mà form đặt hàng gắn cho người mua |
-| Phễu | Mọi bước, trang của từng bước, cùng form đặt hàng và các món mua kèm | Popup, đồng hồ đếm ngược và nút bấm cần kiểm tra lại, mã chèn riêng, ảnh nền, A/B test |
+| Phễu | Mọi bước, trang của từng bước, cùng form đặt hàng và các món mua kèm | Popup, đồng hồ đếm ngược và nút bấm cần kiểm tra lại, mã chèn riêng và pixel quảng cáo, ảnh nền và ảnh khi chia sẻ, khảo sát, trình phát âm thanh, thời hạn, A/B test |
 | Email | Các chiến dịch, kèm thời gian chờ và khung giờ gửi, và những bản tin bạn chưa gửi | Bố cục của các email làm bằng trình soạn thảo trực quan, tên và địa chỉ người gửi, và ngày gửi của những bản tin đã lên lịch |
 | Kịch bản tự động | Các quy tắc có sự kiện kích hoạt và hành động mà OpenFunnel cũng có | Workflow |
 
 OpenFunnel có một cộng đồng, và khóa học nào cũng mở được cộng đồng đó. Vì vậy, mỗi cộng đồng của bạn được chuyển sang dưới dạng một khóa học không có bài học, để thành viên vào được bên trong.
 
-OpenFunnel đọc từng trang ở địa chỉ công khai, nên trang đó phải đang online. Chữ, hình ảnh, video, nút bấm, form và câu hỏi trên trang trở thành các khối của OpenFunnel, đúng thứ tự và đúng số cột, tối đa ba cột cạnh nhau. Hình ảnh giữ nguyên kích thước, mỗi phần giữ nguyên màu nền. Phông chữ, màu chữ và khung thì theo kiểu của OpenFunnel, và mọi nút bấm trên một trang có cùng một màu.
+OpenFunnel đọc từng trang ở địa chỉ công khai, nên trang đó phải đang online. Chữ, hình ảnh, video, nút bấm, form và câu hỏi trên trang trở thành các khối của OpenFunnel, đúng thứ tự và đúng số cột, tối đa ba cột cạnh nhau. Hình ảnh giữ nguyên kích thước, mỗi phần giữ nguyên màu nền. Phông chữ, màu chữ và khung thì theo kiểu của OpenFunnel, và mọi nút bấm trên một trang có cùng một màu. Khi bạn xuất bản một trang, công cụ tìm kiếm có thể hiện trang đó nếu trước đây đã có thể. Trang upsell, downsell và trang cảm ơn vẫn được ẩn.
 
 ### Những gì ở lại bên systeme.io
 

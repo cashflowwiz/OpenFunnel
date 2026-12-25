@@ -1,5 +1,5 @@
 ---
-source: 1b8d16e3f4
+source: 6c172b2922
 slug: landing-page-builder-gratis
 title: Landing page builder gratis dan open source | OpenFunnel
 h1: Landing page builder milik Anda sendiri.
@@ -40,7 +40,7 @@ Buat landing page dengan menyeret blok, terbitkan di alamat Anda sendiri, lalu u
 
 ## Muncul di Google hanya kalau Anda mau
 
-Halaman tersembunyi dari mesin pencari sampai Anda membukanya. Saat itu, Anda sendiri yang menulis judul dan deskripsinya untuk Google. Dengan begitu, halaman checkout atau halaman terima kasih tidak akan muncul di hasil pencarian tanpa sengaja.
+Halaman tersembunyi dari mesin pencari sampai Anda membukanya. Saat itu, Anda sendiri yang menulis judul dan deskripsinya untuk Google. Dengan begitu, halaman checkout atau halaman terima kasih tidak akan muncul di hasil pencarian tanpa sengaja. Halaman yang dipindahkan dari systeme.io mempertahankan pengaturannya di sana, kecuali upsell, downsell, dan halaman terima kasih, yang tetap tersembunyi.
 
 ## Yang belum ada
 

@@ -1,5 +1,5 @@
 ---
-source: 11da50f607
+source: 890aec1cf5
 title: Alternatif systeme.io open source dan gratis | OpenFunnel
 h1: OpenFunnel vs systeme.io
 description: Perbandingan OpenFunnel dan systeme.io: sampai mana paket gratisnya, biaya sebenarnya menurut jumlah kontak, dan cara memindahkan akun Anda ke OpenFunnel.
@@ -122,13 +122,13 @@ Kursus dan halaman masuk dalam keadaan offline, otomatisasi dalam keadaan nonakt
 | Kursus | Judul, deskripsi, gambar, modul, judul materi, dan peserta yang punya akses ke seluruh kursus | Video dan teks setiap materi, peserta yang hanya punya akses ke sebagian kursus, kuis, tugas, sertifikat, dan pengingat untuk peserta |
 | Komunitas | Nama, gambar, dan anggota | Topik, postingan, dan komentar |
 | Produk | Gambar, stok, harga, langganan, cicilan, uji coba, kode kupon, serta kursus, tag, dan file yang menyertainya | Ongkos kirim, stok per ukuran atau warna, gambar lainnya, email konfirmasi, teks di tagihan kartu, dan tag yang diberikan formulir pemesanan kepada pembeli |
-| Funnel | Setiap tahap beserta halamannya, formulir pemesanan, dan produk tambahannya | Pop-up, hitung mundur, dan tombol yang perlu dicek, serta kode kustom, gambar latar, dan A/B testing |
+| Funnel | Setiap tahap beserta halamannya, formulir pemesanan, dan produk tambahannya | Pop-up, hitung mundur, dan tombol yang perlu dicek, kode kustom dan pixel iklan, gambar latar dan gambar saat dibagikan, survei, pemutar audio, batas waktu, serta A/B testing |
 | Email | Kampanye beserta jeda dan jam kirimnya, serta newsletter yang belum Anda kirim | Tata letak email yang dibuat dengan editor visual, nama dan alamat pengirim, serta tanggal newsletter yang sudah dijadwalkan |
 | Otomatisasi | Aturan, dengan pemicu dan aksi yang juga ada di OpenFunnel | Workflow |
 
 OpenFunnel punya satu komunitas, dan kursus apa pun membuka aksesnya. Karena itu, setiap komunitas Anda pindah sebagai kursus tanpa materi, supaya anggotanya bisa masuk.
 
-Setiap halaman dibaca dari alamat publiknya, jadi halaman itu harus online. Teks, gambar, video, tombol, formulir, dan tanya jawabnya menjadi blok OpenFunnel, dengan urutan dan kolom yang sama, paling banyak tiga kolom berdampingan. Ukuran gambar dan warna latar tiap bagian tetap sama. Font, warna teks, dan kotaknya mengikuti gaya OpenFunnel, dan semua tombol di satu halaman memakai satu warna.
+Setiap halaman dibaca dari alamat publiknya, jadi halaman itu harus online. Teks, gambar, video, tombol, formulir, dan tanya jawabnya menjadi blok OpenFunnel, dengan urutan dan kolom yang sama, paling banyak tiga kolom berdampingan. Ukuran gambar dan warna latar tiap bagian tetap sama. Font, warna teks, dan kotaknya mengikuti gaya OpenFunnel, dan semua tombol di satu halaman memakai satu warna. Setelah halaman Anda terbitkan, mesin pencari bisa menampilkannya jika sebelumnya juga bisa. Upsell, downsell, dan halaman terima kasih tetap tersembunyi.
 
 ### Yang tertinggal di systeme.io
 

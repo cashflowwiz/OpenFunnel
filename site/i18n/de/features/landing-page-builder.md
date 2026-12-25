@@ -1,5 +1,5 @@
 ---
-source: 1b8d16e3f4
+source: 6c172b2922
 slug: landingpage-builder
 title: Landingpage-Builder: kostenlos und Open Source | OpenFunnel
 h1: Ein Landingpage-Builder, der dir gehört.
@@ -40,7 +40,7 @@ Zieh Blöcke auf deine Landingpage, veröffentliche sie unter deiner eigenen Adr
 
 ## Bei Google nur, wenn du es willst
 
-Eine Seite bleibt für Suchmaschinen unsichtbar, bis du sie freigibst. Dann schreibst du Titel und Beschreibung für Google selbst. So taucht ein Checkout oder eine Danke-Seite nie aus Versehen in den Suchergebnissen auf.
+Eine Seite bleibt für Suchmaschinen unsichtbar, bis du sie freigibst. Dann schreibst du Titel und Beschreibung für Google selbst. So taucht ein Checkout oder eine Danke-Seite nie aus Versehen in den Suchergebnissen auf. Seiten, die aus systeme.io kommen, behalten die Einstellung von dort. Nur Upsells, Downsells und Danke-Seiten bleiben verborgen.
 
 ## Was noch fehlt
 

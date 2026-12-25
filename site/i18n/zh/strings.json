@@ -369,5 +369,10 @@
   "Each order form now asks only for what its own offers need. Before, one that sells a course could ask for a shipping address, because of a physical product offered after another order form.": "每张下单表单现在只问自己的优惠所需要的内容。以前，如果另一张下单表单之后有实物商品的优惠，卖课程的表单也可能要求填写收货地址。",
   "It no longer says the card will be saved for an offer the buyer won't see.": "它不再说会为买家看不到的优惠保存银行卡。",
   "An offer that's no longer open sends people back to the order form just before it. Before, it was always the funnel's first one.": "已经关闭的优惠会把人带回它前面最近的那张下单表单。以前总是回到漏斗里的第一张。",
-  "The report also says that reminders for unfinished orders and the text on card statements stay there.": "报告还会说明，未完成订单的提醒和银行卡账单上显示的文字会留在那边。"
+  "The report also says that reminders for unfinished orders and the text on card statements stay there.": "报告还会说明，未完成订单的提醒和银行卡账单上显示的文字会留在那边。",
+  "The systeme.io import keeps more of your pages": "从 systeme.io 导入时，页面能保留更多内容",
+  "Pages that search engines could show there can show up here too, once you publish them. Before, they all arrived hidden. For those you've already imported, tick \"Let search engines show this page\" in the step's settings.": "在那边能被搜索引擎显示的页面，发布后在这里也能显示。以前，导入的页面全都是隐藏的。已经导入的页面，请在步骤设置里勾选 \"Let search engines show this page\"。",
+  "Forms that asked people to confirm their email address still do.": "原来要求确认邮箱地址的表单，现在仍然会要求确认。",
+  "The report now says that tracking tags, surveys, audio players, deadlines and the image shown when a page is shared don't come over.": "报告现在会说明，广告像素、问卷、音频播放器、期限，以及分享页面时显示的图片不会搬过来。",
+  "When a page showed a calendar, a form or a map from another site, the report gives its address.": "如果页面上有来自其他网站的日历、表单或地图，报告会给出它的网址。"
 }

@@ -1,5 +1,5 @@
 ---
-source: 11da50f607
+source: 890aec1cf5
 title: Alternativa k systeme.io, open source a zdarma | OpenFunnel
 h1: OpenFunnel vs. systeme.io
 description: Srovnání OpenFunnelu a systeme.io: kde končí bezplatný tarif, kolik co opravdu stojí podle počtu kontaktů a jak si přenést svůj účet.
@@ -122,13 +122,13 @@ Kurzy a stránky se přenesou nezveřejněné, automatizace vypnuté a nikomu ne
 | Kurzy | Název, popis, obrázek, moduly, názvy lekcí a studenti, kteří mají celý kurz | Video a text každé lekce, studenti, kteří mají jen část kurzu, kvízy, úkoly, certifikáty a připomínky studentům |
 | Komunity | Název, obrázek a členové | Témata, příspěvky a komentáře |
 | Produkty | Obrázek, skladové zásoby, ceny, předplatné, splátky, zkušební doba, slevové kódy a také kurzy, štítky a soubory, které k produktu patří | Poplatky za dopravu, zásoby podle velikosti nebo barvy, další obrázky, potvrzovací e-maily, text na výpisu z karty a štítky, které kupujícím dávají objednávkové formuláře |
-| Trychtýře | Každý krok i se stránkou, objednávkovými formuláři a jejich doplňky | Vyskakovací okna, odpočty a tlačítka ke kontrole, vlastní kód, obrázky na pozadí, A/B testy |
+| Trychtýře | Každý krok i se stránkou, objednávkovými formuláři a jejich doplňky | Vyskakovací okna, odpočty a tlačítka ke kontrole, vlastní kód a reklamní pixely, obrázky na pozadí a pro sdílení, ankety, přehrávače zvuku, lhůty, A/B testy |
 | E-maily | Kampaně s prodlevami a hodinami odesílání a newslettery, které jste ještě neodeslali | Rozvržení e-mailů z vizuálního editoru, jméno a adresa odesílatele a datum naplánovaných newsletterů |
 | Automatizace | Pravidla se spouštěči a akcemi, které má i OpenFunnel | Workflow |
 
 OpenFunnel má jednu komunitu a otevře ji kterýkoli kurz. Každá z vašich komunit se proto přenese jako kurz bez lekcí, který její členy pustí dovnitř.
 
-Každá stránka se čte z veřejné adresy, takže musí být online. Z textů, obrázků, videí, tlačítek, formulářů a otázek se stanou bloky OpenFunnelu, ve stejném pořadí a ve stejných sloupcích, nejvýše tři vedle sebe. Obrázky si nechají svou velikost a sekce barvu pozadí. Písma, barvy textu a rámečky se řídí stylem OpenFunnelu a všechna tlačítka na stránce mají jednu barvu.
+Každá stránka se čte z veřejné adresy, takže musí být online. Z textů, obrázků, videí, tlačítek, formulářů a otázek se stanou bloky OpenFunnelu, ve stejném pořadí a ve stejných sloupcích, nejvýše tři vedle sebe. Obrázky si nechají svou velikost a sekce barvu pozadí. Písma, barvy textu a rámečky se řídí stylem OpenFunnelu a všechna tlačítka na stránce mají jednu barvu. Jakmile stránku zveřejníte, vyhledávače ji můžou ukázat, pokud mohly i předtím. Upselly, downselly a děkovací stránky zůstávají skryté.
 
 ### Co zůstane v systeme.io
 

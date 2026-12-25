@@ -1,5 +1,5 @@
 ---
-source: 11da50f607
+source: 890aec1cf5
 title: systeme.io-Alternative: kostenlos und Open Source | OpenFunnel
 h1: OpenFunnel vs. systeme.io
 description: OpenFunnel und systeme.io im Vergleich: wo der kostenlose Tarif endet, was du je nach Kontaktzahl wirklich zahlst und wie du dein Konto mitnimmst.
@@ -122,13 +122,13 @@ Kurse und Seiten kommen offline an, Automationen ausgeschaltet, und niemand beko
 | Kurse | Titel, Beschreibung, Bild, Module, Lektionstitel und die Teilnehmer, die den ganzen Kurs haben | Video und Text jeder Lektion, die Teilnehmer, die nur einen Teil eines Kurses haben, Quizze, Aufgaben, Zertifikate und Erinnerungen an die Teilnehmer |
 | Communitys | Name, Bild und Mitglieder | Themen, Beiträge und Kommentare |
 | Produkte | Bild, Lagerbestand, Preise, Abos, Ratenzahlungen, Testphasen, Rabattcodes und die Kurse, Tags und Dateien, die dazugehören | Versandkosten, der Bestand je Größe oder Farbe, weitere Bilder, Bestätigungsmails, der Text auf der Kartenabrechnung und die Tags, die Bestellformulare den Käufern geben |
-| Funnels | Jeder Schritt mit seiner Seite, samt Bestellformularen und Order Bumps | Pop-ups, Countdowns und Buttons zum Prüfen, eigener Code, Hintergrundbilder und A/B-Tests |
+| Funnels | Jeder Schritt mit seiner Seite, samt Bestellformularen und Order Bumps | Pop-ups, Countdowns und Buttons zum Prüfen, eigener Code und Tracking-Pixel, Hintergrundbilder und Bilder zum Teilen, Umfragen, Audio-Player, Fristen und A/B-Tests |
 | E-Mails | Kampagnen mit ihren Wartezeiten und Versandzeiten, und Newsletter, die du noch nicht verschickt hast | Das Layout von E-Mails aus dem visuellen Editor, Name und Adresse des Absenders und das Datum geplanter Newsletter |
 | Automationen | Regeln, mit den Auslösern und Aktionen, die es auch in OpenFunnel gibt | Workflows |
 
 OpenFunnel hat eine Community, und jeder Kurs öffnet sie. Deshalb kommt jede deiner Communitys als Kurs ohne Lektionen mit, der ihre Mitglieder hineinlässt.
 
-Jede Seite wird über ihre öffentliche Adresse ausgelesen, sie muss also online sein. Aus Texten, Bildern, Videos, Buttons, Formularen und Fragen werden Blöcke von OpenFunnel, in derselben Reihenfolge und denselben Spalten, höchstens drei nebeneinander. Bilder behalten ihre Größe und Abschnitte ihre Hintergrundfarbe. Schriften, Textfarben und Kästen richten sich nach dem Stil von OpenFunnel, und alle Buttons einer Seite haben dieselbe Farbe.
+Jede Seite wird über ihre öffentliche Adresse ausgelesen, sie muss also online sein. Aus Texten, Bildern, Videos, Buttons, Formularen und Fragen werden Blöcke von OpenFunnel, in derselben Reihenfolge und denselben Spalten, höchstens drei nebeneinander. Bilder behalten ihre Größe und Abschnitte ihre Hintergrundfarbe. Schriften, Textfarben und Kästen richten sich nach dem Stil von OpenFunnel, und alle Buttons einer Seite haben dieselbe Farbe. Sobald du eine Seite veröffentlichst, können Suchmaschinen sie zeigen, wenn sie es vorher konnten. Upsells, Downsells und Danke-Seiten bleiben verborgen.
 
 ### Was bei systeme.io bleibt
 

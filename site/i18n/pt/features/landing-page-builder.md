@@ -1,5 +1,5 @@
 ---
-source: 1b8d16e3f4
+source: 6c172b2922
 slug: criador-de-landing-page
 title: Criador de landing page grátis e open source | OpenFunnel
 h1: Um criador de landing pages que é seu.
@@ -40,7 +40,7 @@ Arraste blocos para a página, publique no seu próprio endereço e mude quando 
 
 ## No Google, só se você quiser
 
-A página fica escondida dos buscadores até você liberar. Quando libera, é você quem escreve o título e a descrição que vão para o Google. Assim, um checkout ou uma página de obrigado nunca aparece em uma busca por acidente.
+A página fica escondida dos buscadores até você liberar. Quando libera, é você quem escreve o título e a descrição que vão para o Google. Assim, um checkout ou uma página de obrigado nunca aparece em uma busca por acidente. As páginas trazidas da systeme.io mantêm a configuração que tinham lá, menos os upsells, os downsells e as páginas de obrigado, que continuam escondidos.
 
 ## O que ele ainda não faz
 

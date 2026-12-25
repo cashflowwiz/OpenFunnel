@@ -124,13 +124,13 @@ Courses and pages arrive offline, automations arrive turned off, and nobody gets
 | Courses | Title, description, image, modules, lesson titles, and the students who have the whole course | The video and the text of each lesson, the students who have part of a course, quizzes, assignments, certificates, and reminders to students |
 | Communities | Name, image and members | Topics, posts and comments |
 | Products | Image, stock, prices, subscriptions, payment plans, trials, coupon codes, and the courses, tags and files they open | Shipping fees, the stock of each size or color, extra images, confirmation emails, the text on card statements, and the tags your order forms give buyers |
-| Funnels | Every step and its page, with the order forms and their add-ons | Pop-ups, countdowns and buttons to check, custom code, background images, A/B tests |
+| Funnels | Every step and its page, with the order forms and their add-ons | Pop-ups, countdowns and buttons to check, custom code and tracking tags, background and share images, surveys, audio players, deadlines, A/B tests |
 | Emails | Campaigns with their delays and sending hours, and newsletters you haven't sent | The layout of emails made with the visual editor, the sender's name and address, and the date of planned newsletters |
 | Automations | Rules, with the triggers and actions that OpenFunnel has too | Workflows |
 
 OpenFunnel has one community, and any course opens it. So each community you have there becomes a course without lessons, which lets its members in.
 
-Each page is read at its public address, so it has to be online. Its text, images, videos, buttons, forms and questions become OpenFunnel blocks, in the same order and the same columns, up to three side by side. Images keep their size, and sections their background color. Fonts, text colors and boxes follow OpenFunnel's style, and all the buttons on a page share one color.
+Each page is read at its public address, so it has to be online. Its text, images, videos, buttons, forms and questions become OpenFunnel blocks, in the same order and the same columns, up to three side by side. Images keep their size, and sections their background color. Fonts, text colors and boxes follow OpenFunnel's style, and all the buttons on a page share one color. Once you publish a page, search engines can show it if they could before. Upsells, downsells and thank-you pages stay hidden.
 
 ### What stays at systeme.io
 

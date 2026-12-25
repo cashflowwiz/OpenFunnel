@@ -1,5 +1,5 @@
 ---
-source: 11da50f607
+source: 890aec1cf5
 title: Darmowa alternatywa dla systeme.io, open source | OpenFunnel
 h1: OpenFunnel vs systeme.io
 description: OpenFunnel i systeme.io obok siebie: gdzie kończy się darmowy plan, ile to naprawdę kosztuje przy twojej liczbie kontaktów i jak przenieść swoje konto.
@@ -122,13 +122,13 @@ Kursy i strony trafiają do OpenFunnela nieopublikowane, automatyzacje są wył�
 | Kursy | Tytuł, opis, obraz, moduły, tytuły lekcji oraz kursanci, którzy mają cały kurs | Film i tekst każdej lekcji, kursanci, którzy mają tylko część kursu, quizy, zadania, certyfikaty i przypomnienia dla kursantów |
 | Społeczności | Nazwa, obraz i członkowie | Tematy, posty i komentarze |
 | Produkty | Zdjęcie, stan magazynowy, ceny, subskrypcje, raty, okresy próbne, kody rabatowe oraz powiązane kursy, tagi i pliki | Koszty wysyłki, stan każdego rozmiaru lub koloru, pozostałe zdjęcia, e-maile z potwierdzeniem, tekst na wyciągu z karty i tagi, które formularze zamówienia nadają kupującym |
-| Lejki | Każdy etap i jego strona, razem z formularzami zamówienia i ich dodatkami | Pop-upy, odliczania i przyciski do sprawdzenia, własny kod, obrazy w tle, testy A/B |
+| Lejki | Każdy etap i jego strona, razem z formularzami zamówienia i ich dodatkami | Pop-upy, odliczania i przyciski do sprawdzenia, własny kod i piksele reklamowe, obrazy w tle i obrazy do udostępniania, ankiety, odtwarzacze audio, terminy, testy A/B |
 | E-maile | Kampanie z odstępami i godzinami wysyłki oraz newslettery, które jeszcze nie wyszły | Układ e-maili zrobionych w edytorze wizualnym, nazwa i adres nadawcy oraz data zaplanowanych newsletterów |
 | Automatyzacje | Reguły, z tymi wyzwalaczami i akcjami, które ma też OpenFunnel | Workflowy |
 
 OpenFunnel ma jedną społeczność i otwiera ją każdy kurs. Dlatego każda z twoich przechodzi jako kurs bez lekcji, który wpuszcza jej członków.
 
-Każda strona jest odczytywana spod swojego publicznego adresu, więc musi być online. Teksty, obrazy, filmy, przyciski, formularze i pytania stają się blokami OpenFunnela, w tej samej kolejności i w tych samych kolumnach, najwyżej trzech obok siebie. Obrazy zachowują rozmiar, a sekcje kolor tła. Czcionki, kolory tekstu i ramki są już w stylu OpenFunnela, a wszystkie przyciski na stronie mają jeden kolor.
+Każda strona jest odczytywana spod swojego publicznego adresu, więc musi być online. Teksty, obrazy, filmy, przyciski, formularze i pytania stają się blokami OpenFunnela, w tej samej kolejności i w tych samych kolumnach, najwyżej trzech obok siebie. Obrazy zachowują rozmiar, a sekcje kolor tła. Czcionki, kolory tekstu i ramki są już w stylu OpenFunnela, a wszystkie przyciski na stronie mają jeden kolor. Gdy opublikujesz stronę, wyszukiwarki mogą ją pokazać, jeśli mogły to robić wcześniej. Upselle, downselle i strony z podziękowaniem pozostają ukryte.
 
 ### Co zostaje w systeme.io
 

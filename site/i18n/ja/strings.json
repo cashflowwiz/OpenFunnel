@@ -369,5 +369,10 @@
   "Each order form now asks only for what its own offers need. Before, one that sells a course could ask for a shipping address, because of a physical product offered after another order form.": "注文フォームは、それぞれのオファーに必要なことだけを聞くようになりました。以前は、別の注文フォームの後に形のある商品のオファーがあると、講座の注文フォームでも配送先の住所を聞くことがありました。",
   "It no longer says the card will be saved for an offer the buyer won't see.": "購入者が見ることのないオファーのために、カードを保存すると案内することもなくなりました。",
   "An offer that's no longer open sends people back to the order form just before it. Before, it was always the funnel's first one.": "もう開いていないオファーからは、そのすぐ前の注文フォームに戻ります。以前は、いつもファネルの最初の注文フォームに戻っていました。",
-  "The report also says that reminders for unfinished orders and the text on card statements stay there.": "支払いが終わっていない注文のリマインドと、カードの明細に出る文字が移らないことも、レポートに書かれます。"
+  "The report also says that reminders for unfinished orders and the text on card statements stay there.": "支払いが終わっていない注文のリマインドと、カードの明細に出る文字が移らないことも、レポートに書かれます。",
+  "The systeme.io import keeps more of your pages": "systeme.ioのインポートで、ページの内容がより多く残るようになりました",
+  "Pages that search engines could show there can show up here too, once you publish them. Before, they all arrived hidden. For those you've already imported, tick \"Let search engines show this page\" in the step's settings.": "systeme.ioで検索エンジンに表示できたページは、公開すれば、こちらでも表示できるようになりました。以前は、すべて非表示で取り込まれていました。すでに取り込んだページは、ステップの設定で\"Let search engines show this page\"にチェックを入れてください。",
+  "Forms that asked people to confirm their email address still do.": "メールアドレスの確認を求めていたフォームは、引き続き確認を求めます。",
+  "The report now says that tracking tags, surveys, audio players, deadlines and the image shown when a page is shared don't come over.": "広告ピクセル、アンケート、音声プレーヤー、期限、ページをシェアしたときに出る画像は移らないことが、レポートに書かれるようになりました。",
+  "When a page showed a calendar, a form or a map from another site, the report gives its address.": "ほかのサイトのカレンダー、フォーム、地図を表示していたページは、そのアドレスがレポートに載ります。"
 }

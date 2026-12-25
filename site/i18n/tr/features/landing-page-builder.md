@@ -1,5 +1,5 @@
 ---
-source: 1b8d16e3f4
+source: 6c172b2922
 slug: landing-page-olusturucu
 title: Açık kaynak landing page oluşturucu, ücretsiz | OpenFunnel
 h1: Tamamen size ait bir landing page oluşturucu.
@@ -40,7 +40,7 @@ Blokları sayfaya sürükleyin, landing page'inizi (açılış sayfanızı) kend
 
 ## Google'da yalnızca siz isterseniz görünür
 
-Sayfalar, siz açana kadar arama motorlarından gizli kalır. Açtığınızda Google'da görünecek başlığı ve açıklamayı kendiniz yazarsınız. Böylece bir ödeme ya da teşekkür sayfası arama sonuçlarına yanlışlıkla düşmez.
+Sayfalar, siz açana kadar arama motorlarından gizli kalır. Açtığınızda Google'da görünecek başlığı ve açıklamayı kendiniz yazarsınız. Böylece bir ödeme ya da teşekkür sayfası arama sonuçlarına yanlışlıkla düşmez. systeme.io'dan gelen sayfalar oradaki ayarını korur. Yalnızca upsell, downsell ve teşekkür sayfaları gizli kalır.
 
 ## Henüz yapamadıkları
 

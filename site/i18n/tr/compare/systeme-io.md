@@ -1,5 +1,5 @@
 ---
-source: 11da50f607
+source: 890aec1cf5
 title: systeme.io alternatifi: açık kaynak ve ücretsiz | OpenFunnel
 h1: OpenFunnel ve systeme.io karşılaştırması
 description: OpenFunnel ve systeme.io yan yana: ücretsiz paket nerede bitiyor, kişi sayısına göre gerçek maliyet ne, hesabınızı OpenFunnel'a nasıl taşırsınız.
@@ -122,13 +122,13 @@ Kurslar ve sayfalar yayınlanmamış, otomasyonlar kapalı olarak gelir, kimseye
 | Kurslar | Başlık, açıklama, görsel, modüller, ders başlıkları ve kursun tamamına erişimi olan öğrenciler | Her dersin videosu ve metni, kursun bir kısmına erişimi olan öğrenciler, quizler, ödevler, sertifikalar ve öğrencilere giden hatırlatmalar |
 | Topluluklar | Ad, görsel ve üyeler | Konular, gönderiler ve yorumlar |
 | Ürünler | Görsel, stok, fiyatlar, abonelikler, taksitli ödemeler, denemeler, kupon kodları; ürünle birlikte verilen kurslar, etiketler ve dosyalar | Kargo ücretleri, her beden veya rengin kendi stoku, diğer görseller, onay e-postaları, kart ekstresindeki metin ve sipariş formlarının alıcılara verdiği etiketler |
-| Satış hunileri | Her adım ve sayfası, sipariş formları ve ek ürünleriyle birlikte | Kontrol edilecek pop-up, geri sayım ve butonlar; özel kod, arka plan görselleri, A/B testleri |
+| Satış hunileri | Her adım ve sayfası, sipariş formları ve ek ürünleriyle birlikte | Kontrol edilecek pop-up, geri sayım ve butonlar; özel kod ve reklam pikselleri, arka plan ve paylaşım görselleri, anketler, ses oynatıcılar, süreler, A/B testleri |
 | E-postalar | Bekleme süreleri ve gönderim saatleriyle kampanyalar, henüz göndermediğiniz bültenler | Görsel editörle hazırlanan e-postaların düzeni, gönderenin adı ve adresi, planlanmış bültenlerin tarihi |
 | Otomasyonlar | Tetikleyicisi ve işlemi OpenFunnel'da da bulunan kurallar | İş akışları (workflow) |
 
 OpenFunnel'da tek bir topluluk var ve her kurs ona giriş sağlar. Bu yüzden topluluklarınızın her biri, üyelerini içeri alan derssiz bir kurs olarak aktarılır.
 
-Her sayfa herkese açık adresinden okunur, bu yüzden yayında olması gerekir. Metinler, görseller, videolar, butonlar, formlar ve sorular aynı sırayla ve aynı sütunlarla, yan yana en fazla üç sütun olacak şekilde OpenFunnel bloklarına dönüşür. Görsellerin boyutu ve bölümlerin arka plan rengi korunur. Yazı tipleri, metin renkleri ve kutular OpenFunnel'ın stiline uyar; bir sayfadaki bütün butonlar aynı renkte olur.
+Her sayfa herkese açık adresinden okunur, bu yüzden yayında olması gerekir. Metinler, görseller, videolar, butonlar, formlar ve sorular aynı sırayla ve aynı sütunlarla, yan yana en fazla üç sütun olacak şekilde OpenFunnel bloklarına dönüşür. Görsellerin boyutu ve bölümlerin arka plan rengi korunur. Yazı tipleri, metin renkleri ve kutular OpenFunnel'ın stiline uyar; bir sayfadaki bütün butonlar aynı renkte olur. Bir sayfayı yayınladığınızda, arama motorları onu daha önce gösterebiliyorsa yine gösterebilir. Upsell, downsell ve teşekkür sayfaları gizli kalır.
 
 ### systeme.io'da kalanlar
 

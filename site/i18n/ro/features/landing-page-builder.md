@@ -1,5 +1,5 @@
 ---
-source: 1b8d16e3f4
+source: 6c172b2922
 slug: creare-landing-page
 title: Editor de landing page gratuit și open source | OpenFunnel
 h1: Un editor de landing page care îți aparține.
@@ -40,7 +40,7 @@ Faci un landing page trăgând blocuri pe pagină, îl publici la adresa ta și 
 
 ## Apare pe Google doar dacă vrei tu
 
-Motoarele de căutare nu văd o pagină până când nu le dai tu voie. Atunci îi scrii chiar tu titlul și descrierea pentru Google. Așa, un checkout sau o pagină de mulțumire nu ajunge niciodată din greșeală în rezultatele căutării.
+Motoarele de căutare nu văd o pagină până când nu le dai tu voie. Atunci îi scrii chiar tu titlul și descrierea pentru Google. Așa, un checkout sau o pagină de mulțumire nu ajunge niciodată din greșeală în rezultatele căutării. Paginile aduse din systeme.io păstrează setarea pe care o aveau acolo, în afară de upselluri, downselluri și paginile de mulțumire, care rămân ascunse.
 
 ## Ce nu face încă
 

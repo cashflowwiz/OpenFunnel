@@ -1,5 +1,5 @@
 ---
-source: 1b8d16e3f4
+source: 6c172b2922
 slug: creare-landing-page
 title: Creare landing page gratis con un editor open source | OpenFunnel
 h1: Un editor di landing page tutto tuo.
@@ -40,7 +40,7 @@ Trascini i blocchi su una landing page, la pubblichi sul tuo dominio e la cambi 
 
 ## Su Google solo se lo vuoi tu
 
-Una pagina resta nascosta ai motori di ricerca finché non decidi di renderla visibile. A quel punto scrivi tu il titolo e la descrizione per Google. Così un checkout o una pagina di ringraziamento non spunta mai per sbaglio tra i risultati.
+Una pagina resta nascosta ai motori di ricerca finché non decidi di renderla visibile. A quel punto scrivi tu il titolo e la descrizione per Google. Così un checkout o una pagina di ringraziamento non spunta mai per sbaglio tra i risultati. Le pagine che arrivano da systeme.io mantengono l'impostazione che avevano lì, tranne upsell, downsell e pagine di ringraziamento, che restano nascosti.
 
 ## Cosa non fa ancora
 

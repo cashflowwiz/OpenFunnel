@@ -1,5 +1,5 @@
 ---
-source: 11da50f607
+source: 890aec1cf5
 title: Alternativă la systeme.io, open source și gratuită | OpenFunnel
 h1: OpenFunnel vs systeme.io
 description: OpenFunnel și systeme.io, față în față: unde se oprește planul gratuit, cât costă de fapt în funcție de contacte și cum îți muți contul.
@@ -122,13 +122,13 @@ Cursurile și paginile vin nepublicate, automatizările vin oprite și nimeni nu
 | Cursuri | Titlul, descrierea, imaginea, modulele, titlurile lecțiilor și cursanții care au cursul întreg | Videoclipul și textul fiecărei lecții, cursanții care au doar o parte din curs, quizurile, temele, certificatele și reminderele pentru cursanți |
 | Comunități | Numele, imaginea și membrii | Subiectele, postările și comentariile |
 | Produse | Imaginea, stocul, prețurile, abonamentele, ratele, perioadele de probă și cupoanele, plus cursurile, etichetele și fișierele legate de ele | Costurile de livrare, stocul fiecărei mărimi sau culori, celelalte imagini, emailurile de confirmare, textul de pe extrasul de card și etichetele pe care formularele de comandă le dau cumpărătorilor |
-| Funneluri | Fiecare pas și pagina lui, cu formularele de comandă și order bumpurile lor | Pop-upurile, numărătorile inverse și butoanele de verificat, codul propriu, imaginile de fundal, testele A/B |
+| Funneluri | Fiecare pas și pagina lui, cu formularele de comandă și order bumpurile lor | Pop-upurile, numărătorile inverse și butoanele de verificat, codul propriu și pixelii de urmărire, imaginile de fundal și cele de distribuire, sondajele, playerele audio, termenele, testele A/B |
 | Emailuri | Campaniile, cu pauzele și orele lor de trimitere, plus newsletterele netrimise | Aspectul emailurilor făcute în editorul vizual, numele și adresa expeditorului și data newsletterelor programate |
 | Automatizări | Regulile, cu declanșatoarele și acțiunile pe care le are și OpenFunnel | Workflow-urile |
 
 OpenFunnel are o singură comunitate, iar orice curs o deschide. De aceea, fiecare dintre comunitățile tale vine ca un curs fără lecții, care îi lasă pe membrii ei să intre.
 
-Fiecare pagină este citită la adresa ei publică, deci trebuie să fie online. Textele, imaginile, videoclipurile, butoanele, formularele și întrebările ei devin blocuri OpenFunnel, în aceeași ordine și pe aceleași coloane, cel mult trei alăturate. Imaginile își păstrează dimensiunea, iar secțiunile culoarea de fundal. Fonturile, culorile textului și chenarele urmează stilul OpenFunnel, iar toate butoanele unei pagini au aceeași culoare.
+Fiecare pagină este citită la adresa ei publică, deci trebuie să fie online. Textele, imaginile, videoclipurile, butoanele, formularele și întrebările ei devin blocuri OpenFunnel, în aceeași ordine și pe aceleași coloane, cel mult trei alăturate. Imaginile își păstrează dimensiunea, iar secțiunile culoarea de fundal. Fonturile, culorile textului și chenarele urmează stilul OpenFunnel, iar toate butoanele unei pagini au aceeași culoare. După ce publici o pagină, motoarele de căutare o pot arăta dacă puteau și înainte. Upsellurile, downsellurile și paginile de mulțumire rămân ascunse.
 
 ### Ce rămâne la systeme.io
 

@@ -1,5 +1,5 @@
 ---
-source: 1b8d16e3f4
+source: 6c172b2922
 slug: creador-de-landing-pages
 title: Creador de landing pages gratis y de código abierto | OpenFunnel
 h1: Un creador de landing pages que es tuyo.
@@ -40,7 +40,7 @@ Arrastra bloques a una página, publícala en tu propia dirección y cámbiala c
 
 ## En Google, solo si tú quieres
 
-Una página queda oculta para los buscadores hasta que tú la abres. Cuando lo haces, tú escribes el título y la descripción que verá Google. Así, una página de pago o de gracias nunca aparece en una búsqueda por accidente.
+Una página queda oculta para los buscadores hasta que tú la abres. Cuando lo haces, tú escribes el título y la descripción que verá Google. Así, una página de pago o de gracias nunca aparece en una búsqueda por accidente. Las páginas que vienen de systeme.io conservan el ajuste que tenían allí, salvo los upsells, los downsells y las páginas de gracias, que siguen ocultos.
 
 ## Lo que aún no hace
 

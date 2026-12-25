@@ -1,5 +1,5 @@
 ---
-source: 11da50f607
+source: 890aec1cf5
 title: Alternatief voor systeme.io, gratis en open source | OpenFunnel
 h1: OpenFunnel vs systeme.io
 description: OpenFunnel en systeme.io naast elkaar: waar het gratis pakket ophoudt, wat het echt kost per aantal contacten en hoe je je account meeneemt.
@@ -122,13 +122,13 @@ Cursussen en pagina's komen offline binnen, automatiseringen staan nog uit, en n
 | Cursussen | Titel, beschrijving, afbeelding, modules, titels van de lessen, en de cursisten die de hele cursus hebben | De video en de tekst van elke les, de cursisten die een deel van een cursus hebben, quizzen, opdrachten, certificaten, en herinneringen aan cursisten |
 | Community's | Naam, afbeelding en leden | Onderwerpen, posts en reacties |
 | Producten | Afbeelding, voorraad, prijzen, abonnementen, termijnbetalingen, proefperiodes, kortingscodes, en de cursussen, tags en bestanden die erbij horen | Verzendkosten, de voorraad per maat of kleur, extra afbeeldingen, bevestigingsmails, de tekst op het kaartafschrift en de tags die bestelformulieren aan kopers geven |
-| Funnels | Elke stap met de bijbehorende pagina, en de bestelformulieren met hun extra's | Pop-ups, afteltimers en knoppen nakijken, eigen code, achtergrondafbeeldingen, A/B-tests |
+| Funnels | Elke stap met de bijbehorende pagina, en de bestelformulieren met hun extra's | Pop-ups, afteltimers en knoppen nakijken, eigen code en advertentiepixels, achtergrondafbeeldingen en deelafbeeldingen, enquêtes, audiospelers, deadlines, A/B-tests |
 | E-mails | Campagnes met hun wachttijden en verzendtijden, en nieuwsbrieven die je nog niet hebt verstuurd | De opmaak van e-mails die met de visuele editor zijn gemaakt, de naam en het adres van de afzender, en de datum van ingeplande nieuwsbrieven |
 | Automatiseringen | Regels, met de triggers en acties die OpenFunnel ook heeft | Workflows |
 
 OpenFunnel heeft één community, en elke cursus geeft er toegang toe. Daarom komt elke community van jou mee als een cursus zonder lessen, die de leden binnenlaat.
 
-Elke pagina wordt gelezen op het openbare adres, dus die moet online staan. De tekst, afbeeldingen, video's, knoppen, formulieren en vragen worden blokken van OpenFunnel, in dezelfde volgorde en dezelfde kolommen, hooguit drie naast elkaar. Afbeeldingen houden hun formaat en secties hun achtergrondkleur. De lettertypes, tekstkleuren en kaders volgen de stijl van OpenFunnel, en alle knoppen op een pagina hebben dezelfde kleur.
+Elke pagina wordt gelezen op het openbare adres, dus die moet online staan. De tekst, afbeeldingen, video's, knoppen, formulieren en vragen worden blokken van OpenFunnel, in dezelfde volgorde en dezelfde kolommen, hooguit drie naast elkaar. Afbeeldingen houden hun formaat en secties hun achtergrondkleur. De lettertypes, tekstkleuren en kaders volgen de stijl van OpenFunnel, en alle knoppen op een pagina hebben dezelfde kleur. Zodra je een pagina publiceert, kunnen zoekmachines hem tonen als ze dat eerder ook konden. Upsells, downsells en bedankpagina's blijven verborgen.
 
 ### Wat bij systeme.io blijft
 

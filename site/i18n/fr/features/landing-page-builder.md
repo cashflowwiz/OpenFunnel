@@ -1,5 +1,5 @@
 ---
-source: 1b8d16e3f4
+source: 6c172b2922
 slug: editeur-landing-page
 title: Éditeur de landing pages open source et gratuit | OpenFunnel
 h1: Un éditeur de landing pages qui est à vous.
@@ -40,7 +40,7 @@ Glissez des blocs sur une page, publiez-la à votre adresse et changez-la quand 
 
 ## Sur Google seulement si vous le voulez
 
-Une page reste cachée des moteurs de recherche tant que vous ne l'ouvrez pas. Quand vous le faites, vous écrivez vous-même son titre et sa description pour Google. Une page de paiement ou de remerciement n'apparaît donc jamais par accident dans une recherche.
+Une page reste cachée des moteurs de recherche tant que vous ne l'ouvrez pas. Quand vous le faites, vous écrivez vous-même son titre et sa description pour Google. Une page de paiement ou de remerciement n'apparaît donc jamais par accident dans une recherche. Les pages reprises de systeme.io gardent le réglage qu'elles avaient là-bas, sauf les upsells, les downsells et les pages de remerciement, qui restent cachés.
 
 ## Ce qu'il ne fait pas encore
 

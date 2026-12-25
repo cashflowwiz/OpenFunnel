@@ -369,5 +369,10 @@
   "Each order form now asks only for what its own offers need. Before, one that sells a course could ask for a shipping address, because of a physical product offered after another order form.": "صار كل نموذج طلب لا يطلب إلا ما تحتاجه عروضه هو. من قبل، كان نموذج طلب دورة قد يطلب عنوان الشحن بسبب منتج مادي معروض بعد نموذج طلب آخر.",
   "It no longer says the card will be saved for an offer the buyer won't see.": "ولم يعد يقول إن البطاقة ستُحفظ من أجل عرض لن يراه المشتري.",
   "An offer that's no longer open sends people back to the order form just before it. Before, it was always the funnel's first one.": "العرض الذي لم يعد مفتوحًا يعيد الزائر إلى نموذج الطلب الذي يسبقه مباشرةً. كان يعيده من قبل دائمًا إلى أول نموذج في القمع.",
-  "The report also says that reminders for unfinished orders and the text on card statements stay there.": "يذكر التقرير أيضًا أن التذكير بالطلبات غير المكتملة والنص الظاهر في كشف حساب البطاقة يبقيان هناك."
+  "The report also says that reminders for unfinished orders and the text on card statements stay there.": "يذكر التقرير أيضًا أن التذكير بالطلبات غير المكتملة والنص الظاهر في كشف حساب البطاقة يبقيان هناك.",
+  "The systeme.io import keeps more of your pages": "الاستيراد من systeme.io يحافظ على المزيد من صفحاتك",
+  "Pages that search engines could show there can show up here too, once you publish them. Before, they all arrived hidden. For those you've already imported, tick \"Let search engines show this page\" in the step's settings.": "الصفحات التي كانت محركات البحث تستطيع إظهارها هناك يمكن أن تظهر هنا أيضًا بعد أن تنشرها. من قبل، كانت تصل كلها مخفية. أما الصفحات التي سبق أن استوردتها، ففعّل لها \"Let search engines show this page\" في إعدادات الخطوة.",
+  "Forms that asked people to confirm their email address still do.": "النماذج التي كانت تطلب من الناس تأكيد بريدهم الإلكتروني ما زالت تطلبه.",
+  "The report now says that tracking tags, surveys, audio players, deadlines and the image shown when a page is shared don't come over.": "يذكر التقرير الآن أن بكسلات الإعلانات والاستطلاعات ومشغّلات الصوت والمُهل والصورة التي تظهر عند مشاركة الصفحة لا تُنقل.",
+  "When a page showed a calendar, a form or a map from another site, the report gives its address.": "إذا كانت الصفحة تعرض تقويمًا أو نموذجًا أو خريطة من موقع آخر، فإن التقرير يعطيك عنوانه."
 }

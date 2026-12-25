@@ -1,5 +1,5 @@
 ---
-source: 1b8d16e3f4
+source: 6c172b2922
 slug: tao-landing-page
 title: Phần mềm tạo landing page miễn phí, mã nguồn mở | OpenFunnel
 h1: Công cụ tạo landing page thuộc về bạn.
@@ -40,7 +40,7 @@ Kéo thả các khối vào trang, xuất bản trên địa chỉ của riêng 
 
 ## Chỉ lên Google khi bạn muốn
 
-Trang được ẩn khỏi công cụ tìm kiếm cho đến khi bạn mở ra. Khi đó, bạn tự viết tiêu đề và mô tả hiện trên Google. Nhờ vậy, trang thanh toán hay trang cảm ơn không bao giờ vô tình lọt vào kết quả tìm kiếm.
+Trang được ẩn khỏi công cụ tìm kiếm cho đến khi bạn mở ra. Khi đó, bạn tự viết tiêu đề và mô tả hiện trên Google. Nhờ vậy, trang thanh toán hay trang cảm ơn không bao giờ vô tình lọt vào kết quả tìm kiếm. Trang chuyển từ systeme.io sang giữ nguyên cài đặt bên đó, trừ trang upsell, downsell và trang cảm ơn: các trang này vẫn được ẩn.
 
 ## Những gì chưa có
 

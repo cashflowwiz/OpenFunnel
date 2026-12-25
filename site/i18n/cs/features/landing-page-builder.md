@@ -1,5 +1,5 @@
 ---
-source: 1b8d16e3f4
+source: 6c172b2922
 slug: editor-landing-page
 title: Editor landing pages zdarma, open source | OpenFunnel
 h1: Editor landing pages, který vám patří.
@@ -40,7 +40,7 @@ Naskládejte na stránku bloky, zveřejněte ji na vlastní adrese a upravujte j
 
 ## Na Googlu, jen když chcete
 
-Vyhledávače stránku neuvidí, dokud jim ji neotevřete. Titulek a popisek pro Google si pak napíšete sami. Pokladna ani děkovací stránka se tak ve výsledcích hledání neobjeví omylem.
+Vyhledávače stránku neuvidí, dokud jim ji neotevřete. Titulek a popisek pro Google si pak napíšete sami. Pokladna ani děkovací stránka se tak ve výsledcích hledání neobjeví omylem. Stránky přenesené ze systeme.io si nechají nastavení, které měly tam, kromě upsellů, downsellů a děkovacích stránek. Ty zůstávají skryté.
 
 ## Co zatím chybí
 

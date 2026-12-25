@@ -1,5 +1,5 @@
 ---
-source: 11da50f607
+source: 890aec1cf5
 title: Alternativa a systeme.io de código abierto y gratis | OpenFunnel
 h1: OpenFunnel vs systeme.io
 description: OpenFunnel y systeme.io frente a frente: hasta dónde llega el plan gratis, cuánto cuestan de verdad según tus contactos y cómo traer tu cuenta.
@@ -122,13 +122,13 @@ Los cursos y las páginas llegan sin publicar, las automatizaciones llegan desac
 | Cursos | Título, descripción, imagen, módulos, títulos de las lecciones y los alumnos que tienen el curso completo | El video y el texto de cada lección, los alumnos que solo tienen una parte del curso, los cuestionarios, las tareas, los certificados, y los recordatorios a los alumnos |
 | Comunidades | Nombre, imagen y miembros | Los temas, las publicaciones y los comentarios |
 | Productos | Imagen, stock, precios, suscripciones, pagos a plazos, pruebas, cupones, y los cursos, etiquetas y archivos que activan | Los gastos de envío, el stock de cada talla o color, las demás imágenes, los emails de confirmación, el texto del extracto de la tarjeta y las etiquetas que los formularios de pedido ponen a los compradores |
-| Embudos | Cada paso con su página, y los formularios de pedido con sus extras | Los pop-ups, las cuentas regresivas y los botones por revisar, el código personalizado, las imágenes de fondo y los tests A/B |
+| Embudos | Cada paso con su página, y los formularios de pedido con sus extras | Los pop-ups, las cuentas regresivas y los botones por revisar, el código personalizado y los píxeles publicitarios, las imágenes de fondo y las que se ven al compartir, las encuestas, los reproductores de audio, los plazos y los tests A/B |
 | Emails | Las campañas, con sus esperas y sus horarios de envío, y las newsletters que aún no enviaste | El diseño de los emails hechos con el editor visual, el nombre y la dirección del remitente, y la fecha de las newsletters programadas |
 | Automatizaciones | Las reglas, con los disparadores y las acciones que OpenFunnel también tiene | Los workflows |
 
 OpenFunnel tiene una sola comunidad, y cualquier curso la abre. Por eso cada una de las tuyas llega como un curso sin lecciones, que da entrada a sus miembros.
 
-Cada página se lee en su dirección pública, así que tiene que estar publicada. Sus textos, imágenes, videos, botones, formularios y preguntas se convierten en bloques de OpenFunnel, en el mismo orden y en las mismas columnas, tres por fila como máximo. Las imágenes conservan su tamaño, y las secciones, su color de fondo. La tipografía, el color de los textos y los recuadros siguen el estilo de OpenFunnel, y todos los botones de una página tienen el mismo color.
+Cada página se lee en su dirección pública, así que tiene que estar publicada. Sus textos, imágenes, videos, botones, formularios y preguntas se convierten en bloques de OpenFunnel, en el mismo orden y en las mismas columnas, tres por fila como máximo. Las imágenes conservan su tamaño, y las secciones, su color de fondo. La tipografía, el color de los textos y los recuadros siguen el estilo de OpenFunnel, y todos los botones de una página tienen el mismo color. Cuando publicas una página, los buscadores pueden mostrarla si antes podían. Los upsells, los downsells y las páginas de gracias siguen ocultos.
 
 ### Lo que se queda en systeme.io
 

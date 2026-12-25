@@ -1,5 +1,5 @@
 ---
-source: 1b8d16e3f4
+source: 6c172b2922
 slug: kreator-landing-page
 title: Darmowy kreator landing page'y, open source | OpenFunnel
 h1: Kreator landing page'y, który należy do ciebie.
@@ -40,7 +40,7 @@ Układasz landing page z gotowych bloków, publikujesz go pod własnym adresem i
 
 ## W Google tylko wtedy, gdy tego chcesz
 
-Strona jest ukryta przed wyszukiwarkami, dopóki jej nie odsłonisz. Kiedy to zrobisz, wpisujesz własny tytuł i opis dla Google. Dzięki temu strona zamówienia czy podziękowania nie trafi do wyników wyszukiwania przez przypadek.
+Strona jest ukryta przed wyszukiwarkami, dopóki jej nie odsłonisz. Kiedy to zrobisz, wpisujesz własny tytuł i opis dla Google. Dzięki temu strona zamówienia czy podziękowania nie trafi do wyników wyszukiwania przez przypadek. Strony przeniesione z systeme.io zachowują ustawienie, które miały tam, oprócz upselli, downselli i stron z podziękowaniem. Te pozostają ukryte.
 
 ## Czego jeszcze brakuje
 

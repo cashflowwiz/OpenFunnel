@@ -1,5 +1,5 @@
 ---
-source: 1b8d16e3f4
+source: 6c172b2922
 slug: landingspagina-maken
 title: Gratis landingspagina maken, open source | OpenFunnel
 h1: Landingspagina's maken met een editor die van jou is.
@@ -40,7 +40,7 @@ Sleep blokken op je landingspagina, publiceer hem op je eigen adres en pas hem a
 
 ## Alleen in Google als jij dat wilt
 
-Een pagina blijft verborgen voor zoekmachines tot jij hem openzet. Dan schrijf je zelf de titel en de beschrijving voor Google. Zo duikt een checkout of een bedankpagina nooit per ongeluk op in de zoekresultaten.
+Een pagina blijft verborgen voor zoekmachines tot jij hem openzet. Dan schrijf je zelf de titel en de beschrijving voor Google. Zo duikt een checkout of een bedankpagina nooit per ongeluk op in de zoekresultaten. Pagina's die van systeme.io komen, houden de instelling die ze daar hadden. Alleen upsells, downsells en bedankpagina's blijven verborgen.
 
 ## Wat het nog niet kan
 
