@@ -364,5 +364,10 @@
   "The systeme.io import understands more of your account": "systeme.io का इंपोर्ट अब आपके अकाउंट को और बेहतर समझता है",
   "A rule that gives access to a community now comes over.": "कम्युनिटी का एक्सेस देने वाला रूल अब साथ आता है।",
   "The report names the lessons, courses, funnels and rules you had turned off there.": "रिपोर्ट में उन लेसन, कोर्स, फ़नल और रूल के नाम होते हैं जिन्हें आपने वहाँ बंद कर रखा था।",
-  "When systeme.io describes someone's access to a course in a way OpenFunnel doesn't know, the whole course no longer opens, and the report names the person.": "जब systeme.io किसी के कोर्स एक्सेस को ऐसे बताता है जिसे OpenFunnel नहीं जानता, तो अब पूरा कोर्स नहीं खुलता और रिपोर्ट उस व्यक्ति का नाम बताती है।"
+  "When systeme.io describes someone's access to a course in a way OpenFunnel doesn't know, the whole course no longer opens, and the report names the person.": "जब systeme.io किसी के कोर्स एक्सेस को ऐसे बताता है जिसे OpenFunnel नहीं जानता, तो अब पूरा कोर्स नहीं खुलता और रिपोर्ट उस व्यक्ति का नाम बताती है।",
+  "Funnels with several order forms": "कई ऑर्डर फ़ॉर्म वाले फ़नल",
+  "Each order form now asks only for what its own offers need. Before, one that sells a course could ask for a shipping address, because of a physical product offered after another order form.": "अब हर ऑर्डर फ़ॉर्म सिर्फ़ वही पूछता है जो उसके अपने ऑफ़र के लिए ज़रूरी है। पहले, किसी दूसरे ऑर्डर फ़ॉर्म के बाद दिए गए फ़िज़िकल प्रोडक्ट की वजह से कोर्स का ऑर्डर फ़ॉर्म भी डिलीवरी का पता पूछ सकता था।",
+  "It no longer says the card will be saved for an offer the buyer won't see.": "अब वह यह नहीं कहता कि कार्ड ऐसे ऑफ़र के लिए सेव होगा जो खरीदार को दिखेगा ही नहीं।",
+  "An offer that's no longer open sends people back to the order form just before it. Before, it was always the funnel's first one.": "जो ऑफ़र अब खुला नहीं है, वह ठीक अपने से पहले वाले ऑर्डर फ़ॉर्म पर वापस ले जाता है। पहले वह हमेशा फ़नल का पहला ऑर्डर फ़ॉर्म होता था।",
+  "The report also says that reminders for unfinished orders and the text on card statements stay there.": "रिपोर्ट यह भी बताती है कि अधूरे ऑर्डर की याद दिलाने वाले ईमेल और कार्ड स्टेटमेंट पर दिखने वाला टेक्स्ट वहीं रह जाते हैं।"
 }

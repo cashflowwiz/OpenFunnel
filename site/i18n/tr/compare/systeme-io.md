@@ -1,5 +1,5 @@
 ---
-source: 013ef4dad3
+source: 11da50f607
 title: systeme.io alternatifi: açık kaynak ve ücretsiz | OpenFunnel
 h1: OpenFunnel ve systeme.io karşılaştırması
 description: OpenFunnel ve systeme.io yan yana: ücretsiz paket nerede bitiyor, kişi sayısına göre gerçek maliyet ne, hesabınızı OpenFunnel'a nasıl taşırsınız.
@@ -48,6 +48,7 @@ Bu sitede karşılaştırılan on bir platformdan yalnızca systeme.io'nun ücre
 | Kargo ücretleri, tek siparişte birden fazla adet | Henüz yok | Her pakette |
 | Quiz ve sertifika | Henüz yok | Var |
 | Kayıttan webinar | Henüz yok | Ayda 47 $'dan itibaren |
+| Yarım kalan siparişler için hatırlatma | Henüz yok | Var |
 | Avrupa KDV'si | Henüz yok | Dijital ürünlere eklenir |
 | Başka dillerde arayüz | Henüz yok | Var; site, kurs ve öğrenci bazında |
 
@@ -92,6 +93,7 @@ Yani 5.000 kişiye kadar systeme.io daha ucuz. 10.000 kişide ikisi birbirine ya
 - **PayPal** ve Razorpay, Flutterwave, Mercado Pago gibi ödeme altyapıları.
 - Orada her pakette olan **randevu takvimi, A/B testleri, blog, satış hatları ve destek masası**.
 - **Kayıttan webinar**, orada ayda 47 $'dan itibaren.
+- **Yarım kalan siparişler için hatırlatma.** systeme.io'da bir kutuyu işaretleyen alıcı, ödemeyi bitirmezse e-posta alır.
 - **Quizler, ödevler, sertifikalar ve zamana yayılan dersler.**
 - Kargoyla bir şey gönderiyorsanız **kargo ücretleri ve tek siparişte birden fazla adet**.
 - **Ana sayfanızı seçmek.** OpenFunnel'da alan adınız şimdilik üye alanını veya onun satış sayfasını açar. systeme.io'da orada açılan sayfayı taşırsanız yine orada açılır.
@@ -119,7 +121,7 @@ Kurslar ve sayfalar yayınlanmamış, otomasyonlar kapalı olarak gelir, kimseye
 | Kişiler | Ad, e-posta, telefon, etiketler, alanlar, kayıt tarihi ve kimin listeden çıktığı | Ülke kodu olmayan telefon numaraları |
 | Kurslar | Başlık, açıklama, görsel, modüller, ders başlıkları ve kursun tamamına erişimi olan öğrenciler | Her dersin videosu ve metni, kursun bir kısmına erişimi olan öğrenciler, quizler, ödevler, sertifikalar ve öğrencilere giden hatırlatmalar |
 | Topluluklar | Ad, görsel ve üyeler | Konular, gönderiler ve yorumlar |
-| Ürünler | Görsel, stok, fiyatlar, abonelikler, taksitli ödemeler, denemeler, kupon kodları; ürünle birlikte verilen kurslar, etiketler ve dosyalar | Kargo ücretleri, her beden veya rengin kendi stoku, diğer görseller ve onay e-postaları |
+| Ürünler | Görsel, stok, fiyatlar, abonelikler, taksitli ödemeler, denemeler, kupon kodları; ürünle birlikte verilen kurslar, etiketler ve dosyalar | Kargo ücretleri, her beden veya rengin kendi stoku, diğer görseller, onay e-postaları, kart ekstresindeki metin ve sipariş formlarının alıcılara verdiği etiketler |
 | Satış hunileri | Her adım ve sayfası, sipariş formları ve ek ürünleriyle birlikte | Kontrol edilecek pop-up, geri sayım ve butonlar; özel kod, arka plan görselleri, A/B testleri |
 | E-postalar | Bekleme süreleri ve gönderim saatleriyle kampanyalar, henüz göndermediğiniz bültenler | Görsel editörle hazırlanan e-postaların düzeni, gönderenin adı ve adresi, planlanmış bültenlerin tarihi |
 | Otomasyonlar | Tetikleyicisi ve işlemi OpenFunnel'da da bulunan kurallar | İş akışları (workflow) |
@@ -166,4 +168,4 @@ Hayır. Bir kursun tamamına erişimi olanlar, aynı e-posta adresiyle girince k
 
 ## Kaynaklar
 
-systeme.io'nun kendi sayfaları, erişim tarihleri 19 ve 24 Aralık 2026: [fiyatlar ve sınırlar](https://systeme.io/pricing), [satış sınırını içeren koşullar](https://systeme.io/terms-and-conditions), [sınır aşılınca ne olduğu](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted), [kişileri dışa aktarma](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list), [iadeler](https://help.systeme.io/article/259-how-to-refund-a-customer), [sertifikalar](https://help.systeme.io/article/3031-how-to-provide-your-students-with-a-certificate-of-completion), [zamana yayılan dersler](https://help.systeme.io/article/301-what-is-the-difference-between-full-drip-content-access-and-partial-access-type), [kurs ayarları](https://help.systeme.io/article/275-how-to-manage-your-course-settings-and-theme), [quizler](https://help.systeme.io/article/1717-create-a-quiz), [ödevler](https://help.systeme.io/article/10578-how-to-create-an-assignment-for-a-course-lecture), [topluluklar](https://help.systeme.io/article/1935-how-to-create-a-community), [satış hatları](https://help.systeme.io/article/3900-how-to-create-a-pipeline), [kargo ücretleri](https://help.systeme.io/article/3756-how-to-add-shipping-costs-to-the-sale-of-a-physical-product), [diller](https://help.systeme.io/article/4526-how-to-create-a-website), [ana sayfa](https://help.systeme.io/article/143-how-to-define-a-blog-or-a-page-created-with-systeme-io), [beyaz etiket](https://systeme.io/white-label) ve [API'sinin paylaştıkları](https://developer.systeme.io/reference/api). systeme.io, sahibinin ticari markasıdır; OpenFunnel'ın onunla bir bağlantısı yoktur.
+systeme.io'nun kendi sayfaları, erişim tarihleri 19 ve 24 Aralık 2026: [fiyatlar ve sınırlar](https://systeme.io/pricing), [satış sınırını içeren koşullar](https://systeme.io/terms-and-conditions), [sınır aşılınca ne olduğu](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted), [kişileri dışa aktarma](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list), [iadeler](https://help.systeme.io/article/259-how-to-refund-a-customer), [sertifikalar](https://help.systeme.io/article/3031-how-to-provide-your-students-with-a-certificate-of-completion), [zamana yayılan dersler](https://help.systeme.io/article/301-what-is-the-difference-between-full-drip-content-access-and-partial-access-type), [kurs ayarları](https://help.systeme.io/article/275-how-to-manage-your-course-settings-and-theme), [quizler](https://help.systeme.io/article/1717-create-a-quiz), [ödevler](https://help.systeme.io/article/10578-how-to-create-an-assignment-for-a-course-lecture), [topluluklar](https://help.systeme.io/article/1935-how-to-create-a-community), [satış hatları](https://help.systeme.io/article/3900-how-to-create-a-pipeline), [kargo ücretleri](https://help.systeme.io/article/3756-how-to-add-shipping-costs-to-the-sale-of-a-physical-product), [diller](https://help.systeme.io/article/4526-how-to-create-a-website), [ana sayfa](https://help.systeme.io/article/143-how-to-define-a-blog-or-a-page-created-with-systeme-io), [beyaz etiket](https://systeme.io/white-label) ve [API'sinin paylaştıkları](https://developer.systeme.io/reference/api). Yarım kalan siparişler için hatırlatma, 25 Aralık 2026'da bakılan bir sipariş formunun ayarlarında. systeme.io, sahibinin ticari markasıdır; OpenFunnel'ın onunla bir bağlantısı yoktur.

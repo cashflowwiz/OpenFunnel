@@ -1,5 +1,5 @@
 ---
-source: 013ef4dad3
+source: 11da50f607
 title: Alternativa k systeme.io, open source a zdarma | OpenFunnel
 h1: OpenFunnel vs. systeme.io
 description: Srovnání OpenFunnelu a systeme.io: kde končí bezplatný tarif, kolik co opravdu stojí podle počtu kontaktů a jak si přenést svůj účet.
@@ -48,6 +48,7 @@ Z jedenácti platforem, které na tomto webu srovnáváme, má bezplatný tarif 
 | Poplatky za dopravu, více kusů v jedné objednávce | Zatím ne | V každém tarifu |
 | Kvízy a certifikáty | Zatím ne | Ano |
 | Webináře ze záznamu | Zatím ne | Od 47 USD měsíčně |
+| Připomínky nedokončených objednávek | Zatím ne | Ano |
 | Evropská DPH | Zatím ne | Připočítává se k digitálním produktům |
 | Rozhraní v jiných jazycích | Zatím ne | Ano, podle webu, kurzu i studenta |
 
@@ -92,6 +93,7 @@ Do 5 000 kontaktů tedy vyjde levněji systeme.io. U 10 000 jsou na tom oba podo
 - **PayPal** a platební brány jako Razorpay, Flutterwave a Mercado Pago.
 - **Rezervační kalendář, A/B testy, blog, obchodní pipeline a helpdesk**, které jsou v každém tarifu.
 - **Webináře ze záznamu**, od 47 USD měsíčně.
+- **Připomínky nedokončených objednávek.** V systeme.io dostane e-mail kupující, který zaškrtl políčko a platbu nedokončil.
 - **Kvízy, úkoly, certifikáty a postupné uvolňování lekcí.**
 - **Poplatky za dopravu a více kusů v jedné objednávce**, pokud něco posíláte poštou.
 - **Volba úvodní stránky.** V OpenFunnelu vaše doména zatím otevírá členskou sekci nebo její prodejní stránku. Když přenesete stránku, která se tam otevírala v systeme.io, bude se tam otevírat znovu.
@@ -119,7 +121,7 @@ Kurzy a stránky se přenesou nezveřejněné, automatizace vypnuté a nikomu ne
 | Kontakty | Jméno, e-mail, telefon, štítky, vlastní pole, datum registrace a to, kdo se odhlásil | Telefonní čísla bez předvolby země |
 | Kurzy | Název, popis, obrázek, moduly, názvy lekcí a studenti, kteří mají celý kurz | Video a text každé lekce, studenti, kteří mají jen část kurzu, kvízy, úkoly, certifikáty a připomínky studentům |
 | Komunity | Název, obrázek a členové | Témata, příspěvky a komentáře |
-| Produkty | Obrázek, skladové zásoby, ceny, předplatné, splátky, zkušební doba, slevové kódy a také kurzy, štítky a soubory, které k produktu patří | Poplatky za dopravu, zásoby podle velikosti nebo barvy, další obrázky a potvrzovací e-maily |
+| Produkty | Obrázek, skladové zásoby, ceny, předplatné, splátky, zkušební doba, slevové kódy a také kurzy, štítky a soubory, které k produktu patří | Poplatky za dopravu, zásoby podle velikosti nebo barvy, další obrázky, potvrzovací e-maily, text na výpisu z karty a štítky, které kupujícím dávají objednávkové formuláře |
 | Trychtýře | Každý krok i se stránkou, objednávkovými formuláři a jejich doplňky | Vyskakovací okna, odpočty a tlačítka ke kontrole, vlastní kód, obrázky na pozadí, A/B testy |
 | E-maily | Kampaně s prodlevami a hodinami odesílání a newslettery, které jste ještě neodeslali | Rozvržení e-mailů z vizuálního editoru, jméno a adresa odesílatele a datum naplánovaných newsletterů |
 | Automatizace | Pravidla se spouštěči a akcemi, které má i OpenFunnel | Workflow |
@@ -166,4 +168,4 @@ Ne. Kdo má celý kurz, najde ho na vašem novém webu pod stejnou e-mailovou ad
 
 ## Zdroje
 
-Oficiální stránky systeme.io, stav k 19. a 24. prosinci 2026: [ceny a limity](https://systeme.io/pricing), [podmínky se stropem na prodeje](https://systeme.io/terms-and-conditions), [co se stane po překročení limitu](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted), [export kontaktů](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list), [vracení peněz](https://help.systeme.io/article/259-how-to-refund-a-customer), [certifikáty](https://help.systeme.io/article/3031-how-to-provide-your-students-with-a-certificate-of-completion), [postupné uvolňování lekcí](https://help.systeme.io/article/301-what-is-the-difference-between-full-drip-content-access-and-partial-access-type), [nastavení kurzu](https://help.systeme.io/article/275-how-to-manage-your-course-settings-and-theme), [kvízy](https://help.systeme.io/article/1717-create-a-quiz), [úkoly](https://help.systeme.io/article/10578-how-to-create-an-assignment-for-a-course-lecture), [komunity](https://help.systeme.io/article/1935-how-to-create-a-community), [obchodní pipeline](https://help.systeme.io/article/3900-how-to-create-a-pipeline), [poplatky za dopravu](https://help.systeme.io/article/3756-how-to-add-shipping-costs-to-the-sale-of-a-physical-product), [jazyky](https://help.systeme.io/article/4526-how-to-create-a-website), [úvodní stránka](https://help.systeme.io/article/143-how-to-define-a-blog-or-a-page-created-with-systeme-io), [white label](https://systeme.io/white-label) a [co sdílí přes API](https://developer.systeme.io/reference/api). systeme.io je ochranná známka svého vlastníka a OpenFunnel s ním není nijak spojený.
+Oficiální stránky systeme.io, stav k 19. a 24. prosinci 2026: [ceny a limity](https://systeme.io/pricing), [podmínky se stropem na prodeje](https://systeme.io/terms-and-conditions), [co se stane po překročení limitu](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted), [export kontaktů](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list), [vracení peněz](https://help.systeme.io/article/259-how-to-refund-a-customer), [certifikáty](https://help.systeme.io/article/3031-how-to-provide-your-students-with-a-certificate-of-completion), [postupné uvolňování lekcí](https://help.systeme.io/article/301-what-is-the-difference-between-full-drip-content-access-and-partial-access-type), [nastavení kurzu](https://help.systeme.io/article/275-how-to-manage-your-course-settings-and-theme), [kvízy](https://help.systeme.io/article/1717-create-a-quiz), [úkoly](https://help.systeme.io/article/10578-how-to-create-an-assignment-for-a-course-lecture), [komunity](https://help.systeme.io/article/1935-how-to-create-a-community), [obchodní pipeline](https://help.systeme.io/article/3900-how-to-create-a-pipeline), [poplatky za dopravu](https://help.systeme.io/article/3756-how-to-add-shipping-costs-to-the-sale-of-a-physical-product), [jazyky](https://help.systeme.io/article/4526-how-to-create-a-website), [úvodní stránka](https://help.systeme.io/article/143-how-to-define-a-blog-or-a-page-created-with-systeme-io), [white label](https://systeme.io/white-label) a [co sdílí přes API](https://developer.systeme.io/reference/api). Připomínky nedokončených objednávek jsou v nastavení objednávkového formuláře, stav k 25. prosinci 2026. systeme.io je ochranná známka svého vlastníka a OpenFunnel s ním není nijak spojený.

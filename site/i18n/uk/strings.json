@@ -364,5 +364,10 @@
   "The systeme.io import understands more of your account": "Імпорт із systeme.io краще розуміє ваш акаунт",
   "A rule that gives access to a community now comes over.": "Правило, яке дає доступ до спільноти, тепер переноситься.",
   "The report names the lessons, courses, funnels and rules you had turned off there.": "Звіт називає уроки, курси, воронки та правила, які були там вимкнені.",
-  "When systeme.io describes someone's access to a course in a way OpenFunnel doesn't know, the whole course no longer opens, and the report names the person.": "Якщо systeme.io описує доступ людини до курсу в незнайомому для OpenFunnel вигляді, увесь курс більше не відкривається, а звіт називає цю людину."
+  "When systeme.io describes someone's access to a course in a way OpenFunnel doesn't know, the whole course no longer opens, and the report names the person.": "Якщо systeme.io описує доступ людини до курсу в незнайомому для OpenFunnel вигляді, увесь курс більше не відкривається, а звіт називає цю людину.",
+  "Funnels with several order forms": "Воронки з кількома формами замовлення",
+  "Each order form now asks only for what its own offers need. Before, one that sells a course could ask for a shipping address, because of a physical product offered after another order form.": "Кожна форма замовлення тепер питає лише те, що потрібно її власним пропозиціям. Раніше форма курсу могла просити адресу доставки через фізичний товар, який пропонували після іншої форми замовлення.",
+  "It no longer says the card will be saved for an offer the buyer won't see.": "Вона більше не каже, що картку буде збережено для пропозиції, якої покупець не побачить.",
+  "An offer that's no longer open sends people back to the order form just before it. Before, it was always the funnel's first one.": "Пропозиція, яка вже закрита, повертає до форми замовлення просто перед нею. Раніше це завжди була перша у воронці.",
+  "The report also says that reminders for unfinished orders and the text on card statements stay there.": "У звіті сказано й те, що нагадування про незавершені замовлення та текст у виписці за карткою залишаються там."
 }

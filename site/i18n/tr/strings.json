@@ -364,5 +364,10 @@
   "The systeme.io import understands more of your account": "systeme.io aktarımı hesabınızı daha iyi anlıyor",
   "A rule that gives access to a community now comes over.": "Bir topluluğa erişim veren kural artık geliyor.",
   "The report names the lessons, courses, funnels and rules you had turned off there.": "Rapor, orada kapattığınız dersleri, kursları, satış hunilerini ve kuralları adıyla belirtiyor.",
-  "When systeme.io describes someone's access to a course in a way OpenFunnel doesn't know, the whole course no longer opens, and the report names the person.": "systeme.io bir kişinin kursa erişimini OpenFunnel'ın bilmediği bir biçimde anlatırsa artık kursun tamamı açılmıyor ve rapor o kişiyi belirtiyor."
+  "When systeme.io describes someone's access to a course in a way OpenFunnel doesn't know, the whole course no longer opens, and the report names the person.": "systeme.io bir kişinin kursa erişimini OpenFunnel'ın bilmediği bir biçimde anlatırsa artık kursun tamamı açılmıyor ve rapor o kişiyi belirtiyor.",
+  "Funnels with several order forms": "Birden fazla sipariş formu olan huniler",
+  "Each order form now asks only for what its own offers need. Before, one that sells a course could ask for a shipping address, because of a physical product offered after another order form.": "Her sipariş formu artık yalnızca kendi tekliflerinin gerektirdiğini soruyor. Önceden bir kursun formu, başka bir sipariş formundan sonra sunulan fiziksel bir ürün yüzünden teslimat adresi isteyebiliyordu.",
+  "It no longer says the card will be saved for an offer the buyer won't see.": "Alıcının görmeyeceği bir teklif için kartın kaydedileceğini artık söylemiyor.",
+  "An offer that's no longer open sends people back to the order form just before it. Before, it was always the funnel's first one.": "Artık açık olmayan bir teklif, hemen öncesindeki sipariş formuna geri götürüyor. Önceden hep huninin ilk formuydu.",
+  "The report also says that reminders for unfinished orders and the text on card statements stay there.": "Rapor, yarım kalan siparişler için hatırlatmaların ve kart ekstresindeki metnin orada kaldığını da söylüyor."
 }

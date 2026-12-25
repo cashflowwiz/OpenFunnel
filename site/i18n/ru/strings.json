@@ -364,5 +364,10 @@
   "The systeme.io import understands more of your account": "Импорт из systeme.io лучше понимает ваш аккаунт",
   "A rule that gives access to a community now comes over.": "Правило, которое даёт доступ к сообществу, теперь переносится.",
   "The report names the lessons, courses, funnels and rules you had turned off there.": "Отчёт называет уроки, курсы, воронки и правила, которые были там выключены.",
-  "When systeme.io describes someone's access to a course in a way OpenFunnel doesn't know, the whole course no longer opens, and the report names the person.": "Если systeme.io описывает доступ человека к курсу в незнакомом для OpenFunnel виде, весь курс больше не открывается, а отчёт называет этого человека."
+  "When systeme.io describes someone's access to a course in a way OpenFunnel doesn't know, the whole course no longer opens, and the report names the person.": "Если systeme.io описывает доступ человека к курсу в незнакомом для OpenFunnel виде, весь курс больше не открывается, а отчёт называет этого человека.",
+  "Funnels with several order forms": "Воронки с несколькими формами заказа",
+  "Each order form now asks only for what its own offers need. Before, one that sells a course could ask for a shipping address, because of a physical product offered after another order form.": "Каждая форма заказа теперь спрашивает только то, что нужно её собственным предложениям. Раньше форма курса могла просить адрес доставки из-за физического товара, который предлагали после другой формы заказа.",
+  "It no longer says the card will be saved for an offer the buyer won't see.": "Она больше не говорит, что карта будет сохранена для предложения, которое покупатель не увидит.",
+  "An offer that's no longer open sends people back to the order form just before it. Before, it was always the funnel's first one.": "Предложение, которое уже закрыто, возвращает к форме заказа прямо перед ним. Раньше это всегда была первая форма в воронке.",
+  "The report also says that reminders for unfinished orders and the text on card statements stay there.": "В отчёте сказано и то, что напоминания о незавершённых заказах и текст в выписке по карте остаются там."
 }

@@ -364,5 +364,10 @@
   "The systeme.io import understands more of your account": "L'importazione da systeme.io capisce meglio il tuo account",
   "A rule that gives access to a community now comes over.": "Una regola che dà accesso a una community ora arriva.",
   "The report names the lessons, courses, funnels and rules you had turned off there.": "Il report nomina le lezioni, i corsi, i funnel e le regole che lì avevi disattivato.",
-  "When systeme.io describes someone's access to a course in a way OpenFunnel doesn't know, the whole course no longer opens, and the report names the person.": "Quando systeme.io descrive l'accesso di una persona a un corso in un modo che OpenFunnel non conosce, non si apre più il corso intero e il report nomina la persona."
+  "When systeme.io describes someone's access to a course in a way OpenFunnel doesn't know, the whole course no longer opens, and the report names the person.": "Quando systeme.io descrive l'accesso di una persona a un corso in un modo che OpenFunnel non conosce, non si apre più il corso intero e il report nomina la persona.",
+  "Funnels with several order forms": "Funnel con più moduli d'ordine",
+  "Each order form now asks only for what its own offers need. Before, one that sells a course could ask for a shipping address, because of a physical product offered after another order form.": "Ogni modulo d'ordine ora chiede solo ciò che serve alle proprie offerte. Prima, quello di un corso poteva chiedere un indirizzo di spedizione per via di un prodotto fisico offerto dopo un altro modulo d'ordine.",
+  "It no longer says the card will be saved for an offer the buyer won't see.": "Non dice più che la carta sarà salvata per un'offerta che l'acquirente non vedrà.",
+  "An offer that's no longer open sends people back to the order form just before it. Before, it was always the funnel's first one.": "Un'offerta non più aperta riporta al modulo d'ordine che la precede. Prima era sempre il primo del funnel.",
+  "The report also says that reminders for unfinished orders and the text on card statements stay there.": "Il report dice anche che i promemoria per gli ordini non conclusi e il testo sull'estratto conto della carta restano lì."
 }

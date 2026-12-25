@@ -364,5 +364,10 @@
   "The systeme.io import understands more of your account": "Import z systeme.io rozumie więcej z twojego konta",
   "A rule that gives access to a community now comes over.": "Reguła, która daje dostęp do społeczności, teraz też się przenosi.",
   "The report names the lessons, courses, funnels and rules you had turned off there.": "Raport wymienia lekcje, kursy, lejki i reguły, które były tam wyłączone.",
-  "When systeme.io describes someone's access to a course in a way OpenFunnel doesn't know, the whole course no longer opens, and the report names the person.": "Gdy systeme.io opisuje czyjś dostęp do kursu w sposób, którego OpenFunnel nie zna, nie otwiera się już cały kurs, a raport wymienia tę osobę."
+  "When systeme.io describes someone's access to a course in a way OpenFunnel doesn't know, the whole course no longer opens, and the report names the person.": "Gdy systeme.io opisuje czyjś dostęp do kursu w sposób, którego OpenFunnel nie zna, nie otwiera się już cały kurs, a raport wymienia tę osobę.",
+  "Funnels with several order forms": "Lejki z kilkoma formularzami zamówienia",
+  "Each order form now asks only for what its own offers need. Before, one that sells a course could ask for a shipping address, because of a physical product offered after another order form.": "Każdy formularz zamówienia pyta teraz tylko o to, czego potrzebują jego własne oferty. Wcześniej formularz kursu mógł prosić o adres dostawy z powodu produktu fizycznego oferowanego po innym formularzu zamówienia.",
+  "It no longer says the card will be saved for an offer the buyer won't see.": "Nie mówi już, że karta zostanie zapisana na potrzeby oferty, której kupujący nie zobaczy.",
+  "An offer that's no longer open sends people back to the order form just before it. Before, it was always the funnel's first one.": "Oferta, która nie jest już otwarta, prowadzi z powrotem do formularza zamówienia tuż przed nią. Wcześniej był to zawsze pierwszy w lejku.",
+  "The report also says that reminders for unfinished orders and the text on card statements stay there.": "Raport mówi też, że przypomnienia o niedokończonych zamówieniach i tekst na wyciągu z karty zostają tam."
 }

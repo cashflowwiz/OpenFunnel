@@ -364,5 +364,10 @@
   "The systeme.io import understands more of your account": "systeme.io 가져오기가 계정을 더 많이 이해합니다",
   "A rule that gives access to a community now comes over.": "커뮤니티 이용 권한을 주는 규칙도 이제 넘어옵니다.",
   "The report names the lessons, courses, funnels and rules you had turned off there.": "보고서에 그곳에서 꺼 두었던 수업, 강의, 퍼널, 규칙의 이름이 나옵니다.",
-  "When systeme.io describes someone's access to a course in a way OpenFunnel doesn't know, the whole course no longer opens, and the report names the person.": "systeme.io가 어떤 사람의 강의 이용 권한을 OpenFunnel이 모르는 방식으로 알려 주면, 이제 강의 전체가 열리지 않고 보고서에 그 사람이 나옵니다."
+  "When systeme.io describes someone's access to a course in a way OpenFunnel doesn't know, the whole course no longer opens, and the report names the person.": "systeme.io가 어떤 사람의 강의 이용 권한을 OpenFunnel이 모르는 방식으로 알려 주면, 이제 강의 전체가 열리지 않고 보고서에 그 사람이 나옵니다.",
+  "Funnels with several order forms": "주문서가 여러 개인 퍼널",
+  "Each order form now asks only for what its own offers need. Before, one that sells a course could ask for a shipping address, because of a physical product offered after another order form.": "이제 주문서마다 그 주문서의 제안에 필요한 것만 묻습니다. 전에는 다른 주문서 뒤에서 제안하는 실물 상품 때문에 강의 주문서가 배송 주소를 묻기도 했습니다.",
+  "It no longer says the card will be saved for an offer the buyer won't see.": "구매자가 보지 않을 제안을 위해 카드를 저장한다는 말도 더는 나오지 않습니다.",
+  "An offer that's no longer open sends people back to the order form just before it. Before, it was always the funnel's first one.": "더는 열려 있지 않은 제안은 바로 앞의 주문서로 돌려보냅니다. 전에는 언제나 퍼널의 첫 주문서였습니다.",
+  "The report also says that reminders for unfinished orders and the text on card statements stay there.": "결제를 마치지 않은 주문 알림과 카드 명세서에 표시되는 문구는 그쪽에 남는다는 것도 보고서에 나옵니다."
 }

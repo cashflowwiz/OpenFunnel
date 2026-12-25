@@ -364,5 +364,10 @@
   "The systeme.io import understands more of your account": "从 systeme.io 导入时，能看懂你账户里更多的内容",
   "A rule that gives access to a community now comes over.": "让人进入社群的规则，现在也会搬过来。",
   "The report names the lessons, courses, funnels and rules you had turned off there.": "报告会列出你在那边关闭的课时、课程、漏斗和规则。",
-  "When systeme.io describes someone's access to a course in a way OpenFunnel doesn't know, the whole course no longer opens, and the report names the person.": "如果 systeme.io 用 OpenFunnel 不认识的方式描述某人的课程权限，整门课程不再打开，报告也会列出这个人。"
+  "When systeme.io describes someone's access to a course in a way OpenFunnel doesn't know, the whole course no longer opens, and the report names the person.": "如果 systeme.io 用 OpenFunnel 不认识的方式描述某人的课程权限，整门课程不再打开，报告也会列出这个人。",
+  "Funnels with several order forms": "有多张下单表单的漏斗",
+  "Each order form now asks only for what its own offers need. Before, one that sells a course could ask for a shipping address, because of a physical product offered after another order form.": "每张下单表单现在只问自己的优惠所需要的内容。以前，如果另一张下单表单之后有实物商品的优惠，卖课程的表单也可能要求填写收货地址。",
+  "It no longer says the card will be saved for an offer the buyer won't see.": "它不再说会为买家看不到的优惠保存银行卡。",
+  "An offer that's no longer open sends people back to the order form just before it. Before, it was always the funnel's first one.": "已经关闭的优惠会把人带回它前面最近的那张下单表单。以前总是回到漏斗里的第一张。",
+  "The report also says that reminders for unfinished orders and the text on card statements stay there.": "报告还会说明，未完成订单的提醒和银行卡账单上显示的文字会留在那边。"
 }

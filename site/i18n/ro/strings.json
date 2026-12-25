@@ -364,5 +364,10 @@
   "The systeme.io import understands more of your account": "Importul din systeme.io înțelege mai bine contul tău",
   "A rule that gives access to a community now comes over.": "O regulă care dă acces la o comunitate vine acum și ea.",
   "The report names the lessons, courses, funnels and rules you had turned off there.": "Raportul numește lecțiile, cursurile, funnelurile și regulile pe care le aveai oprite acolo.",
-  "When systeme.io describes someone's access to a course in a way OpenFunnel doesn't know, the whole course no longer opens, and the report names the person.": "Când systeme.io descrie accesul cuiva la un curs într-un fel pe care OpenFunnel nu îl cunoaște, nu se mai deschide tot cursul, iar raportul numește persoana."
+  "When systeme.io describes someone's access to a course in a way OpenFunnel doesn't know, the whole course no longer opens, and the report names the person.": "Când systeme.io descrie accesul cuiva la un curs într-un fel pe care OpenFunnel nu îl cunoaște, nu se mai deschide tot cursul, iar raportul numește persoana.",
+  "Funnels with several order forms": "Funneluri cu mai multe formulare de comandă",
+  "Each order form now asks only for what its own offers need. Before, one that sells a course could ask for a shipping address, because of a physical product offered after another order form.": "Fiecare formular de comandă cere acum doar ce le trebuie propriilor oferte. Înainte, cel al unui curs putea cere o adresă de livrare din cauza unui produs fizic oferit după alt formular de comandă.",
+  "It no longer says the card will be saved for an offer the buyer won't see.": "Nu mai spune că va fi salvat cardul pentru o ofertă pe care cumpărătorul nu o va vedea.",
+  "An offer that's no longer open sends people back to the order form just before it. Before, it was always the funnel's first one.": "O ofertă care nu mai este deschisă duce înapoi la formularul de comandă aflat chiar înaintea ei. Înainte, era mereu primul din funnel.",
+  "The report also says that reminders for unfinished orders and the text on card statements stay there.": "Raportul spune și că mementourile pentru comenzile neterminate și textul de pe extrasul de card rămân acolo."
 }

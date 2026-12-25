@@ -364,5 +364,10 @@
   "The systeme.io import understands more of your account": "Import ze systeme.io rozumí vašemu účtu lépe",
   "A rule that gives access to a community now comes over.": "Pravidlo, které dává přístup do komunity, se teď přenese.",
   "The report names the lessons, courses, funnels and rules you had turned off there.": "Souhrn jmenuje lekce, kurzy, trychtýře a pravidla, které jste tam měli vypnuté.",
-  "When systeme.io describes someone's access to a course in a way OpenFunnel doesn't know, the whole course no longer opens, and the report names the person.": "Když systeme.io popíše něčí přístup ke kurzu způsobem, který OpenFunnel nezná, neotevře se už celý kurz a souhrn toho člověka jmenuje."
+  "When systeme.io describes someone's access to a course in a way OpenFunnel doesn't know, the whole course no longer opens, and the report names the person.": "Když systeme.io popíše něčí přístup ke kurzu způsobem, který OpenFunnel nezná, neotevře se už celý kurz a souhrn toho člověka jmenuje.",
+  "Funnels with several order forms": "Trychtýře s několika objednávkovými formuláři",
+  "Each order form now asks only for what its own offers need. Before, one that sells a course could ask for a shipping address, because of a physical product offered after another order form.": "Každý objednávkový formulář teď chce jen to, co potřebují jeho vlastní nabídky. Dřív mohl formulář kurzu chtít doručovací adresu kvůli fyzickému produktu nabízenému po jiném objednávkovém formuláři.",
+  "It no longer says the card will be saved for an offer the buyer won't see.": "Už neříká, že se karta uloží kvůli nabídce, kterou kupující neuvidí.",
+  "An offer that's no longer open sends people back to the order form just before it. Before, it was always the funnel's first one.": "Nabídka, která už není otevřená, vede zpět na objednávkový formulář těsně před ní. Dřív to byl vždy první v trychtýři.",
+  "The report also says that reminders for unfinished orders and the text on card statements stay there.": "Souhrn také říká, že připomínky nedokončených objednávek a text na výpisu z karty zůstávají tam."
 }

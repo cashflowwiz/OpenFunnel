@@ -1,5 +1,5 @@
 ---
-source: 013ef4dad3
+source: 11da50f607
 title: systeme.io-Alternative: kostenlos und Open Source | OpenFunnel
 h1: OpenFunnel vs. systeme.io
 description: OpenFunnel und systeme.io im Vergleich: wo der kostenlose Tarif endet, was du je nach Kontaktzahl wirklich zahlst und wie du dein Konto mitnimmst.
@@ -48,6 +48,7 @@ Von den elf Plattformen, die wir auf dieser Website vergleichen, hat nur systeme
 | Versandkosten, mehrere Exemplare pro Bestellung | Noch nicht | In jedem Tarif |
 | Quizze und Zertifikate | Noch nicht | Ja |
 | Aufgezeichnete Webinare | Noch nicht | Ab 47 $ im Monat |
+| Erinnerungen an abgebrochene Bestellungen | Noch nicht | Ja |
 | Europäische Umsatzsteuer | Noch nicht | Wird auf digitale Produkte aufgeschlagen |
 | Oberfläche in anderen Sprachen | Noch nicht | Ja, pro Website, Kurs und Teilnehmer |
 
@@ -92,6 +93,7 @@ Bis 5.000 Kontakte ist systeme.io also günstiger. Bei 10.000 liegen beide nah b
 - **PayPal** und Zahlungsanbieter wie Razorpay, Flutterwave und Mercado Pago.
 - **Buchungskalender, A/B-Tests, Blog, Vertriebs-Pipelines und Helpdesk**, die es dort in jedem Tarif gibt.
 - **Aufgezeichnete Webinare**, ab 47 $ im Monat.
+- **Erinnerungen an abgebrochene Bestellungen.** Bei systeme.io bekommen Käufer, die ein Kästchen ankreuzen, eine E-Mail, wenn sie die Zahlung nicht abschließen.
 - **Quizze, Aufgaben, Zertifikate und Lektionen, die nach und nach freigeschaltet werden.**
 - **Versandkosten und mehrere Exemplare pro Bestellung**, wenn du etwas per Post verschickst.
 - **Die Startseite selbst wählen.** In OpenFunnel öffnet deine Domain vorerst den Mitgliederbereich oder dessen Verkaufsseite. Nimmst du die Seite mit, die dort bei systeme.io erschien, erscheint sie wieder dort.
@@ -119,7 +121,7 @@ Kurse und Seiten kommen offline an, Automationen ausgeschaltet, und niemand beko
 | Kontakte | Name, E-Mail, Telefon, Tags, Felder, Anmeldedatum und wer sich abgemeldet hat | Telefonnummern ohne Ländervorwahl |
 | Kurse | Titel, Beschreibung, Bild, Module, Lektionstitel und die Teilnehmer, die den ganzen Kurs haben | Video und Text jeder Lektion, die Teilnehmer, die nur einen Teil eines Kurses haben, Quizze, Aufgaben, Zertifikate und Erinnerungen an die Teilnehmer |
 | Communitys | Name, Bild und Mitglieder | Themen, Beiträge und Kommentare |
-| Produkte | Bild, Lagerbestand, Preise, Abos, Ratenzahlungen, Testphasen, Rabattcodes und die Kurse, Tags und Dateien, die dazugehören | Versandkosten, der Bestand je Größe oder Farbe, weitere Bilder und Bestätigungsmails |
+| Produkte | Bild, Lagerbestand, Preise, Abos, Ratenzahlungen, Testphasen, Rabattcodes und die Kurse, Tags und Dateien, die dazugehören | Versandkosten, der Bestand je Größe oder Farbe, weitere Bilder, Bestätigungsmails, der Text auf der Kartenabrechnung und die Tags, die Bestellformulare den Käufern geben |
 | Funnels | Jeder Schritt mit seiner Seite, samt Bestellformularen und Order Bumps | Pop-ups, Countdowns und Buttons zum Prüfen, eigener Code, Hintergrundbilder und A/B-Tests |
 | E-Mails | Kampagnen mit ihren Wartezeiten und Versandzeiten, und Newsletter, die du noch nicht verschickt hast | Das Layout von E-Mails aus dem visuellen Editor, Name und Adresse des Absenders und das Datum geplanter Newsletter |
 | Automationen | Regeln, mit den Auslösern und Aktionen, die es auch in OpenFunnel gibt | Workflows |
@@ -166,4 +168,4 @@ Nein. Wer einen ganzen Kurs hat, findet ihn in OpenFunnel mit derselben E-Mail-A
 
 ## Quellen
 
-Die eigenen Seiten von systeme.io, gelesen am 19. und 24. Dezember 2026: [Preise und Limits](https://systeme.io/pricing), [AGB mit der Umsatzgrenze](https://systeme.io/terms-and-conditions), [was über einem Limit passiert](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted), [Kontakte exportieren](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list), [Rückerstattungen](https://help.systeme.io/article/259-how-to-refund-a-customer), [Zertifikate](https://help.systeme.io/article/3031-how-to-provide-your-students-with-a-certificate-of-completion), [Lektionen nach und nach freischalten](https://help.systeme.io/article/301-what-is-the-difference-between-full-drip-content-access-and-partial-access-type), [Kurseinstellungen](https://help.systeme.io/article/275-how-to-manage-your-course-settings-and-theme), [Quizze](https://help.systeme.io/article/1717-create-a-quiz), [Aufgaben](https://help.systeme.io/article/10578-how-to-create-an-assignment-for-a-course-lecture), [Communitys](https://help.systeme.io/article/1935-how-to-create-a-community), [Vertriebs-Pipelines](https://help.systeme.io/article/3900-how-to-create-a-pipeline), [Versandkosten](https://help.systeme.io/article/3756-how-to-add-shipping-costs-to-the-sale-of-a-physical-product), [Sprachen](https://help.systeme.io/article/4526-how-to-create-a-website), [Startseite](https://help.systeme.io/article/143-how-to-define-a-blog-or-a-page-created-with-systeme-io), [White Label](https://systeme.io/white-label) und [was die API liefert](https://developer.systeme.io/reference/api). systeme.io ist eine Marke des jeweiligen Inhabers, und OpenFunnel steht in keiner Verbindung dazu.
+Die eigenen Seiten von systeme.io, gelesen am 19. und 24. Dezember 2026: [Preise und Limits](https://systeme.io/pricing), [AGB mit der Umsatzgrenze](https://systeme.io/terms-and-conditions), [was über einem Limit passiert](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted), [Kontakte exportieren](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list), [Rückerstattungen](https://help.systeme.io/article/259-how-to-refund-a-customer), [Zertifikate](https://help.systeme.io/article/3031-how-to-provide-your-students-with-a-certificate-of-completion), [Lektionen nach und nach freischalten](https://help.systeme.io/article/301-what-is-the-difference-between-full-drip-content-access-and-partial-access-type), [Kurseinstellungen](https://help.systeme.io/article/275-how-to-manage-your-course-settings-and-theme), [Quizze](https://help.systeme.io/article/1717-create-a-quiz), [Aufgaben](https://help.systeme.io/article/10578-how-to-create-an-assignment-for-a-course-lecture), [Communitys](https://help.systeme.io/article/1935-how-to-create-a-community), [Vertriebs-Pipelines](https://help.systeme.io/article/3900-how-to-create-a-pipeline), [Versandkosten](https://help.systeme.io/article/3756-how-to-add-shipping-costs-to-the-sale-of-a-physical-product), [Sprachen](https://help.systeme.io/article/4526-how-to-create-a-website), [Startseite](https://help.systeme.io/article/143-how-to-define-a-blog-or-a-page-created-with-systeme-io), [White Label](https://systeme.io/white-label) und [was die API liefert](https://developer.systeme.io/reference/api). Die Erinnerungen an abgebrochene Bestellungen stehen in den Einstellungen eines Bestellformulars, gesehen am 25. Dezember 2026. systeme.io ist eine Marke des jeweiligen Inhabers, und OpenFunnel steht in keiner Verbindung dazu.

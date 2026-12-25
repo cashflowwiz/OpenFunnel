@@ -364,5 +364,10 @@
   "The systeme.io import understands more of your account": "Việc nhập từ systeme.io hiểu tài khoản của bạn hơn",
   "A rule that gives access to a community now comes over.": "Quy tắc cấp quyền vào một cộng đồng giờ cũng được chuyển sang.",
   "The report names the lessons, courses, funnels and rules you had turned off there.": "Báo cáo nêu tên những bài học, khóa học, phễu và quy tắc mà bạn đã tắt ở đó.",
-  "When systeme.io describes someone's access to a course in a way OpenFunnel doesn't know, the whole course no longer opens, and the report names the person.": "Khi systeme.io mô tả quyền truy cập khóa học của một người theo cách OpenFunnel không biết, toàn bộ khóa học không còn được mở nữa, và báo cáo nêu tên người đó."
+  "When systeme.io describes someone's access to a course in a way OpenFunnel doesn't know, the whole course no longer opens, and the report names the person.": "Khi systeme.io mô tả quyền truy cập khóa học của một người theo cách OpenFunnel không biết, toàn bộ khóa học không còn được mở nữa, và báo cáo nêu tên người đó.",
+  "Funnels with several order forms": "Phễu có nhiều form đặt hàng",
+  "Each order form now asks only for what its own offers need. Before, one that sells a course could ask for a shipping address, because of a physical product offered after another order form.": "Mỗi form đặt hàng giờ chỉ hỏi những gì các ưu đãi của chính nó cần. Trước đây, form của một khóa học có thể hỏi địa chỉ giao hàng vì một sản phẩm vật lý được mời mua sau một form đặt hàng khác.",
+  "It no longer says the card will be saved for an offer the buyer won't see.": "Form không còn nói rằng thẻ sẽ được lưu cho một ưu đãi mà người mua sẽ không thấy.",
+  "An offer that's no longer open sends people back to the order form just before it. Before, it was always the funnel's first one.": "Một ưu đãi không còn mở sẽ đưa người xem về form đặt hàng ngay trước nó. Trước đây luôn là form đầu tiên của phễu.",
+  "The report also says that reminders for unfinished orders and the text on card statements stay there.": "Báo cáo cũng cho biết phần nhắc đơn hàng chưa thanh toán xong và dòng chữ trên sao kê thẻ vẫn ở lại bên đó."
 }

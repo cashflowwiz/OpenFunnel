@@ -1,5 +1,5 @@
 ---
-source: 013ef4dad3
+source: 11da50f607
 title: systeme.io 替代品：开源、免费 | OpenFunnel
 h1: OpenFunnel 与 systeme.io 对比
 description: OpenFunnel 与 systeme.io 逐项对比：免费套餐到哪里为止、按联系人数量算的真实成本，以及怎么把账户搬过来。
@@ -48,6 +48,7 @@ from: 免费起步，之后每月 17 到 97 美元
 | 运费、一单购买多件 | 暂无 | 所有套餐都有 |
 | 测验和证书 | 暂无 | 有 |
 | 录播网络研讨会 | 暂无 | 每月 47 美元起 |
+| 提醒未完成的订单 | 暂无 | 有 |
 | 欧洲增值税（VAT） | 暂无 | 卖数字产品时自动加上 |
 | 其他语言的界面 | 暂无 | 有，可按网站、课程和学员设置 |
 
@@ -92,6 +93,7 @@ OpenFunnel 这一列算上了运行所需的一切：[ExtraOrbital](https://extr
 - **PayPal**，以及 Razorpay、Flutterwave、Mercado Pago 等支付渠道。
 - **预约日历、A/B 测试、博客、销售管道和客服工单系统**，它的所有套餐都有。
 - **录播网络研讨会**，每月 47 美元起。
+- **提醒未完成的订单**。在 systeme.io，勾选了选项的买家如果没有付完款，会收到一封邮件。
 - **测验、作业、证书，以及按时间解锁的课时**。
 - **运费设置，以及一单购买多件**，需要寄东西的话会用到。
 - **自选首页**。在 OpenFunnel 里，目前打开你的域名，看到的是会员区或它的销售页。把原先在 systeme.io 上用这个域名打开的页面搬过来后，打开的又会是它。
@@ -119,7 +121,7 @@ systeme.io 的每个套餐都能创建密钥，供其他工具使用。OpenFunne
 | 联系人 | 姓名、邮箱、电话、标签、字段、留资日期，以及谁已退订 | 没带国际区号的电话号码 |
 | 课程 | 标题、简介、图片、模块、课时标题，以及有整门课程权限的学员 | 每个课时的视频和文字、只有部分课程权限的学员、测验、作业、证书，以及发给学员的提醒 |
 | 社群 | 名称、图片和成员 | 话题、帖子和评论 |
-| 产品 | 图片、库存、价格、订阅、分期付款、试用、优惠码，以及买后开通的课程、标签和文件 | 运费、每个尺码或颜色的库存、其余图片和确认邮件 |
+| 产品 | 图片、库存、价格、订阅、分期付款、试用、优惠码，以及买后开通的课程、标签和文件 | 运费、每个尺码或颜色的库存、其余图片、确认邮件、银行卡账单上显示的文字，以及下单表单给买家打的标签 |
 | 漏斗 | 每一步和对应的页面，连同下单表单和加价购 | 要检查的弹窗、倒计时和按钮，还有自定义代码、背景图片和 A/B 测试 |
 | 邮件 | 邮件序列，连同间隔和发送时段，以及还没发出的群发邮件 | 用可视化编辑器做的邮件排版、发件人的名称和地址，以及已排期群发邮件的日期 |
 | 自动化 | 规则，限 OpenFunnel 也有的触发条件和动作 | 工作流 |
@@ -166,4 +168,4 @@ OpenFunnel 就是为这个做的。漏斗、结账页、邮件、联盟计划和
 
 ## 资料来源
 
-systeme.io 自己的页面，查阅于 2026 年 12 月 19 日和 24 日：[价格与限制](https://systeme.io/pricing)、[条款，含销售额上限](https://systeme.io/terms-and-conditions)、[超出限制会怎样](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted)、[导出联系人](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list)、[退款](https://help.systeme.io/article/259-how-to-refund-a-customer)、[证书](https://help.systeme.io/article/3031-how-to-provide-your-students-with-a-certificate-of-completion)、[按时间解锁的课时](https://help.systeme.io/article/301-what-is-the-difference-between-full-drip-content-access-and-partial-access-type)、[课程设置](https://help.systeme.io/article/275-how-to-manage-your-course-settings-and-theme)、[测验](https://help.systeme.io/article/1717-create-a-quiz)、[作业](https://help.systeme.io/article/10578-how-to-create-an-assignment-for-a-course-lecture)、[社群](https://help.systeme.io/article/1935-how-to-create-a-community)、[销售管道](https://help.systeme.io/article/3900-how-to-create-a-pipeline)、[运费](https://help.systeme.io/article/3756-how-to-add-shipping-costs-to-the-sale-of-a-physical-product)、[语言](https://help.systeme.io/article/4526-how-to-create-a-website)、[首页](https://help.systeme.io/article/143-how-to-define-a-blog-or-a-page-created-with-systeme-io)、[白标](https://systeme.io/white-label)、[它的 API 提供哪些数据](https://developer.systeme.io/reference/api)。systeme.io 是其所有者的商标，OpenFunnel 与它没有关联。
+systeme.io 自己的页面，查阅于 2026 年 12 月 19 日和 24 日：[价格与限制](https://systeme.io/pricing)、[条款，含销售额上限](https://systeme.io/terms-and-conditions)、[超出限制会怎样](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted)、[导出联系人](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list)、[退款](https://help.systeme.io/article/259-how-to-refund-a-customer)、[证书](https://help.systeme.io/article/3031-how-to-provide-your-students-with-a-certificate-of-completion)、[按时间解锁的课时](https://help.systeme.io/article/301-what-is-the-difference-between-full-drip-content-access-and-partial-access-type)、[课程设置](https://help.systeme.io/article/275-how-to-manage-your-course-settings-and-theme)、[测验](https://help.systeme.io/article/1717-create-a-quiz)、[作业](https://help.systeme.io/article/10578-how-to-create-an-assignment-for-a-course-lecture)、[社群](https://help.systeme.io/article/1935-how-to-create-a-community)、[销售管道](https://help.systeme.io/article/3900-how-to-create-a-pipeline)、[运费](https://help.systeme.io/article/3756-how-to-add-shipping-costs-to-the-sale-of-a-physical-product)、[语言](https://help.systeme.io/article/4526-how-to-create-a-website)、[首页](https://help.systeme.io/article/143-how-to-define-a-blog-or-a-page-created-with-systeme-io)、[白标](https://systeme.io/white-label)、[它的 API 提供哪些数据](https://developer.systeme.io/reference/api)。提醒未完成订单的功能在下单表单的设置里，查看于 2026 年 12 月 25 日。systeme.io 是其所有者的商标，OpenFunnel 与它没有关联。

@@ -1,5 +1,5 @@
 ---
-source: 013ef4dad3
+source: 11da50f607
 title: Alternativa a systeme.io de código abierto y gratis | OpenFunnel
 h1: OpenFunnel vs systeme.io
 description: OpenFunnel y systeme.io frente a frente: hasta dónde llega el plan gratis, cuánto cuestan de verdad según tus contactos y cómo traer tu cuenta.
@@ -48,6 +48,7 @@ De las once plataformas que se comparan en este sitio, systeme.io es la única c
 | Gastos de envío, varias unidades por pedido | Aún no | En todos los planes |
 | Cuestionarios y certificados | Aún no | Sí |
 | Webinars grabados | Aún no | Desde 47 USD al mes |
+| Recordatorios de pedidos sin terminar | Aún no | Sí |
 | IVA europeo | Aún no | Se añade a los productos digitales |
 | Pantallas en otros idiomas | Aún no | Sí, por sitio, curso y alumno |
 
@@ -92,6 +93,7 @@ Así que systeme.io cuesta menos hasta los 5000 contactos. Con 10 000 están cas
 - **PayPal**, y pasarelas como Razorpay, Flutterwave y Mercado Pago.
 - **El calendario de citas, los tests A/B, el blog, los pipelines de ventas y el soporte con tickets**, que tiene en todos sus planes.
 - **Los webinars grabados**, desde 47 USD al mes.
+- **Los recordatorios de pedidos sin terminar.** En systeme.io, quien marca una casilla recibe un email si no termina de pagar.
 - **Los cuestionarios, las tareas, los certificados, y las lecciones que se abren poco a poco.**
 - **Los gastos de envío, y varias unidades por pedido**, si mandas un producto físico.
 - **Elegir tu página de inicio.** En OpenFunnel, tu dominio abre por ahora el área de miembros o su página de ventas. Si traes la página que se abría ahí en systeme.io, vuelve a abrirse ahí.
@@ -119,7 +121,7 @@ Los cursos y las páginas llegan sin publicar, las automatizaciones llegan desac
 | Contactos | Nombre, email, teléfono, etiquetas, campos, fecha de registro y quién se dio de baja | Los teléfonos sin código de país |
 | Cursos | Título, descripción, imagen, módulos, títulos de las lecciones y los alumnos que tienen el curso completo | El video y el texto de cada lección, los alumnos que solo tienen una parte del curso, los cuestionarios, las tareas, los certificados, y los recordatorios a los alumnos |
 | Comunidades | Nombre, imagen y miembros | Los temas, las publicaciones y los comentarios |
-| Productos | Imagen, stock, precios, suscripciones, pagos a plazos, pruebas, cupones, y los cursos, etiquetas y archivos que activan | Los gastos de envío, el stock de cada talla o color, las demás imágenes y los emails de confirmación |
+| Productos | Imagen, stock, precios, suscripciones, pagos a plazos, pruebas, cupones, y los cursos, etiquetas y archivos que activan | Los gastos de envío, el stock de cada talla o color, las demás imágenes, los emails de confirmación, el texto del extracto de la tarjeta y las etiquetas que los formularios de pedido ponen a los compradores |
 | Embudos | Cada paso con su página, y los formularios de pedido con sus extras | Los pop-ups, las cuentas regresivas y los botones por revisar, el código personalizado, las imágenes de fondo y los tests A/B |
 | Emails | Las campañas, con sus esperas y sus horarios de envío, y las newsletters que aún no enviaste | El diseño de los emails hechos con el editor visual, el nombre y la dirección del remitente, y la fecha de las newsletters programadas |
 | Automatizaciones | Las reglas, con los disparadores y las acciones que OpenFunnel también tiene | Los workflows |
@@ -166,4 +168,4 @@ No. Los que tienen un curso completo lo encuentran en OpenFunnel con la misma di
 
 ## Fuentes
 
-Páginas oficiales de systeme.io, consultadas el 19 y el 24 de diciembre de 2026: [precios y límites](https://systeme.io/pricing), [condiciones, con el tope de ventas](https://systeme.io/terms-and-conditions), [qué pasa al superar un límite](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted), [exportar contactos](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list), [reembolsos](https://help.systeme.io/article/259-how-to-refund-a-customer), [certificados](https://help.systeme.io/article/3031-how-to-provide-your-students-with-a-certificate-of-completion), [lecciones que se abren poco a poco](https://help.systeme.io/article/301-what-is-the-difference-between-full-drip-content-access-and-partial-access-type), [ajustes de un curso](https://help.systeme.io/article/275-how-to-manage-your-course-settings-and-theme), [cuestionarios](https://help.systeme.io/article/1717-create-a-quiz), [tareas](https://help.systeme.io/article/10578-how-to-create-an-assignment-for-a-course-lecture), [comunidades](https://help.systeme.io/article/1935-how-to-create-a-community), [pipelines de ventas](https://help.systeme.io/article/3900-how-to-create-a-pipeline), [gastos de envío](https://help.systeme.io/article/3756-how-to-add-shipping-costs-to-the-sale-of-a-physical-product), [idiomas](https://help.systeme.io/article/4526-how-to-create-a-website), [página de inicio](https://help.systeme.io/article/143-how-to-define-a-blog-or-a-page-created-with-systeme-io), [marca blanca](https://systeme.io/white-label) y [qué comparte su API](https://developer.systeme.io/reference/api). systeme.io es una marca de su propietario, y OpenFunnel no tiene ninguna relación con ella.
+Páginas oficiales de systeme.io, consultadas el 19 y el 24 de diciembre de 2026: [precios y límites](https://systeme.io/pricing), [condiciones, con el tope de ventas](https://systeme.io/terms-and-conditions), [qué pasa al superar un límite](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted), [exportar contactos](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list), [reembolsos](https://help.systeme.io/article/259-how-to-refund-a-customer), [certificados](https://help.systeme.io/article/3031-how-to-provide-your-students-with-a-certificate-of-completion), [lecciones que se abren poco a poco](https://help.systeme.io/article/301-what-is-the-difference-between-full-drip-content-access-and-partial-access-type), [ajustes de un curso](https://help.systeme.io/article/275-how-to-manage-your-course-settings-and-theme), [cuestionarios](https://help.systeme.io/article/1717-create-a-quiz), [tareas](https://help.systeme.io/article/10578-how-to-create-an-assignment-for-a-course-lecture), [comunidades](https://help.systeme.io/article/1935-how-to-create-a-community), [pipelines de ventas](https://help.systeme.io/article/3900-how-to-create-a-pipeline), [gastos de envío](https://help.systeme.io/article/3756-how-to-add-shipping-costs-to-the-sale-of-a-physical-product), [idiomas](https://help.systeme.io/article/4526-how-to-create-a-website), [página de inicio](https://help.systeme.io/article/143-how-to-define-a-blog-or-a-page-created-with-systeme-io), [marca blanca](https://systeme.io/white-label) y [qué comparte su API](https://developer.systeme.io/reference/api). Los recordatorios de pedidos sin terminar están en los ajustes de un formulario de pedido, vistos el 25 de diciembre de 2026. systeme.io es una marca de su propietario, y OpenFunnel no tiene ninguna relación con ella.

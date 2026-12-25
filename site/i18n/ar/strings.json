@@ -364,5 +364,10 @@
   "The systeme.io import understands more of your account": "الاستيراد من systeme.io يفهم حسابك أكثر",
   "A rule that gives access to a community now comes over.": "القاعدة التي تمنح الوصول إلى مجتمع تنتقل الآن.",
   "The report names the lessons, courses, funnels and rules you had turned off there.": "يذكر التقرير الدروس والدورات وأقماع المبيعات والقواعد التي كنت قد أوقفتها هناك.",
-  "When systeme.io describes someone's access to a course in a way OpenFunnel doesn't know, the whole course no longer opens, and the report names the person.": "عندما يصف systeme.io وصول شخص إلى دورة بطريقة لا يعرفها OpenFunnel، لم تعد الدورة كلها تُفتح، ويذكر التقرير هذا الشخص."
+  "When systeme.io describes someone's access to a course in a way OpenFunnel doesn't know, the whole course no longer opens, and the report names the person.": "عندما يصف systeme.io وصول شخص إلى دورة بطريقة لا يعرفها OpenFunnel، لم تعد الدورة كلها تُفتح، ويذكر التقرير هذا الشخص.",
+  "Funnels with several order forms": "أقماع المبيعات التي فيها أكثر من نموذج طلب",
+  "Each order form now asks only for what its own offers need. Before, one that sells a course could ask for a shipping address, because of a physical product offered after another order form.": "صار كل نموذج طلب لا يطلب إلا ما تحتاجه عروضه هو. من قبل، كان نموذج طلب دورة قد يطلب عنوان الشحن بسبب منتج مادي معروض بعد نموذج طلب آخر.",
+  "It no longer says the card will be saved for an offer the buyer won't see.": "ولم يعد يقول إن البطاقة ستُحفظ من أجل عرض لن يراه المشتري.",
+  "An offer that's no longer open sends people back to the order form just before it. Before, it was always the funnel's first one.": "العرض الذي لم يعد مفتوحًا يعيد الزائر إلى نموذج الطلب الذي يسبقه مباشرةً. كان يعيده من قبل دائمًا إلى أول نموذج في القمع.",
+  "The report also says that reminders for unfinished orders and the text on card statements stay there.": "يذكر التقرير أيضًا أن التذكير بالطلبات غير المكتملة والنص الظاهر في كشف حساب البطاقة يبقيان هناك."
 }

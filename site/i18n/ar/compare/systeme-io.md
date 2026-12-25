@@ -1,5 +1,5 @@
 ---
-source: 013ef4dad3
+source: 11da50f607
 title: بديل systeme.io مجاني ومفتوح المصدر | OpenFunnel
 h1: مقارنة بين OpenFunnel وsysteme.io
 description: مقارنة بين OpenFunnel وsysteme.io: حدود الباقة المجانية، والتكلفة الحقيقية حسب عدد جهات الاتصال، وكيف تنقل حسابك معك.
@@ -48,6 +48,7 @@ from: مجاني، ثم من 17 إلى 97 دولارًا شهريًا
 | رسوم الشحن، وأكثر من قطعة في الطلب الواحد | ليس بعد | في كل الباقات |
 | الاختبارات القصيرة والشهادات | ليس بعد | نعم |
 | الندوات الإلكترونية المسجّلة | ليس بعد | ابتداءً من 47 دولارًا شهريًا |
+| تذكير بالطلبات غير المكتملة | ليس بعد | نعم |
 | ضريبة القيمة المضافة الأوروبية | ليس بعد | تُضاف إلى المنتجات الرقمية |
 | واجهة بلغات أخرى | ليس بعد | نعم، لكل موقع ودورة وطالب |
 
@@ -92,6 +93,7 @@ from: مجاني، ثم من 17 إلى 97 دولارًا شهريًا
 - **الدفع عبر PayPal**، وبوابات دفع مثل Razorpay وFlutterwave وMercado Pago.
 - **تقويم الحجوزات واختبارات A/B والمدونة ومراحل الصفقات وتذاكر الدعم**، وهي موجودة في كل باقاتها.
 - **الندوات الإلكترونية المسجّلة**، ابتداءً من 47 دولارًا شهريًا.
+- **التذكير بالطلبات غير المكتملة.** في systeme.io، يصل بريد إلى المشتري الذي وضع علامة في خانة إذا لم يُكمل الدفع.
 - **الاختبارات القصيرة والواجبات والشهادات، والدروس التي تُفتح تدريجيًا.**
 - **رسوم الشحن، وأكثر من قطعة في الطلب الواحد**، إن كنت تشحن شيئًا إلى المشتري.
 - **اختيار صفحتك الرئيسية.** في OpenFunnel، يفتح نطاقك في الوقت الحالي منطقة الأعضاء أو صفحة البيع الخاصة بها. وإذا نقلت الصفحة التي كانت تُفتح عليه في systeme.io، فستُفتح عليه من جديد.
@@ -119,7 +121,7 @@ from: مجاني، ثم من 17 إلى 97 دولارًا شهريًا
 | جهات الاتصال | الاسم والبريد والهاتف والوسوم والحقول وتاريخ التسجيل، ومن ألغى اشتراكه | أرقام الهاتف التي ينقصها رمز البلد |
 | الدورات | العنوان والوصف والصورة والوحدات وعناوين الدروس، والطلاب المسجّلون في الدورة كاملة | فيديو كل درس ونصه، والطلاب المسجّلون في جزء منها فقط، والاختبارات القصيرة، والواجبات، والشهادات، والتذكيرات المرسلة إلى الطلاب |
 | المجتمعات | الاسم والصورة والأعضاء | المواضيع والمنشورات والتعليقات |
-| المنتجات | الصورة والمخزون والأسعار والاشتراكات والتقسيط والفترات التجريبية وأكواد الخصم، وما تمنحه من دورات ووسوم وملفات | رسوم الشحن، ومخزون كل مقاس أو لون، والصور الإضافية، ورسائل التأكيد |
+| المنتجات | الصورة والمخزون والأسعار والاشتراكات والتقسيط والفترات التجريبية وأكواد الخصم، وما تمنحه من دورات ووسوم وملفات | رسوم الشحن، ومخزون كل مقاس أو لون، والصور الإضافية، ورسائل التأكيد، والنص الظاهر في كشف حساب البطاقة، والوسوم التي تمنحها نماذج الطلب للمشترين |
 | أقماع المبيعات | كل خطوة وصفحتها، مع نماذج الطلب وإضافاتها | نوافذ منبثقة وعدّادات تنازلية وأزرار تحتاج إلى مراجعة، والكود المخصص، وصور الخلفية، واختبارات A/B |
 | الرسائل البريدية | الحملات مع المهل وساعات الإرسال، والنشرات التي لم ترسلها بعد | تنسيق الرسائل المصممة في المحرر المرئي، واسم المرسل وعنوانه، وموعد النشرات المجدولة |
 | الأتمتة | القواعد، بالمحفّزات والإجراءات الموجودة في OpenFunnel أيضًا | مسارات العمل (Workflows) |
@@ -166,4 +168,4 @@ from: مجاني، ثم من 17 إلى 97 دولارًا شهريًا
 
 ## المصادر
 
-صفحات systeme.io نفسها، كما قرأناها يومي 19 و24 ديسمبر 2026: [الأسعار والحدود](https://systeme.io/pricing)، و[الشروط، ومنها سقف المبيعات](https://systeme.io/terms-and-conditions)، و[ما يحدث عند تجاوز أحد الحدود](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted)، و[تصدير جهات الاتصال](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list)، و[الاسترداد](https://help.systeme.io/article/259-how-to-refund-a-customer)، و[الشهادات](https://help.systeme.io/article/3031-how-to-provide-your-students-with-a-certificate-of-completion)، و[الدروس التي تُفتح تدريجيًا](https://help.systeme.io/article/301-what-is-the-difference-between-full-drip-content-access-and-partial-access-type)، و[إعدادات الدورة](https://help.systeme.io/article/275-how-to-manage-your-course-settings-and-theme)، و[الاختبارات القصيرة](https://help.systeme.io/article/1717-create-a-quiz)، و[الواجبات](https://help.systeme.io/article/10578-how-to-create-an-assignment-for-a-course-lecture)، و[المجتمعات](https://help.systeme.io/article/1935-how-to-create-a-community)، و[مراحل الصفقات](https://help.systeme.io/article/3900-how-to-create-a-pipeline)، و[رسوم الشحن](https://help.systeme.io/article/3756-how-to-add-shipping-costs-to-the-sale-of-a-physical-product)، و[اللغات](https://help.systeme.io/article/4526-how-to-create-a-website)، و[الصفحة الرئيسية](https://help.systeme.io/article/143-how-to-define-a-blog-or-a-page-created-with-systeme-io)، و[البيع بعلامتك التجارية](https://systeme.io/white-label)، و[ما تتيحه واجهتها البرمجية (API)](https://developer.systeme.io/reference/api). واسم systeme.io علامة تجارية مملوكة لصاحبها، ولا صلة بينها وبين OpenFunnel.
+صفحات systeme.io نفسها، كما قرأناها يومي 19 و24 ديسمبر 2026: [الأسعار والحدود](https://systeme.io/pricing)، و[الشروط، ومنها سقف المبيعات](https://systeme.io/terms-and-conditions)، و[ما يحدث عند تجاوز أحد الحدود](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted)، و[تصدير جهات الاتصال](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list)، و[الاسترداد](https://help.systeme.io/article/259-how-to-refund-a-customer)، و[الشهادات](https://help.systeme.io/article/3031-how-to-provide-your-students-with-a-certificate-of-completion)، و[الدروس التي تُفتح تدريجيًا](https://help.systeme.io/article/301-what-is-the-difference-between-full-drip-content-access-and-partial-access-type)، و[إعدادات الدورة](https://help.systeme.io/article/275-how-to-manage-your-course-settings-and-theme)، و[الاختبارات القصيرة](https://help.systeme.io/article/1717-create-a-quiz)، و[الواجبات](https://help.systeme.io/article/10578-how-to-create-an-assignment-for-a-course-lecture)، و[المجتمعات](https://help.systeme.io/article/1935-how-to-create-a-community)، و[مراحل الصفقات](https://help.systeme.io/article/3900-how-to-create-a-pipeline)، و[رسوم الشحن](https://help.systeme.io/article/3756-how-to-add-shipping-costs-to-the-sale-of-a-physical-product)، و[اللغات](https://help.systeme.io/article/4526-how-to-create-a-website)، و[الصفحة الرئيسية](https://help.systeme.io/article/143-how-to-define-a-blog-or-a-page-created-with-systeme-io)، و[البيع بعلامتك التجارية](https://systeme.io/white-label)، و[ما تتيحه واجهتها البرمجية (API)](https://developer.systeme.io/reference/api). أما التذكير بالطلبات غير المكتملة فرأيناه في إعدادات نموذج طلب يوم 25 ديسمبر 2026. واسم systeme.io علامة تجارية مملوكة لصاحبها، ولا صلة بينها وبين OpenFunnel.

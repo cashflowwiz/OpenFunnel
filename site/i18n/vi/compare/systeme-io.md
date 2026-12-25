@@ -1,5 +1,5 @@
 ---
-source: 013ef4dad3
+source: 11da50f607
 title: Phần mềm thay thế systeme.io miễn phí, mã nguồn mở | OpenFunnel
 h1: So sánh OpenFunnel và systeme.io
 description: OpenFunnel và systeme.io đặt cạnh nhau: gói miễn phí dừng ở đâu, chi phí thật theo số liên hệ, và cách chuyển cả tài khoản của bạn sang.
@@ -48,6 +48,7 @@ Trong mười một nền tảng được so sánh trên website này, chỉ sys
 | Phí vận chuyển, chọn số lượng khi đặt hàng | Chưa có | Có ở mọi gói |
 | Bài trắc nghiệm và chứng chỉ | Chưa có | Có |
 | Webinar ghi sẵn | Chưa có | Từ 47 USD/tháng |
+| Nhắc đơn hàng chưa thanh toán xong | Chưa có | Có |
 | VAT châu Âu | Chưa có | Tự cộng vào sản phẩm số |
 | Giao diện bằng ngôn ngữ khác | Chưa có | Có, theo từng trang web, khóa học và học viên |
 
@@ -92,6 +93,7 @@ Vậy là systeme.io rẻ hơn cho đến mức 5.000 liên hệ. Ở mức 10.0
 - **PayPal**, và các cổng thanh toán như Razorpay, Flutterwave hay Mercado Pago.
 - **Lịch đặt hẹn, A/B test, blog, pipeline bán hàng và helpdesk**, có sẵn ở mọi gói.
 - **Webinar ghi sẵn**, từ 47 USD mỗi tháng.
+- **Nhắc đơn hàng chưa thanh toán xong.** Trên systeme.io, người mua đã đánh dấu vào một ô sẽ nhận email nếu chưa thanh toán xong.
 - **Bài trắc nghiệm, bài tập, chứng chỉ, và bài học mở dần theo thời gian.**
 - **Phí vận chuyển, và chọn số lượng khi đặt hàng**, nếu bạn gửi hàng qua bưu điện.
 - **Tự chọn trang chủ.** Trong OpenFunnel, tên miền của bạn hiện mở khu vực thành viên hoặc trang bán hàng của khu vực đó. Nếu bạn chuyển sang cả trang từng mở ở tên miền này bên systeme.io, trang đó sẽ lại mở tại đây.
@@ -119,7 +121,7 @@ Khóa học và trang chuyển sang ở trạng thái chưa xuất bản, kịch
 | Liên hệ | Tên, email, số điện thoại, tag, các trường thông tin, ngày đăng ký, và ai đã hủy đăng ký | Số điện thoại thiếu mã quốc gia |
 | Khóa học | Tên, mô tả, hình ảnh, các chương, tiêu đề bài học, và những học viên có quyền vào cả khóa | Video và phần chữ của từng bài học, những học viên chỉ có quyền vào một phần khóa học, bài trắc nghiệm, bài tập, chứng chỉ, và lời nhắc cho học viên |
 | Cộng đồng | Tên, hình ảnh và thành viên | Chủ đề, bài đăng và bình luận |
-| Sản phẩm | Hình ảnh, số lượng tồn kho, giá, thuê bao, trả góp, dùng thử, mã giảm giá, cùng các khóa học, tag và file đi kèm | Phí vận chuyển, tồn kho của từng kích cỡ hoặc màu, các hình ảnh còn lại và email xác nhận |
+| Sản phẩm | Hình ảnh, số lượng tồn kho, giá, thuê bao, trả góp, dùng thử, mã giảm giá, cùng các khóa học, tag và file đi kèm | Phí vận chuyển, tồn kho của từng kích cỡ hoặc màu, các hình ảnh còn lại, email xác nhận, dòng chữ trên sao kê thẻ và tag mà form đặt hàng gắn cho người mua |
 | Phễu | Mọi bước, trang của từng bước, cùng form đặt hàng và các món mua kèm | Popup, đồng hồ đếm ngược và nút bấm cần kiểm tra lại, mã chèn riêng, ảnh nền, A/B test |
 | Email | Các chiến dịch, kèm thời gian chờ và khung giờ gửi, và những bản tin bạn chưa gửi | Bố cục của các email làm bằng trình soạn thảo trực quan, tên và địa chỉ người gửi, và ngày gửi của những bản tin đã lên lịch |
 | Kịch bản tự động | Các quy tắc có sự kiện kích hoạt và hành động mà OpenFunnel cũng có | Workflow |
@@ -166,4 +168,4 @@ Không. Ai đang có quyền vào cả khóa học thì sang đây vẫn thấy 
 
 ## Nguồn tham khảo
 
-Trang của chính systeme.io, truy cập ngày 19 và 24/12/2026: [giá và giới hạn](https://systeme.io/pricing), [điều khoản, có nêu trần doanh thu](https://systeme.io/terms-and-conditions), [điều gì xảy ra khi vượt giới hạn](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted), [xuất danh sách liên hệ](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list), [hoàn tiền](https://help.systeme.io/article/259-how-to-refund-a-customer), [chứng chỉ](https://help.systeme.io/article/3031-how-to-provide-your-students-with-a-certificate-of-completion), [bài học mở dần theo thời gian](https://help.systeme.io/article/301-what-is-the-difference-between-full-drip-content-access-and-partial-access-type), [cài đặt khóa học](https://help.systeme.io/article/275-how-to-manage-your-course-settings-and-theme), [bài trắc nghiệm](https://help.systeme.io/article/1717-create-a-quiz), [bài tập](https://help.systeme.io/article/10578-how-to-create-an-assignment-for-a-course-lecture), [cộng đồng](https://help.systeme.io/article/1935-how-to-create-a-community), [pipeline bán hàng](https://help.systeme.io/article/3900-how-to-create-a-pipeline), [phí vận chuyển](https://help.systeme.io/article/3756-how-to-add-shipping-costs-to-the-sale-of-a-physical-product), [ngôn ngữ](https://help.systeme.io/article/4526-how-to-create-a-website), [trang chủ](https://help.systeme.io/article/143-how-to-define-a-blog-or-a-page-created-with-systeme-io), [white label](https://systeme.io/white-label) và [những gì API của họ chia sẻ](https://developer.systeme.io/reference/api). systeme.io là nhãn hiệu của chủ sở hữu tương ứng, và OpenFunnel không liên quan gì đến họ.
+Trang của chính systeme.io, truy cập ngày 19 và 24/12/2026: [giá và giới hạn](https://systeme.io/pricing), [điều khoản, có nêu trần doanh thu](https://systeme.io/terms-and-conditions), [điều gì xảy ra khi vượt giới hạn](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted), [xuất danh sách liên hệ](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list), [hoàn tiền](https://help.systeme.io/article/259-how-to-refund-a-customer), [chứng chỉ](https://help.systeme.io/article/3031-how-to-provide-your-students-with-a-certificate-of-completion), [bài học mở dần theo thời gian](https://help.systeme.io/article/301-what-is-the-difference-between-full-drip-content-access-and-partial-access-type), [cài đặt khóa học](https://help.systeme.io/article/275-how-to-manage-your-course-settings-and-theme), [bài trắc nghiệm](https://help.systeme.io/article/1717-create-a-quiz), [bài tập](https://help.systeme.io/article/10578-how-to-create-an-assignment-for-a-course-lecture), [cộng đồng](https://help.systeme.io/article/1935-how-to-create-a-community), [pipeline bán hàng](https://help.systeme.io/article/3900-how-to-create-a-pipeline), [phí vận chuyển](https://help.systeme.io/article/3756-how-to-add-shipping-costs-to-the-sale-of-a-physical-product), [ngôn ngữ](https://help.systeme.io/article/4526-how-to-create-a-website), [trang chủ](https://help.systeme.io/article/143-how-to-define-a-blog-or-a-page-created-with-systeme-io), [white label](https://systeme.io/white-label) và [những gì API của họ chia sẻ](https://developer.systeme.io/reference/api). Phần nhắc đơn hàng chưa thanh toán xong nằm trong cài đặt của form đặt hàng, xem ngày 25/12/2026. systeme.io là nhãn hiệu của chủ sở hữu tương ứng, và OpenFunnel không liên quan gì đến họ.

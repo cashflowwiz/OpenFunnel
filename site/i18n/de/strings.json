@@ -364,5 +364,10 @@
   "The systeme.io import understands more of your account": "Der Import von systeme.io versteht mehr von deinem Konto",
   "A rule that gives access to a community now comes over.": "Eine Regel, die Zugang zu einer Community gibt, kommt jetzt mit.",
   "The report names the lessons, courses, funnels and rules you had turned off there.": "Der Bericht nennt die Lektionen, Kurse, Funnels und Regeln, die du dort ausgeschaltet hattest.",
-  "When systeme.io describes someone's access to a course in a way OpenFunnel doesn't know, the whole course no longer opens, and the report names the person.": "Beschreibt systeme.io den Zugang einer Person zu einem Kurs auf eine Art, die OpenFunnel nicht kennt, öffnet sich nicht mehr der ganze Kurs, und der Bericht nennt die Person."
+  "When systeme.io describes someone's access to a course in a way OpenFunnel doesn't know, the whole course no longer opens, and the report names the person.": "Beschreibt systeme.io den Zugang einer Person zu einem Kurs auf eine Art, die OpenFunnel nicht kennt, öffnet sich nicht mehr der ganze Kurs, und der Bericht nennt die Person.",
+  "Funnels with several order forms": "Funnels mit mehreren Bestellformularen",
+  "Each order form now asks only for what its own offers need. Before, one that sells a course could ask for a shipping address, because of a physical product offered after another order form.": "Jedes Bestellformular fragt jetzt nur noch, was seine eigenen Angebote brauchen. Vorher konnte das Formular eines Kurses nach einer Lieferadresse fragen, weil nach einem anderen Bestellformular ein physisches Produkt angeboten wurde.",
+  "It no longer says the card will be saved for an offer the buyer won't see.": "Es sagt nicht mehr, dass die Karte für ein Angebot gespeichert wird, das der Käufer gar nicht sieht.",
+  "An offer that's no longer open sends people back to the order form just before it. Before, it was always the funnel's first one.": "Ein Angebot, das nicht mehr offen ist, führt zurück zum Bestellformular direkt davor. Vorher war es immer das erste des Funnels.",
+  "The report also says that reminders for unfinished orders and the text on card statements stay there.": "Der Bericht sagt auch, dass Erinnerungen an abgebrochene Bestellungen und der Text auf der Kartenabrechnung dort bleiben."
 }

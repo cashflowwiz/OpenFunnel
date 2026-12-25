@@ -364,5 +364,10 @@
   "The systeme.io import understands more of your account": "systeme.ioのインポートが、アカウントの内容をより多く読み取れるようになりました",
   "A rule that gives access to a community now comes over.": "コミュニティへのアクセスを与えるルールも移されるようになりました。",
   "The report names the lessons, courses, funnels and rules you had turned off there.": "レポートには、systeme.ioでオフにしていたレッスン、講座、ファネル、ルールの名前が載ります。",
-  "When systeme.io describes someone's access to a course in a way OpenFunnel doesn't know, the whole course no longer opens, and the report names the person.": "systeme.ioで、ある人の講座へのアクセスがOpenFunnelの知らない形で書かれているときは、講座全体が開かなくなり、レポートにその人が載ります。"
+  "When systeme.io describes someone's access to a course in a way OpenFunnel doesn't know, the whole course no longer opens, and the report names the person.": "systeme.ioで、ある人の講座へのアクセスがOpenFunnelの知らない形で書かれているときは、講座全体が開かなくなり、レポートにその人が載ります。",
+  "Funnels with several order forms": "注文フォームが複数あるファネル",
+  "Each order form now asks only for what its own offers need. Before, one that sells a course could ask for a shipping address, because of a physical product offered after another order form.": "注文フォームは、それぞれのオファーに必要なことだけを聞くようになりました。以前は、別の注文フォームの後に形のある商品のオファーがあると、講座の注文フォームでも配送先の住所を聞くことがありました。",
+  "It no longer says the card will be saved for an offer the buyer won't see.": "購入者が見ることのないオファーのために、カードを保存すると案内することもなくなりました。",
+  "An offer that's no longer open sends people back to the order form just before it. Before, it was always the funnel's first one.": "もう開いていないオファーからは、そのすぐ前の注文フォームに戻ります。以前は、いつもファネルの最初の注文フォームに戻っていました。",
+  "The report also says that reminders for unfinished orders and the text on card statements stay there.": "支払いが終わっていない注文のリマインドと、カードの明細に出る文字が移らないことも、レポートに書かれます。"
 }

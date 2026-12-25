@@ -364,5 +364,10 @@
   "The systeme.io import understands more of your account": "Impor dari systeme.io lebih memahami akun Anda",
   "A rule that gives access to a community now comes over.": "Aturan yang memberi akses ke sebuah komunitas kini ikut pindah.",
   "The report names the lessons, courses, funnels and rules you had turned off there.": "Laporan menyebutkan materi, kursus, funnel, dan aturan yang Anda matikan di sana.",
-  "When systeme.io describes someone's access to a course in a way OpenFunnel doesn't know, the whole course no longer opens, and the report names the person.": "Jika systeme.io menjelaskan akses seseorang ke sebuah kursus dengan cara yang tidak dikenal OpenFunnel, seluruh kursus tidak lagi terbuka, dan laporan menyebutkan orangnya."
+  "When systeme.io describes someone's access to a course in a way OpenFunnel doesn't know, the whole course no longer opens, and the report names the person.": "Jika systeme.io menjelaskan akses seseorang ke sebuah kursus dengan cara yang tidak dikenal OpenFunnel, seluruh kursus tidak lagi terbuka, dan laporan menyebutkan orangnya.",
+  "Funnels with several order forms": "Funnel dengan beberapa formulir pemesanan",
+  "Each order form now asks only for what its own offers need. Before, one that sells a course could ask for a shipping address, because of a physical product offered after another order form.": "Setiap formulir pemesanan kini hanya meminta yang diperlukan penawarannya sendiri. Sebelumnya, formulir sebuah kursus bisa meminta alamat pengiriman karena ada produk fisik yang ditawarkan setelah formulir pemesanan lain.",
+  "It no longer says the card will be saved for an offer the buyer won't see.": "Formulir itu tidak lagi menyebutkan bahwa kartu akan disimpan untuk penawaran yang tidak akan dilihat pembeli.",
+  "An offer that's no longer open sends people back to the order form just before it. Before, it was always the funnel's first one.": "Penawaran yang sudah tidak dibuka mengarahkan kembali ke formulir pemesanan tepat sebelumnya. Sebelumnya, selalu ke formulir pertama di funnel.",
+  "The report also says that reminders for unfinished orders and the text on card statements stay there.": "Laporan juga menyebutkan bahwa pengingat pesanan yang belum selesai dan teks di tagihan kartu tetap di sana."
 }

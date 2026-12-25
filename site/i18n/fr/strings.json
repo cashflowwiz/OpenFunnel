@@ -364,5 +364,10 @@
   "The systeme.io import understands more of your account": "L'import de systeme.io comprend mieux votre compte",
   "A rule that gives access to a community now comes over.": "Une règle qui donne accès à une communauté est maintenant reprise.",
   "The report names the lessons, courses, funnels and rules you had turned off there.": "Le compte rendu nomme les leçons, les formations, les tunnels et les règles que vous y aviez désactivés.",
-  "When systeme.io describes someone's access to a course in a way OpenFunnel doesn't know, the whole course no longer opens, and the report names the person.": "Quand systeme.io décrit l'accès d'une personne à une formation d'une façon qu'OpenFunnel ne connaît pas, la formation entière ne s'ouvre plus, et le compte rendu nomme la personne."
+  "When systeme.io describes someone's access to a course in a way OpenFunnel doesn't know, the whole course no longer opens, and the report names the person.": "Quand systeme.io décrit l'accès d'une personne à une formation d'une façon qu'OpenFunnel ne connaît pas, la formation entière ne s'ouvre plus, et le compte rendu nomme la personne.",
+  "Funnels with several order forms": "Les tunnels avec plusieurs bons de commande",
+  "Each order form now asks only for what its own offers need. Before, one that sells a course could ask for a shipping address, because of a physical product offered after another order form.": "Chaque bon de commande ne demande plus que ce qu'il faut pour ses propres offres. Avant, celui d'une formation pouvait demander une adresse de livraison, à cause d'un produit physique proposé après un autre bon de commande.",
+  "It no longer says the card will be saved for an offer the buyer won't see.": "Il ne dit plus que la carte sera gardée pour une offre que l'acheteur ne verra pas.",
+  "An offer that's no longer open sends people back to the order form just before it. Before, it was always the funnel's first one.": "Une offre qui n'est plus ouverte ramène au bon de commande placé juste avant elle. Avant, c'était toujours le premier du tunnel.",
+  "The report also says that reminders for unfinished orders and the text on card statements stay there.": "Le compte rendu dit aussi que les relances de commandes non terminées et le texte des relevés de carte restent là-bas."
 }

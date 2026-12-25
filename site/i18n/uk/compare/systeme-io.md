@@ -1,5 +1,5 @@
 ---
-source: 013ef4dad3
+source: 11da50f607
 title: Безкоштовна альтернатива systeme.io з відкритим кодом | OpenFunnel
 h1: OpenFunnel і systeme.io: порівняння
 description: OpenFunnel і systeme.io поруч: де закінчується безкоштовний тариф, справжня вартість за кількістю контактів і як перенести свій акаунт.
@@ -48,6 +48,7 @@ from: Безкоштовно, далі від 17 до 97 $ на місяць
 | Вартість доставки, кілька штук в одному замовленні | Поки немає | На всіх тарифах |
 | Тести й сертифікати | Поки немає | Так |
 | Записані вебінари | Поки немає | Від 47 $ на місяць |
+| Нагадування про незавершені замовлення | Поки немає | Так |
 | ПДВ у Європі | Поки немає | Додається до цифрових продуктів |
 | Інтерфейс іншими мовами | Поки немає | Так, окремо для сайту, курсу й учня |
 
@@ -92,6 +93,7 @@ from: Безкоштовно, далі від 17 до 97 $ на місяць
 - **PayPal** і платіжні системи на кшталт Razorpay, Flutterwave та Mercado Pago.
 - **Календар бронювань, A/B-тести, блог, CRM-воронки й helpdesk**, які там є на всіх тарифах.
 - **Записані вебінари**, від 47 $ на місяць.
+- **Нагадування про незавершені замовлення.** У systeme.io покупець, який поставив позначку, отримує лист, якщо не завершив оплату.
 - **Тести, домашні завдання, сертифікати й уроки, що відкриваються поступово.**
 - **Вартість доставки й кілька штук в одному замовленні**, якщо ви щось надсилаєте поштою.
 - **Вибір головної сторінки.** В OpenFunnel за адресою вашого домену поки відкривається кабінет учасника або його сторінка продажу. Якщо перенести сторінку, яка відкривалася там у systeme.io, вона знову відкриватиметься там само.
@@ -119,7 +121,7 @@ from: Безкоштовно, далі від 17 до 97 $ на місяць
 | Контакти | Ім'я, email, телефон, теги, поля, дата реєстрації та позначка про відписку | Телефони без коду країни |
 | Курси | Назва, опис, зображення, модулі, назви уроків та учні з доступом до всього курсу | Відео й текст кожного уроку, учні з доступом лише до частини курсу, тести, домашні завдання, сертифікати й нагадування учням |
 | Спільноти | Назва, зображення й учасники | Теми, дописи й коментарі |
-| Продукти | Зображення, залишок на складі, ціни, підписки, оплата частинами, пробні періоди, промокоди, а також курси, теги й файли, які вони відкривають | Вартість доставки, залишки за кожним розміром чи кольором, решта зображень і листи з підтвердженням |
+| Продукти | Зображення, залишок на складі, ціни, підписки, оплата частинами, пробні періоди, промокоди, а також курси, теги й файли, які вони відкривають | Вартість доставки, залишки за кожним розміром чи кольором, решта зображень, листи з підтвердженням, текст у виписці за карткою і теги, які форми замовлення дають покупцям |
 | Воронки | Кожен крок і його сторінка, разом із формами замовлення та доповненнями до них | Спливні вікна, таймери й кнопки, які варто перевірити, власний код, фонові зображення, A/B-тести |
 | Листи | Ланцюжки листів з паузами й годинами відправлення, а також розсилки, які ви ще не надіслали | Оформлення листів, створених у візуальному редакторі, ім'я та адреса відправника, а також дата запланованих розсилок |
 | Автоматизації | Правила з тими тригерами й діями, які є і в OpenFunnel | Робочі процеси (workflows) |
@@ -166,4 +168,4 @@ from: Безкоштовно, далі від 17 до 97 $ на місяць
 
 ## Джерела
 
-Власні сторінки systeme.io, переглянуті 19 і 24 грудня 2026 року: [ціни та обмеження](https://systeme.io/pricing), [умови з лімітом на продажі](https://systeme.io/terms-and-conditions), [що буде, якщо перевищити ліміт](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted), [експорт контактів](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list), [повернення коштів](https://help.systeme.io/article/259-how-to-refund-a-customer), [сертифікати](https://help.systeme.io/article/3031-how-to-provide-your-students-with-a-certificate-of-completion), [поступове відкриття уроків](https://help.systeme.io/article/301-what-is-the-difference-between-full-drip-content-access-and-partial-access-type), [налаштування курсу](https://help.systeme.io/article/275-how-to-manage-your-course-settings-and-theme), [тести](https://help.systeme.io/article/1717-create-a-quiz), [домашні завдання](https://help.systeme.io/article/10578-how-to-create-an-assignment-for-a-course-lecture), [спільноти](https://help.systeme.io/article/1935-how-to-create-a-community), [CRM-воронки](https://help.systeme.io/article/3900-how-to-create-a-pipeline), [вартість доставки](https://help.systeme.io/article/3756-how-to-add-shipping-costs-to-the-sale-of-a-physical-product), [мови](https://help.systeme.io/article/4526-how-to-create-a-website), [головна сторінка](https://help.systeme.io/article/143-how-to-define-a-blog-or-a-page-created-with-systeme-io), [white label](https://systeme.io/white-label) і [що доступно через його API](https://developer.systeme.io/reference/api). systeme.io — торговельна марка свого власника, і OpenFunnel із нею не пов'язаний.
+Власні сторінки systeme.io, переглянуті 19 і 24 грудня 2026 року: [ціни та обмеження](https://systeme.io/pricing), [умови з лімітом на продажі](https://systeme.io/terms-and-conditions), [що буде, якщо перевищити ліміт](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted), [експорт контактів](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list), [повернення коштів](https://help.systeme.io/article/259-how-to-refund-a-customer), [сертифікати](https://help.systeme.io/article/3031-how-to-provide-your-students-with-a-certificate-of-completion), [поступове відкриття уроків](https://help.systeme.io/article/301-what-is-the-difference-between-full-drip-content-access-and-partial-access-type), [налаштування курсу](https://help.systeme.io/article/275-how-to-manage-your-course-settings-and-theme), [тести](https://help.systeme.io/article/1717-create-a-quiz), [домашні завдання](https://help.systeme.io/article/10578-how-to-create-an-assignment-for-a-course-lecture), [спільноти](https://help.systeme.io/article/1935-how-to-create-a-community), [CRM-воронки](https://help.systeme.io/article/3900-how-to-create-a-pipeline), [вартість доставки](https://help.systeme.io/article/3756-how-to-add-shipping-costs-to-the-sale-of-a-physical-product), [мови](https://help.systeme.io/article/4526-how-to-create-a-website), [головна сторінка](https://help.systeme.io/article/143-how-to-define-a-blog-or-a-page-created-with-systeme-io), [white label](https://systeme.io/white-label) і [що доступно через його API](https://developer.systeme.io/reference/api). Нагадування про незавершені замовлення — у налаштуваннях форми замовлення, переглянутих 25 грудня 2026 року. systeme.io — торговельна марка свого власника, і OpenFunnel із нею не пов'язаний.
