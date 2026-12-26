@@ -233,6 +233,27 @@ To open a course when someone pays outside your funnels, with Whop or a Stripe P
 
 These payments show in *Courses › Outside sales*; funnel orders are in *Sales*.
 
+A subscriber who cancels, or whose subscription the provider ends before term, keeps access until the last day of the period
+they paid for; it then closes by itself. Only a full refund closes it at once.
+
+#### Access without a payment
+
+- **One person**: *Courses › Members › Give access* opens one course or the whole area to any email address.
+- **A link to share**: *Courses › Invites*. You choose what it opens (every course, the ones you publish later included, or just
+  one; the community comes with it), for how long (unlimited, 7, 14, 30 or 90 days, or a year), for how many people, and until
+  when the link works.
+
+A link never gives administrator rights and never counts as revenue. It logs nobody in by itself: the person types their email,
+confirms it with the usual code, and only then gets access. *Stop link* stops new entries; *Stop and remove access* also closes
+the access it gave.
+
+With courses and community alone, the menu called *Courses* here is called *Admin*.
+
+#### Lesson videos
+
+Paste a YouTube, Vimeo, Wistia, Loom, Bunny Stream, Dailymotion, Google Drive, Cloudflare Stream or Mux link, or the address of a
+video file (.mp4, .webm, .mov). Where your video host allows it, restrict embedding to your domain.
+
 #### Coming from systeme.io
 
 1. In systeme.io, in your profile settings, create an API key, not an MCP key, under *MCP & API keys*.
@@ -346,11 +367,26 @@ What is there, and what is not yet: **done**, **partly** or **to do**.
 - A reminder to people who left the checkout without paying: *To do.*
 - Booking calendar, sales pipelines, and a helpdesk: *To do.*
 
-**Courses and community**
-- Courses, progress, comments, community with polls, private messages, leaderboards: *Done.*
+**Courses**
+- Courses, progress, comments, announcements, invitation links: *Done.*
 - Courses and community alone, everything else turned on later: *Done.*
 - Quizzes, assignments and certificates: *To do.*
 - Lessons released over time: *To do.*
+- Videos sent straight to your site: *To do; you paste a link from your video host.*
+- Files to download in a lesson: *Partly: a link in its text.*
+- A lesson editor like a document: *To do; today, you write with formatting signs.*
+- A search across lessons, and a ready-made reminder to students who stall: *To do.*
+- Free sample lessons: *Partly: a lesson marked "Free preview" opens to anyone with an account, not to visitors.*
+- A public catalogue, and student reviews: *To do.*
+- A course in several languages: *To do.*
+
+**Community**
+- Categories, polls, GIFs, attachments, private messages, points, levels and leaderboards: *Done.*
+- Events with sign-up, a calendar, live calls: *To do.*
+- Questions asked on joining, a welcome video, an automatic private message to new members: *To do.*
+- Posting unlocked from a given level: *To do.*
+- A community anyone can read and only members can post in: *To do.*
+- A video shown to someone who cancels: *To do.*
 
 **Affiliates**
 - Links, commissions on sales and renewals, hold period, a space for each affiliate, list of payments to make: *Done.*
@@ -359,6 +395,11 @@ What is there, and what is not yet: **done**, **partly** or **to do**.
 **The team**
 - Several administrators: *Partly: all with the same rights.*
 - The interface in other languages, and pages that read from right to left: *To do.*
+
+**Law and trust**
+- A cookie banner: *To do; tracking tags load as soon as you set them.*
+- Members who delete their own account or download their data: *To do.*
+- A limit on the number of devices for one account: *To do.*
 
 **Compared with four paid platforms** (their own pricing pages and help centers, read on December 19 and 24, 2026; ranges go
 from the smallest plan to the largest one). One page each, seven more platforms and the sources: https://openfunnel.org/#compare
@@ -621,6 +662,27 @@ Pour ouvrir une formation quand quelqu'un paie hors de vos tunnels, avec Whop ou
 
 Ces paiements se lisent dans *Courses › Outside sales* ; les commandes des tunnels sont dans *Sales*.
 
+Celui qui résilie, ou dont le moyen de paiement arrête l'abonnement avant terme, garde l'accès jusqu'au dernier jour de la
+période payée ; l'accès se ferme ensuite tout seul. Seul un remboursement complet le ferme tout de suite.
+
+#### Ouvrir un accès sans paiement
+
+- **Une personne** : *Courses › Members › Give access* ouvre une formation ou tout l'espace à n'importe quelle adresse e-mail.
+- **Un lien à partager** : *Courses › Invites*. Vous choisissez ce qu'il ouvre (toutes les formations, y compris celles que vous
+  publierez plus tard, ou une seule ; la communauté vient avec), pour combien de temps (sans limite, 7, 14, 30 ou 90 jours, ou un
+  an), pour combien de personnes, et jusqu'à quand le lien marche.
+
+Un lien ne donne jamais les droits d'administrateur et ne compte jamais comme un revenu. Il ne connecte personne à lui seul : la
+personne donne son e-mail, le confirme avec le code habituel, et c'est seulement alors que l'accès s'ouvre. *Stop link* empêche
+toute nouvelle entrée ; *Stop and remove access* ferme aussi les accès qu'il a ouverts.
+
+Avec les formations et la communauté seules, le menu appelé ici *Courses* s'appelle *Admin*.
+
+#### Les vidéos des leçons
+
+Collez un lien YouTube, Vimeo, Wistia, Loom, Bunny Stream, Dailymotion, Google Drive, Cloudflare Stream ou Mux, ou l'adresse d'un
+fichier vidéo (.mp4, .webm, .mov). Quand votre hébergeur vidéo le permet, limitez l'intégration à votre domaine.
+
 #### Si vous venez de systeme.io
 
 1. Chez systeme.io, dans les réglages de votre profil, créez une clé API, pas une clé MCP, sous *MCP & API keys*.
@@ -738,11 +800,26 @@ Ce qui est là, et ce qui n'y est pas encore : **fait**, **en partie** ou **à f
 - Une relance à ceux qui quittent le bon de commande sans payer : *À faire.*
 - Agenda de rendez-vous, suivi des ventes par étapes, et helpdesk : *À faire.*
 
-**Formations et communauté**
-- Formations, progression, commentaires, communauté avec sondages, messages privés, classement : *Fait.*
+**Formations**
+- Formations, progression, commentaires, annonces, liens d'invitation : *Fait.*
 - Les formations et la communauté seules, le reste ouvert plus tard : *Fait.*
 - Quiz, devoirs et certificats : *À faire.*
 - Leçons ouvertes au fil du temps : *À faire.*
+- Vidéos envoyées directement sur votre site : *À faire ; vous collez un lien de votre hébergeur vidéo.*
+- Fichiers à télécharger dans une leçon : *En partie : un lien dans son texte.*
+- Un éditeur de leçon comme un document : *À faire ; aujourd'hui, le texte s'écrit avec des signes de mise en forme.*
+- Une recherche dans les leçons, et un rappel tout prêt pour l'élève qui décroche : *À faire.*
+- Des leçons offertes en extrait : *En partie : une leçon cochée « Free preview » s'ouvre à qui a un compte, pas aux visiteurs.*
+- Un catalogue public, et les avis des élèves : *À faire.*
+- Une formation en plusieurs langues : *À faire.*
+
+**Communauté**
+- Catégories, sondages, GIF, pièces jointes, messages privés, points, niveaux et classement : *Fait.*
+- Événements avec inscription, calendrier, appels en direct : *À faire.*
+- Questions posées à l'entrée, vidéo d'accueil, message privé automatique aux nouveaux membres : *À faire.*
+- Le droit de publier ouvert à partir d'un niveau : *À faire.*
+- Une communauté que tout le monde peut lire, où seuls les membres écrivent : *À faire.*
+- Une vidéo montrée à celui qui résilie : *À faire.*
 
 **Affiliation**
 - Liens, commissions sur les ventes et les renouvellements, délai de garde, un espace par affilié, liste des paiements à faire : *Fait.*
@@ -751,6 +828,11 @@ Ce qui est là, et ce qui n'y est pas encore : **fait**, **en partie** ou **à f
 **L'équipe**
 - Plusieurs administrateurs : *En partie : tous avec les mêmes droits.*
 - L'interface dans d'autres langues, et les pages qui se lisent de droite à gauche : *À faire.*
+
+**Loi et confiance**
+- Un bandeau de cookies : *À faire ; les pixels se chargent dès que vous les posez.*
+- Le membre qui efface son compte ou télécharge ses données lui-même : *À faire.*
+- Une limite au nombre d'appareils pour un même compte : *À faire.*
 
 **Comparé à quatre plateformes payantes** (leurs propres pages de prix et leurs aides, lues les 19 et 24 décembre 2026 ; les
 écarts vont de la plus petite formule à la plus grande). Une page pour chacune, sept autres plateformes et les sources :
