@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { exigerAdmin } from '@/lib/auth';
 import { q } from '@/lib/db';
-import { chiffres, abonnes, revenus, type Abonne, type Periode } from '@/lib/metriques';
+import { chiffres, abonnes, revenus, type Abonne, type Periode, type Somme } from '@/lib/metriques';
 import { dateCourte, euros, ilYa, initiales, pourcent } from '@/lib/format';
 import { estAdmin, adminEmails, siteUrl } from '@/lib/config';
 import { emailsManquants } from '@/lib/domaine';
@@ -207,6 +207,8 @@ async function OngletActivite({ serie, periode }: { serie: Serie; periode: Perio
   );
 }
 
+const sommes = (l: Somme): string => l.map((s) => euros(s.montant, s.devise, 2)).join(' + ');
+
 async function Abonnes({ filtre, recherche }: { filtre: 'actifs' | 'partis'; recherche: string }) {
   const liste = await abonnes(filtre, recherche);
   const onglet = filtre === 'partis' ? 'partis' : 'abonnes';
@@ -261,8 +263,8 @@ async function Abonnes({ filtre, recherche }: { filtre: 'actifs' | 'partis'; rec
                     <td><span className={`badge ${couleur}`}>{label}</span></td>
                     {filtre === 'partis'
                       ? <><td className="tnum small" style={{ whiteSpace: 'nowrap' }}>{dateCourte(a.fin)}</td><td className="nombre small">{jours === null ? '—' : jours < 60 ? `${jours} d` : `${Math.round(jours / 30)} mo`}</td></>
-                      : <><td className="nombre">{a.arr ? euros(a.arr, undefined, 2) : '—'}</td><td className="tnum small" style={{ whiteSpace: 'nowrap' }}>{dateCourte(a.depuis)}</td></>}
-                    <td className="nombre">{euros(a.total, undefined, 2)}</td>
+                      : <><td className="nombre">{sommes(a.arr) || '—'}</td><td className="tnum small" style={{ whiteSpace: 'nowrap' }}>{dateCourte(a.depuis)}</td></>}
+                    <td className="nombre">{sommes(a.total) || euros(0, undefined, 2)}</td>
                     <td className="nombre">{a.progression}</td>
                     <td className="nombre">{a.sessions}</td>
                     <td className="tnum small" style={{ whiteSpace: 'nowrap' }}>{a.premiere ? dateCourte(a.premiere) : '—'}</td>

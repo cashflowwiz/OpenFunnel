@@ -1,5 +1,5 @@
 ---
-source: 546bcd7948
+source: d0d685275d
 slug: gestionare-contacte
 title: Contacte, etichete și istoric, pe serverul tău | OpenFunnel
 h1: O fișă pentru fiecare persoană, cu tot ce a făcut.
@@ -33,7 +33,7 @@ Vii de pe [systeme.io](/compare/systeme-io)? Nu ai nevoie de niciun fișier. Lip
 Din orice alt instrument:
 
 1. Exportă contactele într-un fișier CSV.
-2. În *Contacts*, deschide *Import* și alege fișierul. Primul rând dă numele coloanelor: Email, First name, Last name, Phone, Tags, Status, plus numele câmpurilor tale.
+2. În *Contacts*, deschide *Import* și alege fișierul. Primul rând dă numele coloanelor: Email, First name, Last name, Phone, Tags, Status, plus numele câmpurilor tale. Aceste nume pot fi în oricare dintre cele douăzeci de limbi ale acestui site.
 3. Adaugă o etichetă tuturor celor din fișier, dacă vrei să-i găsești mai târziu.
 
 Un fișier poate avea până la 20.000 de rânduri și poți importa mai multe. Cine este deja în listă primește ce îi lipsea, iar datele lui nu sunt niciodată înlocuite cu câmpuri goale. Dacă fișierul spune că o persoană s-a dezabonat, și-a retras acordul sau nu și-a confirmat niciodată adresa, nu va primi newsletterele tale nici aici.

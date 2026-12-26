@@ -70,8 +70,9 @@ export async function lireEtapeVente(etapeId: string): Promise<EtapeVente | null
 
 // Les pages d'offre que l'acheteur peut voir après ce bon de commande : elles décident si la carte doit être gardée, et si
 // une adresse de livraison sera nécessaire. On suit son chemin (tunnels/parcours.ts), dans ses deux réponses, jusqu'au bon
-// de commande suivant : les offres placées avant ce bon, ou après le suivant, suivent un autre achat.
-export async function offresApres(etapeId: string): Promise<{ existe: boolean; physique: boolean }> {
+// de commande suivant : les offres placées avant ce bon, ou après le suivant, suivent un autre achat. Depuis une page
+// d'offre, `decision` est la réponse qu'il vient de donner.
+export async function offresApres(etapeId: string, decision?: 'yes' | 'no'): Promise<{ existe: boolean; physique: boolean }> {
   const etapes = await q<EtapeOrdonnee & { vend: boolean; physique: boolean }>(
     `select s.id, s.kind, s.slug, s.published, s.settings, count(o.id) > 0 as vend, coalesce(bool_or(o.kind = 'physical'), false) as physique
      from funnel_steps c join funnel_steps s on s.funnel_id = c.funnel_id
@@ -84,7 +85,7 @@ export async function offresApres(etapeId: string): Promise<{ existe: boolean; p
     vues.set(e.id, e);
     if (e.kind === 'upsell' || e.kind === 'downsell') { suivre(suivante(etapes, e.id, 'yes')); suivre(suivante(etapes, e.id, 'no')); } else suivre(suivante(etapes, e.id));
   };
-  suivre(suivante(etapes, etapeId));
+  suivre(suivante(etapes, etapeId, decision));
   const offres = [...vues.values()].filter((e) => (e.kind === 'upsell' || e.kind === 'downsell') && e.vend);
   return { existe: offres.length > 0, physique: offres.some((e) => e.physique) };
 }

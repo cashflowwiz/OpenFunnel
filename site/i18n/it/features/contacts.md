@@ -1,5 +1,5 @@
 ---
-source: 546bcd7948
+source: d0d685275d
 slug: gestione-contatti
 title: Gestione contatti, tag e cronologia sul tuo server | OpenFunnel
 h1: Una scheda per persona, con tutto quello che ha fatto.
@@ -33,7 +33,7 @@ Vieni da [systeme.io](/compare/systeme-io)? Non ti serve nessun file. Incolla la
 Da qualsiasi altro strumento:
 
 1. Esporta i tuoi contatti in un file CSV.
-2. In *Contacts*, apri *Import* e scegli il file. La prima riga dà il nome alle colonne: Email, First name, Last name, Phone, Tags, Status, più i nomi dei tuoi campi.
+2. In *Contacts*, apri *Import* e scegli il file. La prima riga dà il nome alle colonne: Email, First name, Last name, Phone, Tags, Status, più i nomi dei tuoi campi. Questi nomi possono essere in una qualsiasi delle venti lingue di questo sito.
 3. Se vuoi ritrovarli in seguito, aggiungi un tag a tutti i contatti del file.
 
 Un file contiene fino a 20.000 righe, e puoi importarne più di uno. Se una persona è già nella tua lista, la sua scheda viene completata, mai sovrascritta con campi vuoti. Se il file dice che una persona si è disiscritta, ha negato il consenso o non ha mai confermato, non riceverà le tue newsletter nemmeno qui.

@@ -2,6 +2,22 @@
 
 Everything published on GitHub, the latest first. OpenFunnel and OpenSkool are the same software since December 19, 2026.
 
+## 2026-12-26
+
+### Contact files, addresses and amounts from every country
+- Contact files are now understood in the twenty languages of openfunnel.org: the names of the columns, and the words that say a person unsubscribed.
+- If you've imported a file that wasn't in English or French, import it again: people it marks as unsubscribed will be unsubscribed here too.
+- After an import, the page says how many people are unsubscribed, which columns were left out, and where a date or a number couldn't be read.
+- A file that would lose its accents is refused, and the page says how to save it.
+- At the checkout, the postal code is now optional in countries that don't need one, like Ivory Coast or the United Arab Emirates. Before, buyers there had to make one up.
+- Search finds a person by their phone number as people dial it in their country, and by their name in either order.
+- In the members area, Stripe payments in a currency without cents, like the yen, showed a hundred times too small. They're now right, past ones included.
+- A member who paid in two currencies now has one total for each. Before, the two were added together.
+
+### Saved cards and shipping addresses
+- A buyer's card is now saved only when the page tells them so. Before, with Whop, it always was.
+- A product you ship can no longer be added to an order that has no shipping address.
+
 ## 2026-12-25
 
 ### The systeme.io import keeps more of your pages

@@ -8,7 +8,8 @@ import { normaliserEmail } from '@/lib/securite';
 import { enregistrerContact, contactParId, ajouterTag, retirerTag, effacerContact, changerStatutEmail, changerStatutSms } from '@/lib/studio/contacts';
 import { normaliserTelephone } from '@/lib/studio/telephone';
 import { champsPersonnalises, lireValeur } from '@/lib/studio/contacts-outils/champs';
-import { importerContacts } from '@/lib/studio/contacts-outils/import';
+import { lireOctets } from '@/lib/studio/contacts-outils/csv';
+import { importerContacts, resumerImport } from '@/lib/studio/contacts-outils/import';
 import { emettre } from '@/lib/studio/evenements';
 import { inscrireSequence } from '@/lib/studio/messages/sequences';
 
@@ -45,7 +46,10 @@ export async function modifierContact(_: Etat, f: FormData): Promise<Etat> {
   if (email && email !== c.email && await one(`select 1 from contacts where email = $1 and id <> $2`, [email, c.id])) return { erreur: 'Another contact already has this email address.' };
   const champs: Record<string, unknown> = {};
   for (const ch of await champsPersonnalises()) {
-    const v = lireValeur(ch, f.get(`champ_${ch.key}`));
+    // Un champ laissé tel quel ne se relit pas ; une date qu'un ancien import a gardée telle quelle ne s'affiche pas, elle ne s'efface pas non plus.
+    const recu = f.get(`champ_${ch.key}`), avant = c.fields?.[ch.key];
+    if ((typeof avant === 'number' && recu === String(avant)) || (ch.type === 'date' && !recu && typeof avant === 'string' && !/^\d{4}-\d{2}-\d{2}$/.test(avant))) continue;
+    const v = lireValeur(ch, recu);
     if (v === undefined) return { erreur: `“${ch.label}” is not valid.` };
     champs[ch.key] = v;
   }
@@ -145,11 +149,12 @@ export async function importer(_: Etat, f: FormData): Promise<Etat> {
   if (!(fichier instanceof File) || fichier.size === 0) return { erreur: 'Choose a CSV file.' };
   if (fichier.size > 4e6) return { erreur: 'This file is larger than 4 MB. Split it and import each part.' };
   if (f.get('accord') !== 'on') return { erreur: 'Confirm that these people agreed to hear from you.' };
-  const r = await importerContacts(await fichier.text(), { tag: txt(f, 'tag', 60), indicatif: txt(f, 'indicatif', 5) });
+  const texte = lireOctets(await fichier.arrayBuffer());
+  if (texte === null) return { erreur: 'This file isn’t saved in UTF-8, so its accents would be lost. In Excel, save it as “CSV UTF-8”, then import it again.' };
+  const r = await importerContacts(texte, { tag: txt(f, 'tag', 60), indicatif: txt(f, 'indicatif', 5) });
   if (r.erreur) return { erreur: r.erreur };
   revalidatePath('/studio/contacts');
-  const attente = r.attente ? ` ${r.attente} of the people added won’t get your newsletters: the file doesn’t clearly say that they subscribed.` : '';
-  return { ok: `${r.lus} rows read: ${r.crees} added, ${r.completes} completed, ${r.ignores} skipped (no valid email or phone).${attente}` };
+  return { ok: resumerImport(r) };
 }
 
 export async function renommerTag(_: Etat, f: FormData): Promise<Etat> {

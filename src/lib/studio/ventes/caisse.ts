@@ -13,6 +13,7 @@ import { empreinte, normaliserEmail } from '../../securite';
 import { fuseau } from '../../config';
 import { contactParEmail, enregistrerContact, type Contact, type Provenance } from '../contacts';
 import { delaiPasse, premierPassage } from '../tunnels/visiteur';
+import { codePostalRequis } from '../tunnels/pays';
 import { montant } from '../argent';
 import { calculer, phraseAccord, type Calcul } from './calcul';
 import { carteChangee } from './abonnements';
@@ -99,10 +100,10 @@ export async function passerCommande(d: Commande, v: Visiteur): Promise<Issue> {
   if (choix.choisis.some((p) => p.physique) || suites.physique) {
     adresse = d.adresse;
     if (!nom) return refus('Enter your last name.', 'nom');
-    if (!adresse?.line1) return refus('Enter your address.', 'line1');
+    if (!adresse?.country) return refus('Choose your country.', 'country');
+    if (!adresse.line1) return refus('Enter your address.', 'line1');
     if (!adresse.city) return refus('Enter your city.', 'city');
-    if (!adresse.zip) return refus('Enter your postal code.', 'zip');
-    if (!adresse.country) return refus('Choose your country.', 'country');
+    if (!adresse.zip && codePostalRequis(adresse.country)) return refus('Enter your postal code.', 'zip');
   }
 
   // Le même formulaire, déjà payé ou en train de l'être. Le délai du tunnel passé, une page de paiement encore ouverte se
@@ -139,8 +140,7 @@ export async function passerCommande(d: Commande, v: Visiteur): Promise<Issue> {
     const r = await fournisseurVentes(actif.id).payer({
       venteId: saleId, caisseId, tentative, email, devise: calcul.devise, total_cents: calcul.total_cents,
       lignes: calcul.lignes.map((l) => ({ titre: l.titre, montant_cents: l.aujourdhui_cents })),
-      garderCarte: suites.existe || calcul.lignes.some((l) => l.suite !== null && l.suite.amount_cents > 0),
-      mention: accord, expire: minutes(OUVERTURE_MIN), retour: etape.chemin, carteEssai: d.carteEssai,
+      garderCarte: accord !== '', mention: accord, expire: minutes(OUVERTURE_MIN), retour: etape.chemin, carteEssai: d.carteEssai,
     });
     if (r.etat === 'paye') {
       await confirmerVente(saleId, { reference: r.reference, montant_cents: calcul.total_cents, client: r.client, moyen: r.moyen });

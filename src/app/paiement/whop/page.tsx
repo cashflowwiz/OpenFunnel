@@ -36,7 +36,7 @@ export default async function PaiementWhop({ searchParams }: { searchParams: Pro
         <PayerWhop
           session={p.id} compte={compte.id} bacASable={compte.mode === 'test'} devise={p.currency.toLowerCase()} montant={p.amount_cents} email={p.email} nom={p.nom}
           pays={p.pays} codePostal={p.zip} retour={retour} retourAbsolu={siteUrl().startsWith('https://') ? `${siteUrl()}${retour}` : undefined} secret={e.secret}
-          accord={p.mention} bouton={carteSeule ? 'Save my card' : `Pay ${total}`}
+          garder={p.save_card} accord={p.mention} bouton={carteSeule ? 'Save my card' : `Pay ${total}`}
         />
       </div>
       {arriere ? <a className="ve-lien" href={arriere}>Go back</a> : null}

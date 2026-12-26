@@ -169,8 +169,8 @@ export function phrasePrix(p: PrixVente): string {
 }
 
 // Ce que l'acheteur accepte en payant : le renouvellement de ses abonnements, et sa carte gardée pour les offres en un
-// clic. Vide quand rien ne suit le paiement.
-export function phraseAccord(c: Calcul, opts: { offresSuivantes: boolean; fuseau?: string }): string {
+// clic. Vide quand rien ne suit le paiement : une carte n'est gardée que si cette phrase existe.
+export function phraseAccord(c: { lignes: Pick<LigneCalculee, 'titre' | 'suite'>[]; devise: string; carte: boolean }, opts: { offresSuivantes: boolean; fuseau?: string }): string {
   const morceaux: string[] = [];
   for (const l of c.lignes) {
     if (!l.suite || l.suite.amount_cents === 0) continue;

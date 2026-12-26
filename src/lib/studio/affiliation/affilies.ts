@@ -10,6 +10,7 @@ import { envoyer } from '../../mail';
 import { esc } from '../../mails';
 import { contactParEmail, enregistrerContact, type Contact } from '../contacts';
 import { emettre } from '../evenements';
+import { nomCherche } from '../recherche';
 import { lireProgramme } from './programme';
 
 export interface Affilie { id: string; contact_id: string; code: string; status: 'pending' | 'active' | 'blocked'; payout_email: string | null; created_at: string }
@@ -119,9 +120,9 @@ export async function listeAffilies(f: { texte?: string; statut?: string } = {})
        (select json_agg(json_build_object('currency', g.currency, 'cents', g.cents)) from
           (select currency, sum(amount_cents)::int as cents from commissions k where k.affiliate_id = a.id and k.status <> 'canceled' group by currency) g) as gains
      from affiliates a join contacts c on c.id = a.contact_id
-     where c.deleted_at is null and ($1::text is null or c.email like $1 or a.code like $1 or lower(coalesce(c.first_name,'') || ' ' || coalesce(c.last_name,'')) like $1)
+     where c.deleted_at is null and ($1::text is null or c.email ilike $1 or a.code ilike $1 or ${nomCherche('c')} ilike $1)
        and ($2::text is null or a.status = $2)
      order by (a.status = 'pending') desc, ventes desc, a.created_at desc limit 500`,
-    [f.texte?.trim() ? `%${f.texte.trim().toLowerCase().replace(/[%_\\]/g, (m) => `\\${m}`)}%` : null, ['pending', 'active', 'blocked'].includes(f.statut ?? '') ? f.statut : null]);
+    [f.texte?.trim() ? `%${f.texte.trim().replace(/[%_\\]/g, (m) => `\\${m}`)}%` : null, ['pending', 'active', 'blocked'].includes(f.statut ?? '') ? f.statut : null]);
   return rows.map((r) => ({ ...r, clics: Number(r.clics), contacts: Number(r.contacts), ventes: Number(r.ventes), gains: r.gains ?? [] }));
 }

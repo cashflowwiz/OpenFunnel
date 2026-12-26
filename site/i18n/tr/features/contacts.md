@@ -1,5 +1,5 @@
 ---
-source: 546bcd7948
+source: d0d685275d
 slug: kisi-yonetimi
 title: Kişi yönetimi, etiketler, geçmiş: kendi sunucunuzda | OpenFunnel
 h1: Her kişi için tek profil, yaptığı her şeyle birlikte.
@@ -33,7 +33,7 @@ Ada, e-postaya ya da telefona göre arayın. Etikete göre filtreleyin ya da yal
 Başka bir araçtan geliyorsanız:
 
 1. Kişilerinizi CSV dosyası olarak dışa aktarın.
-2. *Contacts* bölümünde *Import* ekranını açıp dosyayı seçin. İlk satırda sütun adları bulunur: Email, First name, Last name, Phone, Tags, Status ve kendi alanlarınızın adları.
+2. *Contacts* bölümünde *Import* ekranını açıp dosyayı seçin. İlk satırda sütun adları bulunur: Email, First name, Last name, Phone, Tags, Status ve kendi alanlarınızın adları. Bu adlar, bu sitenin yirmi dilinden herhangi birinde olabilir.
 3. Sonradan kolayca bulmak isterseniz dosyadaki herkese bir etiket ekleyin.
 
 Bir dosyada en fazla 20.000 satır olabilir, birkaç dosya aktarabilirsiniz. Listenizde zaten bulunan birinin eksikleri tamamlanır, bilgileri asla boş alanlarla değiştirilmez. Dosyada biri listeden çıkmış, iznini geri çekmiş ya da kaydını hiç onaylamamış görünüyorsa burada da bülteninizi almaz.

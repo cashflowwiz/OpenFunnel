@@ -1,5 +1,5 @@
 ---
-source: 546bcd7948
+source: d0d685275d
 slug: gestao-de-contatos
 title: Gestão de contatos, tags e histórico no seu servidor | OpenFunnel
 h1: Uma ficha por pessoa, com tudo o que ela fez.
@@ -33,7 +33,7 @@ Já usa a [systeme.io](/compare/systeme-io)? Você não precisa de arquivo. Cole
 De qualquer outra ferramenta:
 
 1. Exporte os seus contatos em um arquivo CSV.
-2. Em *Contacts*, abra *Import* e escolha o arquivo. A primeira linha traz o nome das colunas: Email, First name, Last name, Phone, Tags, Status e os nomes dos seus próprios campos.
+2. Em *Contacts*, abra *Import* e escolha o arquivo. A primeira linha traz o nome das colunas: Email, First name, Last name, Phone, Tags, Status e os nomes dos seus próprios campos. Esses nomes podem estar em qualquer um dos vinte idiomas deste site.
 3. Adicione uma tag a todos os contatos do arquivo, se quiser encontrá-los depois.
 
 Cada arquivo aceita até 20.000 linhas, e você pode importar vários. Quem já está na sua lista tem a ficha completada, e um campo vazio nunca apaga o que já estava lá. Se o arquivo diz que a pessoa se descadastrou, recusou os e-mails ou nunca confirmou, ela também não recebe as suas newsletters aqui.

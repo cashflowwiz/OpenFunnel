@@ -1,6 +1,7 @@
 // L'historique des messages envoyés, avec leur état : pour tous les e-mails, ou pour un seul envoi.
 import 'server-only';
 import { q, one } from '../../db';
+import { nomCherche, numeroCherche } from '../recherche';
 
 export interface Envoi {
   id: string; contact_id: string | null; first_name: string | null; last_name: string | null; email: string | null; phone: string | null;
@@ -19,9 +20,10 @@ export async function historique(f: { canal: 'email' | 'sms'; refId?: string; et
   if (f.etat && Object.prototype.hasOwnProperty.call(FILTRES, f.etat)) ou.push(FILTRES[f.etat]);
   const texte = f.texte?.trim().slice(0, 120);
   if (texte) {
-    args.push(`%${texte.replace(/[\\%_]/g, (x) => `\\${x}`)}%`);
-    const n = `$${args.length}`;
-    ou.push(`(c.email ilike ${n} or c.phone ilike ${n} or m.subject ilike ${n} or concat_ws(' ', c.first_name, c.last_name) ilike ${n})`);
+    const motif = `%${texte.replace(/[\\%_]/g, (x) => `\\${x}`)}%`, numero = numeroCherche(texte);
+    args.push(motif, numero ? `%${numero}%` : motif);
+    const n = `$${args.length - 1}`;
+    ou.push(`(c.email ilike ${n} or c.phone like $${args.length} or m.subject ilike ${n} or ${nomCherche('c')} ilike ${n})`);
   }
   const de = `from messages_out m left join contacts c on c.id = m.contact_id where ${ou.join(' and ')}`;
   const total = Number((await one<{ n: number }>(`select count(*)::int as n ${de}`, args))!.n);

@@ -1,5 +1,5 @@
 ---
-source: 546bcd7948
+source: d0d685275d
 slug: quan-ly-khach-hang
 title: Quản lý khách hàng có tag và lịch sử, tự host | OpenFunnel
 h1: Mỗi người một hồ sơ, ghi lại mọi việc họ đã làm.
@@ -33,7 +33,7 @@ Bạn đang dùng [systeme.io](/compare/systeme-io)? Không cần file nào cả
 Từ công cụ khác:
 
 1. Xuất danh sách liên hệ ra file CSV.
-2. Trong *Contacts*, mở *Import* và chọn file. Dòng đầu tiên ghi tên các cột: Email, First name, Last name, Phone, Tags, Status, và tên các trường của riêng bạn.
+2. Trong *Contacts*, mở *Import* và chọn file. Dòng đầu tiên ghi tên các cột: Email, First name, Last name, Phone, Tags, Status, và tên các trường của riêng bạn. Tên cột có thể bằng bất kỳ ngôn ngữ nào trong hai mươi ngôn ngữ của trang này.
 3. Gắn một tag cho tất cả mọi người trong file nếu bạn muốn tìm lại họ sau này.
 
 Mỗi file chứa tối đa 20.000 dòng, và bạn nhập được nhiều file. Người đã có trong danh sách sẽ được bổ sung thông tin, không bao giờ bị ghi đè bằng ô trống. Nếu file cho biết ai đó đã hủy đăng ký, từ chối nhận tin hoặc chưa từng xác nhận, thì ở đây họ cũng không nhận bản tin của bạn.

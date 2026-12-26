@@ -56,7 +56,7 @@ export default async function Contacts({ searchParams }: { searchParams: Promise
           <div className="carte admin-item"><div className="t"><b>Coming from systeme.io?</b><small>Bring over your contacts with your courses, products and funnels.</small></div><Link className="btn sm" href="/studio/reprise">Open</Link></div>
           <div className="carte pad"><FormAdmin action={importer} bouton="Import contacts" enCours="Importing…">
             <label className="champ"><span>CSV file</span><input className="input" type="file" name="fichier" accept=".csv,text/csv" required />
-              <small>The first row names the columns: Email, First name, Last name, Phone, Tags, Status, and the names of your custom fields. People marked as unsubscribed stay unsubscribed.</small></label>
+              <small>The first row names the columns: Email, First name, Last name, Phone, Tags, Status, and the names of your custom fields. Twenty languages are understood. People marked as unsubscribed stay unsubscribed.</small></label>
             <div className="grille-2">
               <label className="champ"><span>Tag to add <em>(optional)</em></span><input className="input" name="tag" maxLength={60} list="tags-import" /><datalist id="tags-import">{listeTags.map((t) => <option key={t.id} value={t.name} />)}</datalist></label>
               <label className="champ"><span>Country code <em>(optional)</em></span><input className="input" name="indicatif" inputMode="tel" placeholder="+1" maxLength={5} /><small>For phone numbers written without one.</small></label>

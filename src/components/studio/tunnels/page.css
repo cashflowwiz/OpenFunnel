@@ -115,6 +115,7 @@
 .tp-champ :is(input, select) { width: 100%; min-width: 0; height: 50px; padding: 0 14px; font-size: 16px; font-family: inherit; color: var(--label); background: var(--surface); border: 1px solid var(--label-4); border-radius: var(--tp-champ); transition: border-color .15s, box-shadow .15s; }
 .tp-champ :is(input, select):focus { outline: none; border-color: var(--tint); box-shadow: 0 0 0 3px var(--tint-soft-2); }
 .tp-tel { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 8px; }
+.tp-champ .tp-tel select[name] { padding: 0 28px 0 12px; background-position: right 10px center; }
 .tp-accord { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 11px; font-size: 13.5px; line-height: 1.5; color: var(--label-2); cursor: pointer; }
 .tp-accord input { width: 20px; height: 20px; margin-top: 1px; accent-color: var(--tint); }
 .tp-mention { font-size: 13px; line-height: 1.5; color: var(--label-3); text-align: center; }

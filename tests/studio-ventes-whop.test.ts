@@ -226,6 +226,18 @@ test('Whop : un seul paiement avec le bump, la carte gardée, une seule livraiso
   assert.deepEqual([clic.member_id, clic.payment_method_id, clic.off_session], [apres.customer_ref, apres.payment_method_ref, false]);
 }));
 
+test('Whop : la carte n\'est gardée que si la page le dit', () => avecWhop(async (w) => {
+  const p = await prix(), u = await prix({ cents: 5000 }), mois = await prix({ type: 'subscription', cents: 4900 });
+  const lu = async (m: Monde, prixId: string, total: number) => {
+    const { caisse, page } = await acheter(bon(m, prixId, total)), vue = (await lirePageWhop(page))!;
+    return [vue.save_card, vue.mention !== '', Boolean(caisse.customer_ref), Boolean(caisse.payment_method_ref)];
+  };
+  assert.deepEqual(await lu(await tunnel(p), p, 10000), [false, false, false, false]);
+  assert.deepEqual(await lu(await tunnel(p, [], u), p, 10000), [true, true, true, true]);
+  assert.deepEqual(await lu(await tunnel(mois), mois, 4900), [true, true, true, true]);
+  assert.ok(w.paiements.length >= 3);
+}));
+
 test('Whop : carte refusée, l\'essai est annulé avant le suivant', () => avecWhop(async (w) => {
   const p = await prix(), m = await tunnel(p);
   const { caisse, page } = await commander(bon(m, p, 10000));
@@ -429,6 +441,7 @@ test('Whop : le client paie son retard, sa banque le lui fait confirmer', () => 
   assert.equal(w.paiements[0].intention, 'canceled');
   const confirmer = async () => payerRetard((await lireAbonnement(id))!).then(() => assert.fail(), (e: Error & { page?: string }) => pageDe(e.page!));
   const page = await confirmer();
+  assert.match((await lirePageWhop(page))!.mention, /your card is saved for the next payments of/);
   const attendu = { secret: w.paiements[0].client_secret };
   assert.deepEqual(await etatPageWhop((await lirePageWhop(page))!), attendu);
   // Un deuxième clic reprend le même paiement sur une nouvelle page, et ferme l'ancienne.

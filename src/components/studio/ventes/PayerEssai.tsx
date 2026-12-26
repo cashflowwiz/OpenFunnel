@@ -6,7 +6,7 @@ import type { Reponse } from '@/app/paiement/actions';
 import type { CarteEssai } from '@/lib/studio/ventes/fournisseurs/types';
 import ChampCarteEssai, { CARTE_VIDE, scenario } from './ChampCarteEssai';
 
-export default function PayerEssai({ action, bouton }: { action: (carte: CarteEssai) => Promise<Reponse>; bouton: string }) {
+export default function PayerEssai({ action, bouton, accord }: { action: (carte: CarteEssai) => Promise<Reponse>; bouton: string; /** Ce que l'acheteur accepte en payant. */ accord?: string }) {
   const [carte, setCarte] = useState(CARTE_VIDE);
   const [erreur, setErreur] = useState('');
   const [attend, demarrer] = useTransition();
@@ -20,6 +20,7 @@ export default function PayerEssai({ action, bouton }: { action: (carte: CarteEs
     }}>
       <ChampCarteEssai valeur={carte} changer={setCarte} erreur={erreur || undefined} />
       {erreur ? <p className="ve-erreur" role="alert">{erreur}</p> : null}
+      {accord ? <p className="ve-accord">{accord}</p> : null}
       <button type="submit" className="ve-btn plein" disabled={attend}>{attend ? 'One moment…' : bouton}</button>
     </form>
   );

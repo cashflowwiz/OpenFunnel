@@ -199,7 +199,7 @@ async function lirePage(id: string, fermee = false): Promise<SessionLue> {
     const { client, moyen, objet } = await carteDe(ref);
     if (estSetup(ref)) return { etat: 'enregistree', ...vide, client, moyen };
     verifierMontant(objet, p.amount_cents, p.currency);
-    return { etat: 'payee', montant_cents: p.amount_cents, devise: p.currency, reference: ref, client, moyen };
+    return { etat: 'payee', montant_cents: p.amount_cents, devise: p.currency, reference: ref, ...(p.save_card ? { client, moyen } : { client: null, moyen: null }) };
   }
   if (e.etat === 'en_cours' || p.occupe) return { etat: 'en_cours', ...vide };
   if (p.ferme) return { etat: 'expiree', ...vide };
@@ -281,7 +281,7 @@ export const whop: FournisseurVentes = {
     await verifier();
     return ouvrirPage({
       cle: `secours:${d.ligneId}:${d.tentative}`, venteId: d.venteId, ligneId: d.ligneId, lignes: [{ titre: d.titre, montant_cents: d.montant_cents }], total: d.montant_cents,
-      devise: d.devise, mention: d.mention, garder: true, retour: d.retour, expire: d.expire, commence,
+      devise: d.devise, mention: d.mention, garder: d.garderCarte, retour: d.retour, expire: d.expire, commence,
     });
   },
 
@@ -329,7 +329,8 @@ export const whop: FournisseurVentes = {
     if (e.etat === 'action' && d.present && !d.relire) {
       const page = await ouvrirPage({
         cle: `echeance:${d.abonnementId}:${numero}:${randomBytes(9).toString('base64url')}`, venteId: d.venteId, abonnementId: d.abonnementId,
-        lignes: [{ titre: d.titre, montant_cents: d.montant_cents }], total: d.montant_cents, devise: d.devise, mention: '', garder: true, retour: '/', commence: ref, metadata,
+        lignes: [{ titre: d.titre, montant_cents: d.montant_cents }], total: d.montant_cents, devise: d.devise,
+        mention: `By paying, you agree that your card is saved for the next payments of ${d.titre}.`, garder: true, retour: '/', commence: ref, metadata,
       });
       return { etat: 'confirmer', url: page.url };
     }

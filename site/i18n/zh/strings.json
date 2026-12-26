@@ -374,5 +374,17 @@
   "Pages that search engines could show there can show up here too, once you publish them. Before, they all arrived hidden. For those you've already imported, tick \"Let search engines show this page\" in the step's settings.": "在那边能被搜索引擎显示的页面，发布后在这里也能显示。以前，导入的页面全都是隐藏的。已经导入的页面，请在步骤设置里勾选 \"Let search engines show this page\"。",
   "Forms that asked people to confirm their email address still do.": "原来要求确认邮箱地址的表单，现在仍然会要求确认。",
   "The report now says that tracking tags, surveys, audio players, deadlines and the image shown when a page is shared don't come over.": "报告现在会说明，广告像素、问卷、音频播放器、期限，以及分享页面时显示的图片不会搬过来。",
-  "When a page showed a calendar, a form or a map from another site, the report gives its address.": "如果页面上有来自其他网站的日历、表单或地图，报告会给出它的网址。"
+  "When a page showed a calendar, a form or a map from another site, the report gives its address.": "如果页面上有来自其他网站的日历、表单或地图，报告会给出它的网址。",
+  "Contact files, addresses and amounts from every country": "各国的联系人文件、地址和金额",
+  "Contact files are now understood in the twenty languages of openfunnel.org: the names of the columns, and the words that say a person unsubscribed.": "现在能看懂 openfunnel.org 二十种语言的联系人文件：既认得列名，也认得表示某人已退订的字词。",
+  "If you've imported a file that wasn't in English or French, import it again: people it marks as unsubscribed will be unsubscribed here too.": "如果你导入过不是英文或法文的文件，请再导入一次：文件里标明已退订的人，在这里也会变成已退订。",
+  "After an import, the page says how many people are unsubscribed, which columns were left out, and where a date or a number couldn't be read.": "导入之后，页面会告诉你有多少人已退订、哪些列没有导入，以及哪里的日期或数字无法识别。",
+  "A file that would lose its accents is refused, and the page says how to save it.": "会出现乱码的文件不再接收，页面会说明应该怎样保存。",
+  "At the checkout, the postal code is now optional in countries that don't need one, like Ivory Coast or the United Arab Emirates. Before, buyers there had to make one up.": "结账页上，在不需要邮政编码的国家，例如科特迪瓦和阿联酋，邮编现在可以不填。以前，当地买家只能随便编一个。",
+  "Search finds a person by their phone number as people dial it in their country, and by their name in either order.": "搜索时，按当地拨打的方式输入号码，或者不管姓和名哪个在前，都能找到这个人。",
+  "In the members area, Stripe payments in a currency without cents, like the yen, showed a hundred times too small. They're now right, past ones included.": "在会员区，用日元这类没有小数的货币通过 Stripe 付的款，以前显示的金额只有实际的百分之一。现在都正确了，过去的付款也一样。",
+  "A member who paid in two currencies now has one total for each. Before, the two were added together.": "用两种货币付过款的会员，现在每种货币各有一个总额。以前，两笔金额会加在一起。",
+  "Saved cards and shipping addresses": "保存的银行卡和收货地址",
+  "A buyer's card is now saved only when the page tells them so. Before, with Whop, it always was.": "现在只有在页面告知买家时，才会保存其银行卡。以前使用 Whop 时总是会保存。",
+  "A product you ship can no longer be added to an order that has no shipping address.": "需要寄送的商品，现在不能再加入没有收货地址的订单。"
 }

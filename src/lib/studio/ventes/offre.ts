@@ -6,12 +6,12 @@ import { q, one, tx } from '../../db';
 import { fuseau } from '../../config';
 import { emettre } from '../evenements';
 import { montant } from '../argent';
-import { calculer, phraseAccord, type Calcul } from './calcul';
+import { calculer, phraseAccord, type Calcul, type Suite } from './calcul';
 import { confirmerLigne, noterRefus, planifierDans } from './confirmation';
 import { fournisseurVentes } from './fournisseurs';
 import { ErreurVente, type DemandeDebit, type ResultatDebit } from './fournisseurs/types';
 import { unClicOuvert, caisseParId, type Caisse } from './jeton';
-import { lireEtapeVente, placesPrises, type PrixEtape, type Requete } from './lecture';
+import { lireEtapeVente, offresApres, placesPrises, type PrixEtape, type Requete } from './lecture';
 import { allerApres } from './parcours';
 import { finaliserSession } from './caisse';
 
@@ -32,6 +32,11 @@ const LIGNE = `select id, status, attempt, coalesce(busy_until > now(), false) a
 
 const calculSeul = (p: PrixEtape): Calcul => calculer([{ prix: p, role: 'main' }], null, new Date());
 
+/** Ce que l'acheteur accepte en payant cette offre avec une autre carte, écrit sur la page de paiement : cette carte n'est gardée que si la phrase existe. */
+export async function accordOffre(etapeId: string, ligne: { titre: string; suite: Suite | null }, devise: string): Promise<string> {
+  return phraseAccord({ lignes: [ligne], devise, carte: true }, { offresSuivantes: (await offresApres(etapeId, 'yes')).existe, fuseau: fuseau() });
+}
+
 /** L'acheteur accepte l'offre de cette étape. `montantVu` : ce que la page lui a montré à payer aujourd'hui. */
 export async function accepterOffre(etapeId: string, caisse: Caisse | null, d: { prixId: string; montantVu: number; autreCarte?: boolean; admin?: boolean }): Promise<IssueOffre> {
   const etape = await lireEtapeVente(etapeId);
@@ -45,16 +50,19 @@ export async function accepterOffre(etapeId: string, caisse: Caisse | null, d: {
 
   const prix = etape.prix.find((p) => p.role === 'main' && p.id === d.prixId);
   if (!prix || prix.currency !== caisse.currency) return { ok: false, erreur: 'This offer is no longer available.', recharger: true };
+  // Son bon de commande ne menait pas à cette offre (lecture.ts, offresApres) : il n'a pas demandé où l'envoyer.
+  if (prix.physique && !caisse.livraison) return { ok: false, erreur: FINI };
   const calcul = calculSeul(prix);
   if (calcul.total_cents !== d.montantVu) return { ok: false, erreur: `The price is now ${montant(calcul.total_cents, calcul.devise)}. Check it and try again.`, recharger: true };
 
   const l = await reserver(etape.id, etape.kind, caisse, prix, calcul);
   if ('issue' in l) return l.issue;
   if ('attendre' in l) return attendre(l.attendre, caisse, etape.id);
-  const accord = phraseAccord(calcul, { offresSuivantes: false, fuseau: fuseau() });
+  const accord = await accordOffre(etape.id, calcul.lignes[0], calcul.devise);
   const demande: DemandeDebit = {
     venteId: caisse.sale_id, ligneId: l.id, tentative: l.attempt, titre: calcul.lignes[0].titre, devise: calcul.devise, montant_cents: calcul.total_cents,
-    client: caisse.customer_ref, moyen: caisse.payment_method_ref, email: caisse.email, retour: etape.chemin, expire: minutes(OUVERTURE_MIN), mention: accord,
+    client: caisse.customer_ref, moyen: caisse.payment_method_ref, email: caisse.email, retour: etape.chemin, expire: minutes(OUVERTURE_MIN),
+    garderCarte: accord !== '', mention: accord,
   };
   const fournisseur = fournisseurVentes(caisse.provider);
   try {
@@ -160,13 +168,14 @@ export async function refuserOffre(etapeId: string, caisse: Caisse | null): Prom
 
 /** La page de carte du mode d'essai (le pendant de la page de secours de Stripe) : paie une ligne en attente. */
 export async function payerLigneEssai(ligneId: string, caisse: Caisse | null, carte: 'ok' | 'refus' | 'renouvellement'): Promise<IssueOffre> {
-  const l = await one<{ id: string; sale_id: string; step_id: string; du: number; attempt: number; title: string; status: string }>(
-    `select id, sale_id, step_id, amount_cents - discount_cents as du, attempt, title, status from sale_items where id = $1 and sale_id = $2`, [ligneId, caisse?.sale_id ?? null]);
+  const l = await one<{ id: string; sale_id: string; step_id: string; du: number; attempt: number; title: string; status: string; plan: Suite | null }>(
+    `select id, sale_id, step_id, amount_cents - discount_cents as du, attempt, title, status, plan from sale_items where id = $1 and sale_id = $2`, [ligneId, caisse?.sale_id ?? null]);
   if (!l || !caisse || caisse.provider !== 'test') return { ok: false, erreur: FINI };
   if (l.status === 'pending') {
+    const accord = await accordOffre(l.step_id, { titre: l.title, suite: l.plan }, caisse.currency);
     const r = await fournisseurVentes('test').payer({
       venteId: l.sale_id, caisseId: l.id, tentative: l.attempt, email: caisse.email, devise: caisse.currency, total_cents: l.du, lignes: [{ titre: l.title, montant_cents: l.du }],
-      garderCarte: true, mention: '', expire: minutes(OUVERTURE_MIN), retour: '/', carteEssai: carte,
+      garderCarte: accord !== '', mention: accord, expire: minutes(OUVERTURE_MIN), retour: '/', carteEssai: carte,
     });
     if (r.etat !== 'paye') return { ok: false, erreur: r.etat === 'refuse' ? r.message : ENCORE };
     await confirmerLigne(l.id, { reference: r.reference, montant_cents: l.du, client: r.client, moyen: r.moyen });

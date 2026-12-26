@@ -8,7 +8,7 @@ import { payerWhop } from '@/app/paiement/actions';
 
 interface Props {
   session: string; compte: string; bacASable: boolean; devise: string; montant: number; email: string; nom: string; pays: string | null; codePostal: string | null;
-  retour: string; retourAbsolu?: string; /** Un paiement déjà commencé attend la confirmation de la banque. */ secret: string | null; accord: string; bouton: string;
+  retour: string; retourAbsolu?: string; /** Un paiement déjà commencé attend la confirmation de la banque. */ secret: string | null; /** La page dit à l'acheteur que sa carte sera gardée. */ garder: boolean; accord: string; bouton: string;
 }
 const PERDU = 'We couldn’t confirm the payment. Try again: you won’t be charged twice.';
 const BANQUE = 'Your bank didn’t confirm this payment. Try again, or use another card.';
@@ -54,7 +54,7 @@ function Paiement(p: Props) {
     else setErreur(r.erreur);
   }
   const occupe = attend || part;
-  const commun = { accountId: p.compte, currency: p.devise, returnUrl: p.retourAbsolu, setupFutureUsage: 'off_session' as const, paymentMethodConfiguration: { enabled: ['card', 'apple_pay', 'google_pay'], include_platform_defaults: false } };
+  const commun = { accountId: p.compte, currency: p.devise, returnUrl: p.retourAbsolu, paymentMethodConfiguration: { enabled: ['card', 'apple_pay', 'google_pay'], include_platform_defaults: false } };
   const formulaire = <Formulaire {...p} erreur={erreur} occupe={occupe} effacer={() => setErreur('')} lancer={(prendre) => demarrer(async () => {
     setErreur('');
     let jeton: string;
@@ -77,8 +77,8 @@ function Paiement(p: Props) {
     );
   }
   return p.montant > 0
-    ? <Payments {...commun} amount={p.montant}>{formulaire}</Payments>
-    : <Payments {...commun} mode="setup">{formulaire}</Payments>;
+    ? <Payments {...commun} amount={p.montant} setupFutureUsage={p.garder ? 'off_session' : undefined}>{formulaire}</Payments>
+    : <Payments {...commun} mode="setup" setupFutureUsage="off_session">{formulaire}</Payments>;
 }
 
 function Formulaire(p: Props & { erreur: string; occupe: boolean; effacer: () => void; lancer: (prendre: () => Promise<string>) => void }) {
@@ -92,7 +92,7 @@ function Formulaire(p: Props & { erreur: string; occupe: boolean; effacer: () =>
     }}>
       <PaymentElement
         fields={{ billingDetails: 'minimal', address: 'minimal', phone: 'never' }}
-        defaultValues={{ billingDetails: { name: p.nom || undefined, address: p.pays ? { country: p.pays, postal_code: p.codePostal ?? undefined } : undefined } }}
+        defaultValues={{ billingDetails: { name: p.nom || undefined, address: p.pays ? { country: p.pays, postal_code: p.codePostal || undefined } : undefined } }}
         onChange={(e) => { setPret(e.complete); p.effacer(); }}
       />
       {p.erreur ? <p className="ve-erreur" role="alert">{p.erreur}</p> : null}

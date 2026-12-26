@@ -374,5 +374,17 @@
   "Pages that search engines could show there can show up here too, once you publish them. Before, they all arrived hidden. For those you've already imported, tick \"Let search engines show this page\" in the step's settings.": "그쪽에서 검색엔진에 나올 수 있었던 페이지는 공개하면 여기서도 나올 수 있습니다. 전에는 모두 숨겨진 채로 넘어왔습니다. 이미 가져온 페이지는 단계 설정에서 \"Let search engines show this page\"에 체크하세요.",
   "Forms that asked people to confirm their email address still do.": "이메일 주소 확인을 요청하던 폼은 계속 확인을 요청합니다.",
   "The report now says that tracking tags, surveys, audio players, deadlines and the image shown when a page is shared don't come over.": "광고 픽셀, 설문, 오디오 플레이어, 마감 기한, 페이지를 공유할 때 보이는 이미지는 넘어오지 않는다는 것도 이제 보고서에 나옵니다.",
-  "When a page showed a calendar, a form or a map from another site, the report gives its address.": "페이지에 다른 사이트의 캘린더, 폼, 지도가 있었다면 보고서에 그 주소가 나옵니다."
+  "When a page showed a calendar, a form or a map from another site, the report gives its address.": "페이지에 다른 사이트의 캘린더, 폼, 지도가 있었다면 보고서에 그 주소가 나옵니다.",
+  "Contact files, addresses and amounts from every country": "모든 나라의 연락처 파일, 주소, 금액",
+  "Contact files are now understood in the twenty languages of openfunnel.org: the names of the columns, and the words that say a person unsubscribed.": "이제 openfunnel.org의 스무 개 언어로 된 연락처 파일을 이해합니다. 열 이름은 물론, 수신 거부를 뜻하는 말도 알아봅니다.",
+  "If you've imported a file that wasn't in English or French, import it again: people it marks as unsubscribed will be unsubscribed here too.": "영어나 프랑스어가 아닌 파일을 가져온 적이 있다면 다시 가져오세요. 파일에 수신 거부로 표시된 사람은 여기서도 수신 거부로 바뀝니다.",
+  "After an import, the page says how many people are unsubscribed, which columns were left out, and where a date or a number couldn't be read.": "가져온 뒤에는 수신 거부한 사람이 몇 명인지, 어떤 열이 빠졌는지, 어디에서 날짜나 숫자를 읽지 못했는지 페이지에 표시됩니다.",
+  "A file that would lose its accents is refused, and the page says how to save it.": "글자가 깨질 파일은 받지 않고, 어떻게 저장해야 하는지 페이지에서 알려 줍니다.",
+  "At the checkout, the postal code is now optional in countries that don't need one, like Ivory Coast or the United Arab Emirates. Before, buyers there had to make one up.": "결제 페이지의 우편번호는 이제 코트디부아르나 아랍에미리트처럼 필요 없는 나라에서는 선택 항목입니다. 전에는 그곳 구매자가 번호를 지어내야 했습니다.",
+  "Search finds a person by their phone number as people dial it in their country, and by their name in either order.": "검색창에 그 나라에서 전화 걸 때 쓰는 번호를 그대로 넣거나, 이름을 어떤 순서로 적어도 사람을 찾을 수 있습니다.",
+  "In the members area, Stripe payments in a currency without cents, like the yen, showed a hundred times too small. They're now right, past ones included.": "회원 전용 공간에서 엔화처럼 소수 단위가 없는 통화의 Stripe 결제가 백분의 일로 작게 표시되었습니다. 이제는 지난 결제까지 모두 바르게 표시됩니다.",
+  "A member who paid in two currencies now has one total for each. Before, the two were added together.": "두 가지 통화로 결제한 회원은 이제 통화마다 합계가 따로 나옵니다. 전에는 두 금액이 하나로 더해졌습니다.",
+  "Saved cards and shipping addresses": "저장된 카드와 배송 주소",
+  "A buyer's card is now saved only when the page tells them so. Before, with Whop, it always was.": "이제 구매자의 카드는 페이지에서 그 사실을 알릴 때만 저장됩니다. 전에는 Whop을 쓰면 항상 저장됐습니다.",
+  "A product you ship can no longer be added to an order that has no shipping address.": "배송하는 상품은 이제 배송 주소가 없는 주문에 추가할 수 없습니다."
 }

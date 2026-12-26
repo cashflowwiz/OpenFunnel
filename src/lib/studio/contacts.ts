@@ -4,6 +4,7 @@ import 'server-only';
 import { q, one, tx } from '../db';
 import { jeton, normaliserEmail, empreinte } from '../securite';
 import { emettre } from './evenements';
+import { nomCherche, numeroCherche } from './recherche';
 
 export interface Contact {
   id: string;
@@ -276,9 +277,11 @@ export interface FiltreContacts { texte?: string; tag?: string; statut?: string;
 export async function chercherContacts(f: FiltreContacts): Promise<{ lignes: (Contact & { tags: string[] })[]; total: number }> {
   const conds = ['c.deleted_at is null'];
   const args: unknown[] = [];
-  if (f.texte?.trim()) {
-    args.push(`%${f.texte.trim().toLowerCase().replace(/[%_\\]/g, (m) => `\\${m}`)}%`);
-    conds.push(`(c.email like $${args.length} or lower(coalesce(c.first_name,'') || ' ' || coalesce(c.last_name,'')) like $${args.length} or c.phone like $${args.length})`);
+  const texte = f.texte?.trim();
+  if (texte) {
+    const motif = `%${texte.replace(/[%_\\]/g, (m) => `\\${m}`)}%`, numero = numeroCherche(texte);
+    args.push(motif, numero ? `%${numero}%` : motif);
+    conds.push(`(c.email ilike $${args.length - 1} or ${nomCherche('c')} ilike $${args.length - 1} or c.phone like $${args.length})`);
   }
   if (f.tag && /^[0-9a-f-]{36}$/i.test(f.tag)) { args.push(f.tag); conds.push(`exists (select 1 from contact_tags ct where ct.contact_id = c.id and ct.tag_id = $${args.length})`); }
   if (f.statut === 'customers') conds.push(`exists (select 1 from sales s where s.contact_id = c.id and s.status in ('paid','partially_refunded'))`);

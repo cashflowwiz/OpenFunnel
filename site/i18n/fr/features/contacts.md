@@ -1,5 +1,5 @@
 ---
-source: 546bcd7948
+source: d0d685275d
 slug: contacts
 title: Contacts, tags et historique, hébergés chez vous | OpenFunnel
 h1: Une fiche par personne, avec tout ce qu'elle a fait.
@@ -33,7 +33,7 @@ Vous venez de [systeme.io](/compare/systeme-io) ? Pas besoin de fichier. Collez 
 Depuis un autre outil :
 
 1. Exportez vos contacts en fichier CSV.
-2. Dans *Contacts*, ouvrez *Import* et choisissez le fichier. La première ligne nomme les colonnes : Email, First name, Last name, Phone, Tags, Status, et les noms de vos propres champs.
+2. Dans *Contacts*, ouvrez *Import* et choisissez le fichier. La première ligne nomme les colonnes : Email, First name, Last name, Phone, Tags, Status, et les noms de vos propres champs. Ces noms peuvent être dans n'importe laquelle des vingt langues de ce site.
 3. Ajoutez un tag à tout le fichier si vous voulez retrouver ces personnes plus tard.
 
 Un fichier contient jusqu'à 20 000 lignes, et vous pouvez en importer plusieurs. Une personne déjà dans votre liste est complétée, jamais effacée par des cases vides. Si le fichier dit qu'une personne s'est désinscrite ou n'a jamais confirmé, elle ne recevra pas non plus vos newsletters ici.

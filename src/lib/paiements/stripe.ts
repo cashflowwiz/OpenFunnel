@@ -23,7 +23,10 @@ const estObj = (v: unknown): v is Obj => typeof v === 'object' && v !== null && 
 const txt = (v: unknown) => (typeof v === 'string' && v.trim() ? v.trim() : null);
 const nb = (v: unknown) => (typeof v === 'number' && Number.isFinite(v) ? v : null);
 const id = (v: unknown) => txt(v) ?? (estObj(v) ? txt(v.id) : null);
-const centimes = (v: unknown) => { const n = nb(v); return n === null ? null : Math.round(n) / 100; };
+// Stripe compte dans la plus petite unité de chaque monnaie : le centime pour la plupart, la monnaie entière pour le yen ou le franc CFA, le
+// millième pour les dinars (docs.stripe.com/currencies, relu le 25/12/2026 ; l'ISK et l'UGX y restent comptés en centimes).
+const ENTIERES = /^(BIF|CLP|DJF|GNF|JPY|KMF|KRW|MGA|PYG|RWF|VND|VUV|XAF|XOF|XPF)$/i, MILLIEMES = /^(BHD|JOD|KWD|OMR|TND)$/i;
+const enUnites = (v: unknown, devise: unknown) => { const n = nb(v), d = txt(devise) ?? ''; return n === null ? null : Math.round(n) / (ENTIERES.test(d) ? 1 : MILLIEMES.test(d) ? 1000 : 100); };
 const unix = (v: unknown) => { const n = nb(v); return n === null ? null : new Date(n * 1000).toISOString(); };
 
 const API = 'https://api.stripe.com/v1';
@@ -129,11 +132,11 @@ export async function commandeAbonnement(subId: string): Promise<{ commande: Com
   const paiements: PaiementNormalise[] = [];
   for (const f of Array.isArray(factures.data) ? factures.data.filter(estObj) : []) {
     if (txt(f.status) !== 'paid' || !txt(f.id)) continue;
-    const ttc = centimes(f.amount_paid);
-    const taxe = centimes(f.tax) ?? 0;
+    const ttc = enUnites(f.amount_paid, f.currency);
+    const taxe = enUnites(f.tax, f.currency) ?? 0;
     const ht = ttc === null ? null : Math.round((ttc - taxe) * 100) / 100;
     const charge = estObj(f.charge) ? f.charge : {};
-    const rembourse = centimes(charge.amount_refunded) ?? 0;
+    const rembourse = enUnites(charge.amount_refunded, f.currency) ?? 0;
     const transitions = estObj(f.status_transitions) ? f.status_transitions : {};
     paiements.push({
       uuid: txt(f.id)!, status: charge.refunded === true ? 'refunded' : 'succeeded',
@@ -155,7 +158,9 @@ export async function commandeAbonnement(subId: string): Promise<{ commande: Com
   if (rembourseTout) { acces = false; abo = 'expired'; }
   const dernier = paiements.filter((p) => p.amount_excl_tax !== null && p.amount_excl_tax > 0).at(-1);
   const quantite = nb(ligne.quantity) ?? 1;
-  const montant = dernier?.amount_excl_tax ?? (centimes(prix.unit_amount) !== null ? centimes(prix.unit_amount)! * quantite : null);
+  // Avant tout paiement, le montant est celui du prix, s'il est écrit dans la monnaie de l'abonnement (un prix Stripe en a parfois plusieurs).
+  const devise = txt(s.currency) ?? txt(prix.currency), unitaire = txt(prix.currency) === devise ? enUnites(prix.unit_amount, devise) : null;
+  const montant = dernier?.amount_excl_tax ?? (unitaire === null ? null : unitaire * quantite);
   const debut = unix(s.start_date) ?? unix(s.created);
 
   return {
@@ -172,7 +177,7 @@ export async function commandeAbonnement(subId: string): Promise<{ commande: Com
       // En cours d'annulation : l'accès court jusqu'au dernier jour payé ; qui se renouvelle n'a pas de fin d'accès.
       acces_jusqu_au: acces && abo === 'canceling' ? finPrevue ?? null : null,
       amount_excl_tax: montant,
-      currency: txt(s.currency) ?? txt(prix.currency),
+      currency: devise,
       // Un essai sans paiement ouvre l'accès (la date de début compte), mais n'entre pas dans le MRR.
       first_paid_at: paiements[0]?.paid_at ?? (statut === 'trialing' ? debut : null),
       access_revoked_at: acces ? null : unix(s.ended_at) ?? new Date().toISOString(),
@@ -203,11 +208,12 @@ export async function commandeAchat(session: Obj): Promise<{ commande: CommandeN
     return { id: i + 1, product_uuid: [produit, prixId].find((x) => x && relies.has(x)) ?? produit ?? prixId, offer_uuid: prixId, title: txt(l.description), is_fulfillable: false };
   });
   const paye = txt(intention.status) === 'succeeded';
-  const ttc = centimes(intention.amount_received) ?? centimes(session.amount_total);
+  const devise = txt(intention.currency) ?? txt(session.currency);
+  const ttc = enUnites(intention.amount_received, devise) ?? enUnites(session.amount_total, devise);
   const totaux = estObj(session.total_details) ? session.total_details : {};
-  const taxe = centimes(totaux.amount_tax) ?? 0;
+  const taxe = enUnites(totaux.amount_tax, devise) ?? 0;
   const ht = ttc === null ? null : Math.round((ttc - taxe) * 100) / 100;
-  const rembourse = centimes(charge.amount_refunded) ?? 0;
+  const rembourse = enUnites(charge.amount_refunded, devise) ?? 0;
   const toutRembourse = charge.refunded === true || (ttc !== null && rembourse >= ttc - 0.01 && rembourse > 0);
   const acces = paye && !toutRembourse;
   const details = estObj(session.customer_details) ? session.customer_details : {};
@@ -221,7 +227,7 @@ export async function commandeAchat(session: Obj): Promise<{ commande: CommandeN
       ...nomEnDeux(txt(details.name)),
       mode: 'one_off',
       amount_excl_tax: ht,
-      currency: txt(intention.currency),
+      currency: devise,
       first_paid_at: paye ? payeLe : null,
       access_revoked_at: acces ? null : new Date().toISOString(),
       customer_order_url: txt(charge.receipt_url),
@@ -230,7 +236,7 @@ export async function commandeAchat(session: Obj): Promise<{ commande: CommandeN
       payments: paye ? [{
         uuid: pi, status: toutRembourse ? 'refunded' : 'succeeded', paid_at: payeLe, amount_excl_tax: ht, amount_incl_tax: ttc,
         refunded_amount_excl_tax: ttc && ht !== null && rembourse ? Math.round(rembourse * ht / ttc * 100) / 100 : 0,
-        currency: txt(intention.currency), receipt_url: txt(charge.receipt_url),
+        currency: devise, receipt_url: txt(charge.receipt_url),
       }] : [],
       created_at: unix(session.created),
       updated_at: new Date().toISOString(),

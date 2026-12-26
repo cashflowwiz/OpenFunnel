@@ -4,6 +4,7 @@ import { q, one } from '../../db';
 import type { Abonnement } from './abonnements';
 import type { Suite } from './calcul';
 import type { Dons } from './acces';
+import { nomCherche } from '../recherche';
 import { estUuid } from './lecture';
 import { ventesComptees } from './reglages';
 
@@ -33,7 +34,7 @@ function conditions(f: FiltreVentes, fuseau: string): { sql: string; params: unk
   if (t?.startsWith('#')) c.push(`s.number::text = ${p(t.slice(1).trim())}`);
   else if (t) {
     const motif = p(`%${t.replace(/[\\%_]/g, (x) => `\\${x}`)}%`);
-    c.push(`(k.email ilike ${motif} or coalesce(k.first_name,'') || ' ' || coalesce(k.last_name,'') ilike ${motif} or ${EFFACEE} ilike ${motif} or s.number::text = ${p(t)})`);
+    c.push(`(k.email ilike ${motif} or ${nomCherche('k')} ilike ${motif} or ${EFFACEE} ilike ${motif} or s.number::text = ${p(t)})`);
   }
   return { sql: c.join(' and '), params };
 }
@@ -74,7 +75,7 @@ export async function chercherAbonnements(o: { etat?: string; texte?: string; ve
   else if (o.etat === 'active') c.push(`a.status in ('active','canceling')`);
   else if (o.etat === 'trialing' || o.etat === 'past_due') c.push(`a.status = ${p(o.etat)}`);
   const t = o.texte?.trim().slice(0, 100);
-  if (t) { const m = p(`%${t.replace(/[\\%_]/g, (x) => `\\${x}`)}%`); c.push(`(k.email ilike ${m} or i.title ilike ${m} or coalesce(k.first_name,'') || ' ' || coalesce(k.last_name,'') ilike ${m} or ${EFFACEE} ilike ${m})`); }
+  if (t) { const m = p(`%${t.replace(/[\\%_]/g, (x) => `\\${x}`)}%`); c.push(`(k.email ilike ${m} or i.title ilike ${m} or ${nomCherche('k')} ilike ${m} or ${EFFACEE} ilike ${m})`); }
   return q<AbonnementListe>(
     `select a.id, a.sale_id, a.sale_item_id, s.number, a.contact_id, nullif(trim(coalesce(k.first_name,'') || ' ' || coalesce(k.last_name,'')), '') as nom, k.email, i.title as titre, a.status, a.amount_cents, a.currency, a.interval,
        a.interval_count, a.installments_total, a.installments_paid, a.current_period_end, a.next_retry_at, a.cancel_at, a.canceled_at, a.sync_error, s.test

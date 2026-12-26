@@ -5,7 +5,7 @@ import 'server-only';
 import { enLettresSimples } from '../../lettres';
 import { normaliserEmail } from '../../securite';
 import { telephoneImporte } from '../telephone';
-import { lireValeur, type Champ } from '../contacts-outils/champs';
+import { lecteurDeColonne, type Champ } from '../contacts-outils/champs';
 import { lireAdresse } from '../webhooks/adresse';
 import { normaliserCode } from '../ventes/lecture';
 import { DEVISES } from '../ventes/reglages';
@@ -68,6 +68,7 @@ export function traduireContact(o: Obj, champs: Champs): { data: ContactLu | nul
   const email = normaliserEmail(texte(o.email) ?? '');
   const valeurs = new Map(objets(o.fields).map((f) => [texte(f.slug) ?? '', typeof f.value === 'string' ? f.value.trim() : typeof f.value === 'number' ? String(f.value) : '']).filter(([k, v]) => k && v) as [string, string][]);
   const noms = new Map(objets(o.fields).map((f) => [texte(f.slug) ?? '', ligne(f.fieldName, 80)]));
+  const nombres = new Set(objets(o.fields).filter((f) => typeof f.value === 'number').map((f) => texte(f.slug)));
   if (!email) { carnet.noter('contact_sans_email', texte(o.email) ?? undefined); return { data: null, nom: ligne(o.email, 200), notes: carnet.notes() }; }
 
   const fields: Record<string, unknown> = {};
@@ -77,10 +78,11 @@ export function traduireContact(o: Obj, champs: Champs): { data: ContactLu | nul
   for (const [slug, v] of valeurs) {
     const c = DE_LA_FICHE.has(slug) ? null : champs.get(slug);
     if (!c) continue;
-    const lue = c.ici ? lireValeur(c.ici, v) : couper(v, 500);
+    // Le même champ existe ici : la valeur se lit comme celle d'un fichier (« Oui », « 31/12/2026 »). Un vrai nombre, lui, n'a qu'une lecture.
+    const lue = !c.ici ? couper(v, 500) : c.ici.type === 'number' && nombres.has(slug) ? Number(v) : lecteurDeColonne(c.ici, [v])(v);
     if (v.length > 500) carnet.noter('contact_texte', noms.get(slug));
     if (lue === undefined) carnet.noter('contact_valeur', c.ici?.label);
-    else if (lue !== null) fields[c.cle] = lue;
+    else fields[c.cle] = lue;
   }
   const propre = (v: string | undefined) => (v ? couper(v.replace(/[\r\n<>]/g, ''), 80) || null : null);
   if (accordFlou(o)) carnet.noter('contact_accord');

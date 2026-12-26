@@ -6,6 +6,7 @@ import { contactParId, nomComplet, paiementsAVenir, tagsDuContact, tags } from '
 import { journal } from '@/lib/studio/evenements';
 import { decrireJournal, direSource } from '@/lib/studio/contacts-outils/journal';
 import { champsPersonnalises } from '@/lib/studio/contacts-outils/champs';
+import { ouiNon } from '@/lib/studio/contacts-outils/colonnes';
 import { sequencesAuChoix } from '@/lib/studio/messages/sequences';
 import { montant } from '@/lib/studio/argent';
 import { dateCourte, dateHeure, ilYa, initiales } from '@/lib/format';
@@ -143,7 +144,7 @@ async function Details({ c }: { c: NonNullable<Awaited<ReturnType<typeof contact
           {champs.map((ch) => {
             const v = c.fields?.[ch.key];
             const nom = `champ_${ch.key}`;
-            if (ch.type === 'checkbox') return <label key={ch.key} className="case" style={{ alignSelf: 'end', paddingBottom: 10 }}><input type="checkbox" name={nom} defaultChecked={Boolean(v)} /><span>{ch.label}</span></label>;
+            if (ch.type === 'checkbox') return <label key={ch.key} className="case" style={{ alignSelf: 'end', paddingBottom: 10 }}><input type="checkbox" name={nom} defaultChecked={typeof v === 'string' ? ouiNon(v) === true : Boolean(v)} /><span>{ch.label}</span></label>;
             return (
               <label key={ch.key} className="champ"><span>{ch.label}</span>
                 {ch.type === 'select'

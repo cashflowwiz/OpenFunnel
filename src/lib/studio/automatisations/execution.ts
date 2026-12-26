@@ -67,7 +67,7 @@ async function remplirChamp(c: Contact, cle: string, valeur: string): Promise<Re
   }
   const champ = (await champsPersonnalises()).find((x) => x.key === cle);
   if (!champ) return perdu('field');
-  const v = lireValeur(champ, valeur);
+  const v = lireValeur(champ, valeur, '.'); // un nombre vient d'une case de nombre : le point y est toujours la décimale
   if (v === undefined) return { statut: 'failed', raison: `“${valeur}” doesn’t fit the field ${champ.label}.` };
   const r = await q(`update contacts set fields = jsonb_set(fields, array[$2::text], $3::text::jsonb), updated_at = now()
                      where id = $1 and fields->($2::text) is distinct from $3::text::jsonb returning id`, [c.id, cle, JSON.stringify(v)]);

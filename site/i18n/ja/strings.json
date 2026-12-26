@@ -374,5 +374,17 @@
   "Pages that search engines could show there can show up here too, once you publish them. Before, they all arrived hidden. For those you've already imported, tick \"Let search engines show this page\" in the step's settings.": "systeme.ioで検索エンジンに表示できたページは、公開すれば、こちらでも表示できるようになりました。以前は、すべて非表示で取り込まれていました。すでに取り込んだページは、ステップの設定で\"Let search engines show this page\"にチェックを入れてください。",
   "Forms that asked people to confirm their email address still do.": "メールアドレスの確認を求めていたフォームは、引き続き確認を求めます。",
   "The report now says that tracking tags, surveys, audio players, deadlines and the image shown when a page is shared don't come over.": "広告ピクセル、アンケート、音声プレーヤー、期限、ページをシェアしたときに出る画像は移らないことが、レポートに書かれるようになりました。",
-  "When a page showed a calendar, a form or a map from another site, the report gives its address.": "ほかのサイトのカレンダー、フォーム、地図を表示していたページは、そのアドレスがレポートに載ります。"
+  "When a page showed a calendar, a form or a map from another site, the report gives its address.": "ほかのサイトのカレンダー、フォーム、地図を表示していたページは、そのアドレスがレポートに載ります。",
+  "Contact files, addresses and amounts from every country": "どの国のコンタクトファイル、住所、金額にも対応",
+  "Contact files are now understood in the twenty languages of openfunnel.org: the names of the columns, and the words that say a person unsubscribed.": "コンタクトファイルを、openfunnel.orgの二十の言語で読み取れるようになりました。列の名前も、配信停止を表す言葉もわかります。",
+  "If you've imported a file that wasn't in English or French, import it again: people it marks as unsubscribed will be unsubscribed here too.": "英語でもフランス語でもないファイルをすでに取り込んでいる場合は、もう一度取り込んでください。ファイルで配信停止になっている人は、ここでも配信停止になります。",
+  "After an import, the page says how many people are unsubscribed, which columns were left out, and where a date or a number couldn't be read.": "取り込みのあと、配信停止の人が何人いるか、取り込まれなかった列はどれか、日付や数字を読み取れなかった項目はどれかが、ページに表示されます。",
+  "A file that would lose its accents is refused, and the page says how to save it.": "文字化けするファイルは受け付けず、正しい保存のしかたをページで案内します。",
+  "At the checkout, the postal code is now optional in countries that don't need one, like Ivory Coast or the United Arab Emirates. Before, buyers there had to make one up.": "決済ページの郵便番号は、コートジボワールやアラブ首長国連邦など、必要のない国では任意になりました。以前は、購入者が適当な番号を入れるしかありませんでした。",
+  "Search finds a person by their phone number as people dial it in their country, and by their name in either order.": "検索では、その国で電話をかけるときの番号でも、姓と名のどちらを先に書いた名前でも、本人が見つかります。",
+  "In the members area, Stripe payments in a currency without cents, like the yen, showed a hundred times too small. They're now right, past ones included.": "会員サイトで、円のように小数のない通貨のStripe決済が、百分の一の金額で表示されていました。今は、過去の分も含めて正しく表示されます。",
+  "A member who paid in two currencies now has one total for each. Before, the two were added together.": "二つの通貨で支払った会員には、通貨ごとの合計が表示されるようになりました。以前は、二つの金額が足し合わされていました。",
+  "Saved cards and shipping addresses": "カードの保存と配送先の住所",
+  "A buyer's card is now saved only when the page tells them so. Before, with Whop, it always was.": "購入者のカードを保存するのは、ページでそう案内したときだけになりました。以前は、Whopでは必ず保存していました。",
+  "A product you ship can no longer be added to an order that has no shipping address.": "配送する商品は、配送先の住所がない注文には追加できなくなりました。"
 }

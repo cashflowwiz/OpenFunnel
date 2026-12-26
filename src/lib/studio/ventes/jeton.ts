@@ -24,10 +24,12 @@ export interface Caisse {
   currency: string;
   email: string;
   statut_vente: string;
+  /** L'acheteur a donné une adresse de livraison. */
+  livraison: boolean;
 }
 
 const LECTURE = `select c.id, c.funnel_id, c.step_id, s.contact_id, c.sale_id, c.provider, c.test, c.customer_ref, c.payment_method_ref,
-  c.status, c.one_click_until, s.currency, k.email, s.status as statut_vente
+  c.status, c.one_click_until, s.currency, k.email, s.status as statut_vente, s.shipping->>'line1' is not null as livraison
   from checkouts c join sales s on s.id = c.sale_id join contacts k on k.id = s.contact_id`;
 
 export async function caisseParJeton(jeton: string | undefined | null): Promise<Caisse | null> {

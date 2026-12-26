@@ -2,9 +2,11 @@
 // Les appels sortants (API Stripe, envoi d'e-mail) sont simulés : aucun réseau. Base en mémoire.
 import { test, before } from 'node:test';
 import assert from 'node:assert/strict';
-import { q } from '../src/lib/db';
+import { appliquerSchema, q } from '../src/lib/db';
 import { recevoirWhop, signerWhop } from '../src/lib/paiements/whop';
 import { recevoirStripe, signerStripe } from '../src/lib/paiements/stripe';
+import { abonnes } from '../src/lib/metriques';
+import { euros } from '../src/lib/format';
 
 process.env.WHOP_WEBHOOK_SECRET = 'ws_secret_essai_123456';
 process.env.STRIPE_WEBHOOK_SECRET = 'whsec_essai123456';
@@ -165,6 +167,40 @@ test('Stripe : l\'abonnement est relu chez Stripe, l\'accès suit son statut', a
   o = await commande('st_sub_1');
   assert.equal(o.subscription_status, 'expired');
   assert.equal(o.acces, false);
+});
+
+test('Stripe : une monnaie sans centimes se lit à sa valeur, et rien ne s\'additionne d\'une monnaie à l\'autre', async () => {
+  const maintenant = Math.floor(Date.now() / 1000), client = { id: 'cus_m', email: 'jean_dupont@example.com', name: 'Jean Dupont' };
+  const abonnement = async (id: string, devise: string, unite: number, taxe: number, prixEn = devise) => {
+    reponses.set(`https://api.stripe.com/v1/subscriptions/${id}`, { id, status: 'active', start_date: maintenant, current_period_end: maintenant + 86400, currency: devise, customer: client,
+      items: { data: [{ quantity: 1, price: { id: `price_${id}`, product: 'prod_s', unit_amount: unite, currency: prixEn, recurring: { interval: 'year', interval_count: 1 } } }] } });
+    reponses.set(`https://api.stripe.com/v1/invoices?subscription=${id}`, { data: prixEn !== devise ? [] : [{ id: `in_${id}`, status: 'paid', amount_paid: unite + taxe, tax: taxe, currency: devise, status_transitions: { paid_at: maintenant }, charge: { amount_refunded: 0 } }] });
+    assert.equal((await recevoirStripe(stripe('customer.subscription.updated', { id }))).statut, 200);
+    return (await commande(`st_${id}`)).amount_excl_tax;
+  };
+  assert.deepEqual([Number(await abonnement('sub_yen', 'jpy', 5000, 500)), Number(await abonnement('sub_euro', 'eur', 1200, 240)), Number(await abonnement('sub_dinar', 'kwd', 1250, 0))], [5000, 12, 1.25]);
+  // Un prix Stripe écrit en plusieurs monnaies : le montant d'une autre monnaie que la sienne ne lui est pas prêté.
+  assert.equal(await abonnement('sub_essai', 'jpy', 1200, 0, 'eur'), null);
+  // L'achat unique, remboursé à moitié.
+  reponses.set('https://api.stripe.com/v1/checkout/sessions/cs_cfa', { id: 'cs_cfa', mode: 'payment', payment_intent: 'pi_cfa', currency: 'xof', amount_total: 11800, total_details: { amount_tax: 1800 }, customer_details: client, line_items: { data: [{ price: { id: 'price_cfa', product: 'prod_s' } }] } });
+  reponses.set('https://api.stripe.com/v1/payment_intents/pi_cfa', { status: 'succeeded', amount_received: 11800, currency: 'xof', latest_charge: { amount_refunded: 5900, created: maintenant } });
+  await recevoirStripe(stripe('checkout.session.completed', { id: 'cs_cfa' }));
+  const [p] = await q<{ ht: string; ttc: string; rendu: string }>(`select amount_excl_tax as ht, amount_incl_tax as ttc, refunded_amount_excl_tax as rendu from payments where uuid = 'pi_cfa'`);
+  assert.deepEqual([p.ht, p.ttc, p.rendu].map(Number), [10000, 11800, 5000]);
+
+  const [a, ...autres] = await abonnes('tous', 'jean_dupont');
+  assert.deepEqual([autres.length, a.total, a.arr], [0, [{ devise: 'JPY', montant: 5000 }, { devise: 'XOF', montant: 5000 }, { devise: 'EUR', montant: 12 }, { devise: 'KWD', montant: 1.25 }].sort((x, y) => a.total.findIndex((t) => t.devise === x.devise) - a.total.findIndex((t) => t.devise === y.devise)),
+    [{ devise: 'JPY', montant: 5000 }, { devise: 'EUR', montant: 12 }, { devise: 'KWD', montant: 1.25 }]]);
+  // Ce qui a été reçu avant la correction s'était écrit cent fois trop petit, ou dix fois trop grand : le schéma le répare une fois, et une seule.
+  const montants = () => q(`select uuid, amount_excl_tax as ht, amount_incl_tax as ttc, refunded_amount_excl_tax as rendu from payments union all select uuid, amount_excl_tax, null, null from orders order by uuid`), justes = await montants();
+  for (const [table, colonnes] of [['payments', ['amount_excl_tax', 'amount_incl_tax', 'refunded_amount_excl_tax']], ['orders', ['amount_excl_tax']]] as const) await q(`update ${table} set ${colonnes.map((c) => `${c} = case when currency = 'KWD' then ${c} * 10 else ${c} / 100 end`).join(', ')} where currency in ('JPY','XOF','KWD')`);
+  await q(`delete from meta where cle = 'montants_stripe'`);
+  assert.notDeepEqual(await montants(), justes);
+  await appliquerSchema(); assert.deepEqual(await montants(), justes);
+  await appliquerSchema(); assert.deepEqual(await montants(), justes);
+  for (const t of ['JEAN DUPONT', 'dupont jean', 'Jean_Dupont@', '']) assert.ok((await abonnes('tous', t)).some((x) => x.id === a.id), t);
+  assert.equal((await abonnes('tous', 'jean%dupont')).length, 0);
+  assert.deepEqual([euros(5000, 'JPY', 2), euros(12, 'EUR', 2), euros(1.25, 'KWD', 2), euros(12.6, 'USD')], ['¥5,000', '€12.00', 'KWD\u00a01.25', '$13']);
 });
 
 test('Stripe : un envoi mal signé est refusé, un secret absent répond 503', async () => {

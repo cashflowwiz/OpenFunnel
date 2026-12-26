@@ -504,6 +504,10 @@ test('les contacts et les champs', () => {
   const x = c({ fields: [champ('phone_number', '06 12 34 56 78'), champ('country', 'FR'), champ('first_name', 'Léa <b>'), champ('size', 'big'), champ('camera', 'X')], registeredAt: '2999-01-01T00:00:00+00:00', unsubscribed: true, bounced: true });
   assert.deepEqual([x.data!.phone, x.data!.first, x.data!.fields, x.data!.at, x.data!.status], ['+33612345678', 'Léa b', { camera: 'X' }, null, 'unsubscribed']);
   assert.deepEqual(x.notes.map((n) => n.c), ['contact_valeur']);
+  // Un champ du même nom existe ici : sa valeur se lit dans la langue du compte, et ce qui se lirait de deux façons est signalé, jamais deviné.
+  const lu = (type: string, value: unknown) => { const y = traduireContact({ id: 1, email: 'a@example.com', unsubscribed: false, bounced: false, needsConfirmation: false, fields: [{ slug: 'x', fieldName: 'X', value }] }, new Map([['x', { cle: 'x', ici: { key: 'x', label: 'X', type, options: ['Été'] } as never }]])); return y.notes.length ? y.notes.map((n) => n.c) : y.data!.fields.x; };
+  assert.deepEqual([lu('checkbox', 'Oui'), lu('checkbox', 'no'), lu('checkbox', 1), lu('date', '31/12/2026'), lu('number', '1.234,5'), lu('number', 1.234), lu('select', 'ÉTÉ')], [true, false, true, '2026-12-31', 1234.5, 1.234, 'Été']);
+  assert.deepEqual([lu('checkbox', 'Paris'), lu('date', '03/04/2026'), lu('number', '1.234')], [['contact_valeur'], ['contact_valeur'], ['contact_valeur']]);
   // Leur liste donne les numéros sans leur « + » : 33612345678, même quand la personne n'a pas de pays.
   const tel = (value: string, pays?: string) => { const y = c({ unsubscribed: false, bounced: false, needsConfirmation: false, fields: [champ('phone_number', value), ...(pays ? [champ('country', pays)] : [])] }); return [y.data!.phone, ...y.notes.map((n) => n.c)]; };
   assert.deepEqual([tel('33612345678'), tel('33612345678', 'FR'), tel('0612345678'), tel('0701234567', 'CI')], [['+33612345678'], ['+33612345678'], [null, 'contact_telephone'], ['+2250701234567']]);

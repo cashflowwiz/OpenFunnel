@@ -1,5 +1,5 @@
 ---
-source: 546bcd7948
+source: d0d685275d
 slug: kontakte-verwalten
 title: Kontaktverwaltung mit Tags, selbst gehostet | OpenFunnel
 h1: Ein Profil pro Person, mit allem, was sie getan hat.
@@ -33,7 +33,7 @@ Du kommst von [systeme.io](/compare/systeme-io)? Dann brauchst du keine Datei. F
 Aus jedem anderen Tool geht es so:
 
 1. Exportiere deine Kontakte als CSV-Datei.
-2. Öffne unter *Contacts* den Punkt *Import* und wähle die Datei aus. Die erste Zeile nennt die Spalten: Email, First name, Last name, Phone, Tags, Status und die Namen deiner eigenen Felder.
+2. Öffne unter *Contacts* den Punkt *Import* und wähle die Datei aus. Die erste Zeile nennt die Spalten: Email, First name, Last name, Phone, Tags, Status und die Namen deiner eigenen Felder. Die Namen dürfen in jeder der zwanzig Sprachen dieser Website stehen.
 3. Gib allen in der Datei ein gemeinsames Tag, wenn du sie später wiederfinden willst.
 
 Eine Datei fasst bis zu 20.000 Zeilen, und du kannst mehrere importieren. Wer schon in deiner Liste steht, wird ergänzt und nie mit leeren Feldern überschrieben. Wer in der Datei als abgemeldet, ausgetragen oder nie bestätigt markiert ist, bekommt deine Newsletter auch hier nicht.

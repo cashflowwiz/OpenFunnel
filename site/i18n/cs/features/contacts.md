@@ -1,5 +1,5 @@
 ---
-source: 546bcd7948
+source: d0d685275d
 slug: kontakty-a-stitky
 title: Kontakty, štítky a historie na vlastním serveru | OpenFunnel
 h1: Každý člověk má jeden profil a v něm všechno, co udělal.
@@ -33,7 +33,7 @@ Přecházíte ze [systeme.io](/compare/systeme-io)? Žádný soubor nepotřebuje
 Z jakéhokoli jiného nástroje:
 
 1. Vyexportujte kontakty do souboru CSV.
-2. V *Contacts* otevřete *Import* a vyberte soubor. V prvním řádku jsou názvy sloupců: Email, First name, Last name, Phone, Tags, Status a názvy vašich vlastních polí.
+2. V *Contacts* otevřete *Import* a vyberte soubor. V prvním řádku jsou názvy sloupců: Email, First name, Last name, Phone, Tags, Status a názvy vašich vlastních polí. Názvy mohou být v kterémkoli z dvaceti jazyků tohoto webu.
 3. Pokud chcete lidi ze souboru později snadno najít, přidejte jim všem štítek.
 
 Soubor může mít až 20 000 řádků a můžete jich naimportovat několik. Kdo už ve vašem seznamu je, tomu se údaje jen doplní a prázdné hodnoty nic nepřepíšou. Pokud je u někoho v souboru uvedeno, že se odhlásil, odvolal souhlas nebo adresu nikdy nepotvrdil, nebudou mu vaše newslettery chodit ani z OpenFunnelu.
