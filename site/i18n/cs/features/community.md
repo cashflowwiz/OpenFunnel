@@ -1,5 +1,5 @@
 ---
-source: 2de05a3a5b
+source: f3e0f7d899
 slug: online-komunita
 title: Open source platforma pro komunitu ke kurzům | OpenFunnel
 h1: Komunita hned vedle vašich kurzů.
@@ -70,7 +70,7 @@ Ne. Vidí jméno, fotku a to, co o sobě daný člověk napsal do profilu.
 
 ### Existuje verze jen s komunitou a kurzy?
 
-Ano, [OpenSkool](https://github.com/cashflowwiz/OpenSkool). Je to stejný software, který začíná jen s členskou sekcí. Zbytek můžete později zapnout v nastavení.
+Je to stejný software: při nastavení webu zvolte *Courses and community* a začnete jen s členskou sekcí. Zbytek můžete později zapnout v *Settings › Tools*.
 
 ### Můžu si přivést členy ze Skoolu nebo z Circle?
 

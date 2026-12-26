@@ -1,5 +1,5 @@
 ---
-source: 109ec3b852
+source: 7466d41d14
 title: Alternative à Skool, gratuite et open source | OpenFunnel
 h1: OpenFunnel vs Skool
 description: OpenFunnel et Skool côte à côte : les commissions de 10 % et 2,9 %, qui vous amène des membres, ce que fait chaque communauté, et comment déplacer la vôtre.
@@ -97,9 +97,9 @@ Non, seulement un essai de 14 jours. La plus petite formule coûte 9 $ par mois,
 
 Nous n'avons trouvé aucun moyen de le faire. La formule à 99 $ vous laisse choisir le nom qui suit skool.com, et l'adresse reste sur le site de Skool.
 
-### Quelle est la différence entre OpenFunnel et OpenSkool ?
+### Est-ce que je peux commencer avec une communauté et des formations seulement, comme sur Skool ?
 
-C'est le même logiciel. [OpenSkool](https://github.com/cashflowwiz/OpenSkool) démarre avec la communauté et les formations seules, et OpenFunnel démarre avec tout. Vous pouvez activer ou éteindre le reste plus tard.
+Oui. Choisissez *Courses and community* à l'installation de votre site. Les tunnels, les e-mails et tout le reste sont cachés tant que vous ne les activez pas dans *Settings › Tools*.
 
 ### OpenFunnel a-t-il des niveaux et des points comme Skool ?
 

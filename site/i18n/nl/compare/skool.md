@@ -1,5 +1,5 @@
 ---
-source: 109ec3b852
+source: 7466d41d14
 title: Alternatief voor Skool, gratis en open source | OpenFunnel
 h1: OpenFunnel vs Skool
 description: OpenFunnel en Skool naast elkaar: de 10% en 2,9% per verkoop, wie de leden aanbrengt, wat elke community kan en hoe je de jouwe overzet.
@@ -97,9 +97,9 @@ Nee, alleen een proefperiode van 14 dagen. Het kleinste pakket kost $ 9 per maan
 
 We hebben er geen manier voor gevonden. Bij het pakket van $ 99 kies je de naam die na skool.com komt, en het adres blijft op de site van Skool.
 
-### Wat is het verschil tussen OpenFunnel en OpenSkool?
+### Kan ik beginnen met alleen een community en cursussen, zoals op Skool?
 
-Het is dezelfde software. [OpenSkool](https://github.com/cashflowwiz/OpenSkool) begint met alleen de community en de cursussen, en OpenFunnel begint met alles. De rest kun je later aan- of uitzetten.
+Ja. Kies *Courses and community* bij het instellen van je site. De funnels, de e-mails en de rest blijven verborgen tot je ze aanzet in *Settings › Tools*.
 
 ### Heeft OpenFunnel niveaus en punten, net als Skool?
 

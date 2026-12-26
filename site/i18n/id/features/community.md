@@ -1,5 +1,5 @@
 ---
-source: 2de05a3a5b
+source: f3e0f7d899
 slug: platform-komunitas-online
 title: Platform komunitas open source untuk kursus | OpenFunnel
 h1: Komunitas, satu tempat dengan kursus Anda.
@@ -70,7 +70,7 @@ Tidak. Yang terlihat hanya nama, foto, dan apa yang ditulis orang itu di profiln
 
 ### Ada versi yang isinya hanya komunitas dan kursus?
 
-Ada, [OpenSkool](https://github.com/cashflowwiz/OpenSkool). Software-nya sama, tapi dimulai dengan member area saja. Sisanya bisa diaktifkan nanti di pengaturan.
+Software-nya sama: pilih *Courses and community* saat mengatur website Anda, lalu website dimulai dengan member area saja. Sisanya bisa diaktifkan nanti di *Settings › Tools*.
 
 ### Bisa membawa member dari Skool atau Circle?
 

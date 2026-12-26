@@ -280,7 +280,6 @@
   "One tool, two starts": "एक टूल, शुरुआत के दो तरीके",
   "A new site opens with courses and community alone, or with everything. You change your mind whenever you like in *Settings › Tools*, and nothing is deleted either way.": "नई साइट सिर्फ़ कोर्स और कम्युनिटी के साथ शुरू होती है, या सारे फ़ीचर के साथ। *Settings › Tools* में जाकर इसे जब चाहें बदल लें, दोनों ही सूरतों में कुछ डिलीट नहीं होता।",
   "Members are now contacts too, with their email choice and the date they joined.": "मेंबर अब कॉन्टैक्ट भी हैं। उन्हें ईमेल चाहिए या नहीं, और वे किस तारीख को जुड़े, यह भी साथ में रहता है।",
-  "OpenSkool and OpenFunnel share the same code. OpenSkool starts with courses and community, OpenFunnel with everything.": "OpenSkool और OpenFunnel का कोड एक ही है। OpenSkool कोर्स और कम्युनिटी के साथ शुरू होता है, OpenFunnel सारे फ़ीचर के साथ।",
   "The admin tabs *Subscribers* and *Content* are now called *Members* and *Courses*.": "एडमिन के टैब *Subscribers* और *Content* का नाम अब *Members* और *Courses* है।",
   "Charts fit phones, and the open link stays visible in the top bar.": "चार्ट फ़ोन की स्क्रीन में पूरे आते हैं, और खुले हुए पेज का लिंक ऊपर की बार में दिखता रहता है।",
   "Nothing typed is lost on a slow connection": "इंटरनेट धीमा हो, तब भी टाइप किया हुआ कुछ नहीं खोता",
@@ -313,7 +312,6 @@
   "Whop: partial refunds add up, and a full refund made in several steps closes the access.": "Whop: आंशिक रिफ़ंड आपस में जुड़ते जाते हैं, और कई बार में पूरा रिफ़ंड हो जाए तो एक्सेस बंद हो जाता है।",
   "Whop: a partial refund no longer erases a pending cancellation.": "Whop: आंशिक रिफ़ंड करने से वह कैंसिलेशन अब नहीं मिटता जो पहले से पेंडिंग है।",
   "Whop's test checkout can be used on the members' sales page.": "मेंबर्स एरिया के सेल्स पेज पर अब Whop का टेस्ट चेकआउट भी चलता है।",
-  "The members area becomes OpenSkool": "मेंबर्स एरिया अब OpenSkool है",
   "Private messages, points, levels and leaderboards.": "प्राइवेट मैसेज, पॉइंट, लेवल और लीडरबोर्ड।",
   "Polls and images in the community feed.": "कम्युनिटी की फ़ीड में पोल और इमेज।",
   "A public sales page with a video, images, the number of members and the creator.": "सबके लिए खुला सेल्स पेज, जिसमें वीडियो, इमेज, मेंबर्स की गिनती और क्रिएटर का परिचय होता है।",
@@ -389,5 +387,9 @@
   "Try it before you decide.": "फ़ैसला लेने से पहले आज़माकर देखें।",
   "Buy something in the <1>demo funnel</1> with a test card, then put your own online.": "<1>डेमो फ़नल</1> में टेस्ट कार्ड से कुछ खरीदकर देखें, फिर अपना फ़नल ऑनलाइन करें।",
   "Free": "मुफ़्त",
-  "Open source. You pay your own host, email service and card fees.": "ओपन सोर्स। होस्टिंग, ईमेल सर्विस और कार्ड फ़ीस का खर्च आपका।"
+  "Open source. You pay your own host, email service and card fees.": "ओपन सोर्स। होस्टिंग, ईमेल सर्विस और कार्ड फ़ीस का खर्च आपका।",
+  "OpenSkool is now OpenFunnel": "OpenSkool अब OpenFunnel है",
+  "OpenSkool was this same software, starting with courses and community alone. You now choose that start when you set up OpenFunnel.": "OpenSkool यही सॉफ़्टवेयर था, जो सिर्फ़ कोर्स और कम्युनिटी के साथ शुरू होता था। अब यह शुरुआत आप OpenFunnel का सेटअप करते समय चुनते हैं।",
+  "A site launched as OpenSkool updates from [the launch page](https://openfunnel.org/launch) like any other, and keeps its content, its members and its settings.": "OpenSkool नाम से लॉन्च की गई साइट भी बाकी साइटों की तरह [लॉन्च पेज](https://openfunnel.org/launch) से अपडेट होती है। उसका कंटेंट, उसके मेंबर और उसकी सेटिंग्स वैसे ही रहते हैं।",
+  "The members area becomes open source": "मेंबर्स एरिया अब ओपन सोर्स है"
 }

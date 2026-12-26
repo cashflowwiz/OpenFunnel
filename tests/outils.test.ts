@@ -2,7 +2,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { q, one } from '../src/lib/db';
-import { DEPART } from '../src/lib/edition';
 import { accueilAdmin, ecrireOutils, estOutils, outils, studioOuvert } from '../src/lib/outils';
 import { passage, planifier, reveiller } from '../src/lib/studio/taches';
 import { enregistrerContact, reprendreMembres } from '../src/lib/studio/contacts';
@@ -14,8 +13,8 @@ import { creerUtilisateur } from '../src/lib/comptes';
 const poser = () => q(`insert into jobs (kind, payload) values ('evenement.inconnue', '{}')`);
 const enAttente = async () => (await one<{ n: number }>(`select count(*)::int as n from jobs where done_at is null`))!.n;
 
-test('sans choix, un site suit le départ de son édition', async () => {
-  assert.equal(await outils(), DEPART);
+test('sans choix, tout est ouvert', async () => {
+  assert.equal(await outils(), 'tout');
 });
 
 test('le choix se garde, et décide de la première page de l\'administration', async () => {
@@ -31,7 +30,7 @@ test('une valeur inconnue n\'est pas un choix', async () => {
   assert.equal(estOutils('autre'), false);
   assert.equal(estOutils(null), false);
   await q(`update meta set valeur = '{"ouverts":"autre"}' where cle = 'studio_outils'`);
-  assert.equal(await outils(), DEPART);
+  assert.equal(await outils(), 'tout');
 });
 
 test('l\'espace membre seul laisse la base dormir, sans rien perdre', async () => {

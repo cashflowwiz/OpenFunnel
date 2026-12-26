@@ -1,5 +1,5 @@
 ---
-source: 109ec3b852
+source: 7466d41d14
 title: Skoolの代替ツール、無料のオープンソース | OpenFunnel
 h1: OpenFunnelとSkoolの比較
 description: OpenFunnelとSkoolを並べて比較。10%と2.9%の手数料、会員を集めるのは誰か、それぞれのコミュニティでできること、乗り換えの手順をまとめました。
@@ -97,9 +97,9 @@ OpenFunnelの金額は、[ExtraOrbital](https://extraorbital.dev/pricing)で動�
 
 使う方法は見つかりませんでした。99ドルのプランではskool.comのあとに続く名前を選べますが、URLはSkoolのサイトのままです。
 
-### OpenFunnelとOpenSkoolは何が違いますか？
+### Skoolのように、コミュニティと講座だけで始められますか？
 
-同じソフトウェアです。[OpenSkool](https://github.com/cashflowwiz/OpenSkool)はコミュニティと講座だけで始まり、OpenFunnelは全機能で始まります。残りの機能は、あとから有効にも無効にもできます。
+はい。サイトの初期設定で*Courses and community*を選んでください。ファネルやメールなど、残りの機能は、*Settings › Tools*で有効にするまで表示されません。
 
 ### OpenFunnelにも、Skoolのようなレベルやポイントがありますか？
 

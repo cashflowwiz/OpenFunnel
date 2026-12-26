@@ -1,5 +1,5 @@
 ---
-source: 109ec3b852
+source: 7466d41d14
 title: Skool 대안, 무료 오픈소스 | OpenFunnel
 h1: OpenFunnel vs Skool 비교
 description: OpenFunnel과 Skool을 나란히 비교합니다. 10%와 2.9% 수수료, 회원이 들어오는 경로, 커뮤니티마다 할 수 있는 일, 옮기는 방법까지 정리했습니다.
@@ -97,9 +97,9 @@ OpenFunnel 금액은 [ExtraOrbital](https://extraorbital.dev/pricing) 호스팅 
 
 방법을 찾지 못했습니다. 99달러 요금제에서는 skool.com 뒤에 붙는 이름을 고를 수 있지만, 주소는 그대로 Skool 사이트에 있습니다.
 
-### OpenFunnel과 OpenSkool은 무엇이 다른가요?
+### Skool처럼 커뮤니티와 강의만으로 시작할 수 있나요?
 
-같은 소프트웨어입니다. [OpenSkool](https://github.com/cashflowwiz/OpenSkool)은 커뮤니티와 강의만으로 시작하고, OpenFunnel은 모든 기능으로 시작합니다. 나머지는 나중에 켜거나 끌 수 있습니다.
+네. 사이트를 처음 설정할 때 *Courses and community*를 고르세요. 퍼널과 이메일을 비롯한 나머지 기능은 *Settings › Tools*에서 켤 때까지 보이지 않습니다.
 
 ### OpenFunnel에도 Skool 같은 레벨과 포인트가 있나요?
 

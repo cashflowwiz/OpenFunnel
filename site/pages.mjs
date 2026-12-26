@@ -4,7 +4,7 @@
 //   features/*.md, compare/*.md    une page par fonction, une par concurrent, en anglais
 //   ecrans.mjs, designs/           les écrans du produit, redessinés en HTML, et les designs qui les habillent
 //   article.css                    la mise en page de ces deux familles
-//   launch/                        la page de lancement : /launch, /fr/launch, et /launch/openskool pour OpenSkool
+//   launch/                        la page de lancement : /launch, /fr/launch
 //   ../CHANGELOG.md                l'onglet « Updates » de l'accueil
 //   i18n/<langue>/                 les mêmes pages traduites, et strings.json : toutes les phrases courtes du site
 //
@@ -21,7 +21,6 @@ import { ANGLAIS, LANGUES } from './langues.mjs';
 export const ICI = dirname(fileURLToPath(import.meta.url));
 export const SITE = 'https://openfunnel.org';
 const DEPOT = 'https://github.com/cashflowwiz/OpenFunnel';
-const OPENSKOOL = 'https://openskool.eo.live';
 const LANCER = '/launch';
 const DEMO = '/f/launch-workshop';
 // ExtraOrbital pose son badge de lui-même sur ses adresses en eo.live, pas sur un domaine à soi : ici, c'est la page qui le porte.
@@ -237,7 +236,7 @@ function pied(L, cle) {
   <div class="qui"><a href="${accueilDe(L)}" class="marque"><i></i>OpenFunnel</a><p>${ech(d('Free and open source. Clone it, change it, sell it, resell it. No credit needed.'))}</p><a class="compte" href="https://x.com/GulagGlobal"${DEHORS} aria-label="@GulagGlobal, X">${LOGO_X}<bdi>@GulagGlobal</bdi></a></div>
   ${colonne(d('Features'), liens('features', d))}
   ${colonne(d('OpenFunnel vs.'), liens('compare', (nom) => nom))}
-  <div class="pile">${colonne(d('Project'), [[adresse(L, '/#updates'), d('Updates')], [adresse(L, '/#mission'), d('Mission')], [DEMO, d('Demo funnel')], [DEPOT, 'GitHub'], [`${DEPOT}/blob/main/LICENSE`, d('License')], ['https://github.com/cashflowwiz/OpenSkool', 'OpenSkool'], [lancerDe(L), d('Launch with EO')]])}
+  <div class="pile">${colonne(d('Project'), [[adresse(L, '/#updates'), d('Updates')], [adresse(L, '/#mission'), d('Mission')], [DEMO, d('Demo funnel')], [DEPOT, 'GitHub'], [`${DEPOT}/blob/main/LICENSE`, d('License')], [lancerDe(L), d('Launch with EO')]])}
   ${colonne(d('Also check out'), [['https://whoscale.io', 'Whoscale.io'], ['https://ideas.xyz', 'Ideas.xyz']])}</div>
   <nav class="langues" aria-label="${ech(d('Languages'))}">${langues(L, cle)}</nav>
 </div></footer>`;
@@ -328,14 +327,14 @@ function accueil(L) {
 // Ce que launch.js et le serveur ont à dire passe chez eux par dit('…') : la page emporte la traduction de chacune de ces phrases.
 const COPIE = '<svg class="i-copie" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><svg class="i-ok" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
 const DITS = [...new Set(['launch.js', 'lancement.ts', 'route.ts'].flatMap((f) => [...lire('launch', f).matchAll(/\bdit\('((?:[^'\\]|\\.)+)'/g)].map(([, s]) => s.replace(/\\(.)/g, '$1'))))];
-function lancement(L, app = 'openfunnel') {
+function lancement(L) {
   const siennes = L === ANGLAIS ? {} : Object.fromEntries(DITS.map((s) => [s, signes(L, 'launch', dire(L, s))]));
   DITS.forEach((s) => phrases.add(s));
   const corps = poserPhrases(L, lire('launch', 'page.html'))
     .replaceAll('<!-- copy -->', `<button type="button" class="copier" aria-label="${ech(dire(L, 'Copy'))}">${COPIE}</button>`)
     .replaceAll('<!-- lang -->', L === ANGLAIS ? '' : `<input type="hidden" name="lang" value="${L.code}">`)
     .replace('<!-- english -->', enAnglais(L));
-  const page = (tete, corps, pied) => `<!DOCTYPE html>
+  return `<!DOCTYPE html>
 ${html(L)}
 <head>
 <meta charset="utf-8">
@@ -348,14 +347,10 @@ ${html(L)}
 <style>${style}${lire('launch', 'launch.css')}</style>
 <script src="/launch.js"></script>
 </head>
-<body>${tete}${corps}<script type="application/json" id="dits">${JSON.stringify(siennes).replace(/</g, '\\u003c')}</script>${pied}
+<body>${barreDe(L, LANCER, 'launch').replace(/\s*<a class="btn petit lancer"[^>]*>[^<]*<\/a>/, '')}${corps}<script type="application/json" id="dits">${JSON.stringify(siennes).replace(/</g, '\\u003c')}</script>${pied(L, LANCER)}
 </body>
 </html>
 `;
-  if (app === 'openfunnel') return page(barreDe(L, LANCER, 'launch').replace(/\s*<a class="btn petit lancer"[^>]*>[^<]*<\/a>/, ''), corps, pied(L, LANCER));
-  // OpenSkool n'a que la page anglaise, à son nom, sous sa propre barre.
-  return page(`<header class="barre"><div class="in"><a href="${OPENSKOOL}" class="marque"><i></i>OpenFunnel</a></div></header>`, corps, '')
-    .replace(`${SITE}${LANCER}`, `${SITE}${LANCER}/${app}`).replaceAll('OpenFunnel', 'OpenSkool').replaceAll('value="openfunnel"', `value="${app}"`);
 }
 
 // ── Contrôler ───────────────────────────────────────────────────────────────────────────────────────────────
@@ -382,7 +377,7 @@ function controlerLiens(ou, html) {
   for (const [, balise, href] of html.matchAll(/(<a\b[^>]*?href="([^"]*)"[^>]*>)/g)) {
     // Une page du site écrite en entier ne suivrait pas la langue du visiteur ; seul le tunnel de démonstration, qui n'en a qu'une, l'est.
     if (href.startsWith(SITE) && !href.startsWith(`${SITE}/f/`)) faute(ou, `page du site écrite en entier, elle ne suit pas la langue : ${href}`);
-    if (/^https?:/.test(href)) { if (!balise.includes('target="_blank"') && !href.startsWith(SITE) && href !== OPENSKOOL) faute(ou, `lien vers l’extérieur sans nouvel onglet : ${href}`); continue; }
+    if (/^https?:/.test(href)) { if (!balise.includes('target="_blank"') && !href.startsWith(SITE)) faute(ou, `lien vers l’extérieur sans nouvel onglet : ${href}`); continue; }
     const [chemin, onglet] = href.split('#');
     if (chemin && !connues.has(chemin) && !chemin.startsWith('/f/')) faute(ou, `lien mort : ${href}`);
     if (onglet && !(chemin.endsWith(LANCER) ? onglet === 'update' : ONGLETS.includes(onglet))) faute(ou, `onglet inconnu : ${href}`);
@@ -395,8 +390,8 @@ const poserEcrans = (page) => page.replace(/<div class="ecran" data-pose="(\w+)"
 // Toutes les pages : [fichier à écrire, contenu], et le plan du site.
 export function fabriquer(voulues = ouvertes) {
   controler();
-  const sorties = [...voulues.flatMap((L) => [[L === ANGLAIS ? 'presentation.html' : `${L.code}.html`, accueil(L), L], [`${lancerDe(L).slice(1)}.html`, lancement(L), L], ...traduites.get(L).map((p) => [`${p.chemin.slice(1)}.html`, monter(p), L])]),
-    ['launch-openskool.html', lancement(ANGLAIS, 'openskool'), ANGLAIS]].map(([ou, page, L]) => [ou, poserEcrans(typographier(L, ou, page))]);
+  const sorties = voulues.flatMap((L) => [[L === ANGLAIS ? 'presentation.html' : `${L.code}.html`, accueil(L), L], [`${lancerDe(L).slice(1)}.html`, lancement(L), L], ...traduites.get(L).map((p) => [`${p.chemin.slice(1)}.html`, monter(p), L])])
+    .map(([ou, page, L]) => [ou, poserEcrans(typographier(L, ou, page))]);
   for (const [ou, page] of sorties) controlerLiens(ou, page);
   const date = [derniere, ...anglaises.map((p) => p.updated)].sort().at(-1);
   const plan = voulues.flatMap((L) => [[accueilDe(L), date], ...traduites.get(L).map((p) => [p.chemin, p.updated])]);

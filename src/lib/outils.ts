@@ -3,10 +3,11 @@
 // que les menus et les écrans de l'administration : rien n'est effacé, et ce qui est déjà en ligne continue.
 import 'server-only';
 import { cache } from 'react';
-import { DEPART, type Outils } from './edition';
 import { ecrireSection, lireSection } from './studio/reglages-studio';
 
-export type { Outils };
+export type Outils = 'communaute' | 'tout';
+// Sans choix, tout est ouvert.
+const DEPART: Outils = 'tout';
 export const estOutils = (v: unknown): v is Outils => v === 'communaute' || v === 'tout';
 
 export const outils = cache(async (): Promise<Outils> => {

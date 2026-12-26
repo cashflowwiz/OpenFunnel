@@ -7,7 +7,6 @@ import { appliquerCommande } from '../src/lib/paiements/commandes';
 import { creerUtilisateur } from '../src/lib/comptes';
 import { commande } from '../tests/fabrique';
 import { contenuDemo } from '../src/lib/demo';
-import { DEPART } from '../src/lib/edition';
 import { demoStudio } from './demo-studio';
 
 const enLigne = Boolean(process.env.DATABASE_URL || process.env.POSTGRES_URL);
@@ -130,7 +129,7 @@ async function main() {
                a_lu_at = case when a = $2 then now() else now() - interval '10 minutes' end,
                b_lu_at = case when b = $2 then now() else now() - interval '10 minutes' end where id = $1`, [c.id, hugo.id]);
   }
-  if (DEPART === 'tout') await demoStudio();
+  await demoStudio();
   console.log(`Demo ready: ${prenoms.length} fake customers, creator ${admin}.`);
   process.exit(0);
 }

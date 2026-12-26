@@ -1,17 +1,17 @@
 // Les adresses de la page de lancement : openfunnel.org/launch/… etude/mettre-en-ligne.sh les pose dans l'application au
 // moment de la mise en ligne (src/app/launch/[quoi]/) ; elles n'existent que là, jamais dans le site de quelqu'un d'autre.
 //
-//   GET   openfunnel.json, openskool.json   ce que la page dit d'elle à ExtraOrbital
-//   POST  start                             un nom, ou une mise à jour : part demander l'accès
-//   GET   callback                          le retour d'ExtraOrbital
-//   GET   state                             où en est le lancement
-//   POST  step                              fait l'étape suivante
+//   GET   openfunnel.json   ce que la page dit d'elle à ExtraOrbital
+//   POST  start             un nom, ou une mise à jour : part demander l'accès
+//   GET   callback          le retour d'ExtraOrbital
+//   GET   state             où en est le lancement
+//   POST  step              fait l'étape suivante
 import { cookies } from 'next/headers';
 import { NextResponse, type NextRequest } from 'next/server';
 import { EN_PROD, siteUrl } from '@/lib/config';
 import { chiffrer, dechiffrer } from '@/lib/reglages';
 import { ipDe, limiter } from '@/lib/securite';
-import { AccesPerdu, accorder, avancer, client, demander, dit, DUREE, estApp, estLangue, nomDeProjet, outils, pageDe, vue, type App, type Lancement } from './lancement';
+import { AccesPerdu, accorder, avancer, client, demander, dit, DUREE, estLangue, nomDeProjet, outils, pageDe, vue, type Lancement } from './lancement';
 
 export const dynamic = 'force-dynamic';
 export const maxDuration = 120;
@@ -33,15 +33,14 @@ const introuvable = () => new NextResponse('Not found', { status: 404 });
 
 export async function GET(req: NextRequest, { params }: Contexte) {
   const { quoi } = await params;
-  const app = quoi.replace(/\.json$/, '');
-  if (quoi.endsWith('.json') && estApp(app)) return NextResponse.json(client(siteUrl(), app));
+  if (quoi === 'openfunnel.json') return NextResponse.json(client(siteUrl()));
   if (quoi === 'state') return NextResponse.json(vue(await lire()));
   if (quoi === 'callback') {
     const l = await lire();
     if (!l) return vers('/launch#expired');
     const suite = await accorder(siteUrl(), l, req.nextUrl.searchParams);
     await ecrire(suite);
-    return vers(`${pageDe(l)}#go`);
+    return vers(`${pageDe(l.langue)}#go`);
   }
   return introuvable();
 }
@@ -53,18 +52,18 @@ export async function POST(req: NextRequest, { params }: Contexte) {
   const ip = ipDe(req.headers);
 
   if (quoi === 'start') {
-    const f = await req.formData(), app: App = estApp(f.get('app')) ? (f.get('app') as App) : 'openfunnel', sorte = f.get('what') === 'update' ? 'maj' : 'neuf';
-    const lang = f.get('lang'), langue = estLangue(lang) ? lang : undefined, page = pageDe({ app, langue });
+    const f = await req.formData(), sorte = f.get('what') === 'update' ? 'maj' : 'neuf';
+    const lang = f.get('lang'), langue = estLangue(lang) ? lang : undefined, page = pageDe(langue);
     if (!(await limiter(`launch-start:${ip}`, 20, 600))) return vers(`${page}#wait`);
     const projet = nomDeProjet(f.get('name'));
     if (sorte === 'neuf' && !projet) return vers(`${page}#name`);
     // Un accès encore bon sert une deuxième fois (un nom déjà pris, un site à choisir) : rien à autoriser de nouveau.
     const l = await lire();
     if (l?.acces && l.fin && l.fin - Date.now() > 600_000) {
-      await ecrire({ app, langue, quoi: sorte, etape: 'projet', debut: l.debut, projet: projet ?? undefined, acces: l.acces, fin: l.fin });
+      await ecrire({ langue, quoi: sorte, etape: 'projet', debut: l.debut, projet: projet ?? undefined, acces: l.acces, fin: l.fin });
       return vers(`${page}#go`);
     }
-    const d = demander(siteUrl(), app, sorte, sorte === 'neuf' ? projet! : undefined, langue);
+    const d = demander(siteUrl(), sorte, sorte === 'neuf' ? projet! : undefined, langue);
     await ecrire(d.l);
     return NextResponse.redirect(d.adresse, 303);
   }
@@ -76,7 +75,7 @@ export async function POST(req: NextRequest, { params }: Contexte) {
     let suite: Lancement;
     try { suite = await avancer(l, outils(l.acces), repond); } catch (e) {
       if (!(e instanceof AccesPerdu)) throw e;
-      suite = { app: l.app, langue: l.langue, quoi: l.quoi, etape: 'accord', debut: l.debut, erreur: { texte: dit('Your access ended. Allow it again.'), genre: 'accord' } };
+      suite = { langue: l.langue, quoi: l.quoi, etape: 'accord', debut: l.debut, erreur: { texte: dit('Your access ended. Allow it again.'), genre: 'accord' } };
     }
     await ecrire(suite);
     return NextResponse.json(vue(suite));

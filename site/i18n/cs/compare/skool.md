@@ -1,5 +1,5 @@
 ---
-source: 109ec3b852
+source: 7466d41d14
 title: Alternativa ke Skoolu, zdarma a open source | OpenFunnel
 h1: OpenFunnel vs. Skool
 description: Srovnání OpenFunnelu a Skoolu: poplatky 10 % a 2,9 %, kdo vám přivede členy, co která komunita umí a jak tu svou přestěhovat.
@@ -97,9 +97,9 @@ Ne, jen zkušební dobu na 14 dní. Nejmenší tarif stojí 9 USD měsíčně a 
 
 Žádný způsob jsme nenašli. V tarifu za 99 USD si zvolíte název, který následuje za skool.com, a adresa zůstává na webu Skoolu.
 
-### Jaký je rozdíl mezi OpenFunnelem a OpenSkoolem?
+### Můžu začít jen s komunitou a kurzy jako na Skoolu?
 
-Je to stejný software. [OpenSkool](https://github.com/cashflowwiz/OpenSkool) začíná jen s komunitou a kurzy, OpenFunnel se vším. Zbytek můžete později zapnout nebo vypnout.
+Ano. Při nastavení webu zvolte *Courses and community*. Trychtýře, e-maily a všechno ostatní zůstanou skryté, dokud je nezapnete v *Settings › Tools*.
 
 ### Má OpenFunnel úrovně a body jako Skool?
 

@@ -8,7 +8,7 @@
     </div>
     <p class="alerte" id="alerte" role="alert" hidden></p>
     <form class="boite" id="new" role="tabpanel" aria-labelledby="t-new" method="post" action="/launch/start">
-      <input type="hidden" name="app" value="openfunnel"><!-- lang -->
+      <!-- lang -->
       <label for="name">{{Name your site}}</label>
       <input class="champ" id="name" name="name" required minlength="3" maxlength="40" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="my-academy" aria-describedby="address">
       <p class="aide" id="address">{{Its address will look like <span class="url"><b id="apercu">my-academy</b>.extraorbital-apps.com.</span> You can connect your own domain later.}}</p>
@@ -17,7 +17,7 @@
       <p class="aide">{{It asks you to allow access to your account. This page uses it to create your site, then forgets it.}}</p>
     </form>
     <form class="boite" id="update" role="tabpanel" aria-labelledby="t-update" method="post" action="/launch/start" hidden>
-      <input type="hidden" name="app" value="openfunnel"><!-- lang --><input type="hidden" name="what" value="update">
+      <!-- lang --><input type="hidden" name="what" value="update">
       <p>{{Puts the latest version on a site you launched from this page. After you connect a domain, it also turns your emails on.}}</p>
       <p>{{Your content, members and settings stay. Changes made to the code itself are replaced.}}</p>
       <button class="btn grand">{{Update my site}}</button>
@@ -39,7 +39,7 @@
 
   <section id="lequel" hidden>
     <h1 tabindex="-1">{{Which site?}}</h1>
-    <form class="boite sites" id="sites" method="post" action="/launch/start"><input type="hidden" name="app" value="openfunnel"><!-- lang --><input type="hidden" name="what" value="update"></form>
+    <form class="boite sites" id="sites" method="post" action="/launch/start"><!-- lang --><input type="hidden" name="what" value="update"></form>
   </section>
 
   <section id="pret" hidden>

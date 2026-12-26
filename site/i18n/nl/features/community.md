@@ -1,5 +1,5 @@
 ---
-source: 2de05a3a5b
+source: f3e0f7d899
 slug: online-community-platform
 title: Communityplatform voor je cursus, open source | OpenFunnel
 h1: Een community naast je cursussen.
@@ -70,7 +70,7 @@ Nee. Ze zien een naam, een foto en wat iemand zelf in het profiel heeft gezet.
 
 ### Is er een versie met alleen de community en de cursussen?
 
-Ja, [OpenSkool](https://github.com/cashflowwiz/OpenSkool). Het is dezelfde software, die begint met alleen de ledenomgeving. De rest kun je later aanzetten in de instellingen.
+Het is dezelfde software: kies *Courses and community* bij het instellen van je site, en je begint met alleen de ledenomgeving. De rest kun je later aanzetten in *Settings › Tools*.
 
 ### Kan ik mijn leden van Skool of Circle meenemen?
 

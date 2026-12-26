@@ -1,6 +1,6 @@
 # Updates
 
-Everything published on GitHub, the latest first. OpenFunnel and OpenSkool are the same software since December 19, 2026.
+Everything published on GitHub, the latest first.
 
 ## 2026-12-26
 
@@ -17,6 +17,10 @@ Everything published on GitHub, the latest first. OpenFunnel and OpenSkool are t
 ### Saved cards and shipping addresses
 - A buyer's card is now saved only when the page tells them so. Before, with Whop, it always was.
 - A product you ship can no longer be added to an order that has no shipping address.
+
+### OpenSkool is now OpenFunnel
+- OpenSkool was this same software, starting with courses and community alone. You now choose that start when you set up OpenFunnel.
+- A site launched as OpenSkool updates from [the launch page](https://openfunnel.org/launch) like any other, and keeps its content, its members and its settings.
 
 ## 2026-12-25
 
@@ -148,7 +152,6 @@ Everything published on GitHub, the latest first. OpenFunnel and OpenSkool are t
 ### One tool, two starts
 - A new site opens with courses and community alone, or with everything. You change your mind whenever you like in *Settings › Tools*, and nothing is deleted either way.
 - Members are now contacts too, with their email choice and the date they joined.
-- OpenSkool and OpenFunnel share the same code. OpenSkool starts with courses and community, OpenFunnel with everything.
 - The admin tabs *Subscribers* and *Content* are now called *Members* and *Courses*.
 - Charts fit phones, and the open link stays visible in the top bar.
 
@@ -198,7 +201,7 @@ Everything published on GitHub, the latest first. OpenFunnel and OpenSkool are t
 
 ## 2026-12-16
 
-### The members area becomes OpenSkool
+### The members area becomes open source
 - Private messages, points, levels and leaderboards.
 - Polls and images in the community feed.
 - A public sales page with a video, images, the number of members and the creator.

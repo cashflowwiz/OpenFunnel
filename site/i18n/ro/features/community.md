@@ -1,5 +1,5 @@
 ---
-source: 2de05a3a5b
+source: f3e0f7d899
 slug: comunitate-online
 title: Platformă de comunitate online, open source | OpenFunnel
 h1: O comunitate lângă cursurile tale.
@@ -70,7 +70,7 @@ Nu. Văd un nume, o poză și ce a ales fiecare să scrie în profil.
 
 ### Există o versiune doar cu comunitatea și cursurile?
 
-Da, [OpenSkool](https://github.com/cashflowwiz/OpenSkool). Este același program, care pornește doar cu zona de membri. Restul îl poți activa mai târziu, din setări.
+Este același program: alege *Courses and community* când îți configurezi site-ul și pornești doar cu zona de membri. Restul îl poți activa mai târziu, în *Settings › Tools*.
 
 ### Îmi pot aduce membrii de pe Skool sau Circle?
 

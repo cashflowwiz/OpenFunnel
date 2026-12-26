@@ -1,5 +1,5 @@
 ---
-source: 109ec3b852
+source: 7466d41d14
 title: Skool alternatifi: ücretsiz, açık kaynak | OpenFunnel
 h1: OpenFunnel ve Skool karşılaştırması
 description: OpenFunnel ve Skool yan yana: %10'luk ve %2,9'luk kesintiler, üyeleri kim getiriyor, toplulukta neler yapılabiliyor, kendi topluluğunuzu nasıl taşırsınız.
@@ -97,9 +97,9 @@ Hayır, yalnızca 14 günlük bir deneme var. En küçük paket ayda 9 $, Skool 
 
 Bunun bir yolunu bulamadık. 99 $'lık paket, skool.com'dan sonra gelen adı seçmenize izin veriyor, adres yine Skool'un sitesinde kalıyor.
 
-### OpenFunnel ile OpenSkool arasındaki fark ne?
+### Skool'daki gibi yalnızca bir topluluk ve kurslarla başlayabilir miyim?
 
-İkisi aynı yazılım. [OpenSkool](https://github.com/cashflowwiz/OpenSkool) yalnızca topluluk ve kurslarla başlıyor, OpenFunnel ise her şeyle. Geri kalanını sonradan açıp kapatabilirsiniz.
+Evet. Sitenizi ayarlarken *Courses and community* seçeneğini işaretleyin. Huniler, e-postalar ve geri kalan her şey, siz *Settings › Tools* ekranından açana kadar gizli kalır.
 
 ### OpenFunnel'da Skool'daki gibi seviye ve puan var mı?
 

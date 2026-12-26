@@ -47,8 +47,7 @@ on their record, and sequences, automations, affiliates and webhooks all react t
 
 **Start with what you need.** At setup, choose *Courses and community* or *Everything*, and change your mind whenever you
 like in *Settings › Tools*. The members area alone has its own, lighter admin; the day you turn everything on, your members
-are added to your contacts. Nothing is deleted either way. [OpenSkool](https://github.com/cashflowwiz/OpenSkool) is this
-same software, set to start with courses and community.
+are added to your contacts. Nothing is deleted either way.
 
 Stack: Next.js 16 (App Router), React 19, Postgres. The interface is in English; code and comments are in French.
 
@@ -299,7 +298,7 @@ npm run build        # production build
 | `src/app/f`, `src/app/paiement` | Public funnel pages, payment pages |
 | `src/lib/studio` | The rules of each module; `evenements.ts` is the event journal, `taches.ts` the background jobs |
 | `db/*.sql` | The schema, applied at start-up when it changes; every file can be replayed |
-| `src/lib/edition.ts` | What a new site starts with: everything here, courses and community in OpenSkool. The rest of the code is the same in both repositories; changes are made here |
+| `src/lib/outils.ts` | What the site opens, chosen at setup or in *Settings › Tools*: courses and community alone, or everything |
 | `design-system/` | Colours, type, spacing and the rule of each component |
 | `site/` | The public site, online at https://openfunnel.org: the home page, a page per feature (`features/`), a comparison per platform (`compare/`), and `build.mjs`, which puts them together with the updates of `CHANGELOG.md`, in twenty languages (`i18n/`). To add or fix a translation, write in `i18n/<language>/`, then run `node site/traductions.mjs <language>`: it lists what is missing, and what does not say the same as the English page |
 
@@ -427,8 +426,7 @@ comme un événement sur sa fiche ; les séquences, les automatisations, l'affil
 **Commencez par ce qu'il vous faut.** À l'installation, choisissez *Courses and community* (les formations et la communauté)
 ou *Everything* (tout), et changez d'avis quand vous voulez dans *Settings › Tools*. L'espace membre seul a sa propre
 administration, plus légère ; le jour où vous ouvrez tout, vos membres entrent dans vos contacts. Rien n'est effacé, dans un
-sens comme dans l'autre. [OpenSkool](https://github.com/cashflowwiz/OpenSkool) est ce même logiciel, réglé pour démarrer
-avec les formations et la communauté.
+sens comme dans l'autre.
 
 Technique : Next.js 16, React 19, Postgres. L'interface est en anglais ; le code et ses commentaires sont en français.
 
@@ -691,7 +689,7 @@ npm run build        # construction de production
 | `src/app/f`, `src/app/paiement` | Pages publiques des tunnels, pages de paiement |
 | `src/lib/studio` | Les règles de chaque module ; `evenements.ts` est le journal des événements, `taches.ts` les tâches de fond |
 | `db/*.sql` | Le schéma, appliqué au démarrage quand il change ; chaque fichier peut être rejoué |
-| `src/lib/edition.ts` | Ce qu'un site neuf ouvre : tout ici, les formations et la communauté dans OpenSkool. Le reste du code est le même dans les deux dépôts ; les changements se font ici |
+| `src/lib/outils.ts` | Ce que le site ouvre, choisi à l'installation ou dans *Settings › Tools* : les formations et la communauté seules, ou tout |
 | `design-system/` | Couleurs, typographie, espacements et la règle de chaque composant |
 | `site/` | Le site public, en ligne sur https://openfunnel.org : l'accueil, une page par fonction (`features/`), une comparaison par plateforme (`compare/`), et `build.mjs`, qui les assemble avec les mises à jour de `CHANGELOG.md`, en vingt langues (`i18n/`). Pour ajouter ou corriger une traduction : écrire dans `i18n/<langue>/`, puis `node site/traductions.mjs <langue>`, qui dit ce qui manque et ce qui ne dit pas la même chose que l'anglais |
 

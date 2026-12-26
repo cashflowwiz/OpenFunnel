@@ -280,7 +280,6 @@
   "One tool, two starts": "Tek araç, iki başlangıç",
   "A new site opens with courses and community alone, or with everything. You change your mind whenever you like in *Settings › Tools*, and nothing is deleted either way.": "Yeni bir site ya yalnızca kurslar ve toplulukla ya da her şeyle birlikte açılıyor. Kararınızı *Settings › Tools* ekranında istediğiniz zaman değiştirebilirsiniz, iki durumda da hiçbir şey silinmez.",
   "Members are now contacts too, with their email choice and the date they joined.": "Üyeler artık e-posta tercihleri ve katılma tarihleriyle birlikte kişiler listesinde de yer alıyor.",
-  "OpenSkool and OpenFunnel share the same code. OpenSkool starts with courses and community, OpenFunnel with everything.": "OpenSkool ve OpenFunnel aynı kodu paylaşıyor. OpenSkool kurslar ve toplulukla, OpenFunnel ise her şeyle başlıyor.",
   "The admin tabs *Subscribers* and *Content* are now called *Members* and *Courses*.": "Yönetim panelindeki *Subscribers* ve *Content* sekmelerinin adı artık *Members* ve *Courses*.",
   "Charts fit phones, and the open link stays visible in the top bar.": "Grafikler telefona sığıyor, açık olan sayfanın bağlantısı üst çubukta görünür kalıyor.",
   "Nothing typed is lost on a slow connection": "Yavaş bağlantıda yazılanlar kaybolmuyor",
@@ -313,7 +312,6 @@
   "Whop: partial refunds add up, and a full refund made in several steps closes the access.": "Whop: kısmi iadeler toplanıyor, birkaç seferde tamamlanan bir iade de erişimi kapatıyor.",
   "Whop: a partial refund no longer erases a pending cancellation.": "Whop: kısmi iade, bekleyen bir iptali artık silmiyor.",
   "Whop's test checkout can be used on the members' sales page.": "Whop'un test ödemesi, üye alanının satış sayfasında kullanılabiliyor.",
-  "The members area becomes OpenSkool": "Üye alanı OpenSkool oluyor",
   "Private messages, points, levels and leaderboards.": "Özel mesajlar, puanlar, seviyeler ve liderlik tabloları.",
   "Polls and images in the community feed.": "Topluluk akışında anketler ve görseller.",
   "A public sales page with a video, images, the number of members and the creator.": "Videosu, görselleri, üye sayısı ve kurucusuyla herkese açık bir satış sayfası.",
@@ -389,5 +387,9 @@
   "Try it before you decide.": "Karar vermeden önce deneyin.",
   "Buy something in the <1>demo funnel</1> with a test card, then put your own online.": "Test kartıyla <1>demo huniden</1> bir şey satın alın, sonra kendi huninizi yayına alın.",
   "Free": "Ücretsiz",
-  "Open source. You pay your own host, email service and card fees.": "Açık kaynak. Hosting, e-posta servisi ve kart komisyonu size ait."
+  "Open source. You pay your own host, email service and card fees.": "Açık kaynak. Hosting, e-posta servisi ve kart komisyonu size ait.",
+  "OpenSkool is now OpenFunnel": "OpenSkool artık OpenFunnel",
+  "OpenSkool was this same software, starting with courses and community alone. You now choose that start when you set up OpenFunnel.": "OpenSkool aynı yazılımdı, yalnızca kurslar ve toplulukla açılıyordu. Bu başlangıcı artık OpenFunnel'ı kurarken seçiyorsunuz.",
+  "A site launched as OpenSkool updates from [the launch page](https://openfunnel.org/launch) like any other, and keeps its content, its members and its settings.": "OpenSkool adıyla kurulan bir site de diğerleri gibi [kurulum sayfasından](https://openfunnel.org/launch) güncelleniyor. İçeriği, üyeleri ve ayarları yerinde kalıyor.",
+  "The members area becomes open source": "Üye alanı açık kaynak oluyor"
 }

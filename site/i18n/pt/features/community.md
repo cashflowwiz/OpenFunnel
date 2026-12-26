@@ -1,5 +1,5 @@
 ---
-source: 2de05a3a5b
+source: f3e0f7d899
 slug: plataforma-de-comunidade
 title: Plataforma de comunidade open source para cursos | OpenFunnel
 h1: Uma comunidade ao lado dos seus cursos.
@@ -70,7 +70,7 @@ Não. Eles veem o nome, a foto e o que a pessoa quis escrever no perfil.
 
 ### Existe uma versão só com a comunidade e os cursos?
 
-Sim, o [OpenSkool](https://github.com/cashflowwiz/OpenSkool). É o mesmo software, que começa só com a área de membros. O resto você liga depois, nas configurações.
+É o mesmo software: escolha *Courses and community* ao configurar o seu site, e ele começa só com a área de membros. O resto você liga depois, em *Settings › Tools*.
 
 ### Posso trazer meus membros da Skool ou da Circle?
 

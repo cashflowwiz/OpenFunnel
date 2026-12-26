@@ -13,19 +13,13 @@ import { enLettresSimples } from '@/lib/lettres';
 export const EO = 'https://extraorbital.dev';
 const OUTILS = `${EO}/mcp`, AUTORISATION = `${EO}/api/auth`;
 
-export const APPS = {
-  openfunnel: { nom: 'OpenFunnel', depot: 'cashflowwiz/OpenFunnel', page: '/launch' },
-  openskool: { nom: 'OpenSkool', depot: 'cashflowwiz/OpenSkool', page: '/launch/openskool' },
-} as const;
-export type App = keyof typeof APPS;
-export const estApp = (v: unknown): v is App => typeof v === 'string' && Object.hasOwn(APPS, v);
-/** La page de ce lancement, dans sa langue : /launch, /fr/launch. Celle d'OpenSkool n'existe qu'en anglais. */
-export const pageDe = ({ app, langue }: Pick<Lancement, 'app' | 'langue'>) => (langue && app === 'openfunnel' ? `/${langue}/launch` : APPS[app].page);
+const NOM = 'OpenFunnel', DEPOT = 'cashflowwiz/OpenFunnel';
+/** La page de lancement, dans sa langue : /launch, /fr/launch. */
+export const pageDe = (langue?: string) => (langue ? `/${langue}/launch` : '/launch');
 export const estLangue = (v: unknown): v is string => typeof v === 'string' && /^[a-z]{2}$/.test(v);
 
 export type Etape = 'accord' | 'projet' | 'code' | 'envoi' | 'construction' | 'ouverture' | 'pret';
 export interface Lancement {
-  app: App;
   langue?: string;
   quoi: 'neuf' | 'maj';
   etape: Etape;
@@ -54,15 +48,15 @@ export function nomDeProjet(v: unknown): string | null {
 // ── L'autorisation (OAuth 2.1 avec PKCE) ─────────────────────────────────────────────────────────────────────────────
 // Le client se décrit à sa propre adresse (Client ID Metadata Document) : rien n'est inscrit d'avance chez ExtraOrbital,
 // qui refuse une fiche dont une adresse mène à un autre site que le sien.
-export const client = (site: string, app: App) => ({
-  client_id: `${site}/launch/${app}.json`, client_name: APPS[app].nom, client_uri: `${site}${APPS[app].page}`, logo_uri: `${site}/img/icone.svg`,
+export const client = (site: string) => ({
+  client_id: `${site}/launch/openfunnel.json`, client_name: NOM, client_uri: `${site}/launch`, logo_uri: `${site}/img/icone.svg`,
   redirect_uris: [`${site}/launch/callback`], grant_types: ['authorization_code'], response_types: ['code'],
   scope: 'eo:deploy', token_endpoint_auth_method: 'none', application_type: 'web',
 });
 
-export function demander(site: string, app: App, quoi: Lancement['quoi'], projet?: string, langue?: string): { l: Lancement; adresse: string } {
-  const l: Lancement = { app, quoi, etape: 'accord', debut: Date.now(), etat: alea(), verifieur: alea(), ...(projet ? { projet } : {}), ...(langue ? { langue } : {}) };
-  const c = client(site, app);
+export function demander(site: string, quoi: Lancement['quoi'], projet?: string, langue?: string): { l: Lancement; adresse: string } {
+  const l: Lancement = { quoi, etape: 'accord', debut: Date.now(), etat: alea(), verifieur: alea(), ...(projet ? { projet } : {}), ...(langue ? { langue } : {}) };
+  const c = client(site);
   return { l, adresse: `${AUTORISATION}/oauth2/authorize?${new URLSearchParams({
     response_type: 'code', client_id: c.client_id, redirect_uri: c.redirect_uris[0], scope: c.scope, state: l.etat!,
     code_challenge: createHash('sha256').update(l.verifieur!).digest('base64url'), code_challenge_method: 'S256', resource: OUTILS })}` };
@@ -75,7 +69,7 @@ export async function accorder(site: string, l: Lancement, p: URLSearchParams): 
   if (p.get('error') === 'access_denied') return non(dit('You didn’t allow access, so nothing was created.'));
   const code = p.get('code');
   if (!code || (p.get('iss') && p.get('iss') !== AUTORISATION)) return non(dit('ExtraOrbital did not confirm the access. Try again.'));
-  const c = client(site, l.app);
+  const c = client(site);
   const r = await fetch(`${AUTORISATION}/oauth2/token`, { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded', Accept: 'application/json' }, signal: AbortSignal.timeout(20_000),
     body: new URLSearchParams({ grant_type: 'authorization_code', code, redirect_uri: c.redirect_uris[0], client_id: c.client_id, code_verifier: verifieur, resource: OUTILS }) }).catch(() => null);
   const j = r?.ok ? ((await r.json().catch(() => null)) as { access_token?: string; expires_in?: number } | null) : null;
@@ -111,15 +105,15 @@ function refus(l: Lancement, r: Reponse): Lancement {
 
 // ── Les étapes ──────────────────────────────────────────────────────────────────────────────────────────────────────
 // Le message d'une version dit d'où elle vient : c'est à lui qu'une mise à jour reconnaît les sites lancés d'ici.
-const message = (app: App) => `${APPS[app].nom}, from openfunnel.org/launch`;
-const appDe = (m: unknown): App | null => (Object.keys(APPS) as App[]).find((a) => m === message(a)) ?? null;
+// OpenSkool, un second nom du même logiciel jusqu'au 26/12/2026, avait sa propre porte : ses sites se mettent à jour comme les autres.
+const MESSAGE = `${NOM}, from openfunnel.org/launch`, LANCES: unknown[] = [MESSAGE, MESSAGE.replace(NOM, 'OpenSkool')];
 
 /** Remplace le contenu de l'aperçu par le code publié : rien de ce que la personne a tapé n'entre dans cette commande. */
-export const verser = (app: App) => `set -e
+const VERSER = `set -e
 cd /home/boxd/app
 pm2 stop dev deps >/dev/null 2>&1 || true
 T=$(mktemp -d)
-curl -fsSL --retry 2 https://codeload.github.com/${APPS[app].depot}/tar.gz/refs/heads/main -o "$T/code.tgz"
+curl -fsSL --retry 2 https://codeload.github.com/${DEPOT}/tar.gz/refs/heads/main -o "$T/code.tgz"
 mkdir "$T/code"
 tar xzf "$T/code.tgz" -C "$T/code" --strip-components=1
 test -f "$T/code/package.json"
@@ -135,16 +129,15 @@ export const tirerCode = (): string => Array.from({ length: 16 }, () => ALPHABET
 type Projet = { projectId: string; production?: { url?: string } | null; previews?: { branch: string; createdAt?: string }[] };
 const nu = (l: Lancement): Lancement => { const { acces: _a, fin: _f, etat: _e, verifieur: _v, essais: _n, choix: _c, erreur: _r, ...reste } = l; return reste; };
 
-/** Les sites lancés d'ici dans ce compte, avec le logiciel de chacun. */
-async function sites(o: Outil): Promise<{ projet: string; app: App }[] | Reponse> {
+/** Les sites lancés d'ici dans ce compte. */
+async function sites(o: Outil): Promise<string[] | Reponse> {
   const r = await o('list_projects');
   if (r.refus || !Array.isArray(r.donnees)) return r;
-  const enLigne = (r.donnees as unknown as Projet[]).filter((p) => p.production), trouves: { projet: string; app: App }[] = [];
+  const enLigne = (r.donnees as unknown as Projet[]).filter((p) => p.production), trouves: string[] = [];
   for (let i = 0; i < enLigne.length; i += 8) {
     const lot = await Promise.all(enLigne.slice(i, i + 8).map(async (p) => {
       const v = await o('list_deployments', { project: p.projectId });
-      const app = Array.isArray(v.donnees) ? (v.donnees as unknown as { message?: string }[]).map((x) => appDe(x.message)).find(Boolean) : null;
-      return app ? { projet: p.projectId, app } : null;
+      return Array.isArray(v.donnees) && (v.donnees as unknown as { message?: string }[]).some((x) => LANCES.includes(x.message)) ? p.projectId : null;
     }));
     trouves.push(...lot.filter((x) => x !== null));
   }
@@ -160,10 +153,10 @@ export async function avancer(avant: Lancement, o: Outil, repond: (adresse: stri
       if (l.quoi === 'maj') {
         const s = await sites(o);
         if (!Array.isArray(s)) return refus(l, s);
-        const voulu = s.find((x) => x.projet === projet) ?? (s.length === 1 ? s[0] : null);
-        if (voulu) return { ...l, projet: voulu.projet, app: voulu.app, choix: undefined, etape: 'code' };
+        const voulu = s.find((x) => x === projet) ?? (s.length === 1 ? s[0] : null);
+        if (voulu) return { ...l, projet: voulu, choix: undefined, etape: 'code' };
         if (!s.length) return { ...l, erreur: { texte: dit('No site launched from this page was found in your ExtraOrbital account.'), genre: 'accord' } };
-        return { ...l, projet: undefined, choix: s.map((x) => x.projet) };
+        return { ...l, projet: undefined, choix: s };
       }
       const [r, qui] = await Promise.all([o('create_project', { name: projet, resources: ['neon'] }), o('whoami').catch(() => null)]);
       let cree = (r.donnees as { project?: Projet } | null)?.project?.projectId;
@@ -179,12 +172,12 @@ export async function avancer(avant: Lancement, o: Outil, repond: (adresse: stri
       return { ...l, projet: cree ?? projet, email: moi?.user?.email, etape: 'code' };
     }
     case 'code': {
-      let r = await o('Bash', { project: projet, command: verser(l.app), timeout: 100_000 });
+      let r = await o('Bash', { project: projet, command: VERSER, timeout: 100_000 });
       // L'aperçu d'un projet s'efface après une journée : il se refait à vide, le code publié prend sa place.
       if (r.refus && /no preview/i.test(r.texte)) {
         const a = await o('create_preview', { project: projet, branch: 'default', from: 'template' });
         if (a.refus) return refus(l, a);
-        r = await o('Bash', { project: projet, command: verser(l.app), timeout: 100_000 });
+        r = await o('Bash', { project: projet, command: VERSER, timeout: 100_000 });
       }
       if (r.refus) return /\[exit \d+\]/.test(r.texte) ? { ...l, erreur: { texte: dit('The code could not be fetched from GitHub. Try again.') } } : refus(l, r);
       if (l.quoi === 'maj') return { ...l, etape: 'envoi' };
@@ -192,7 +185,7 @@ export async function avancer(avant: Lancement, o: Outil, repond: (adresse: stri
       return v.refus ? refus(l, v) : { ...l, code, etape: 'envoi' };
     }
     case 'envoi': {
-      const r = await o('deploy', { project: projet, message: message(l.app) }), d = r.donnees as { version?: number; url?: string } | null;
+      const r = await o('deploy', { project: projet, message: MESSAGE }), d = r.donnees as { version?: number; url?: string } | null;
       if (r.refus) return refus(l, r);
       return d?.version ? { ...l, version: d.version, adresse: d.url, etape: 'construction' } : { ...l, erreur: { texte: dit('ExtraOrbital did not start the build. Try again.') } };
     }
@@ -214,6 +207,6 @@ export async function avancer(avant: Lancement, o: Outil, repond: (adresse: stri
 /** Ce que la page reçoit : jamais l'accès, ni de quoi en obtenir un. Le code d'installation n'y entre qu'à la fin. */
 export function vue(l: Lancement | null) {
   if (!l || (l.etape === 'accord' && !l.erreur)) return { etape: null };
-  const { app, quoi, etape, projet, adresse, erreur, choix } = l;
-  return { app, quoi, etape, projet, erreur, choix, ...(etape === 'pret' ? { adresse, code: l.code, email: l.email } : {}) };
+  const { quoi, etape, projet, adresse, erreur, choix } = l;
+  return { quoi, etape, projet, erreur, choix, ...(etape === 'pret' ? { adresse, code: l.code, email: l.email } : {}) };
 }

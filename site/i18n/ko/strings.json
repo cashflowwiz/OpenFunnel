@@ -280,7 +280,6 @@
   "One tool, two starts": "툴은 하나, 시작은 두 가지",
   "A new site opens with courses and community alone, or with everything. You change your mind whenever you like in *Settings › Tools*, and nothing is deleted either way.": "새 사이트는 강의와 커뮤니티만으로 시작할 수도, 모든 기능을 켠 채 시작할 수도 있습니다. *Settings › Tools*에서 언제든 바꿀 수 있고, 어느 쪽으로 바꿔도 삭제되는 것은 없습니다.",
   "Members are now contacts too, with their email choice and the date they joined.": "이제 회원도 연락처에 들어갑니다. 이메일 수신 여부와 가입일이 함께 저장됩니다.",
-  "OpenSkool and OpenFunnel share the same code. OpenSkool starts with courses and community, OpenFunnel with everything.": "OpenSkool과 OpenFunnel은 같은 코드를 씁니다. OpenSkool은 강의와 커뮤니티로, OpenFunnel은 모든 기능으로 시작합니다.",
   "The admin tabs *Subscribers* and *Content* are now called *Members* and *Courses*.": "관리자 화면의 *Subscribers* 탭과 *Content* 탭이 *Members*와 *Courses*로 이름을 바꿨습니다.",
   "Charts fit phones, and the open link stays visible in the top bar.": "차트가 휴대폰 화면에 맞게 표시되고, 상단 메뉴에서 지금 열려 있는 항목이 항상 보입니다.",
   "Nothing typed is lost on a slow connection": "인터넷이 느려도 입력한 내용이 사라지지 않습니다",
@@ -313,7 +312,6 @@
   "Whop: partial refunds add up, and a full refund made in several steps closes the access.": "Whop: 부분 환불이 합산되고, 여러 번에 나눠 전액을 환불하면 이용 권한이 닫힙니다.",
   "Whop: a partial refund no longer erases a pending cancellation.": "Whop: 부분 환불을 해도 예약된 해지가 더 이상 지워지지 않습니다.",
   "Whop's test checkout can be used on the members' sales page.": "회원을 모집하는 판매 페이지에서 Whop 테스트 결제를 쓸 수 있습니다.",
-  "The members area becomes OpenSkool": "회원 전용 공간이 OpenSkool이 되었습니다",
   "Private messages, points, levels and leaderboards.": "1:1 메시지, 포인트, 레벨, 리더보드.",
   "Polls and images in the community feed.": "커뮤니티 피드에 올리는 투표와 이미지.",
   "A public sales page with a video, images, the number of members and the creator.": "영상, 이미지, 회원 수, 운영자 소개가 들어가는 공개 판매 페이지.",
@@ -389,5 +387,9 @@
   "Try it before you decide.": "결정하기 전에 먼저 써 보세요",
   "Buy something in the <1>demo funnel</1> with a test card, then put your own online.": "<1>데모 퍼널</1>에서 테스트 카드로 구매해 본 다음, 내 퍼널을 온라인에 올리세요.",
   "Free": "무료",
-  "Open source. You pay your own host, email service and card fees.": "오픈소스입니다. 호스팅비, 이메일 서비스 요금, 카드 수수료만 직접 냅니다."
+  "Open source. You pay your own host, email service and card fees.": "오픈소스입니다. 호스팅비, 이메일 서비스 요금, 카드 수수료만 직접 냅니다.",
+  "OpenSkool is now OpenFunnel": "OpenSkool이 OpenFunnel이 되었습니다",
+  "OpenSkool was this same software, starting with courses and community alone. You now choose that start when you set up OpenFunnel.": "OpenSkool은 강의와 커뮤니티만으로 시작하는 같은 소프트웨어였습니다. 이제 이 시작 방식은 OpenFunnel을 처음 설정할 때 고릅니다.",
+  "A site launched as OpenSkool updates from [the launch page](https://openfunnel.org/launch) like any other, and keeps its content, its members and its settings.": "OpenSkool로 시작한 사이트도 다른 사이트와 똑같이 [시작하기 페이지](https://openfunnel.org/launch)에서 업데이트합니다. 콘텐츠, 회원, 설정은 그대로 남습니다.",
+  "The members area becomes open source": "회원 전용 공간이 오픈소스가 되었습니다"
 }

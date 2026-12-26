@@ -280,7 +280,6 @@
   "One tool, two starts": "Uno strumento, due punti di partenza",
   "A new site opens with courses and community alone, or with everything. You change your mind whenever you like in *Settings › Tools*, and nothing is deleted either way.": "Un sito nuovo può partire solo con corsi e community, oppure con tutto. Puoi cambiare idea quando vuoi in *Settings › Tools*, e in ogni caso non si cancella niente.",
   "Members are now contacts too, with their email choice and the date they joined.": "Ora anche i membri sono contatti, con la loro scelta sulle email e la data di iscrizione.",
-  "OpenSkool and OpenFunnel share the same code. OpenSkool starts with courses and community, OpenFunnel with everything.": "OpenSkool e OpenFunnel hanno lo stesso codice. OpenSkool parte con corsi e community, OpenFunnel con tutto.",
   "The admin tabs *Subscribers* and *Content* are now called *Members* and *Courses*.": "Nel pannello di amministrazione, le schede *Subscribers* e *Content* ora si chiamano *Members* e *Courses*.",
   "Charts fit phones, and the open link stays visible in the top bar.": "I grafici si adattano al telefono, e la voce aperta resta visibile nella barra in alto.",
   "Nothing typed is lost on a slow connection": "Con una connessione lenta non si perde quello che hai scritto",
@@ -313,7 +312,6 @@
   "Whop: partial refunds add up, and a full refund made in several steps closes the access.": "Whop: i rimborsi parziali si sommano, e un rimborso totale fatto in più volte chiude l'accesso.",
   "Whop: a partial refund no longer erases a pending cancellation.": "Whop: un rimborso parziale non cancella più una disdetta in attesa.",
   "Whop's test checkout can be used on the members' sales page.": "Il checkout di prova di Whop si può usare sulla pagina di vendita dell'area membri.",
-  "The members area becomes OpenSkool": "L'area membri diventa OpenSkool",
   "Private messages, points, levels and leaderboards.": "Messaggi privati, punti, livelli e classifiche.",
   "Polls and images in the community feed.": "Sondaggi e immagini nel feed della community.",
   "A public sales page with a video, images, the number of members and the creator.": "Una pagina di vendita pubblica con un video, delle immagini, il numero di membri e il creator.",
@@ -389,5 +387,9 @@
   "Try it before you decide.": "Provalo prima di decidere.",
   "Buy something in the <1>demo funnel</1> with a test card, then put your own online.": "Compra qualcosa nel <1>funnel demo</1> con una carta di prova, poi metti online il tuo.",
   "Free": "Gratis",
-  "Open source. You pay your own host, email service and card fees.": "Open source. Paghi il tuo hosting, il servizio email e le commissioni sulle carte."
+  "Open source. You pay your own host, email service and card fees.": "Open source. Paghi il tuo hosting, il servizio email e le commissioni sulle carte.",
+  "OpenSkool is now OpenFunnel": "OpenSkool ora si chiama OpenFunnel",
+  "OpenSkool was this same software, starting with courses and community alone. You now choose that start when you set up OpenFunnel.": "OpenSkool era questo stesso software, che partiva solo con corsi e community. Ora scegli questa partenza quando configuri OpenFunnel.",
+  "A site launched as OpenSkool updates from [the launch page](https://openfunnel.org/launch) like any other, and keeps its content, its members and its settings.": "Un sito messo online come OpenSkool si aggiorna [dalla pagina di avvio](https://openfunnel.org/launch), come tutti gli altri. Contenuti, membri e impostazioni restano al loro posto.",
+  "The members area becomes open source": "L'area membri diventa open source"
 }

@@ -1,5 +1,5 @@
 ---
-source: 2de05a3a5b
+source: f3e0f7d899
 title: 开源的课程社群平台 | OpenFunnel
 h1: 课程旁边，就是你的社群。
 description: 在你自己的网站上，给会员一个有动态、投票、私信、积分和排行榜的社群。免费开源的社群平台，会员人数不限。
@@ -69,7 +69,7 @@ alt: OpenFunnel 里的社群动态，有投票、图片和点赞
 
 ### 有没有只含社群和课程的版本？
 
-有，就是 [OpenSkool](https://github.com/cashflowwiz/OpenSkool)。它是同一套软件，一开始只打开会员区。其余功能，以后可以在设置里打开。
+是同一套软件：设置网站时选择 *Courses and community*，一开始就只打开会员区。其余功能，以后可以在 *Settings › Tools* 里打开。
 
 ### 能把 Skool 或 Circle 的会员搬过来吗？
 

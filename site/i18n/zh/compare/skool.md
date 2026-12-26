@@ -1,5 +1,5 @@
 ---
-source: 109ec3b852
+source: 7466d41d14
 title: Skool 替代品：免费、开源 | OpenFunnel
 h1: OpenFunnel 与 Skool 对比
 description: OpenFunnel 与 Skool 逐项对比：10% 和 2.9% 的抽成、谁给你带来会员、两边的社群各能做什么，以及怎么搬过来。
@@ -97,9 +97,9 @@ OpenFunnel 这一列包括放在 [ExtraOrbital](https://extraorbital.dev/pricing
 
 我们没有找到办法。99 美元的套餐可以自己选 skool.com 后面的名称，但网址还是在 Skool 的网站上。
 
-### OpenFunnel 和 OpenSkool 有什么区别？
+### 可以像 Skool 那样，只用社群和课程起步吗？
 
-是同一套软件。[OpenSkool](https://github.com/cashflowwiz/OpenSkool) 一开始只打开社群和课程，OpenFunnel 一开始就全部打开。其余功能，以后随时可以打开或关闭。
+可以。设置网站时选择 *Courses and community*。漏斗、邮件等其余功能会先隐藏，等你在 *Settings › Tools* 里打开才会显示。
 
 ### OpenFunnel 也有 Skool 那样的等级和积分吗？
 

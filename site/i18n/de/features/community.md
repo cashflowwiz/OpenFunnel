@@ -1,5 +1,5 @@
 ---
-source: 2de05a3a5b
+source: f3e0f7d899
 slug: community-plattform
 title: Community-Plattform für Online-Kurse, Open Source | OpenFunnel
 h1: Eine Community direkt neben deinen Kursen.
@@ -70,7 +70,7 @@ Nein. Sie sehen einen Namen, ein Foto und das, was die Person in ihr Profil gesc
 
 ### Gibt es eine Version nur mit Community und Kursen?
 
-Ja, [OpenSkool](https://github.com/cashflowwiz/OpenSkool). Es ist dieselbe Software, die nur mit dem Mitgliederbereich startet. Den Rest kannst du später in den Einstellungen einschalten.
+Es ist dieselbe Software: Wähle beim Einrichten deiner Website *Courses and community*, und sie startet nur mit dem Mitgliederbereich. Den Rest kannst du später unter *Settings › Tools* einschalten.
 
 ### Kann ich meine Mitglieder von Skool oder Circle mitbringen?
 

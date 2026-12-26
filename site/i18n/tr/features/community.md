@@ -1,5 +1,5 @@
 ---
-source: 2de05a3a5b
+source: f3e0f7d899
 slug: topluluk-platformu
 title: Kurslar için açık kaynak topluluk platformu | OpenFunnel
 h1: Kurslarınızın yanında bir topluluk.
@@ -70,7 +70,7 @@ Hayır. Yalnızca adı, fotoğrafı ve kişinin profiline yazmayı seçtiği bil
 
 ### Yalnızca topluluk ve kurslardan oluşan bir sürüm var mı?
 
-Evet, [OpenSkool](https://github.com/cashflowwiz/OpenSkool). Aynı yazılım, yalnızca üye alanıyla başlıyor. Geri kalanını sonra ayarlardan açabilirsiniz.
+Aynı yazılım: sitenizi ayarlarken *Courses and community* seçeneğini işaretleyin, siteniz yalnızca üye alanıyla başlasın. Geri kalanını sonra *Settings › Tools* ekranından açabilirsiniz.
 
 ### Üyelerimi Skool ya da Circle'dan getirebilir miyim?
 

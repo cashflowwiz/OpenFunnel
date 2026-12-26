@@ -26,15 +26,15 @@
   var enRoute = false, ecran = 'debut';
   var el = function (id) { return document.getElementById(id); };
 
-  // Ce qui s'affiche seul quand on revient : un lancement en route ou arrêté, et le code d'un site neuf de cette page.
+  // Ce qui s'affiche seul quand on revient : un lancement en route ou arrêté, et le code d'un site neuf.
   function aMontrer(e) {
     if (!e.etape || e.choix || (e.erreur && e.erreur.genre)) return false;
-    return e.etape !== 'pret' || Boolean(e.code && e.app === document.querySelector('[name="app"]').value);
+    return e.etape !== 'pret' || Boolean(e.code);
   }
   function memoire(e) {
     try {
       if (!e) return localStorage.getItem('launch') !== null;
-      if (aMontrer(e)) localStorage.setItem('launch', e.app); else localStorage.removeItem('launch');
+      if (aMontrer(e)) localStorage.setItem('launch', '1'); else localStorage.removeItem('launch');
     } catch (x) { /* un navigateur qui ne garde rien : le formulaire passe en éclair, sans plus */ }
     return false;
   }

@@ -1,5 +1,5 @@
 ---
-source: 109ec3b852
+source: 7466d41d14
 title: Alternativă la Skool, gratuită și open source | OpenFunnel
 h1: OpenFunnel vs Skool
 description: OpenFunnel și Skool, față în față: comisioanele de 10% și 2,9%, cine îți aduce membrii, ce poate face fiecare comunitate și cum o muți pe a ta.
@@ -97,9 +97,9 @@ Nu, doar o perioadă de probă de 14 zile. Cel mai mic plan costă 9 $ pe lună,
 
 N-am găsit nicio cale de a face asta. Planul de 99 $ te lasă să alegi numele care vine după skool.com, dar adresa rămâne pe site-ul Skool.
 
-### Care este diferența dintre OpenFunnel și OpenSkool?
+### Pot începe doar cu o comunitate și cursuri, ca pe Skool?
 
-Este același program. [OpenSkool](https://github.com/cashflowwiz/OpenSkool) pornește doar cu comunitatea și cursurile, iar OpenFunnel pornește cu tot. Restul îl poți activa sau opri mai târziu.
+Da. Alege *Courses and community* când îți configurezi site-ul. Funnelurile, emailurile și tot restul rămân ascunse până le activezi în *Settings › Tools*.
 
 ### OpenFunnel are niveluri și puncte ca Skool?
 

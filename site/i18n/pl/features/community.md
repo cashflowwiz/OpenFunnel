@@ -1,5 +1,5 @@
 ---
-source: 2de05a3a5b
+source: f3e0f7d899
 slug: platforma-dla-spolecznosci
 title: Platforma dla społeczności i kursów, open source | OpenFunnel
 h1: Społeczność tuż obok twoich kursów.
@@ -70,7 +70,7 @@ Nie. Widzą imię, zdjęcie i to, co dana osoba zdecydowała się wpisać w prof
 
 ### Czy jest wersja z samą społecznością i kursami?
 
-Tak, [OpenSkool](https://github.com/cashflowwiz/OpenSkool). To ten sam program, tylko na start ma włączoną samą strefę kursanta. Resztę możesz włączyć później w ustawieniach.
+To ten sam program: przy konfiguracji strony wybierz *Courses and community*, a na start będzie włączona sama strefa kursanta. Resztę możesz włączyć później w *Settings › Tools*.
 
 ### Czy mogę przenieść ludzi ze Skoola albo z Circle?
 

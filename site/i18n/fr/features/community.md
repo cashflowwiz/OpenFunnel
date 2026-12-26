@@ -1,5 +1,5 @@
 ---
-source: 2de05a3a5b
+source: f3e0f7d899
 slug: communaute-en-ligne
 title: Communauté open source à côté de vos formations | OpenFunnel
 h1: Une communauté à côté de vos formations.
@@ -70,7 +70,7 @@ Non. Ils voient un nom, une photo et ce que la personne a choisi d'écrire dans 
 
 ### Existe-t-il une version avec seulement la communauté et les formations ?
 
-Oui, [OpenSkool](https://github.com/cashflowwiz/OpenSkool). C'est le même logiciel, qui démarre avec l'espace membre seul. Vous pouvez activer le reste plus tard dans les réglages.
+C'est le même logiciel : choisissez *Courses and community* à l'installation, et votre site démarre avec l'espace membre seul. Vous pouvez activer le reste plus tard dans *Settings › Tools*.
 
 ### Est-ce que je peux faire venir mes membres de Skool ou de Circle ?
 

@@ -280,7 +280,6 @@
   "One tool, two starts": "1つのツール、2つの始め方",
   "A new site opens with courses and community alone, or with everything. You change your mind whenever you like in *Settings › Tools*, and nothing is deleted either way.": "新しいサイトは、講座とコミュニティだけでも、全機能でも始められます。*Settings › Tools*でいつでも変更でき、どちらに切り替えても何も削除されません。",
   "Members are now contacts too, with their email choice and the date they joined.": "会員もコンタクトに含まれるようになりました。メール受信の設定と入会日も記録されます。",
-  "OpenSkool and OpenFunnel share the same code. OpenSkool starts with courses and community, OpenFunnel with everything.": "OpenSkoolとOpenFunnelは同じコードです。OpenSkoolは講座とコミュニティだけで、OpenFunnelは全機能で始まります。",
   "The admin tabs *Subscribers* and *Content* are now called *Members* and *Courses*.": "管理画面のタブ*Subscribers*と*Content*は、*Members*と*Courses*に名前が変わりました。",
   "Charts fit phones, and the open link stays visible in the top bar.": "グラフがスマホの画面に収まり、上部のバーでは開いているページのリンクが常に見えるようになりました。",
   "Nothing typed is lost on a slow connection": "回線が遅くても、入力した内容は消えません",
@@ -313,7 +312,6 @@
   "Whop: partial refunds add up, and a full refund made in several steps closes the access.": "Whop：一部返金は合算され、何回かに分けて全額を返金した場合もアクセス権がなくなります。",
   "Whop: a partial refund no longer erases a pending cancellation.": "Whop：一部返金をしても、予定済みの解約が取り消されなくなりました。",
   "Whop's test checkout can be used on the members' sales page.": "会員サイトの販売ページで、Whopのテスト決済が使えます。",
-  "The members area becomes OpenSkool": "会員サイトがOpenSkoolになりました",
   "Private messages, points, levels and leaderboards.": "ダイレクトメッセージ、ポイント、レベル、ランキング。",
   "Polls and images in the community feed.": "コミュニティの投稿で、投票と画像を使えます。",
   "A public sales page with a video, images, the number of members and the creator.": "動画、画像、会員数、運営者を載せた公開の販売ページ。",
@@ -389,5 +387,9 @@
   "Try it before you decide.": "決める前に、試してみてください。",
   "Buy something in the <1>demo funnel</1> with a test card, then put your own online.": "テスト用カードで<1>デモファネル</1>の商品を購入してみてください。次は、自分のファネルを公開する番です。",
   "Free": "無料",
-  "Open source. You pay your own host, email service and card fees.": "オープンソース。サーバー、メール配信サービス、カード決済の手数料は自己負担です。"
+  "Open source. You pay your own host, email service and card fees.": "オープンソース。サーバー、メール配信サービス、カード決済の手数料は自己負担です。",
+  "OpenSkool is now OpenFunnel": "OpenSkoolはOpenFunnelになりました",
+  "OpenSkool was this same software, starting with courses and community alone. You now choose that start when you set up OpenFunnel.": "OpenSkoolは、講座とコミュニティだけで始まる同じソフトウェアでした。これからは、OpenFunnelの初期設定でこの始め方を選びます。",
+  "A site launched as OpenSkool updates from [the launch page](https://openfunnel.org/launch) like any other, and keeps its content, its members and its settings.": "OpenSkoolとして開設したサイトも、ほかのサイトと同じように[開設ページ](https://openfunnel.org/launch)から更新できます。コンテンツ、会員、設定はそのまま残ります。",
+  "The members area becomes open source": "会員サイトがオープンソースになりました"
 }

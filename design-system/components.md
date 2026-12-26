@@ -201,8 +201,8 @@ one background, one color for all the buttons, and a background per section.
 
 ## Public site
 
-The pages of `site/`: plain HTML that reads without JavaScript, in the colours and type of the product. OpenSkool has one
-page; OpenFunnel's are put together by `site/build.mjs`.
+The pages of `site/`: plain HTML that reads without JavaScript, in the colours and type of the product, put together by
+`site/build.mjs`.
 
 - **Bar**: the name, the tabs, "Launch with EO". Under 900px wide, the tabs take their own row under it, the first one
   aligned with the text of the page.

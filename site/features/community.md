@@ -4,7 +4,7 @@ order: 13
 title: Open source community platform for courses | OpenFunnel
 h1: A community next to your courses.
 description: Give your members a feed, polls, private messages, points and leaderboards on your own site. A free, open source community platform with no member limit.
-updated: 2026-12-24
+updated: 2026-12-26
 image: communaute.webp
 alt: The community feed in OpenFunnel, with a poll, images and likes
 ---
@@ -72,7 +72,7 @@ No. They see a name, a photo and what the person chose to write in their profile
 
 ### Is there a version with only the community and the courses?
 
-Yes, [OpenSkool](https://github.com/cashflowwiz/OpenSkool). It's the same software, which starts with the members area alone. You can turn on the rest later in the settings.
+It's the same software: choose *Courses and community* when you set up your site, and it starts with the members area alone. You can turn on the rest later in *Settings › Tools*.
 
 ### Can I bring my members from Skool or Circle?
 

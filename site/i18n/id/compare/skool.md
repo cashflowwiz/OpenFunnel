@@ -1,5 +1,5 @@
 ---
-source: 109ec3b852
+source: 7466d41d14
 title: Alternatif Skool gratis dan open source | OpenFunnel
 h1: OpenFunnel vs Skool
 description: Perbandingan OpenFunnel dan Skool: biaya transaksi 10% dan 2,9%, siapa yang mendatangkan member, kemampuan komunitas masing-masing, dan cara pindah.
@@ -97,9 +97,9 @@ Tidak, hanya uji coba 14 hari. Paket terkecilnya $9 per bulan, dan Skool tidak m
 
 Kami tidak menemukan caranya. Di paket $99 Anda bisa memilih nama di belakang skool.com, dan alamatnya tetap di website Skool.
 
-### Apa bedanya OpenFunnel dan OpenSkool?
+### Bisakah saya mulai dengan komunitas dan kursus saja, seperti di Skool?
 
-Software-nya sama. [OpenSkool](https://github.com/cashflowwiz/OpenSkool) dimulai dengan komunitas dan kursus saja, sedangkan OpenFunnel dimulai dengan semuanya. Fitur lainnya bisa diaktifkan atau dimatikan nanti.
+Bisa. Pilih *Courses and community* saat mengatur website Anda. Funnel, email, dan fitur lainnya tetap tersembunyi sampai Anda mengaktifkannya di *Settings › Tools*.
 
 ### Apakah OpenFunnel punya level dan poin seperti Skool?
 

@@ -280,7 +280,6 @@
   "One tool, two starts": "Eén tool, twee manieren om te beginnen",
   "A new site opens with courses and community alone, or with everything. You change your mind whenever you like in *Settings › Tools*, and nothing is deleted either way.": "Een nieuwe site begint met alleen cursussen en community, of met alles. Je verandert dat wanneer je wilt in *Settings › Tools*, en er gaat niets verloren.",
   "Members are now contacts too, with their email choice and the date they joined.": "Leden zijn nu ook contacten, met hun keuze voor e-mails en de datum waarop ze lid werden.",
-  "OpenSkool and OpenFunnel share the same code. OpenSkool starts with courses and community, OpenFunnel with everything.": "OpenSkool en OpenFunnel gebruiken dezelfde code. OpenSkool begint met cursussen en community, OpenFunnel met alles.",
   "The admin tabs *Subscribers* and *Content* are now called *Members* and *Courses*.": "In het beheer heten de tabbladen *Subscribers* en *Content* nu *Members* en *Courses*.",
   "Charts fit phones, and the open link stays visible in the top bar.": "Grafieken passen op je telefoon, en de link van de geopende pagina blijft zichtbaar in de balk bovenaan.",
   "Nothing typed is lost on a slow connection": "Wat je typt, gaat niet verloren bij een trage verbinding",
@@ -313,7 +312,6 @@
   "Whop: partial refunds add up, and a full refund made in several steps closes the access.": "Whop: gedeeltelijke terugbetalingen worden bij elkaar opgeteld. Is alles in stappen terugbetaald, dan vervalt de toegang.",
   "Whop: a partial refund no longer erases a pending cancellation.": "Whop: door een gedeeltelijke terugbetaling verdwijnt een geplande opzegging niet meer.",
   "Whop's test checkout can be used on the members' sales page.": "De testcheckout van Whop werkt op de salespagina van de ledenomgeving.",
-  "The members area becomes OpenSkool": "De ledenomgeving wordt OpenSkool",
   "Private messages, points, levels and leaderboards.": "Privéberichten, punten, niveaus en ranglijsten.",
   "Polls and images in the community feed.": "Polls en afbeeldingen in de feed van de community.",
   "A public sales page with a video, images, the number of members and the creator.": "Een openbare salespagina met een video, afbeeldingen, het aantal leden en de maker.",
@@ -389,5 +387,9 @@
   "Try it before you decide.": "Probeer het voordat je kiest.",
   "Buy something in the <1>demo funnel</1> with a test card, then put your own online.": "Koop iets in de <1>demofunnel</1> met een testkaart en zet daarna je eigen funnel online.",
   "Free": "Gratis",
-  "Open source. You pay your own host, email service and card fees.": "Open source. Je betaalt zelf je hosting, je e-maildienst en de transactiekosten."
+  "Open source. You pay your own host, email service and card fees.": "Open source. Je betaalt zelf je hosting, je e-maildienst en de transactiekosten.",
+  "OpenSkool is now OpenFunnel": "OpenSkool heet nu OpenFunnel",
+  "OpenSkool was this same software, starting with courses and community alone. You now choose that start when you set up OpenFunnel.": "OpenSkool was dezelfde software, die begon met alleen cursussen en community. Dat begin kies je nu bij het instellen van OpenFunnel.",
+  "A site launched as OpenSkool updates from [the launch page](https://openfunnel.org/launch) like any other, and keeps its content, its members and its settings.": "Een site die als OpenSkool online is gezet, werk je net als elke andere bij op [de pagina Starten](https://openfunnel.org/launch). De content, de leden en de instellingen blijven staan.",
+  "The members area becomes open source": "De ledenomgeving wordt open source"
 }

@@ -1,5 +1,5 @@
 ---
-source: 2de05a3a5b
+source: f3e0f7d899
 slug: nen-tang-cong-dong
 title: Nền tảng cộng đồng mã nguồn mở cho khóa học | OpenFunnel
 h1: Cộng đồng ngay bên cạnh khóa học của bạn.
@@ -70,7 +70,7 @@ Không. Họ thấy tên, ảnh và những gì người đó tự viết trên 
 
 ### Có bản nào chỉ gồm cộng đồng và khóa học không?
 
-Có, đó là [OpenSkool](https://github.com/cashflowwiz/OpenSkool). Vẫn là phần mềm này, nhưng bắt đầu chỉ với khu vực thành viên. Sau này, bạn bật được những tính năng còn lại trong phần cài đặt.
+Vẫn là phần mềm này: chọn *Courses and community* khi thiết lập website, và bạn bắt đầu chỉ với khu vực thành viên. Sau này, bạn bật được những tính năng còn lại trong *Settings › Tools*.
 
 ### Tôi mang thành viên từ Skool hay Circle sang được không?
 

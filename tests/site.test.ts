@@ -7,7 +7,7 @@ import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
 import { after, before, test } from 'node:test';
 
-// OpenSkool n'a qu'une page, sans fabrication.
+// Ces pages sont celles d'openfunnel.org : une copie du logiciel peut se passer du dossier site/.
 const skip = existsSync('site/build.mjs') ? false : 'pas de pages à fabriquer ici';
 let lieu = '';
 const lancer = (script: string, ...arguments_: string[]) => {
@@ -121,8 +121,6 @@ test('la page de lancement parle la langue du visiteur, et ne porte que son prop
     for (const [anglais, traduit] of dits) assert.ok(traduit && traduit !== anglais, `${adresse} : resté en anglais, ${anglais}`);
     assert.ok(sortie(en ? 'presentation.html' : `${L.code}.html`).includes(`data-eo href="${adresse}"`), `l’accueil ${L.code} mène à ${adresse}`);
   }
-  const autre = sortie('launch-openskool.html');
-  assert.ok(autre.includes('name="app" value="openskool"') && !/OpenFunnel|value="openfunnel"/.test(texte(autre)), 'la page d’OpenSkool ne parle que de lui');
 });
 
 test('rien ne ramène à l’anglais, et aucun mot n’est coupé au milieu d’une syllabe', { skip }, () => {

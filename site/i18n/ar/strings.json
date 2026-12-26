@@ -280,7 +280,6 @@
   "One tool, two starts": "أداة واحدة، وبدايتان",
   "A new site opens with courses and community alone, or with everything. You change your mind whenever you like in *Settings › Tools*, and nothing is deleted either way.": "يبدأ الموقع الجديد بالدورات والمجتمع وحدهما، أو بكل الأدوات. ويمكنك تغيير رأيك متى شئت من *Settings › Tools*، ولا يُحذف شيء في الحالتين.",
   "Members are now contacts too, with their email choice and the date they joined.": "أصبح الأعضاء جهات اتصال أيضًا، مع اختيارهم بشأن الرسائل البريدية وتاريخ انضمامهم.",
-  "OpenSkool and OpenFunnel share the same code. OpenSkool starts with courses and community, OpenFunnel with everything.": "الكود واحد في OpenSkool وOpenFunnel. يبدأ OpenSkool بالدورات والمجتمع، ويبدأ OpenFunnel بكل الأدوات.",
   "The admin tabs *Subscribers* and *Content* are now called *Members* and *Courses*.": "في لوحة الإدارة، تغيّر اسم التبويبين *Subscribers* و*Content* إلى *Members* و*Courses*.",
   "Charts fit phones, and the open link stays visible in the top bar.": "أصبحت الرسوم البيانية تناسب شاشة الهاتف، ويبقى الرابط المفتوح ظاهرًا في الشريط العلوي.",
   "Nothing typed is lost on a slow connection": "لا يضيع ما تكتبه حين يبطؤ الاتصال",
@@ -313,7 +312,6 @@
   "Whop: partial refunds add up, and a full refund made in several steps closes the access.": "مع Whop، تُجمع المبالغ المستردة جزئيًا، ويُغلق الوصول حين يكتمل الاسترداد على عدة مرات.",
   "Whop: a partial refund no longer erases a pending cancellation.": "مع Whop، لم يعد الاسترداد الجزئي يمحو طلب إلغاء قيد الانتظار.",
   "Whop's test checkout can be used on the members' sales page.": "يمكن استخدام صفحة الدفع التجريبية من Whop في صفحة البيع الخاصة بمنطقة الأعضاء.",
-  "The members area becomes OpenSkool": "منطقة الأعضاء أصبحت OpenSkool",
   "Private messages, points, levels and leaderboards.": "رسائل خاصة ونقاط ومستويات ولوحات متصدرين.",
   "Polls and images in the community feed.": "استطلاعات وصور في منشورات المجتمع.",
   "A public sales page with a video, images, the number of members and the creator.": "صفحة بيع عامة، فيها فيديو وصور وعدد الأعضاء وتعريف بصاحب المجتمع.",
@@ -389,5 +387,9 @@
   "Try it before you decide.": "جرّب قبل أن تقرّر.",
   "Buy something in the <1>demo funnel</1> with a test card, then put your own online.": "اشترِ شيئًا من <1>قمع المبيعات التجريبي</1> ببطاقة اختبار، ثم انشر قمعك أنت.",
   "Free": "مجاني",
-  "Open source. You pay your own host, email service and card fees.": "مفتوح المصدر. تدفع أنت ثمن الاستضافة وخدمة البريد ورسوم البطاقات."
+  "Open source. You pay your own host, email service and card fees.": "مفتوح المصدر. تدفع أنت ثمن الاستضافة وخدمة البريد ورسوم البطاقات.",
+  "OpenSkool is now OpenFunnel": "OpenSkool أصبح OpenFunnel",
+  "OpenSkool was this same software, starting with courses and community alone. You now choose that start when you set up OpenFunnel.": "كان OpenSkool هذا البرنامج نفسه، ويبدأ بالدورات والمجتمع وحدهما. والآن تختار هذه البداية عند إعداد OpenFunnel.",
+  "A site launched as OpenSkool updates from [the launch page](https://openfunnel.org/launch) like any other, and keeps its content, its members and its settings.": "الموقع الذي أُطلق باسم OpenSkool يُحدَّث من [صفحة الإطلاق](https://openfunnel.org/launch) مثل أي موقع آخر، ويبقى محتواه وأعضاؤه وإعداداته كما هي.",
+  "The members area becomes open source": "منطقة الأعضاء أصبحت مفتوحة المصدر"
 }

@@ -1,5 +1,5 @@
 ---
-source: 2de05a3a5b
+source: f3e0f7d899
 title: 강의용 오픈소스 커뮤니티 플랫폼 | OpenFunnel
 h1: 강의 바로 옆에 있는 커뮤니티
 description: 내 사이트에서 회원에게 피드, 투표, 1:1 메시지, 포인트, 리더보드를 열어 주세요. 회원 수에 제한이 없는 무료 오픈소스 커뮤니티 플랫폼입니다.
@@ -69,7 +69,7 @@ alt: 투표와 이미지, 좋아요가 있는 OpenFunnel 커뮤니티 피드
 
 ### 커뮤니티와 강의만 있는 버전도 있나요?
 
-네, [OpenSkool](https://github.com/cashflowwiz/OpenSkool)입니다. 같은 소프트웨어인데 회원 전용 공간만으로 시작합니다. 나머지는 나중에 설정에서 켤 수 있습니다.
+같은 소프트웨어입니다. 사이트를 처음 설정할 때 *Courses and community*를 고르면 회원 전용 공간만으로 시작합니다. 나머지는 나중에 *Settings › Tools*에서 켤 수 있습니다.
 
 ### Skool이나 Circle에 있는 회원을 데려올 수 있나요?
 

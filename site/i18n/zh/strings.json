@@ -280,7 +280,6 @@
   "One tool, two starts": "一个工具，两种起步方式",
   "A new site opens with courses and community alone, or with everything. You change your mind whenever you like in *Settings › Tools*, and nothing is deleted either way.": "新网站可以只开课程和社群，也可以全部打开。改主意了，随时到 *Settings › Tools* 里切换，怎么切都不会删掉任何东西。",
   "Members are now contacts too, with their email choice and the date they joined.": "会员现在也是联系人，档案里记着对方是否接收邮件、哪天加入。",
-  "OpenSkool and OpenFunnel share the same code. OpenSkool starts with courses and community, OpenFunnel with everything.": "OpenSkool 和 OpenFunnel 用的是同一套代码。OpenSkool 一开始只打开课程和社群，OpenFunnel 一开始就全部打开。",
   "The admin tabs *Subscribers* and *Content* are now called *Members* and *Courses*.": "后台的 *Subscribers* 和 *Content* 两个标签页，现在改名为 *Members* 和 *Courses*。",
   "Charts fit phones, and the open link stays visible in the top bar.": "图表适配手机屏幕，顶栏里始终看得到当前所在的栏目。",
   "Nothing typed is lost on a slow connection": "网速慢，填好的内容也不会丢",
@@ -313,7 +312,6 @@
   "Whop: partial refunds add up, and a full refund made in several steps closes the access.": "Whop：多次部分退款会累加，分几次退完全款后，权限随之关闭。",
   "Whop: a partial refund no longer erases a pending cancellation.": "Whop：部分退款之后，还没生效的取消申请不会再丢失。",
   "Whop's test checkout can be used on the members' sales page.": "会员区的销售页上，可以使用 Whop 的测试结账。",
-  "The members area becomes OpenSkool": "会员区更名为 OpenSkool",
   "Private messages, points, levels and leaderboards.": "私信、积分、等级和排行榜。",
   "Polls and images in the community feed.": "社群动态里可以发投票和图片。",
   "A public sales page with a video, images, the number of members and the creator.": "公开的销售页，展示视频、图片、会员人数和创作者。",
@@ -389,5 +387,9 @@
   "Try it before you decide.": "先试试，再决定。",
   "Buy something in the <1>demo funnel</1> with a test card, then put your own online.": "用测试卡在<1>演示漏斗</1>里买点东西，再让你自己的漏斗上线。",
   "Free": "免费",
-  "Open source. You pay your own host, email service and card fees.": "开源。主机、邮件服务和支付手续费由你自己付。"
+  "Open source. You pay your own host, email service and card fees.": "开源。主机、邮件服务和支付手续费由你自己付。",
+  "OpenSkool is now OpenFunnel": "OpenSkool 更名为 OpenFunnel",
+  "OpenSkool was this same software, starting with courses and community alone. You now choose that start when you set up OpenFunnel.": "OpenSkool 就是这套软件，只是一开始只打开课程和社群。现在，设置 OpenFunnel 时就可以选择这种起步方式。",
+  "A site launched as OpenSkool updates from [the launch page](https://openfunnel.org/launch) like any other, and keeps its content, its members and its settings.": "以 OpenSkool 名义上线的网站，和其他网站一样，在[上线页面](https://openfunnel.org/launch)更新。内容、会员和设置都会保留。",
+  "The members area becomes open source": "会员区正式开源"
 }

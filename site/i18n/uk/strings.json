@@ -280,7 +280,6 @@
   "One tool, two starts": "Один інструмент, два старти",
   "A new site opens with courses and community alone, or with everything. You change your mind whenever you like in *Settings › Tools*, and nothing is deleted either way.": "Новий сайт відкривається лише з курсами та спільнотою або одразу з усім. Передумати можна будь-коли в *Settings › Tools*, і нічого не видалиться.",
   "Members are now contacts too, with their email choice and the date they joined.": "Учасники тепер теж є контактами: з їхнім вибором щодо листів і датою приєднання.",
-  "OpenSkool and OpenFunnel share the same code. OpenSkool starts with courses and community, OpenFunnel with everything.": "OpenSkool і OpenFunnel мають спільний код. OpenSkool починає з курсів і спільноти, OpenFunnel — з усього одразу.",
   "The admin tabs *Subscribers* and *Content* are now called *Members* and *Courses*.": "Вкладки адмінпанелі *Subscribers* і *Content* тепер називаються *Members* і *Courses*.",
   "Charts fit phones, and the open link stays visible in the top bar.": "Графіки вміщаються на екрані телефона, а відкрите посилання лишається видимим у верхній панелі.",
   "Nothing typed is lost on a slow connection": "Введене не губиться, коли інтернет повільний",
@@ -313,7 +312,6 @@
   "Whop: partial refunds add up, and a full refund made in several steps closes the access.": "Whop: часткові повернення додаються одне до одного, а повне повернення, зроблене за кілька разів, закриває доступ.",
   "Whop: a partial refund no longer erases a pending cancellation.": "Whop: після часткового повернення заплановане завершення підписки більше не губиться.",
   "Whop's test checkout can be used on the members' sales page.": "Тестова оплата Whop працює на сторінці продажу кабінету учасника.",
-  "The members area becomes OpenSkool": "Кабінет учасника стає OpenSkool",
   "Private messages, points, levels and leaderboards.": "Особисті повідомлення, бали, рівні й рейтинги.",
   "Polls and images in the community feed.": "Опитування та зображення у стрічці спільноти.",
   "A public sales page with a video, images, the number of members and the creator.": "Публічна сторінка продажу з відео, зображеннями, кількістю учасників та інформацією про автора.",
@@ -389,5 +387,9 @@
   "Try it before you decide.": "Спробуйте, перш ніж вирішувати.",
   "Buy something in the <1>demo funnel</1> with a test card, then put your own online.": "Купіть щось у <1>демоворонці</1> тестовою карткою, а потім запустіть власну воронку.",
   "Free": "Безкоштовно",
-  "Open source. You pay your own host, email service and card fees.": "Відкритий код. Ви платите за свій хостинг, поштовий сервіс і комісію за оплату карткою."
+  "Open source. You pay your own host, email service and card fees.": "Відкритий код. Ви платите за свій хостинг, поштовий сервіс і комісію за оплату карткою.",
+  "OpenSkool is now OpenFunnel": "OpenSkool тепер називається OpenFunnel",
+  "OpenSkool was this same software, starting with courses and community alone. You now choose that start when you set up OpenFunnel.": "OpenSkool був тією самою програмою, яка відкривалася лише з курсами та спільнотою. Тепер такий старт обирають під час налаштування OpenFunnel.",
+  "A site launched as OpenSkool updates from [the launch page](https://openfunnel.org/launch) like any other, and keeps its content, its members and its settings.": "Сайт, запущений під назвою OpenSkool, оновлюється [на сторінці запуску](https://openfunnel.org/launch), як і будь-який інший. Контент, учасники й налаштування зберігаються.",
+  "The members area becomes open source": "Код кабінету учасника тепер відкритий"
 }
