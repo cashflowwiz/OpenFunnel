@@ -1,5 +1,5 @@
 ---
-source: 6e31d46c19
+source: 12e3b165db
 title: Alternatif Kajabi gratis dan open source | OpenFunnel
 h1: OpenFunnel vs Kajabi
 description: Perbandingan OpenFunnel dan Kajabi: harga menurut jumlah kontak, biaya transaksi, kelebihan masing-masing, dan cara memindahkan kursus Anda.
@@ -42,6 +42,7 @@ Kajabi menggabungkan kursus, coaching, email, halaman, dan komunitas dalam satu 
 | A/B testing | Belum | Halaman dan email |
 | PayPal dan pajak penjualan | Belum | Ya |
 | Email setelah checkout ditinggalkan | Belum | Ya |
+| Tampilan dalam bahasa lain | Belum | 16 bahasa |
 
 ## Berapa biaya Kajabi
 
@@ -70,9 +71,12 @@ Kajabi tidak mengambil bagian dari penjualan Anda. Dengan layanannya sendiri, Ka
 - **Aplikasi mobile.** Kajabi menyediakannya untuk peserta Anda di semua paket, dan menjual versi dengan brand Anda sendiri.
 - **Coaching**, dengan sesi yang dipesan klien lewat kalender.
 - **Ruang video live** di dalam komunitas, lengkap dengan rekamannya.
+- **Kuis, sertifikat, dan materi yang terbuka bertahap.**
 - **A/B testing**, untuk halaman dan email.
 - **PayPal, dan pajak penjualan** yang dihitung saat checkout.
 - **Podcast, newsletter, dan blog.**
+- **Memilih halaman utama sendiri.** Di OpenFunnel, domain Anda untuk saat ini membuka member area atau halaman penjualannya.
+- **Tampilan dalam bahasa lain.** Di OpenFunnel, tulisan bawaan yang dilihat pelanggan Anda untuk saat ini berbahasa Inggris: di halaman login, checkout, bukti pembayaran, dan member area.
 - **Tim yang mengurus semuanya untuk Anda.** Website OpenFunnel adalah milik Anda: Anda yang membayar hosting-nya, dan Anda yang menekan tombol untuk memperbaruinya.
 
 ## Cara pindah dari Kajabi
@@ -103,4 +107,4 @@ Hanya selama Anda membayar Kajabi. OpenFunnel tidak menyimpan video, jadi pilih 
 
 ## Sumber
 
-Halaman resmi Kajabi, dicek pada 19 Desember 2026: [paket, batasan, dan biaya](https://help.kajabi.com/en/articles/18440112-kajabi-plans-and-pricing), [tambahan](https://help.kajabi.com/en/articles/18440115-kajabi-paid-extras), [batas kontak](https://help.kajabi.com/en/articles/17175292-understand-contact-usage-limits), [otomatisasi per paket](https://help.kajabi.com/en/articles/17175196-compare-automations-on-each-kajabi-plan), [ekspor kontak](https://help.kajabi.com/en/articles/17175324-export-contacts), dan [berhenti berlangganan](https://help.kajabi.com/en/articles/17174343-cancel-a-kajabi-subscription). Kajabi adalah merek dagang milik pemiliknya, dan OpenFunnel tidak berafiliasi dengannya.
+Halaman resmi Kajabi, dicek pada 19 dan 24 Desember 2026: [paket, batasan, dan biaya](https://help.kajabi.com/en/articles/18440112-kajabi-plans-and-pricing), [bahasa](https://help.kajabi.com/en/articles/17174356-change-a-site-language), [halaman utama](https://help.kajabi.com/en/articles/17174794-customize-standard-website-pages), [kuis](https://help.kajabi.com/en/articles/17175391-view-and-grade-assessment-results), [sertifikat](https://help.kajabi.com/en/articles/17174484-course-completion-certificates), [materi yang terbuka bertahap](https://help.kajabi.com/en/articles/17174546-schedule-and-drip-content-in-courses), [tambahan](https://help.kajabi.com/en/articles/18440115-kajabi-paid-extras), [batas kontak](https://help.kajabi.com/en/articles/17175292-understand-contact-usage-limits), [otomatisasi per paket](https://help.kajabi.com/en/articles/17175196-compare-automations-on-each-kajabi-plan), [ekspor kontak](https://help.kajabi.com/en/articles/17175324-export-contacts), dan [berhenti berlangganan](https://help.kajabi.com/en/articles/17174343-cancel-a-kajabi-subscription). Kajabi adalah merek dagang milik pemiliknya, dan OpenFunnel tidak berafiliasi dengannya.

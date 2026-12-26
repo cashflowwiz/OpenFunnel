@@ -1,5 +1,5 @@
 ---
-source: 2ec77af01a
+source: 6c172b2922
 slug: tao-landing-page
 title: Phần mềm tạo landing page miễn phí, mã nguồn mở | OpenFunnel
 h1: Công cụ tạo landing page thuộc về bạn.
@@ -23,6 +23,7 @@ Kéo thả các khối vào trang, xuất bản trên địa chỉ của riêng 
 | Video | YouTube, Vimeo, Wistia, Loom, Bunny Stream, Dailymotion, Google Drive, Cloudflare Stream, Mux, hoặc file video |
 | Cảm nhận | Lời nhận xét của khách hàng, kèm ảnh, tên và chức danh |
 | Câu hỏi thường gặp | Câu trả lời mở ra khi người xem bấm vào |
+| Nút bấm | Dẫn sang bước tiếp theo, sang một bước khác, đến một phần của trang hoặc đến địa chỉ bất kỳ |
 | Form đăng ký | Email, họ tên, số điện thoại và các trường của riêng bạn, kèm ô đồng ý nhận SMS |
 | Đồng hồ đếm ngược | Đếm đến một ngày cụ thể, hoặc tính từ lần đầu mỗi khách ghé trang. Về 0, đồng hồ đứng yên, hiện một thông báo hoặc mở trang khác |
 | Bảng giá | Tối đa bốn gói đặt cạnh nhau, một gói được làm nổi bật |
@@ -39,7 +40,7 @@ Kéo thả các khối vào trang, xuất bản trên địa chỉ của riêng 
 
 ## Chỉ lên Google khi bạn muốn
 
-Trang được ẩn khỏi công cụ tìm kiếm cho đến khi bạn mở ra. Khi đó, bạn tự viết tiêu đề và mô tả hiện trên Google. Nhờ vậy, trang thanh toán hay trang cảm ơn không bao giờ vô tình lọt vào kết quả tìm kiếm.
+Trang được ẩn khỏi công cụ tìm kiếm cho đến khi bạn mở ra. Khi đó, bạn tự viết tiêu đề và mô tả hiện trên Google. Nhờ vậy, trang thanh toán hay trang cảm ơn không bao giờ vô tình lọt vào kết quả tìm kiếm. Trang chuyển từ systeme.io sang giữ nguyên cài đặt bên đó, trừ trang upsell, downsell và trang cảm ơn: các trang này vẫn được ẩn.
 
 ## Những gì chưa có
 
@@ -47,6 +48,7 @@ Trang được ẩn khỏi công cụ tìm kiếm cho đến khi bạn mở ra. 
 - **Kho mẫu thiết kế.** Mỗi bước có sẵn một trang khởi đầu, và bạn chỉnh lại theo ý mình.
 - **Khối để chèn mã riêng.** Vì là mã nguồn mở, lập trình viên có thể thêm khối mới vào trình chỉnh sửa.
 - **Tên miền riêng cho từng phễu.** Cả website chạy trên một địa chỉ, và bạn đặt bao nhiêu phễu trên đó cũng được.
+- **Tự chọn trang chủ.** Hiện tại, tên miền của bạn mở khu vực thành viên hoặc trang bán hàng của khu vực đó.
 
 ## Câu hỏi thường gặp
 

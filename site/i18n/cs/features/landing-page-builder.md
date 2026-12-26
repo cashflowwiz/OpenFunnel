@@ -1,5 +1,5 @@
 ---
-source: 2ec77af01a
+source: 6c172b2922
 slug: editor-landing-page
 title: Editor landing pages zdarma, open source | OpenFunnel
 h1: Editor landing pages, který vám patří.
@@ -23,6 +23,7 @@ Naskládejte na stránku bloky, zveřejněte ji na vlastní adrese a upravujte j
 | Video | YouTube, Vimeo, Wistia, Loom, Bunny Stream, Dailymotion, Google Drive, Cloudflare Stream, Mux nebo videosoubor |
 | Reference | Hodnocení zákazníků s fotkou, jménem a pozicí |
 | Otázky | Odpovědi, které se po kliknutí rozbalí |
+| Tlačítka | Vedou na další krok, na jiný krok, na část stránky nebo na libovolnou adresu |
 | Registrační formulář | E-mail, jméno a příjmení, telefon a vaše vlastní pole, včetně souhlasu se zasíláním SMS |
 | Odpočet | Do určitého data, nebo od první návštěvy každého člověka. Na nule se zastaví, ukáže zprávu, nebo otevře jinou stránku |
 | Ceník | Až čtyři varianty vedle sebe, jedna z nich zvýrazněná |
@@ -39,7 +40,7 @@ Naskládejte na stránku bloky, zveřejněte ji na vlastní adrese a upravujte j
 
 ## Na Googlu, jen když chcete
 
-Vyhledávače stránku neuvidí, dokud jim ji neotevřete. Titulek a popisek pro Google si pak napíšete sami. Pokladna ani děkovací stránka se tak ve výsledcích hledání neobjeví omylem.
+Vyhledávače stránku neuvidí, dokud jim ji neotevřete. Titulek a popisek pro Google si pak napíšete sami. Pokladna ani děkovací stránka se tak ve výsledcích hledání neobjeví omylem. Stránky přenesené ze systeme.io si nechají nastavení, které měly tam, kromě upsellů, downsellů a děkovacích stránek. Ty zůstávají skryté.
 
 ## Co zatím chybí
 
@@ -47,6 +48,7 @@ Vyhledávače stránku neuvidí, dokud jim ji neotevřete. Titulek a popisek pro
 - **Knihovna šablon.** Každý krok se otevře s jednou výchozí stránkou a tu si předěláte podle sebe.
 - **Blok pro vlastní kód.** Zdrojový kód je otevřený, takže vývojář může do editoru přidat další blok.
 - **Samostatná doména pro každý trychtýř.** Celý web běží na jedné adrese a trychtýřů na něm může být, kolik chcete.
+- **Volba úvodní stránky.** Vaše doména zatím otevírá členskou sekci nebo její prodejní stránku.
 
 ## Časté dotazy
 

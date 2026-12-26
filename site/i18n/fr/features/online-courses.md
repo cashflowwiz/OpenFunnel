@@ -1,5 +1,5 @@
 ---
-source: 1a67f6a72a
+source: 055110a302
 slug: formations-en-ligne
 title: Plateforme de formation en ligne open source | OpenFunnel
 h1: Une plateforme de formation en ligne, hébergée chez vous.
@@ -48,6 +48,7 @@ Publiez une leçon et choisissez de prévenir ses élèves, dans l'espace membre
 - **Des leçons qui s'ouvrent au fil du temps**, par exemple une semaine après l'autre.
 - **Héberger vos vidéos.** Vous les gardez sur YouTube, Vimeo ou ailleurs, et vous collez le lien.
 - **Une application mobile.** L'espace membre marche dans le navigateur du téléphone.
+- **Des écrans dans d'autres langues.** Ce que vos clients voient autour de vos textes est en anglais pour l'instant.
 
 ## Questions
 

@@ -1,5 +1,5 @@
 ---
-source: 6e31d46c19
+source: 12e3b165db
 title: Kajabiの代替ツール、無料のオープンソース | OpenFunnel
 h1: OpenFunnelとKajabiの比較
 description: OpenFunnelとKajabiを並べて比較。コンタクト数ごとの料金、売上にかかる手数料、それぞれの得意なこと、講座の移し方をまとめました。
@@ -42,6 +42,7 @@ Kajabiは、講座、コーチング、メール、ページ、コミュニテ�
 | A/Bテスト | 未対応 | ページとメール |
 | PayPalと売上税 | 未対応 | あり |
 | カゴ落ちした人へのメール | 未対応 | あり |
+| 英語以外の画面表示 | 未対応 | 16言語 |
 
 ## Kajabiの料金
 
@@ -70,9 +71,12 @@ Kajabiは、売上から手数料を取りません。独自の決済サービ�
 - **スマホアプリ**。Kajabiには全プランに受講生用のアプリがあり、自分のブランドのアプリも有料で用意しています。
 - **コーチング**。お客様がカレンダーからセッションを予約できます。
 - **ライブ動画ルーム**。コミュニティの中で開け、録画も残ります。
+- **小テスト、修了証、レッスンの段階公開**
 - **A/Bテスト**。ページとメールで試せます。
 - **PayPalと売上税**。税額は決済ページで計算されます。
 - **ポッドキャスト、メルマガ、ブログ**
+- **トップページの選択**。OpenFunnelでは今のところ、自分のドメインを開くと会員サイトか、その販売ページが表示されます。
+- **英語以外の画面表示**。OpenFunnelでは今のところ、お客様が見る画面のうち、自分で書いた文章以外は英語です。ログインページ、決済ページ、購入明細、会員サイトがそうです。
 - **運用を任せられること**。OpenFunnelでは、サイトは自分のもの。サーバー代を払うのも、更新のボタンを押すのも自分です。
 
 ## Kajabiから乗り換える手順
@@ -103,4 +107,4 @@ Kajabiに支払っている間だけです。OpenFunnelは動画を保管しな�
 
 ## 出典
 
-Kajabiの公式ページを、2026年12月19日に確認しました。[プラン、上限、手数料](https://help.kajabi.com/en/articles/18440112-kajabi-plans-and-pricing)、[追加オプション](https://help.kajabi.com/en/articles/18440115-kajabi-paid-extras)、[コンタクトの上限](https://help.kajabi.com/en/articles/17175292-understand-contact-usage-limits)、[プランごとの自動化](https://help.kajabi.com/en/articles/17175196-compare-automations-on-each-kajabi-plan)、[コンタクトの書き出し](https://help.kajabi.com/en/articles/17175324-export-contacts)、[解約](https://help.kajabi.com/en/articles/17174343-cancel-a-kajabi-subscription)。Kajabiは権利者の商標です。OpenFunnelとは関係ありません。
+Kajabiの公式ページを、2026年12月19日と24日に確認しました。[プラン、上限、手数料](https://help.kajabi.com/en/articles/18440112-kajabi-plans-and-pricing)、[対応言語](https://help.kajabi.com/en/articles/17174356-change-a-site-language)、[トップページ](https://help.kajabi.com/en/articles/17174794-customize-standard-website-pages)、[小テスト](https://help.kajabi.com/en/articles/17175391-view-and-grade-assessment-results)、[修了証](https://help.kajabi.com/en/articles/17174484-course-completion-certificates)、[レッスンの段階公開](https://help.kajabi.com/en/articles/17174546-schedule-and-drip-content-in-courses)、[追加オプション](https://help.kajabi.com/en/articles/18440115-kajabi-paid-extras)、[コンタクトの上限](https://help.kajabi.com/en/articles/17175292-understand-contact-usage-limits)、[プランごとの自動化](https://help.kajabi.com/en/articles/17175196-compare-automations-on-each-kajabi-plan)、[コンタクトの書き出し](https://help.kajabi.com/en/articles/17175324-export-contacts)、[解約](https://help.kajabi.com/en/articles/17174343-cancel-a-kajabi-subscription)。Kajabiは権利者の商標です。OpenFunnelとは関係ありません。

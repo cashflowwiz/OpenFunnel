@@ -13,7 +13,10 @@ export type Obj = Record<string, unknown>;
 export const estObj = (v: unknown): v is Obj => Boolean(v) && typeof v === 'object' && !Array.isArray(v);
 export const objets = (v: unknown): Obj[] => (Array.isArray(v) ? v.filter(estObj) : []);
 export const texte = (v: unknown): string | null => (typeof v === 'string' && v.trim() ? v.trim() : null);
-export const entier = (v: unknown): number | null => (typeof v === 'number' && Number.isSafeInteger(v) ? v : null);
+/** Un nombre entier, même écrit entre guillemets. */
+export const entier = (v: unknown): number | null => { const n = typeof v === 'string' && /^-?\d{1,15}$/.test(v) ? Number(v) : v; return typeof n === 'number' && Number.isSafeInteger(n) ? n : null; };
+/** Oui ou non ; null : la réponse ne le dit pas. Un « non » ne se suppose jamais. */
+export const ouiNon = (v: unknown): boolean | null => (v === true || v === 1 || v === '1' || v === 'true' ? true : v === false || v === 0 || v === '0' || v === 'false' ? false : null);
 /** L'identifiant d'un élément : un nombre chez systeme.io, gardé en texte ici. */
 export const ident = (v: unknown): string | null => (entier(v) !== null ? String(v) : typeof v === 'string' && /^[A-Za-z0-9_-]{1,64}$/.test(v) ? v : null);
 
@@ -62,11 +65,17 @@ export interface Lot { elements: Obj[]; /** L'identifiant après lequel reprendr
 /** Une page d'une liste. Une liste sans pages (les champs d'un contact) revient entière. */
 export async function lireLot(cle: string, chemin: string, apres: string | null = null, params: Record<string, string | number> = {}): Promise<Lot> {
   const o = await lire(cle, chemin, { ...params, limit: PAR_PAGE, order: 'asc', ...(apres ? { startingAfter: apres } : {}) });
-  if (!estObj(o) && !Array.isArray(o)) throw new ErreurSysteme(0, chemin);
-  const elements = objets(Array.isArray(o) ? o : o.items);
+  const elements = laListe(o, chemin);
   const dernier = elements.length ? ident(elements[elements.length - 1].id) : null;
-  // Une suite annoncée sans avancer tournerait sans fin.
-  return { elements, suite: estObj(o) && o.hasMore === true && dernier && dernier !== apres ? dernier : null };
+  // La réponse dit s'il y a une suite ; si elle ne le dit pas, une page pleine en annonce une. Sans avancer, on tournerait sans fin.
+  const encore = estObj(o) ? ouiNon(o.hasMore) ?? elements.length >= PAR_PAGE : false;
+  return { elements, suite: encore && dernier && dernier !== apres ? dernier : null };
+}
+/** Une réponse sans liste n'est pas une liste vide : elle est illisible. */
+export function laListe(o: unknown, chemin: string): Obj[] {
+  const l = estObj(o) ? o.items : o;
+  if (!Array.isArray(l)) throw new ErreurSysteme(0, chemin);
+  return objets(l);
 }
 
 /** Une liste courte, en entier. */
@@ -79,6 +88,20 @@ export async function lireTout(cle: string, chemin: string, params: Record<strin
     apres = l.suite;
   }
   return tout;
+}
+
+/** Une liste que l'API donne d'un seul tenant : elle n'a ni taille ni ordre à demander. Si elle annonce quand même une suite,
+ *  on la demande comme les autres, jusqu'à ce qu'elle n'apporte plus rien. */
+export async function lireEntier(cle: string, chemin: string): Promise<Obj[]> {
+  const tout = new Map<string, Obj>();
+  for (let apres: string | null = null, n = 0; n < 100; n++) {
+    const o = await lire(cle, chemin, apres ? { startingAfter: apres } : {}), avant = tout.size;
+    let dernier: string | null = null;
+    for (const e of laListe(o, chemin)) { const id = ident(e.id) ?? texte(e.slug); if (id) dernier = id; tout.set(id ?? `?${tout.size}`, e); }
+    if (tout.size === avant || !dernier || !estObj(o) || ouiNon(o.hasMore) !== true) break;
+    apres = dernier;
+  }
+  return [...tout.values()];
 }
 
 /** La clé collée ouvre-t-elle un compte ? */

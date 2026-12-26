@@ -1,5 +1,5 @@
 ---
-source: 9090a3e755
+source: 109ec3b852
 title: Skool का मुफ़्त ओपन सोर्स विकल्प | OpenFunnel
 h1: OpenFunnel vs Skool
 description: OpenFunnel और Skool आमने-सामने: 10% और 2.9% की फ़ीस, मेंबर्स को कौन लाता है, हर कम्युनिटी क्या कर सकती है, और अपनी कम्युनिटी कैसे शिफ़्ट करें।
@@ -41,6 +41,7 @@ Skool में कम्युनिटी, कोर्स और कैले
 | पब्लिक डायरेक्टरी | नहीं | हाँ, वहाँ से आए मेंबर्स के पेमेंट का 30% लेकर |
 | मोबाइल ऐप | अभी नहीं, ब्राउज़र में चलता है | हाँ |
 | VAT | अभी नहीं | आपकी कीमत पर जोड़ता है, वसूलता है और भर देता है |
+| दूसरी भाषाओं में स्क्रीन | अभी नहीं | 11 भाषाएँ |
 
 ## Skool का खर्च कितना है
 
@@ -74,6 +75,7 @@ OpenFunnel वाले कॉलम में [ExtraOrbital](https://extraorbit
 - **मोबाइल ऐप**, और उसके नोटिफ़िकेशन।
 - **VAT, जिसकी चिंता आपको नहीं करनी पड़ती।** Skool उसे जोड़ता है, वसूलता है और भर देता है।
 - **वीडियो होस्टिंग**, जो दोनों प्लान में शामिल है।
+- **दूसरी भाषाओं में स्क्रीन।** OpenFunnel में आपके लिखे टेक्स्ट को छोड़कर आपके ग्राहकों को जो कुछ दिखता है, वह फ़िलहाल अंग्रेज़ी में है: लॉग इन पेज, चेकआउट, रसीद और मेंबर्स एरिया।
 - **यह आराम कि कुछ भी संभालना नहीं पड़ता।** आपकी साइट Skool खुद चलाता है। OpenFunnel की साइट [करीब एक मिनट में ऑनलाइन](/launch) हो जाती है, फिर वह आपकी अपनी है: होस्टिंग का पैसा आप देते हैं, और अपडेट का बटन भी आप ही दबाते हैं।
 
 ## Skool से कैसे शिफ़्ट करें
@@ -105,4 +107,4 @@ OpenFunnel वाले कॉलम में [ExtraOrbital](https://extraorbit
 
 ## स्रोत
 
-Skool के अपने पेज, जो 19 दिसंबर 2026 को देखे गए: [प्राइसिंग](https://www.skool.com/pricing), [फ़ीस और पेआउट](https://help.skool.com/article/86-subscriptions-faq), [ट्रैफ़िक के सोर्स और 30% हिस्सा](https://help.skool.com/article/226-traffic-sources), [पैसे लेने के तरीके](https://help.skool.com/article/215-how-to-setup-pricing-for-the-group), [कोर्स कॉपी करना](https://help.skool.com/article/199-how-to-duplicate-a-course-to-another-group) और [पेमेंट की शर्तें](https://help.skool.com/article/227-payment-terms-and-policy)। Skool अपने मालिक का ट्रेडमार्क है, और OpenFunnel का उससे कोई संबंध नहीं है।
+Skool के अपने पेज, जो 19 और 24 दिसंबर 2026 को देखे गए: [प्राइसिंग](https://www.skool.com/pricing), [भाषाएँ](https://help.skool.com/article/241-supported-languages-on-skool), [फ़ीस और पेआउट](https://help.skool.com/article/86-subscriptions-faq), [ट्रैफ़िक के सोर्स और 30% हिस्सा](https://help.skool.com/article/226-traffic-sources), [पैसे लेने के तरीके](https://help.skool.com/article/215-how-to-setup-pricing-for-the-group), [कोर्स कॉपी करना](https://help.skool.com/article/199-how-to-duplicate-a-course-to-another-group) और [पेमेंट की शर्तें](https://help.skool.com/article/227-payment-terms-and-policy)। Skool अपने मालिक का ट्रेडमार्क है, और OpenFunnel का उससे कोई संबंध नहीं है।

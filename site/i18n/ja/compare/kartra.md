@@ -1,5 +1,5 @@
 ---
-source: 8b351d2553
+source: 9c85bddbc7
 title: Kartraの代替ツール、無料のオープンソース | OpenFunnel
 h1: OpenFunnelとKartraの比較
 description: OpenFunnelとKartraを並べて比較。コンタクトの上限を超えたときの料金、月額229ドルから使える機能、それぞれの得意なこと、乗り換えの手順をまとめました。
@@ -43,6 +43,7 @@ KartraとOpenFunnelは、機能だけを見るとよく似ています。ペー�
 | PayPalとほかの決済サービス | 未対応 | あり |
 | ヘルプデスク、アンケート、クイズ | 未対応 | 月額229ドルから |
 | 売上税 | 未対応 | 税率は自分で入力 |
+| 英語以外の画面表示 | 未対応 | 24言語 |
 
 ## Kartraの料金
 
@@ -72,8 +73,12 @@ Kartraの料金は、年払いにすると月52ドル、99ドル、189ドル、4
 - **A/Bテスト**。ページは4つのバージョンまで、メールでも試せます。
 - **予約カレンダー**。月額119ドルから使えます。
 - **PayPal、Square、Braintree、Authorize.net**
+- **送料の設定と、1回の注文での数量指定**。商品を郵送する場合に関わります。
 - **ヘルプデスク、アンケート、クイズ**
+- **修了証、レッスンの段階公開**
 - **数百種類のテンプレート**と、すぐに読み込めるキャンペーン。
+- **トップページの選択**。OpenFunnelでは今のところ、自分のドメインを開くと会員サイトか、その販売ページが表示されます。
+- **英語以外の画面表示**。OpenFunnelでは今のところ、お客様が見る画面のうち、自分で書いた文章以外は英語です。ログインページ、決済ページ、購入明細、会員サイトがそうです。
 - **サーバーの提供**。動画の保管も含まれます。
 
 ## Kartraから乗り換える手順
@@ -106,4 +111,4 @@ Kartraの料金は、年払いにすると月52ドル、99ドル、189ドル、4
 
 ## 出典
 
-Kartraの公式ページを、2026年12月19日に確認しました。[プランと料金](https://kartra.com/plans-and-pricing/)、[5%の手数料](https://support.kartra.com/en/articles/15368884-understand-essentials-transaction-fees)、[基本と高度な自動化](https://support.kartra.com/en/articles/15368689-basic-vs-advanced-automation)、[オーダーバンプ](https://support.kartra.com/en/articles/15368574-bump-offers-explained)、[コンタクトの書き出し](https://support.kartra.com/en/articles/15368627-exporting-contacts)、[解約と一時停止](https://support.kartra.com/en/articles/15368877-freeze-or-cancel-your-account)、[利用規約](https://kartra.com/terms-conditions/)。Kartraは権利者の商標です。OpenFunnelとは関係ありません。
+Kartraの公式ページを、2026年12月19日と24日に確認しました。[プランと料金](https://kartra.com/plans-and-pricing/)、[対応言語](https://support.kartra.com/en/articles/15368867-set-your-account-language)、[修了証](https://support.kartra.com/en/articles/15368808-reward-users-with-completion-certificates)、[レッスンの段階公開](https://support.kartra.com/en/articles/15368741-guide-progress-and-pacing-in-your-membership)、[送料](https://support.kartra.com/en/articles/15368549-overview-product-settings)、[トップページ](https://support.kartra.com/en/articles/15368910-set-up-domain-index-and-404-error-pages)、[5%の手数料](https://support.kartra.com/en/articles/15368884-understand-essentials-transaction-fees)、[基本と高度な自動化](https://support.kartra.com/en/articles/15368689-basic-vs-advanced-automation)、[オーダーバンプ](https://support.kartra.com/en/articles/15368574-bump-offers-explained)、[コンタクトの書き出し](https://support.kartra.com/en/articles/15368627-exporting-contacts)、[解約と一時停止](https://support.kartra.com/en/articles/15368877-freeze-or-cancel-your-account)、[利用規約](https://kartra.com/terms-conditions/)。Kartraは権利者の商標です。OpenFunnelとは関係ありません。

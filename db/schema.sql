@@ -368,7 +368,8 @@ create table if not exists sondage_votes (
 );
 
 -- Les images envoyées depuis l'admin (couverture d'une formation, fond d'un encart) : réduites en WebP dans le
--- navigateur, gardées en base, servies par /api/image/<id> aux membres connectés.
+-- navigateur, gardées en base, servies par /api/image/<id> aux membres connectés, et à tous quand la page de vente ou une
+-- offre les montre.
 create table if not exists images (
   id uuid primary key default gen_random_uuid(),
   contenu bytea not null,
@@ -447,3 +448,13 @@ create index if not exists messages_prives_fil on messages_prives(conversation_i
 -- chaque pouce. Les pouces donnés avant cet ajout prennent la date de la mise à jour.
 alter table communaute_votes add column if not exists created_at timestamptz not null default now();
 alter table comment_votes add column if not exists created_at timestamptz not null default now();
+
+-- Jusqu'au 25/12/2026, tout montant de Stripe se divisait par cent : cent fois trop petit en yens ou en francs CFA, dix fois trop grand
+-- en dinars (src/lib/paiements/stripe.ts). Ce qui a été reçu avant se corrige une seule fois.
+update payments p set amount_excl_tax = p.amount_excl_tax * m.fois, amount_incl_tax = p.amount_incl_tax * m.fois, refunded_amount_excl_tax = p.refunded_amount_excl_tax * m.fois
+  from orders o, (values ('{BIF,CLP,DJF,GNF,JPY,KMF,KRW,MGA,PYG,RWF,VND,VUV,XAF,XOF,XPF}'::text[], 100.0), ('{BHD,JOD,KWD,OMR,TND}', 0.1)) m(monnaies, fois)
+ where o.uuid = p.order_uuid and o.provider = 'stripe' and p.currency = any(m.monnaies) and not exists (select 1 from meta where cle = 'montants_stripe');
+update orders o set amount_excl_tax = o.amount_excl_tax * m.fois
+  from (values ('{BIF,CLP,DJF,GNF,JPY,KMF,KRW,MGA,PYG,RWF,VND,VUV,XAF,XOF,XPF}'::text[], 100.0), ('{BHD,JOD,KWD,OMR,TND}', 0.1)) m(monnaies, fois)
+ where o.provider = 'stripe' and o.currency = any(m.monnaies) and not exists (select 1 from meta where cle = 'montants_stripe');
+insert into meta (cle, valeur) values ('montants_stripe', '1') on conflict (cle) do nothing;

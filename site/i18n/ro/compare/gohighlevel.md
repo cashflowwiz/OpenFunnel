@@ -1,5 +1,5 @@
 ---
-source: 13cdd65ec0
+source: ff194dfa87
 title: Alternativă la GoHighLevel, gratuită și open source | OpenFunnel
 h1: OpenFunnel vs GoHighLevel
 description: OpenFunnel și GoHighLevel, față în față: o afacere sau mai mulți clienți, costul real cu tot cu emailuri și SMS-uri, unde câștigă fiecare și cum te muți.
@@ -43,6 +43,7 @@ GoHighLevel, numit acum HighLevel, este făcut pentru agenții care se ocupă de
 | Teste A/B și webinare | Încă nu | Da |
 | PayPal și taxa pe vânzări | Încă nu | Da |
 | Aplicație mobilă | Încă nu, merge în browser | Da |
+| Ecrane în alte limbi | Încă nu | 12 limbi, 11 în checkout |
 
 ## Cât costă GoHighLevel
 
@@ -73,7 +74,11 @@ La OpenFunnel am luat în calcul 20 $ pentru un cont [ExtraOrbital](https://extr
 - **Calendarele și pipeline-urile** în care oportunitățile trec dintr-o etapă în alta.
 - **Agenții AI** care răspund pe chat și la telefon.
 - **Webinarele și testele A/B.**
+- **Quizurile, certificatele și lecțiile deblocate treptat.**
 - **PayPal, alți procesatori și taxele** calculate în checkout.
+- **Costurile de livrare și mai multe bucăți într-o comandă**, dacă trimiți ceva prin curier.
+- **Alegerea paginii principale.** În OpenFunnel, domeniul tău deschide deocamdată zona de membri sau pagina ei de vânzare.
+- **Ecranele în alte limbi.** În OpenFunnel, ce văd clienții în jurul textelor tale este deocamdată în engleză: pagina de conectare, checkoutul, confirmările de plată și zona de membri.
 - **Suportul prin chat și telefon**, inclus din primul plan.
 
 ## Cum te muți de pe GoHighLevel
@@ -105,4 +110,4 @@ Da, cu câte o instalare pentru fiecare client. Instalezi oricâte și ceri cât
 
 ## Surse
 
-Paginile HighLevel, consultate pe 19 decembrie 2026: [prețuri](https://www.gohighlevel.com/pricing), [prețul emailurilor](https://help.gohighlevel.com/support/solutions/articles/48001220605-what-is-lc-email-), [prețul SMS-urilor și al apelurilor](https://help.gohighlevel.com/support/solutions/articles/48001223556), [exportul contactelor](https://help.gohighlevel.com/support/solutions/articles/48001238482-contacts-export-as-csv-upgrade), [exportul site-urilor](https://help.gohighlevel.com/support/solutions/articles/155000007342-can-highlevel-websites-be-exported-) și [datele după anulare](https://help.gohighlevel.com/support/solutions/articles/155000004281-what-happen-s-to-your-data-when-you-cancel-your-highlevel-subscription-). HighLevel și GoHighLevel sunt mărci ale proprietarului lor, iar OpenFunnel nu are nicio legătură cu acesta.
+Paginile HighLevel, consultate pe 19 și 24 decembrie 2026: [prețuri](https://www.gohighlevel.com/pricing), [limbi](https://help.gohighlevel.com/support/solutions/articles/155000004907-internationalization-for-client-portal-child-apps), [limbile din checkout](https://help.gohighlevel.com/support/solutions/articles/48000982605-business-profile-settings), [pagina principală](https://help.gohighlevel.com/support/solutions/articles/48001153720-how-to-set-up-root-domain-subdomain-for-funnels-websites), [quizuri](https://help.gohighlevel.com/support/solutions/articles/48001224429-how-to-create-assessments-quizzes-for-membership-courses), [certificate](https://help.gohighlevel.com/support/solutions/articles/155000001236-issue-certificates-on-course-completion), [lecții deblocate treptat](https://help.gohighlevel.com/support/solutions/articles/155000006758-course-preview-and-drip-scheduling-improvements), [mai multe bucăți într-o comandă](https://help.gohighlevel.com/support/solutions/articles/155000009109-how-to-set-up-and-customize-the-new-order-form-in-highlevel), [costuri de livrare](https://help.gohighlevel.com/support/solutions/articles/155000002428-how-to-configure-shipping-delivery-rates-in-ecommerce-stores), [prețul emailurilor](https://help.gohighlevel.com/support/solutions/articles/48001220605-what-is-lc-email-), [prețul SMS-urilor și al apelurilor](https://help.gohighlevel.com/support/solutions/articles/48001223556), [exportul contactelor](https://help.gohighlevel.com/support/solutions/articles/48001238482-contacts-export-as-csv-upgrade), [exportul site-urilor](https://help.gohighlevel.com/support/solutions/articles/155000007342-can-highlevel-websites-be-exported-) și [datele după anulare](https://help.gohighlevel.com/support/solutions/articles/155000004281-what-happen-s-to-your-data-when-you-cancel-your-highlevel-subscription-). HighLevel și GoHighLevel sunt mărci ale proprietarului lor, iar OpenFunnel nu are nicio legătură cu acesta.

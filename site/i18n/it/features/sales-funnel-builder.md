@@ -1,5 +1,5 @@
 ---
-source: 39c3aec462
+source: 13fc0732c4
 slug: funnel-di-vendita
 title: Creare un funnel di vendita gratis, open source | OpenFunnel
 h1: Funnel di vendita gratis, codice compreso.
@@ -47,6 +47,7 @@ Gli incassi sono i soldi che hai ricevuto davvero con gli ordini del funnel, tol
 - **Webinar evergreen**, con sessioni che si ripetono a orari fissi.
 - **Un promemoria a chi lascia il checkout** senza pagare.
 - **Altri funnel già pronti**, oltre ai tre qui sopra.
+- **Scegliere la tua home page.** Per ora il tuo dominio apre l'area membri o la sua pagina di vendita.
 
 ## Domande frequenti
 

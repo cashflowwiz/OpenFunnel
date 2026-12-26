@@ -3,6 +3,7 @@ import { revalidatePath } from 'next/cache';
 import { q, one } from '@/lib/db';
 import { exigerAdmin } from '@/lib/auth';
 import { normaliserEmail } from '@/lib/securite';
+import { enCentimes } from '@/lib/studio/argent';
 import { enregistrerContact } from '@/lib/studio/contacts';
 import { creerAffilie, prevenirValide, type Affilie } from '@/lib/studio/affiliation/affilies';
 import { ecrireProgramme } from '@/lib/studio/affiliation/programme';
@@ -17,8 +18,9 @@ const entier = (f: FormData, k: string, min: number, max: number) => { const n =
 export async function enregistrerProgramme(_: Etat, f: FormData): Promise<Etat> {
   await exigerAdmin();
   const type = txt(f, 'type', 10) === 'fixed' ? 'fixed' : 'percent';
-  const value = Number(txt(f, 'value', 12).replace(',', '.'));
-  if (!Number.isFinite(value) || value < 0 || (type === 'percent' && value > 100)) return { erreur: type === 'percent' ? 'The commission is a percentage between 0 and 100.' : 'The commission is not valid.' };
+  // « 1,000 » n'est pas une commission de 1 : un montant qu'on lirait de deux façons est refusé.
+  const cents = enCentimes(txt(f, 'value', 12)), value = (cents ?? 0) / 100;
+  if (cents === null || (type === 'percent' && value > 100)) return { erreur: type === 'percent' ? 'The commission is a percentage between 0 and 100.' : 'The commission is not valid.' };
   const jours_cookie = entier(f, 'jours_cookie', 1, 365), jours_attente = entier(f, 'jours_attente', 0, 365);
   if (jours_cookie === null) return { erreur: 'A link is remembered between 1 and 365 days.' };
   if (jours_attente === null) return { erreur: 'The waiting time is between 0 and 365 days.' };

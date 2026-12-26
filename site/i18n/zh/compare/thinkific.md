@@ -1,5 +1,5 @@
 ---
-source: f45f5e73c5
+source: 0959cc61ec
 title: Thinkific 替代品：免费、开源 | OpenFunnel
 h1: OpenFunnel 与 Thinkific 对比
 description: OpenFunnel 与 Thinkific 逐项对比：每月 109 美元起的套餐、用自己的 Stripe 账户要加收多少、各自的强项，以及怎么搬家。
@@ -46,6 +46,7 @@ Thinkific 是为教学做的：课程、直播课、认证，还有整个团队�
 | 销售税 | 暂无 | 美国和加拿大的，替你缴 |
 | PayPal | 暂无 | 有 |
 | 视频托管 | 没有，粘贴链接就行 | 每月 200 GB 到 1,000 GB 流量 |
+| 其他语言的界面 | 暂无 | 有，[支持的语言很多](https://support.thinkific.com/hc/en-us/articles/360030725073-Change-Site-Language) |
 
 ## Thinkific 要花多少钱
 
@@ -72,10 +73,13 @@ OpenFunnel 这一列是运行它的成本：[ExtraOrbital](https://extraorbital.
 ## 换过来会失去什么
 
 - **测验和认证**，认证可以由学员购买、保留和续期。
+- **课时按时间解锁**，比如每周放出一节。
 - **团队订单**，由企业购买名额并自己管理。
 - **直播课**，通过 Zoom 进行，带出勤记录。
 - **手机 App**。
 - **销售税**，美国和加拿大的代收代缴，欧洲的增值税（VAT）自动算好。
+- **自选首页**。在 OpenFunnel 里，目前打开你的域名，看到的是会员区或它的销售页。
+- **其他语言的界面**。在 OpenFunnel 里，除了你自己写的内容，客户看到的目前都是英文：登录页、结账页、收据和会员区。
 - **视频托管**，以及替你打理一切的团队。
 
 ## 怎么从 Thinkific 搬过来
@@ -108,4 +112,4 @@ OpenFunnel 就是一个，适合面向大众卖课的人。如果你做的是员
 
 ## 资料来源
 
-Thinkific 自己的页面，查阅于 2026 年 12 月 19 日：[套餐指南](https://www.thinkific.com/blog/which-thinkific-plan-for-you/)（含价格和限制）、[常见问题](https://www.thinkific.com/faq/)、[Thinkific Payments](https://www.thinkific.com/features/thinkific-payments/)、[自有品牌 App](https://www.thinkific.com/features/branded-mobile/)、[付费认证](https://www.thinkific.com/updates/november-2026-product-updates/)、[条款](https://www.thinkific.com/terms-of-service/)。Thinkific 是其所有者的商标，OpenFunnel 与它没有关联。
+Thinkific 自己的页面，查阅于 2026 年 12 月 19 日和 24 日：[套餐指南](https://www.thinkific.com/blog/which-thinkific-plan-for-you/)（含价格和限制）、[常见问题](https://www.thinkific.com/faq/)、[按时间解锁的课时](https://support.thinkific.com/hc/en-us/articles/360030741033-Drip-Schedule)、[首页](https://support.thinkific.com/hc/en-us/articles/360030361394-How-to-Redirect-Your-Home-Page)、[Thinkific Payments](https://www.thinkific.com/features/thinkific-payments/)、[自有品牌 App](https://www.thinkific.com/features/branded-mobile/)、[付费认证](https://www.thinkific.com/updates/november-2026-product-updates/)、[条款](https://www.thinkific.com/terms-of-service/)。Thinkific 是其所有者的商标，OpenFunnel 与它没有关联。

@@ -1,5 +1,5 @@
 ---
-source: f45f5e73c5
+source: 0959cc61ec
 title: Phần mềm thay thế Thinkific miễn phí, mã nguồn mở | OpenFunnel
 h1: So sánh OpenFunnel và Thinkific
 description: OpenFunnel và Thinkific đặt cạnh nhau: các gói từ 109 USD mỗi tháng, phí khi dùng tài khoản Stripe của bạn, mỗi bên mạnh ở đâu, và cách chuyển sang.
@@ -46,6 +46,7 @@ Thinkific được làm ra để giảng dạy: khóa học, buổi học live, 
 | Thuế bán hàng | Chưa có | Nộp thay bạn tại Mỹ và Canada |
 | PayPal | Chưa có | Có |
 | Lưu trữ video | Không, bạn dán link | Băng thông 200 GB đến 1.000 GB mỗi tháng |
+| Giao diện bằng ngôn ngữ khác | Chưa có | Có, [danh sách dài](https://support.thinkific.com/hc/en-us/articles/360030725073-Change-Site-Language) |
 
 ## Thinkific giá bao nhiêu
 
@@ -72,10 +73,13 @@ Thinkific không lấy gì trên các đơn hàng đi qua dịch vụ thanh toá
 ## Bạn mất gì
 
 - **Bài trắc nghiệm, và chứng chỉ** mà học viên mua, giữ và gia hạn.
+- **Bài học mở dần theo thời gian**, chẳng hạn mỗi tuần một bài.
 - **Đơn hàng theo nhóm**, khi một công ty mua nhiều suất học rồi tự quản lý.
 - **Buổi học live** qua Zoom, có điểm danh.
 - **Ứng dụng di động.**
 - **Thuế bán hàng** được thu và nộp thay bạn tại Mỹ và Canada, còn VAT được tính sẵn ở châu Âu.
+- **Tự chọn trang chủ.** Trong OpenFunnel, tên miền của bạn hiện mở khu vực thành viên hoặc trang bán hàng của khu vực đó.
+- **Giao diện bằng ngôn ngữ khác.** Trong OpenFunnel, những gì khách hàng thấy xung quanh nội dung của bạn hiện chỉ có tiếng Anh: trang đăng nhập, trang thanh toán, biên nhận và khu vực thành viên.
 - **Lưu trữ video** và một đội ngũ vận hành tất cả.
 
 ## Cách chuyển từ Thinkific sang
@@ -108,4 +112,4 @@ Không. Với Thinkific Payments, tiền bán hàng thường về ngân hàng c
 
 ## Nguồn tham khảo
 
-Trang của chính Thinkific, truy cập ngày 19/12/2026: [hướng dẫn chọn gói](https://www.thinkific.com/blog/which-thinkific-plan-for-you/), có giá và giới hạn, [phần hỏi đáp](https://www.thinkific.com/faq/), [Thinkific Payments](https://www.thinkific.com/features/thinkific-payments/), [ứng dụng mang thương hiệu riêng](https://www.thinkific.com/features/branded-mobile/), [chứng chỉ có thu phí](https://www.thinkific.com/updates/november-2026-product-updates/) và [điều khoản](https://www.thinkific.com/terms-of-service/). Thinkific là nhãn hiệu của chủ sở hữu tương ứng, và OpenFunnel không liên quan gì đến họ.
+Trang của chính Thinkific, truy cập ngày 19 và 24/12/2026: [hướng dẫn chọn gói](https://www.thinkific.com/blog/which-thinkific-plan-for-you/), có giá và giới hạn, [phần hỏi đáp](https://www.thinkific.com/faq/), [bài học mở dần theo thời gian](https://support.thinkific.com/hc/en-us/articles/360030741033-Drip-Schedule), [trang chủ](https://support.thinkific.com/hc/en-us/articles/360030361394-How-to-Redirect-Your-Home-Page), [Thinkific Payments](https://www.thinkific.com/features/thinkific-payments/), [ứng dụng mang thương hiệu riêng](https://www.thinkific.com/features/branded-mobile/), [chứng chỉ có thu phí](https://www.thinkific.com/updates/november-2026-product-updates/) và [điều khoản](https://www.thinkific.com/terms-of-service/). Thinkific là nhãn hiệu của chủ sở hữu tương ứng, và OpenFunnel không liên quan gì đến họ.

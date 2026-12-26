@@ -17,7 +17,7 @@ export interface DemandePaiement {
   devise: string;
   total_cents: number;
   lignes: LigneAPayer[];
-  /** La carte doit resservir : offres en un clic, abonnements. */
+  /** La carte doit resservir : offres en un clic, abonnements. `mention` le dit alors à l'acheteur. */
   garderCarte: boolean;
   /** Ce qui suit le paiement (renouvellements), montré aussi sur la page du prestataire. */
   mention: string;
@@ -45,6 +45,8 @@ export interface DemandeDebit {
   email: string;
   retour: string;
   expire: Date;
+  /** Une autre carte, donnée pour cette offre, doit resservir. `mention` le dit alors à l'acheteur. */
+  garderCarte: boolean;
   mention: string;
 }
 

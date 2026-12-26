@@ -1,5 +1,5 @@
 ---
-source: 422880f881
+source: 6b6ae720a4
 slug: pagos-stripe-whop
 title: Vende con tu propia cuenta de Stripe o Whop | OpenFunnel
 h1: Tu propia cuenta de Stripe o Whop, y sin comisión añadida.
@@ -29,7 +29,7 @@ Comisiones consultadas en las páginas de precios de [Stripe](https://stripe.com
 ## De qué se encarga por ti
 
 - **Reembolsos.** Devuelve todo o parte de un pedido desde OpenFunnel, o desde Stripe o Whop. En los dos casos se actualizan el pedido, el acceso y la [comisión de afiliado](/features/affiliate-program).
-- **Disputas.** El acceso se cierra cuando se abre una disputa. Vuelve si la ganas, y la venta cuenta como reembolsada si la pierdes.
+- **Disputas.** El acceso se cierra cuando se abre una disputa. Vuelve si la ganas. Si la pierdes, el pago cuenta como reembolsado y la suscripción se cancela. Mientras el banco decide, los siguientes pagos se siguen cobrando, a menos que canceles la suscripción.
 - **Pagos rechazados.** El cliente recibe un enlace para cambiar de tarjeta, y el cobro se vuelve a intentar.
 - **Avisos que llegan tarde.** Stripe y Whop a veces envían el mismo aviso dos veces o en desorden. Nada se cuenta ni se abre dos veces.
 
@@ -54,7 +54,7 @@ No, y no hay una versión de pago que lo haga. Algunas plataformas sí la cobran
 
 ### ¿Puedo pasar de una a otra?
 
-Sí, en *Offers*. Los pedidos nuevos van a la cuenta que elijas, y un pedido ya pagado se queda en la que lo cobró, así que los reembolsos y las renovaciones siguen funcionando.
+Sí, en *Sales*, luego *Payments*. Los pedidos nuevos van a la cuenta que elijas, y un pedido ya pagado se queda en la que lo cobró, así que los reembolsos y las renovaciones siguen funcionando.
 
 ### ¿Se pueden usar otras pasarelas de pago?
 

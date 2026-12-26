@@ -1,5 +1,5 @@
 ---
-source: 50cf88ff6f
+source: f6af7200be
 slug: halaman-checkout-order-bump
 title: Halaman checkout dengan order bump, open source | OpenFunnel
 h1: Halaman checkout dengan order bump.
@@ -44,7 +44,9 @@ Pembeli melihat [upsell sekali klik](/features/one-click-upsells) kalau Anda mem
 - **PayPal.**
 - **Pajak penjualan dan PPN (VAT)**, atau invoice atas nama perusahaan Anda.
 - **Kotak persetujuan syarat dan ketentuan** sebelum membayar.
+- **Ongkos kirim, dan beberapa unit dalam satu pesanan.** Checkout menanyakan alamatnya, dan ongkos kirim harus sudah masuk ke harga Anda.
 - **Pengingat** untuk orang yang sudah mengetik email lalu pergi.
+- **Tampilan dalam bahasa lain.** Tulisan bawaan yang dilihat pelanggan Anda untuk saat ini berbahasa Inggris.
 
 ## Tanya jawab
 

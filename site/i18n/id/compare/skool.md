@@ -1,5 +1,5 @@
 ---
-source: 9090a3e755
+source: 109ec3b852
 title: Alternatif Skool gratis dan open source | OpenFunnel
 h1: OpenFunnel vs Skool
 description: Perbandingan OpenFunnel dan Skool: biaya transaksi 10% dan 2,9%, siapa yang mendatangkan member, kemampuan komunitas masing-masing, dan cara pindah.
@@ -41,6 +41,7 @@ Skool berisi komunitas, kursus, dan kalender, semuanya di website Skool sendiri.
 | Direktori publik | Tidak | Ya, dengan imbalan 30% dari yang dibayar member itu |
 | Aplikasi mobile | Belum, dibuka lewat browser | Ya |
 | PPN (VAT) | Belum | Ditambahkan ke harga Anda, dipungut, dan disetorkan |
+| Tampilan dalam bahasa lain | Belum | 11 bahasa |
 
 ## Berapa biaya Skool
 
@@ -74,6 +75,7 @@ Ada satu biaya lagi yang mudah terlewat. Kalau Skool yang menemukan member untuk
 - **Aplikasi mobile**, dan notifikasinya.
 - **PPN (VAT) yang diurus untuk Anda.** Skool menambahkannya, memungutnya, dan menyetorkannya.
 - **Hosting video**, yang termasuk di kedua paket.
+- **Tampilan dalam bahasa lain.** Di OpenFunnel, tulisan bawaan yang dilihat pelanggan Anda untuk saat ini berbahasa Inggris: di halaman login, checkout, bukti pembayaran, dan member area.
 - **Tidak perlu mengurus apa pun.** Skool yang menjalankan website-nya untuk Anda. Website OpenFunnel [online dalam waktu sekitar satu menit](/launch), dan setelah itu menjadi milik Anda: Anda yang membayar hosting-nya, dan Anda yang menekan tombol untuk memperbaruinya.
 
 ## Cara pindah dari Skool
@@ -105,4 +107,4 @@ Ya. Satu like dari member lain bernilai satu poin, ada sembilan level yang bisa 
 
 ## Sumber
 
-Halaman resmi Skool, dicek pada 19 Desember 2026: [harga](https://www.skool.com/pricing), [biaya dan pencairan dana](https://help.skool.com/article/86-subscriptions-faq), [sumber pengunjung dan bagian 30%](https://help.skool.com/article/226-traffic-sources), [cara menetapkan harga](https://help.skool.com/article/215-how-to-setup-pricing-for-the-group), [menyalin kursus](https://help.skool.com/article/199-how-to-duplicate-a-course-to-another-group), dan [ketentuan pembayaran](https://help.skool.com/article/227-payment-terms-and-policy). Skool adalah merek dagang milik pemiliknya, dan OpenFunnel tidak berafiliasi dengannya.
+Halaman resmi Skool, dicek pada 19 dan 24 Desember 2026: [harga](https://www.skool.com/pricing), [bahasa](https://help.skool.com/article/241-supported-languages-on-skool), [biaya dan pencairan dana](https://help.skool.com/article/86-subscriptions-faq), [sumber pengunjung dan bagian 30%](https://help.skool.com/article/226-traffic-sources), [cara menetapkan harga](https://help.skool.com/article/215-how-to-setup-pricing-for-the-group), [menyalin kursus](https://help.skool.com/article/199-how-to-duplicate-a-course-to-another-group), dan [ketentuan pembayaran](https://help.skool.com/article/227-payment-terms-and-policy). Skool adalah merek dagang milik pemiliknya, dan OpenFunnel tidak berafiliasi dengannya.

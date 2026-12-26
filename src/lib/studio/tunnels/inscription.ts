@@ -5,7 +5,7 @@ import { q, one } from '../../db';
 import { empreinte, limiter, normaliserEmail } from '../../securite';
 import { siteUrl } from '../../config';
 import {
-  ajouterTag, changerStatutEmail, changerStatutSms, contactParEmail, contactParId, enregistrerContact, normaliserTelephone,
+  ajouterTag, changerStatutEmail, changerStatutSms, contactParEmail, contactParId, enregistrerContact,
   type Contact, type PreuveAccord, type Provenance,
 } from '../contacts';
 import { champsPersonnalises, lireValeur } from '../contacts-outils/champs';
@@ -13,7 +13,8 @@ import { emettre } from '../evenements';
 import { inscrireSequence } from '../messages/sequences';
 import { adresseSure, estUuid, pagePourRendu, trouverBloc, type BlocInscription } from './pages';
 import { cheminEtape, etapeSuivante } from './parcours';
-import { indicatifDe } from './pays';
+import { normaliserTelephone } from '../telephone';
+import { PAYS } from './pays';
 import type { ReglagesEtape } from './etapes';
 import type { Saisie } from './visiteur';
 
@@ -39,10 +40,10 @@ export type Inscription =
 
 const refus = (erreur: string): Inscription => ({ ok: false, erreur });
 
-async function suiteDe(etapeId: string, r: ReglagesEtape): Promise<Suite> {
+async function suiteDe(etapeId: string, r: ReglagesEtape, essai: boolean): Promise<Suite> {
   if (r.after_optin === 'url') { const u = adresseSure(r.redirect_url); if (u) return { type: 'adresse', adresse: u }; }
   if (r.after_optin === 'message' && r.message) return { type: 'message', message: r.message };
-  const suivante = await etapeSuivante(etapeId);
+  const suivante = await etapeSuivante(etapeId, undefined, essai);
   return suivante ? { type: 'adresse', adresse: suivante } : { type: 'message', message: r.message || 'Thank you, you’re signed up.' };
 }
 
@@ -65,7 +66,7 @@ export async function inscrire(e: EntreeInscription): Promise<Inscription> {
   const r = etape.settings ?? {};
 
   // Un robot reçoit la même réponse qu'un inscrit, et rien n'est gardé.
-  if (e.valeurs[PIEGE]) return { ok: true, suite: await suiteDe(etape.id, r), contact: null, saisie: null };
+  if (e.valeurs[PIEGE]) return { ok: true, suite: await suiteDe(etape.id, r, !etape.published), contact: null, saisie: null };
   if (!(await limiter(`inscription-ip:${e.ip}`, 30, 600))) return refus('Too many attempts. Try again in a few minutes.');
 
   // ── Ce que le visiteur a écrit ──
@@ -90,9 +91,9 @@ export async function inscrire(e: EntreeInscription): Promise<Inscription> {
     const v = lire(c.name);
     if (!v) { if (c.required) return refus(`Fill in this field: ${c.label}.`); continue; }
     if (c.name === 'phone') {
-      const indicatif = indicatifDe(e.valeurs.f_phone_country);
-      if (!indicatif && !/^(\+|00)/.test(v)) return refus('Choose the country of your phone number.');
-      phone = normaliserTelephone(v, indicatif);
+      const pays = PAYS.find((p) => p.code === e.valeurs.f_phone_country)?.code;
+      if (!pays && !/^(\+|00)/.test(v)) return refus('Choose the country of your phone number.');
+      phone = normaliserTelephone(v, pays);
       if (!phone) return refus('Enter a valid phone number.');
       saisie.phone = phone;
     } else if (c.name === 'first_name' || c.name === 'last_name') saisie[c.name] = v.slice(0, 80);
@@ -147,5 +148,5 @@ export async function inscrire(e: EntreeInscription): Promise<Inscription> {
     });
     if (r.sequence && !attente) await inscrireSequence(contact.id, r.sequence);
   }
-  return { ok: true, suite: await suiteDe(etape.id, r), contact: final, saisie: cree ? null : saisie };
+  return { ok: true, suite: await suiteDe(etape.id, r, !etape.published), contact: final, saisie: cree ? null : saisie };
 }

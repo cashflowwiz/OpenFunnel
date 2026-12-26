@@ -1,5 +1,5 @@
 ---
-source: 50cf88ff6f
+source: f6af7200be
 slug: checkout-met-order-bumps
 title: Checkout met order bumps, gratis en open source | OpenFunnel
 h1: Een checkout met order bumps.
@@ -44,7 +44,9 @@ Kopers zien je [upsell met één klik](/features/one-click-upsells), als je die 
 - **PayPal.**
 - **Btw en andere omzetbelasting**, of facturen op naam van je bedrijf.
 - **Een vinkje om je voorwaarden te accepteren** vóór het betalen.
+- **Verzendkosten, en meerdere exemplaren per bestelling.** De checkout vraagt om het adres, en je prijs moet de verzending dekken.
 - **Een herinnering** aan mensen die hun e-mailadres invulden en weggingen.
+- **Schermen in andere talen.** Wat je klanten rond je eigen teksten zien, is voorlopig in het Engels.
 
 ## Veelgestelde vragen
 

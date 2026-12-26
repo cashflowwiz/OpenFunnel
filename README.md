@@ -40,7 +40,7 @@ I owe this industry a huge amount. Making OpenFunnel, and giving it away free to
 | **Courses** | Courses, sections, lessons, progress, comments, announcements, community with polls and attachments, points and leaderboard, private messages, invitation links |
 | **Members' sales page** | The home page for visitors: title, video, images, member count, the creator, price and button, set in *Courses › Settings › Sales page* |
 | **Webhooks** | Any event sent to another tool, signed, retried for 15 hours |
-| **Move from systeme.io** | Paste your account's key: contacts with their tags and fields, courses with their students, products, prices and coupon codes, funnels with their pages, emails and rules come over, after a preview. Nothing changes in systeme.io |
+| **Move from systeme.io** | Paste your account's key: contacts with their tags and fields, courses with their students, communities with their members, products, prices and coupon codes, funnels with their pages, emails and rules come over, after a preview. Nothing changes in systeme.io |
 
 How the pieces fit: everything a person does (signs up, buys, opens an email, finishes a lesson) is written as an event
 on their record, and sequences, automations, affiliates and webhooks all react to the same events.
@@ -236,15 +236,22 @@ These payments show in *Courses › Outside sales*; funnel orders are in *Sales*
 
 #### Coming from systeme.io
 
-1. In systeme.io, in your profile settings, create a key under *MCP & API keys*.
+1. In systeme.io, in your profile settings, create an API key, not an MCP key, under *MCP & API keys*.
 2. *Settings › Connections › systeme.io*: paste it and choose what to bring over. With courses and community alone, it's in
    *Admin › Integrations › systeme.io*, for your courses and the people who have access to them.
 3. Look at what was found, then confirm. It runs in the background (see 5), at the speed systeme.io allows for your plan.
 
 The key is only used to read. Pages are read at their public address, so they have to be online. Courses and pages arrive
-offline, automations turned off, and importing again adds nothing twice. systeme.io doesn't share the video and the text of
-lessons, and the import leaves out students' progress, past orders, running subscriptions, workflows, community posts, blog
-articles, affiliates and bookings. [What comes over, item by item](https://openfunnel.org/compare/systeme-io).
+offline, automations turned off, and importing again adds nothing twice. There is one community here, and any course opens it:
+each community you had there becomes a course without lessons, which lets its members in.
+
+Once `SITE_URL` is the domain you had there, the links to your old pages open the new ones. The page at the root of the domain
+opens there again too, unless you turn on the members' sales page.
+
+systeme.io doesn't share the video and the text of lessons. The import leaves out students' progress, quizzes, assignments,
+certificates, past orders, running subscriptions, workflows, websites, community posts, lesson comments, blog articles,
+affiliates, bookings, sales pipelines, helpdesk messages, statistics and connections with other tools.
+[What comes over, item by item](https://openfunnel.org/compare/systeme-io).
 
 #### Other tools
 
@@ -312,9 +319,12 @@ What is there, and what is not yet: **done**, **partly** or **to do**.
 - Drag-and-drop editor, drafts, version history, phone preview, duplicate a funnel: *Done.*
 - Ready-made funnels for a free guide and for a sale: *Done.* More page templates: *To do.*
 - A/B tests between two versions of a page: *To do.*
+- An image shown when a page is shared, surveys, audio players: *To do.*
 - Evergreen webinars: *To do.*
 - A blog: *To do.*
 - A different domain for each funnel: *To do; the whole app answers on one address.*
+- A funnel page as the home page: *To do; the site's address opens the members area, its sales page, or the page brought over
+  from the root of the same domain at systeme.io.*
 
 **Selling**
 - Order bumps, one-click upsells and downsells, coupons, trials, subscriptions, payment plans: *Done.*
@@ -322,6 +332,7 @@ What is there, and what is not yet: **done**, **partly** or **to do**.
 - Refunds, disputes, failed payments, a page where buyers change their card: *Done.*
 - Sales tax and VAT, invoices in your company's name: *To do.*
 - A box to accept your terms at checkout: *To do.*
+- Shipping fees, and several units in one order: *To do; the checkout asks for the address, and the price you set has to cover the shipping.*
 
 **Emails and texts**
 - Broadcasts, sequences, opens and clicks, one-click unsubscribe: *Done.*
@@ -334,12 +345,12 @@ What is there, and what is not yet: **done**, **partly** or **to do**.
   share.* Accounts from other platforms: *To do; contacts come in by CSV.*
 - Triggers, waits, conditions, goals, calls to other tools, signed webhooks: *Done.*
 - A reminder to people who left the checkout without paying: *To do.*
-- Booking calendar, and sales pipelines: *To do.*
+- Booking calendar, sales pipelines, and a helpdesk: *To do.*
 
 **Courses and community**
 - Courses, progress, comments, community with polls, private messages, leaderboards: *Done.*
 - Courses and community alone, everything else turned on later: *Done.*
-- Quizzes and certificates: *To do.*
+- Quizzes, assignments and certificates: *To do.*
 - Lessons released over time: *To do.*
 
 **Affiliates**
@@ -350,7 +361,7 @@ What is there, and what is not yet: **done**, **partly** or **to do**.
 - Several administrators: *Partly: all with the same rights.*
 - The interface in other languages, and pages that read from right to left: *To do.*
 
-**Compared with four paid platforms** (their own pricing pages and help centers, read on December 19, 2026; ranges go
+**Compared with four paid platforms** (their own pricing pages and help centers, read on December 19 and 24, 2026; ranges go
 from the smallest plan to the largest one). One page each, seven more platforms and the sources: https://openfunnel.org/#compare
 
 |  | OpenFunnel | systeme.io | ClickFunnels | SamCart | HighLevel |
@@ -370,6 +381,7 @@ from the smallest plan to the largest one). One page each, seven more platforms 
 | Booking calendar | Not yet | 1 to unlimited | Yes | Through Google Calendar or Calendly | Yes |
 | A/B tests | Not yet | 1 to unlimited | Yes | On the $199 plan | Yes |
 | PayPal | Not yet | Yes | Yes | Yes | Yes |
+| Screens in other languages | Not yet | Yes, per site, course and student | Japanese; the checkout, if you retype its words | The checkout only | 12 languages, 11 at the checkout |
 
 ### License
 
@@ -406,7 +418,7 @@ d'[ExtraOrbital](https://extraorbital.dev) et d'[IDEAS](https://ideas.xyz).
 | **Courses** | Formations, sections, leçons, progression, commentaires, annonces, communauté avec sondages et pièces jointes, points et classement, messages privés, liens d'invitation |
 | **Page de vente de l'espace** | L'accueil des visiteurs : titre, vidéo, images, nombre de membres, créateur, prix et bouton, réglée dans *Courses › Settings › Sales page* |
 | **Webhooks** | N'importe quel événement envoyé à un autre outil, signé, réessayé pendant 15 heures |
-| **Move from systeme.io** | Collez la clé de votre compte : contacts avec leurs tags et leurs champs, formations avec leurs élèves, produits, prix et codes de réduction, tunnels avec leurs pages, e-mails et règles arrivent ici, après un aperçu. Rien ne change chez systeme.io |
+| **Move from systeme.io** | Collez la clé de votre compte : contacts avec leurs tags et leurs champs, formations avec leurs élèves, communautés avec leurs membres, produits, prix et codes de réduction, tunnels avec leurs pages, e-mails et règles arrivent ici, après un aperçu. Rien ne change chez systeme.io |
 
 Comment tout se branche : chaque chose qu'une personne fait (s'inscrire, acheter, ouvrir un e-mail, finir une leçon) s'écrit
 comme un événement sur sa fiche ; les séquences, les automatisations, l'affiliation et les webhooks réagissent aux mêmes
@@ -613,17 +625,24 @@ Ces paiements se lisent dans *Courses › Outside sales* ; les commandes des tun
 
 #### Si vous venez de systeme.io
 
-1. Chez systeme.io, dans les réglages de votre profil, créez une clé sous *MCP & API keys*.
+1. Chez systeme.io, dans les réglages de votre profil, créez une clé API, pas une clé MCP, sous *MCP & API keys*.
 2. *Settings › Connections › systeme.io* : collez-la et choisissez ce que vous voulez reprendre. Avec les formations et la
    communauté seules, c'est dans *Admin › Integrations › systeme.io*, pour vos formations et les personnes qui y ont accès.
 3. Regardez ce qui a été trouvé, puis confirmez. Le travail se fait en arrière-plan (voir 5), à la vitesse que systeme.io permet
    à votre forfait.
 
 La clé ne sert qu'à lire. Les pages se lisent à leur adresse publique : elles doivent être en ligne. Les formations et les pages
-arrivent hors ligne, les automatisations éteintes, et recommencer n'ajoute rien en double. systeme.io ne donne ni la vidéo ni le
-texte des leçons, et la reprise laisse de côté la progression des élèves, les commandes passées, les abonnements en cours, les
-workflows, les messages de la communauté, les articles de blog, les affiliés et les rendez-vous.
-[Ce qui est repris, élément par élément](https://openfunnel.org/compare/systeme-io) (en anglais).
+arrivent hors ligne, les automatisations éteintes, et recommencer n'ajoute rien en double. Il y a une seule communauté ici, et
+n'importe quelle formation l'ouvre : chacune de vos communautés devient une formation sans leçon, qui y fait entrer ses membres.
+
+Une fois que `SITE_URL` est le domaine que vous aviez là-bas, les liens vers vos anciennes pages ouvrent les nouvelles. La page
+qui s'ouvrait à la racine du domaine s'y ouvre encore, sauf si vous allumez la page de vente de l'espace membre.
+
+systeme.io ne donne ni la vidéo ni le texte des leçons. La reprise laisse de côté la progression des élèves, les quiz, les
+devoirs, les certificats, les commandes passées, les abonnements en cours, les workflows, les sites web, les messages de la
+communauté, les commentaires des leçons, les articles de blog, les affiliés, les rendez-vous, le suivi des ventes par étapes, les
+messages du helpdesk, les statistiques et les connexions avec d'autres outils.
+[Ce qui est repris, élément par élément](https://openfunnel.org/fr/comparatif/systeme-io).
 
 #### D'autres outils
 
@@ -693,9 +712,12 @@ Ce qui est là, et ce qui n'y est pas encore : **fait**, **en partie** ou **à f
 - Éditeur en glisser-déposer, brouillons, historique, aperçu téléphone, tunnel à dupliquer : *Fait.*
 - Tunnels tout prêts pour un guide gratuit et pour une vente : *Fait.* D'autres modèles de pages : *À faire.*
 - Tests A/B entre deux versions d'une page : *À faire.*
+- Une image affichée quand une page est partagée, des sondages, des lecteurs audio : *À faire.*
 - Webinaires en continu : *À faire.*
 - Un blog : *À faire.*
 - Un domaine différent pour chaque tunnel : *À faire ; toute l'application répond à une seule adresse.*
+- Une page de tunnel comme page d'accueil : *À faire ; l'adresse du site ouvre l'espace membre, sa page de vente, ou la page
+  reprise de la racine du même domaine chez systeme.io.*
 
 **Vente**
 - Order bumps, upsells et downsells en un clic, codes de réduction, essais, abonnements, paiements en plusieurs fois : *Fait.*
@@ -703,6 +725,7 @@ Ce qui est là, et ce qui n'y est pas encore : **fait**, **en partie** ou **à f
 - Remboursements, litiges, paiements refusés, une page où l'acheteur change sa carte : *Fait.*
 - TVA, factures au nom de votre société : *À faire.*
 - Une case pour accepter vos conditions au bon de commande : *À faire.*
+- Frais de livraison, et plusieurs exemplaires par commande : *À faire ; le bon de commande demande l'adresse, et votre prix doit couvrir l'envoi.*
 
 **E-mails et SMS**
 - Envois groupés, séquences, ouvertures et clics, désinscription en un clic : *Fait.*
@@ -715,12 +738,12 @@ Ce qui est là, et ce qui n'y est pas encore : **fait**, **en partie** ou **à f
   d'autres plateformes : *À faire ; les contacts arrivent par CSV.*
 - Déclencheurs, attentes, conditions, objectifs, appels à d'autres outils, webhooks signés : *Fait.*
 - Une relance à ceux qui quittent le bon de commande sans payer : *À faire.*
-- Agenda de rendez-vous, et suivi des ventes par étapes : *À faire.*
+- Agenda de rendez-vous, suivi des ventes par étapes, et helpdesk : *À faire.*
 
 **Formations et communauté**
 - Formations, progression, commentaires, communauté avec sondages, messages privés, classement : *Fait.*
 - Les formations et la communauté seules, le reste ouvert plus tard : *Fait.*
-- Quiz et certificats : *À faire.*
+- Quiz, devoirs et certificats : *À faire.*
 - Leçons ouvertes au fil du temps : *À faire.*
 
 **Affiliation**
@@ -731,7 +754,7 @@ Ce qui est là, et ce qui n'y est pas encore : **fait**, **en partie** ou **à f
 - Plusieurs administrateurs : *En partie : tous avec les mêmes droits.*
 - L'interface dans d'autres langues, et les pages qui se lisent de droite à gauche : *À faire.*
 
-**Comparé à quatre plateformes payantes** (leurs propres pages de prix et leurs aides, lues le 19 décembre 2026 ; les
+**Comparé à quatre plateformes payantes** (leurs propres pages de prix et leurs aides, lues les 19 et 24 décembre 2026 ; les
 écarts vont de la plus petite formule à la plus grande). Une page pour chacune, sept autres plateformes et les sources :
 https://openfunnel.org/fr#compare
 
@@ -752,6 +775,7 @@ https://openfunnel.org/fr#compare
 | Agenda de rendez-vous | Pas encore | 1 à illimité | Oui | Par Google Agenda ou Calendly | Oui |
 | Tests A/B | Pas encore | 1 à illimité | Oui | Dans la formule à 199 $ | Oui |
 | PayPal | Pas encore | Oui | Oui | Oui | Oui |
+| Écrans dans d'autres langues | Pas encore | Oui, par site, formation et élève | Le japonais ; la page de paiement, si vous réécrivez ses textes | La page de paiement seulement | 12 langues, 11 sur la page de paiement |
 
 ### Licence
 

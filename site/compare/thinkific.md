@@ -4,7 +4,7 @@ order: 7
 title: Thinkific alternative, free and open source | OpenFunnel
 h1: OpenFunnel vs Thinkific
 description: OpenFunnel and Thinkific side by side: plans from $109 a month, the fee on your own Stripe account, what each one does better, and how to move.
-updated: 2026-12-19
+updated: 2026-12-24
 price: From $109
 price_note: A month, for 10,000 active learners and 2 admins. $82 a month if you pay for the year.
 from: From $109 a month
@@ -48,6 +48,7 @@ Thinkific is made for teaching: courses, live lessons, certifications and orders
 | Sales tax | Not yet | Paid for you in the United States and Canada |
 | PayPal | Not yet | Yes |
 | Video hosting | No, you paste a link | 200 GB to 1,000 GB of traffic a month |
+| Screens in other languages | Not yet | Yes, [a long list](https://support.thinkific.com/hc/en-us/articles/360030725073-Change-Site-Language) |
 
 ## What Thinkific costs
 
@@ -74,10 +75,13 @@ Thinkific takes nothing on sales made through its own payment service. With your
 ## What you'd lose
 
 - **Quizzes, and certifications** that learners buy, keep and renew.
+- **Lessons released over time**, a week after another for instance.
 - **Group orders**, where a company buys seats and manages them.
 - **Live lessons** through Zoom, with attendance.
 - **The mobile app.**
 - **Sales tax** collected and paid in the United States and Canada, and VAT worked out in Europe.
+- **Choosing your home page.** In OpenFunnel, your domain opens the members area or its sales page for now.
+- **Screens in other languages.** In OpenFunnel, what your customers see around your own words is in English for now: the login page, the checkout, the receipts and the members area.
 - **Video hosting** and a team that runs it all.
 
 ## How to move from Thinkific
@@ -110,4 +114,4 @@ No. With Thinkific Payments, sales usually reach your bank after two or three bu
 
 ## Sources
 
-Thinkific's own pages, read on December 19, 2026: [its guide to the plans](https://www.thinkific.com/blog/which-thinkific-plan-for-you/), with prices and limits, [its questions and answers](https://www.thinkific.com/faq/), [Thinkific Payments](https://www.thinkific.com/features/thinkific-payments/), [the branded app](https://www.thinkific.com/features/branded-mobile/), [its paid certifications](https://www.thinkific.com/updates/november-2026-product-updates/) and [its terms](https://www.thinkific.com/terms-of-service/). Thinkific is a trademark of its owner, and OpenFunnel isn't connected to it.
+Thinkific's own pages, read on December 19 and 24, 2026: [its guide to the plans](https://www.thinkific.com/blog/which-thinkific-plan-for-you/), with prices and limits, [its questions and answers](https://www.thinkific.com/faq/), [lessons released over time](https://support.thinkific.com/hc/en-us/articles/360030741033-Drip-Schedule), [home page](https://support.thinkific.com/hc/en-us/articles/360030361394-How-to-Redirect-Your-Home-Page), [Thinkific Payments](https://www.thinkific.com/features/thinkific-payments/), [the branded app](https://www.thinkific.com/features/branded-mobile/), [its paid certifications](https://www.thinkific.com/updates/november-2026-product-updates/) and [its terms](https://www.thinkific.com/terms-of-service/). Thinkific is a trademark of its owner, and OpenFunnel isn't connected to it.

@@ -1,5 +1,5 @@
 ---
-source: 01e09a3ae3
+source: 890aec1cf5
 title: systeme.io 替代品：开源、免费 | OpenFunnel
 h1: OpenFunnel 与 systeme.io 对比
 description: OpenFunnel 与 systeme.io 逐项对比：免费套餐到哪里为止、按联系人数量算的真实成本，以及怎么把账户搬过来。
@@ -37,15 +37,20 @@ from: 免费起步，之后每月 17 到 97 美元
 | 教学 | | |
 | 课程 | 不限 | 1、5、20 或不限 |
 | 学员 | 不限 | 免费套餐 500 人，其余不限 |
-| 社群 | 有 | 1、5、20 或不限 |
+| 社群 | 有，一个 | 1、5、20 或不限 |
 | 自主权 | | |
 | 代码 | 归你，可以修改和转售 | 闭源 |
 | 页面和课程 | 在你自己的数据库里 | 在他们的服务器上，没有文件可以下载 |
 | OpenFunnel 暂时没有的 | | |
 | PayPal | 暂无 | 有 |
 | 日历、A/B 测试、博客 | 暂无 | 所有套餐都有 |
+| 销售管道、客服工单系统 | 暂无 | 所有套餐都有 |
+| 运费、一单购买多件 | 暂无 | 所有套餐都有 |
+| 测验和证书 | 暂无 | 有 |
 | 录播网络研讨会 | 暂无 | 每月 47 美元起 |
+| 提醒未完成的订单 | 暂无 | 有 |
 | 欧洲增值税（VAT） | 暂无 | 卖数字产品时自动加上 |
+| 其他语言的界面 | 暂无 | 有，可按网站、课程和学员设置 |
 
 ## 免费套餐到哪里为止
 
@@ -86,8 +91,13 @@ OpenFunnel 这一列算上了运行所需的一切：[ExtraOrbital](https://extr
 
 - **有人替你运维**。systeme.io 是托管服务，客服一周七天都在。OpenFunnel 网站是你自己的：主机费由你付，要更新也由你点一下按钮。
 - **PayPal**，以及 Razorpay、Flutterwave、Mercado Pago 等支付渠道。
-- **预约日历、A/B 测试和博客**，它的所有套餐都有。
+- **预约日历、A/B 测试、博客、销售管道和客服工单系统**，它的所有套餐都有。
 - **录播网络研讨会**，每月 47 美元起。
+- **提醒未完成的订单**。在 systeme.io，勾选了选项的买家如果没有付完款，会收到一封邮件。
+- **测验、作业、证书，以及按时间解锁的课时**。
+- **运费设置，以及一单购买多件**，需要寄东西的话会用到。
+- **自选首页**。在 OpenFunnel 里，目前打开你的域名，看到的是会员区或它的销售页。把原先在 systeme.io 上用这个域名打开的页面搬过来后，打开的又会是它。
+- **其他语言的界面**。在 OpenFunnel 里，除了你自己写的内容，客户看到的目前都是英文：登录页、结账页、收据和会员区。
 - **增值税（VAT）**，在欧洲卖数字产品时会自动加上。
 - **免费帮你搬家的团队**，年付套餐或 97 美元套餐才有。
 
@@ -95,11 +105,12 @@ OpenFunnel 这一列算上了运行所需的一切：[ExtraOrbital](https://extr
 
 systeme.io 的每个套餐都能创建密钥，供其他工具使用。OpenFunnel 凭这个密钥读取你的账户，在你的网站上建好同样的内容，systeme.io 那边什么都不会改动。
 
-1. **创建密钥**。在 systeme.io 的个人资料设置里，打开 *MCP & API keys*。
+1. **创建密钥**。在 systeme.io 的个人资料设置里，打开 *MCP & API keys*。请选择 API 密钥，不要选 MCP 密钥。
 2. **粘贴到 OpenFunnel**。依次打开 *Settings*、*Connections*、*systeme.io*，再选择要搬哪些内容。
 3. **看看找到了什么**：哪些会搬过来，哪些要检查，哪些会留在那边。这时还没有添加任何内容。
 4. **确认导入**。导入期间可以关掉页面。systeme.io 限制了读取账户的速度，内容多的账户要久一些。
 5. **先检查，再发布**。报告会逐条列出要看的地方，并附上链接。全部弄完之后，到 systeme.io 里删掉这个密钥。
+6. **把域名搬过来**。把它绑定到你的 OpenFunnel 网站，旧页面的链接就会打开新页面。
 
 课程和页面搬过来时是未发布状态，自动化流程是关闭的，谁都不会收到邮件。已退订的人仍是退订状态。正式切换那天再导入一次：这段时间新来的人会补上，不会出现重复。
 
@@ -108,13 +119,16 @@ systeme.io 的每个套餐都能创建密钥，供其他工具使用。OpenFunne
 | | 会搬过来的 | 留给你处理的 |
 | --- | --- | --- |
 | 联系人 | 姓名、邮箱、电话、标签、字段、留资日期，以及谁已退订 | 没带国际区号的电话号码 |
-| 课程 | 标题、简介、图片、模块、课时标题，以及有整门课程权限的学员 | 每个课时的视频和文字，以及只有部分课程权限的学员 |
-| 产品 | 价格、订阅、分期付款、试用、优惠码，以及买后开通的课程、标签和文件 | 库存、运费和产品图片 |
-| 漏斗 | 每一步和对应的页面，连同下单表单和加价购 | 要检查的弹窗、倒计时和按钮，还有自定义代码和背景图片 |
-| 邮件 | 邮件序列，连同间隔和发送时段，以及还没发出的群发邮件 | 用可视化编辑器做的邮件排版 |
+| 课程 | 标题、简介、图片、模块、课时标题，以及有整门课程权限的学员 | 每个课时的视频和文字、只有部分课程权限的学员、测验、作业、证书，以及发给学员的提醒 |
+| 社群 | 名称、图片和成员 | 话题、帖子和评论 |
+| 产品 | 图片、库存、价格、订阅、分期付款、试用、优惠码，以及买后开通的课程、标签和文件 | 运费、每个尺码或颜色的库存、其余图片、确认邮件、银行卡账单上显示的文字，以及下单表单给买家打的标签 |
+| 漏斗 | 每一步和对应的页面，连同下单表单和加价购 | 要检查的弹窗、倒计时和按钮，还有自定义代码和广告像素、背景图片和分享图片、问卷、音频播放器、期限和 A/B 测试 |
+| 邮件 | 邮件序列，连同间隔和发送时段，以及还没发出的群发邮件 | 用可视化编辑器做的邮件排版、发件人的名称和地址，以及已排期群发邮件的日期 |
 | 自动化 | 规则，限 OpenFunnel 也有的触发条件和动作 | 工作流 |
 
-每个页面都通过公开网址读取，所以页面必须在线。文字、图片、视频、按钮、表单和常见问题会变成 OpenFunnel 的区块，按钮和背景的颜色保持原样。字体和间距采用 OpenFunnel 的样式。
+OpenFunnel 只有一个社群，有任何一门课程的权限就能进。所以你的每个社群搬过来后，都会变成一门没有课时的课程，成员凭它进入社群。
+
+每个页面都通过公开网址读取，所以页面必须在线。文字、图片、视频、按钮、表单和常见问题会变成 OpenFunnel 的区块，顺序和分栏不变，最多三栏并排。图片大小和各部分的背景颜色保持原样。字体、文字颜色和方框采用 OpenFunnel 的样式，同一页面的按钮都是同一种颜色。页面发布后，如果搜索引擎以前可以显示它，现在也可以。追加销售、降级销售和感谢页会保持隐藏。
 
 ### 哪些会留在 systeme.io
 
@@ -124,7 +138,9 @@ systeme.io 的每个套餐都能创建密钥，供其他工具使用。OpenFunne
 - **学员的学习进度**。依次进入 *Assets*、*Courses*、*Students*，点 *Export to CSV* 就能拿到。到了 OpenFunnel，每个人的进度都从零开始。
 - **正在进行的订阅**。到你的 Stripe 账户里看看。在那里找得到的订阅，从下一次扣款起就能开通 OpenFunnel 里的课程，只要在课程里填上它们的 Stripe 产品 ID。
 - **你上传过的文件和视频**。在你把它们搬走之前，你的页面和商品用的还是存在那边的那一份。报告会列出课程和产品里的文件，每个都附下载链接。
-- **社群帖子、博客文章、联盟客和预约**。
+- **网站和 link in bio 页面**。systeme.io 只开放漏斗里的页面，其他页面请在漏斗里重新做。
+- **和其他工具的连接**，比如 Zapier。需要在 OpenFunnel 里重新设置。
+- **社群帖子、课时评论、博客文章、联盟客、预约、销售管道、客服工单和统计数据**。
 
 取消套餐后，可以用到下一个扣费日，然后账户退回免费套餐。如果内容超出免费套餐的限额，账户会受限。
 
@@ -152,4 +168,4 @@ OpenFunnel 就是为这个做的。漏斗、结账页、邮件、联盟计划和
 
 ## 资料来源
 
-systeme.io 自己的页面，查阅于 2026 年 12 月 19 日：[价格与限制](https://systeme.io/pricing)、[条款，含销售额上限](https://systeme.io/terms-and-conditions)、[超出限制会怎样](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted)、[导出联系人](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list)、[退款](https://help.systeme.io/article/259-how-to-refund-a-customer)、[白标](https://systeme.io/white-label)、[它的 API 提供哪些数据](https://developer.systeme.io/reference/api)。systeme.io 是其所有者的商标，OpenFunnel 与它没有关联。
+systeme.io 自己的页面，查阅于 2026 年 12 月 19 日和 24 日：[价格与限制](https://systeme.io/pricing)、[条款，含销售额上限](https://systeme.io/terms-and-conditions)、[超出限制会怎样](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted)、[导出联系人](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list)、[退款](https://help.systeme.io/article/259-how-to-refund-a-customer)、[证书](https://help.systeme.io/article/3031-how-to-provide-your-students-with-a-certificate-of-completion)、[按时间解锁的课时](https://help.systeme.io/article/301-what-is-the-difference-between-full-drip-content-access-and-partial-access-type)、[课程设置](https://help.systeme.io/article/275-how-to-manage-your-course-settings-and-theme)、[测验](https://help.systeme.io/article/1717-create-a-quiz)、[作业](https://help.systeme.io/article/10578-how-to-create-an-assignment-for-a-course-lecture)、[社群](https://help.systeme.io/article/1935-how-to-create-a-community)、[销售管道](https://help.systeme.io/article/3900-how-to-create-a-pipeline)、[运费](https://help.systeme.io/article/3756-how-to-add-shipping-costs-to-the-sale-of-a-physical-product)、[语言](https://help.systeme.io/article/4526-how-to-create-a-website)、[首页](https://help.systeme.io/article/143-how-to-define-a-blog-or-a-page-created-with-systeme-io)、[白标](https://systeme.io/white-label)、[它的 API 提供哪些数据](https://developer.systeme.io/reference/api)。提醒未完成订单的功能在下单表单的设置里，查看于 2026 年 12 月 25 日。systeme.io 是其所有者的商标，OpenFunnel 与它没有关联。

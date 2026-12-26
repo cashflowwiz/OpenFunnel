@@ -693,8 +693,8 @@ span.post-action { cursor: inherit; }
 .sondage-option:disabled { cursor: default; }
 @media (max-width: 560px) { .composer-categorie { margin: 6px 0 0; } .post-milieu.avec-image { grid-template-columns: minmax(0, 1fr) 72px; } .post-vignette { width: 72px; height: 72px; } }
 /* Tous les menus déroulants : flèche dessinée par nous, à 14 px du bord, la même partout. */
-.select, .composer-categorie {
-  appearance: none; -webkit-appearance: none; padding-right: 38px;
+.select, .composer-categorie, :is(.tp-champ, .ve-champ) select[name] {
+  appearance: none; -webkit-appearance: none; padding-right: 38px; text-overflow: ellipsis;
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%238e8e93' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
   background-repeat: no-repeat; background-position: right 14px center; background-size: 12px;
 }

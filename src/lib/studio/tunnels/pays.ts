@@ -7,4 +7,8 @@ export const PAYS: Pays[] = TABLE.split('|').map((l) => {
   const m = l.match(/^([A-Z]{2})(\d+)(.+)$/)!;
   return { code: m[1], indicatif: m[2], nom: m[3] };
 });
-export const indicatifDe = (code: unknown): string | null => PAYS.find((p) => p.code === code)?.indicatif ?? null;
+
+/** Les pays où une adresse ne part pas sans code postal, d'après les fiches d'adresses que Google publie pays par pays
+ *  (chromium-i18n.appspot.com/ssl-address/data, lues le 25/12/2026). Ailleurs il est facultatif : une soixantaine de pays n'en ont aucun. */
+const CODE_POSTAL = new Set(('AU AT BE BR CA CN CZ DK EE FI FR GF PF DE GR GL GP HU IN IT JP LV LI LT LU MY MQ MX NL NC NZ NO PL PT PR RE RO RU SM SG SK ZA KR ES SE CH TW TR UA GB US').split(' '));
+export const codePostalRequis = (pays: string | null | undefined): boolean => CODE_POSTAL.has(pays ?? '');

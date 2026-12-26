@@ -13,6 +13,7 @@ const ACTIONS = new Map<string, string>(TYPES_ETAPE.flatMap((g) => g.types.map((
  *  suit pas, et c'est noté. */
 export async function monter(r: RegleLue, trouver: Trouver, carnet: Carnet): Promise<{ triggers: Declencheur[]; steps: Etape[] }> {
   const triggers: Declencheur[] = [], steps: Etape[] = [];
+  if (r.declencheurs.length > LIMITES.declencheurs || r.actions.length > LIMITES.etapes) carnet.noter('regle_longue');
   for (const d of r.declencheurs.slice(0, LIMITES.declencheurs)) {
     const c = d.cible ? await trouver(d.cible) : null;
     if (!c) { carnet.noter('regle_cible', DECLENCHEURS[d.type].label); continue; }
@@ -35,5 +36,6 @@ export function nommer({ triggers, steps }: { triggers: Declencheur[]; steps: Et
   return couper(`${triggers.length ? phraseEvenement(triggers[0], noms) : quand ?? '…'} → ${steps.length ? phraseEtape(steps[0], noms, steps).titre : quoi ?? '…'}${steps.length > 1 ? `, +${steps.length - 1}` : ''}`, 120);
 }
 
+const MANQUES = new Set<string>(['regle_declencheur', 'regle_action', 'regle_cible'] satisfies Code[]);
 /** Les notes d'une règle qu'on ne peut pas créer : s'il ne lui manquait rien, c'est qu'elle était vide. */
-export const sansRien = (notes: Note[]): Note[] => (notes.length ? notes : [{ c: 'regle_vide' satisfies Code }]);
+export const sansRien = (notes: Note[]): Note[] => (notes.some((n) => MANQUES.has(n.c)) ? notes : [...notes, { c: 'regle_vide' satisfies Code }]);

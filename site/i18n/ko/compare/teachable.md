@@ -1,5 +1,5 @@
 ---
-source: 75fd2b5e56
+source: 94cfb465e5
 title: Teachable 대안, 무료 오픈소스 | OpenFunnel
 h1: OpenFunnel vs Teachable 비교
 description: OpenFunnel과 Teachable을 나란히 비교합니다. 7.5% 수수료, 상품 수 제한, 판매세를 누가 내는지, 각각의 강점, 옮기는 방법까지 정리했습니다.
@@ -43,6 +43,7 @@ Teachable은 강의를 호스팅하고, 결제를 받고, 판매세까지 챙겨
 | 판매세와 부가세(VAT) | 아직 없음 | 계산하고, 걷고, 납부 |
 | PayPal | 아직 없음 | 내 Stripe 계정이 있으면, 달러 일시불 결제에서 |
 | 영상 호스팅 | 없음, 링크를 붙여 넣음 | 1TB까지 |
+| 다른 언어로 된 화면 | 아직 없음 | 11개 언어, 결제 페이지는 34개 |
 
 ## Teachable 요금
 
@@ -70,9 +71,11 @@ OpenFunnel 금액은 운영하는 데 드는 비용입니다. [ExtraOrbital](htt
 
 - **세금 업무.** Teachable은 미국 30개 주의 판매세, 유럽과 영국의 부가세(VAT), 그 밖에 20개가 넘는 시장의 비슷한 세금을 계산하고, 걷고, 납부합니다. OpenFunnel에서는 내가 직접 하거나 세무사에게 맡겨야 합니다.
 - **앱**: iPhone과 Android에서 쓰고, 오프라인으로도 수업을 들을 수 있습니다.
-- **퀴즈와 수료증**
+- **퀴즈, 수료증, 시간차로 공개되는 수업**
 - **영상 호스팅.** Vimeo, Bunny Stream, YouTube 같은 곳이 따로 있어야 합니다.
 - **Zoom과 Calendly**: 수업과 코칭에 연결됩니다.
+- **첫 화면 직접 고르기**: OpenFunnel에서는 아직 내 도메인을 열면 회원 전용 공간이나 그 판매 페이지가 나옵니다.
+- **다른 언어로 된 화면**: OpenFunnel에서 고객이 보는 화면은 내가 쓴 글을 빼면 아직 영어입니다. 로그인 페이지, 결제 페이지, 영수증, 회원 전용 공간이 그렇습니다.
 - **모든 요금제에서 받는 이메일 지원**, 그리고 서버를 대신 돌려 주는 편리함
 
 ## Teachable에서 옮기는 방법
@@ -105,4 +108,4 @@ Starter 요금제에서는 카드 수수료와 별도로 7.5%를 떼고, 다른 
 
 ## 출처
 
-2026년 12월 19일에 확인한 Teachable의 공식 페이지입니다: [요금](https://www.teachable.com/pricing), [사용료](https://www.teachable.com/legal/usage-fees), [거래 수수료](https://support.teachable.com/en/articles/15661316-understand-your-transaction-fees-and-bundles), [Teachable Payments로 바뀐 점](https://support.teachable.com/en/articles/15646505-from-teachable-pay-to-teachable-payments-what-s-changing), [세금](https://support.teachable.com/en/articles/15663382-how-teachable-handles-tax), [스쿨 내보내기](https://support.teachable.com/en/articles/12053250-how-to-export-school-content-and-data), [해지](https://support.teachable.com/en/articles/11682421-cancel-your-paid-school-plan). Teachable은 해당 소유자의 상표이며, OpenFunnel과는 관련이 없습니다.
+2026년 12월 19일과 24일에 확인한 Teachable의 공식 페이지입니다: [요금](https://www.teachable.com/pricing), [지원 언어](https://support.teachable.com/en/articles/11682512-how-do-i-translate-my-school), [결제 페이지 언어](https://support.teachable.com/en/articles/15646496-customize-your-checkout-page), [첫 화면](https://support.teachable.com/en/articles/11682496-personalize-your-navigation), [시간차로 공개되는 수업](https://support.teachable.com/en/articles/11682465-drip-content), [사용료](https://www.teachable.com/legal/usage-fees), [거래 수수료](https://support.teachable.com/en/articles/15661316-understand-your-transaction-fees-and-bundles), [Teachable Payments로 바뀐 점](https://support.teachable.com/en/articles/15646505-from-teachable-pay-to-teachable-payments-what-s-changing), [세금](https://support.teachable.com/en/articles/15663382-how-teachable-handles-tax), [스쿨 내보내기](https://support.teachable.com/en/articles/12053250-how-to-export-school-content-and-data), [해지](https://support.teachable.com/en/articles/11682421-cancel-your-paid-school-plan). Teachable은 해당 소유자의 상표이며, OpenFunnel과는 관련이 없습니다.

@@ -1,5 +1,5 @@
 ---
-source: ac4f124083
+source: 4fc7e6f4cd
 title: بديل SamCart مجاني ومفتوح المصدر | OpenFunnel
 h1: مقارنة بين OpenFunnel وSamCart
 description: مقارنة بين OpenFunnel وSamCart: عروض Order Bump وUpsell والتسويق بالعمولة، بباقة 199 دولارًا أو دونها، ومن يرسل الرسائل البريدية، وكيف تنتقل.
@@ -42,6 +42,7 @@ from: ابتداءً من 79 دولارًا شهريًا
 | اختبارات A/B | ليس بعد | ابتداءً من 199 دولارًا شهريًا |
 | حجز المواعيد | ليس بعد | عبر Google Calendar أو Calendly |
 | الدفع لاحقًا عبر Klarna أو Affirm | ليس بعد | نعم |
+| واجهة بلغات أخرى | ليس بعد | صفحة الدفع فقط |
 
 ## كم تكلّف SamCart
 
@@ -69,10 +70,14 @@ from: ابتداءً من 79 دولارًا شهريًا
 
 - **الدفع عبر PayPal**، وعبر بوابات أخرى في باقة 199 دولارًا.
 - **ضريبة المبيعات** التي تُحسب وتُحصَّل في الولايات المتحدة وكندا وأستراليا والمملكة المتحدة وأوروبا.
+- **رسوم الشحن، وأكثر من قطعة في الطلب الواحد**، إن كنت تشحن شيئًا إلى المشتري.
 - **اختبارات A/B.**
 - **الدفع لاحقًا** عبر Klarna أو Affirm أو Afterpay.
 - **مسارات Upsell تتغيّر حسب ما في السلة.** أما في OpenFunnel فيتوقف المسار على قبول العرض أو رفضه.
 - **قوالب الصفحات، وذكاء اصطناعي يكتب معك.**
+- **الاختبارات القصيرة، والدروس التي تُفتح تدريجيًا.**
+- **اختيار صفحتك الرئيسية.** في OpenFunnel، يفتح نطاقك في الوقت الحالي منطقة الأعضاء أو صفحة البيع الخاصة بها.
+- **صفحة الدفع بلغات أخرى.** في OpenFunnel، ما يراه عملاؤك حول نصوصك بالإنجليزية في الوقت الحالي: صفحة تسجيل الدخول، وصفحة الدفع، والإيصالات، ومنطقة الأعضاء.
 - **فريق ينقل أعمالك**، في الباقة المخصصة.
 
 ## كيف تنتقل من SamCart
@@ -104,4 +109,4 @@ from: ابتداءً من 79 دولارًا شهريًا
 
 ## المصادر
 
-صفحات SamCart نفسها، كما قرأناها يوم 19 ديسمبر 2026: [الأسعار](https://www.samcart.com/pricing)، و[ما تشمله كل باقة](https://help.samcart.com/support/solutions/articles/60001525818-a-guide-to-samcart-s-updated-plans)، و[خدمات الدفع](https://help.samcart.com/support/solutions/articles/60001643791-payment-processors-on-samcart)، و[الشروط](https://www.samcart.com/terms-and-conditions)، و[تصدير الطلبات](https://help.samcart.com/support/solutions/articles/60000650286-export-orders)، و[إغلاق الحساب](https://help.samcart.com/support/solutions/articles/60001119291-how-to-cancel-in-app). واسم SamCart علامة تجارية مملوكة لصاحبها، ولا صلة بينها وبين OpenFunnel.
+صفحات SamCart نفسها، كما قرأناها يومي 19 و24 ديسمبر 2026: [الأسعار](https://www.samcart.com/pricing)، و[لغات صفحة الدفع](https://help.samcart.com/support/solutions/articles/60000666591-language-settings)، و[الصفحة الرئيسية](https://help.samcart.com/support/solutions/articles/60000650306-custom-domains)، و[الاختبارات القصيرة](https://help.samcart.com/support/solutions/articles/60000699962-quizzes)، و[الدروس التي تُفتح تدريجيًا](https://help.samcart.com/support/solutions/articles/60000700008-scheduling-your-units-lessons-drip-content-)، و[أكثر من قطعة في الطلب الواحد](https://help.samcart.com/support/solutions/articles/60000648151-quantity)، و[رسوم الشحن](https://help.samcart.com/support/solutions/articles/60000648132-shipping-for-physical-products)، و[ما تشمله كل باقة](https://help.samcart.com/support/solutions/articles/60001525818-a-guide-to-samcart-s-updated-plans)، و[خدمات الدفع](https://help.samcart.com/support/solutions/articles/60001643791-payment-processors-on-samcart)، و[الشروط](https://www.samcart.com/terms-and-conditions)، و[تصدير الطلبات](https://help.samcart.com/support/solutions/articles/60000650286-export-orders)، و[إغلاق الحساب](https://help.samcart.com/support/solutions/articles/60001119291-how-to-cancel-in-app). واسم SamCart علامة تجارية مملوكة لصاحبها، ولا صلة بينها وبين OpenFunnel.

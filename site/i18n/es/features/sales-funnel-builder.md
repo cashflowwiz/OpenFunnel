@@ -1,5 +1,5 @@
 ---
-source: 39c3aec462
+source: 13fc0732c4
 slug: crear-embudos-de-ventas
 title: Crea embudos de ventas gratis, con código abierto | OpenFunnel
 h1: Crea embudos de ventas gratis, y quédate con el código.
@@ -47,6 +47,7 @@ Los ingresos son el dinero que de verdad cobraste por los pedidos del embudo, co
 - **Webinars evergreen**, con sesiones que se repiten a horas fijas.
 - **Un recordatorio a quien abandona la página de pago** sin comprar.
 - **Más embudos ya hechos** que los tres de arriba.
+- **Elegir tu página de inicio.** Por ahora, tu dominio abre el área de miembros o su página de ventas.
 
 ## Preguntas frecuentes
 

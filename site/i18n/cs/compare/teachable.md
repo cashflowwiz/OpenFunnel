@@ -1,5 +1,5 @@
 ---
-source: 75fd2b5e56
+source: 94cfb465e5
 title: Alternativa k Teachable, zdarma a open source | OpenFunnel
 h1: OpenFunnel vs. Teachable
 description: Srovnání OpenFunnelu a Teachable: poplatek 7,5 %, limity produktů, kdo za vás odvádí daně, v čem je kdo lepší a jak přejít.
@@ -43,6 +43,7 @@ Teachable hostuje vaše kurzy, přijme platbu a postará se o daň z prodeje. Op
 | Daň z prodeje a DPH | Zatím ne | Spočítá, vybere a odvede |
 | PayPal | Zatím ne | S vlastním účtem Stripe, u jednorázových plateb v dolarech |
 | Hosting videí | Ne, vložíte odkaz | Až 1 TB |
+| Rozhraní v jiných jazycích | Zatím ne | 11 jazyků, 34 v pokladně |
 
 ## Kolik stojí Teachable
 
@@ -70,9 +71,11 @@ Pozor na studenty, kteří mají kurz zdarma. Školy založené od 3. září 20
 
 - **Daně vyřešené za vás.** Teachable spočítá, vybere a odvede daň z prodeje ve 30 státech USA, DPH v Evropě a ve Velké Británii a podobné daně na více než 20 dalších trzích. S OpenFunnelem je to na vás nebo na vašem účetním.
 - **Aplikace** pro iPhone a Android, s lekcemi, které fungují i bez internetu.
-- **Kvízy a certifikáty.**
+- **Kvízy, certifikáty a postupné uvolňování lekcí.**
 - **Hosting videí.** Budete je muset mít jinde, třeba na Vimeu, Bunny Stream nebo YouTube.
 - **Zoom a Calendly** propojené s vašimi lekcemi a koučinkem.
+- **Volba úvodní stránky.** V OpenFunnelu vaše doména zatím otevírá členskou sekci nebo její prodejní stránku.
+- **Rozhraní v jiných jazycích.** V OpenFunnelu je to, co zákazníci vidí kolem vašich textů, zatím v angličtině: přihlašovací stránka, pokladna, potvrzení o platbě a členská sekce.
 - **Podporu e-mailem v každém tarifu** a servery, o které se stará někdo jiný.
 
 ## Jak přejít z Teachable
@@ -105,4 +108,4 @@ Ano, po jednom, kromě těch v koučovacích produktech.
 
 ## Zdroje
 
-Oficiální stránky Teachable, stav k 19. prosinci 2026: [ceník](https://www.teachable.com/pricing), [poplatky podle využití](https://www.teachable.com/legal/usage-fees), [transakční poplatky](https://support.teachable.com/en/articles/15661316-understand-your-transaction-fees-and-bundles), [co se změnilo s Teachable Payments](https://support.teachable.com/en/articles/15646505-from-teachable-pay-to-teachable-payments-what-s-changing), [daně](https://support.teachable.com/en/articles/15663382-how-teachable-handles-tax), [export školy](https://support.teachable.com/en/articles/12053250-how-to-export-school-content-and-data) a [zrušení tarifu](https://support.teachable.com/en/articles/11682421-cancel-your-paid-school-plan). Teachable je ochranná známka svého vlastníka a OpenFunnel s ním není nijak spojený.
+Oficiální stránky Teachable, stav k 19. a 24. prosinci 2026: [ceník](https://www.teachable.com/pricing), [jazyky](https://support.teachable.com/en/articles/11682512-how-do-i-translate-my-school), [jazyky pokladny](https://support.teachable.com/en/articles/15646496-customize-your-checkout-page), [úvodní stránka](https://support.teachable.com/en/articles/11682496-personalize-your-navigation), [postupné uvolňování lekcí](https://support.teachable.com/en/articles/11682465-drip-content), [poplatky podle využití](https://www.teachable.com/legal/usage-fees), [transakční poplatky](https://support.teachable.com/en/articles/15661316-understand-your-transaction-fees-and-bundles), [co se změnilo s Teachable Payments](https://support.teachable.com/en/articles/15646505-from-teachable-pay-to-teachable-payments-what-s-changing), [daně](https://support.teachable.com/en/articles/15663382-how-teachable-handles-tax), [export školy](https://support.teachable.com/en/articles/12053250-how-to-export-school-content-and-data) a [zrušení tarifu](https://support.teachable.com/en/articles/11682421-cancel-your-paid-school-plan). Teachable je ochranná známka svého vlastníka a OpenFunnel s ním není nijak spojený.

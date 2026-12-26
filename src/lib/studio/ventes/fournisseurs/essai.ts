@@ -21,7 +21,7 @@ export const essai: FournisseurVentes = {
     await verifier();
     if (!d.carteEssai) throw new ErreurVente('Enter a test card number.', 'carte');
     if (d.carteEssai === 'refus') return { etat: 'refuse', message: REFUS };
-    return { etat: 'paye', reference: d.total_cents > 0 ? `essai_${d.caisseId}_${d.tentative}` : null, client: null, moyen: `essai:${d.carteEssai}` };
+    return { etat: 'paye', reference: d.total_cents > 0 ? `essai_${d.caisseId}_${d.tentative}` : null, client: null, moyen: d.garderCarte ? `essai:${d.carteEssai}` : null };
   },
   async debiter(d) {
     await verifier();

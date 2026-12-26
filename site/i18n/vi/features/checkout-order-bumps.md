@@ -1,5 +1,5 @@
 ---
-source: 50cf88ff6f
+source: f6af7200be
 slug: trang-thanh-toan-order-bump
 title: Trang thanh toán có order bump, mã nguồn mở | OpenFunnel
 h1: Trang thanh toán có order bump.
@@ -44,7 +44,9 @@ Người mua thấy [upsell 1 click](/features/one-click-upsells) nếu bạn c�
 - **PayPal.**
 - **Thuế bán hàng và VAT**, hay hóa đơn mang tên công ty bạn.
 - **Ô đồng ý với điều khoản** trước khi thanh toán.
+- **Phí vận chuyển, và chọn số lượng khi đặt hàng.** Trang thanh toán có hỏi địa chỉ, còn phí vận chuyển thì bạn phải tính sẵn vào giá.
 - **Lời nhắc** cho người đã nhập email rồi bỏ đi.
+- **Giao diện bằng ngôn ngữ khác.** Những gì khách hàng thấy xung quanh nội dung của bạn hiện chỉ có tiếng Anh.
 
 ## Câu hỏi thường gặp
 

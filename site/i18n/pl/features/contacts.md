@@ -1,5 +1,5 @@
 ---
-source: 104a57fca2
+source: d0d685275d
 slug: baza-kontaktow
 title: Baza kontaktów, tagi i historia na własnym serwerze | OpenFunnel
 h1: Jedna karta kontaktu na osobę, a na niej cała historia.
@@ -33,14 +33,16 @@ Przechodzisz z [systeme.io](/compare/systeme-io)? Nie potrzebujesz pliku. W Open
 Z każdego innego narzędzia:
 
 1. Wyeksportuj kontakty do pliku CSV.
-2. W *Contacts* otwórz *Import* i wybierz plik. W pierwszym wierszu są nazwy kolumn: Email, First name, Last name, Phone, Tags, Status i nazwy twoich własnych pól.
+2. W *Contacts* otwórz *Import* i wybierz plik. W pierwszym wierszu są nazwy kolumn: Email, First name, Last name, Phone, Tags, Status i nazwy twoich własnych pól. Nazwy mogą być w dowolnym z dwudziestu języków tej strony.
 3. Dodaj tag wszystkim osobom z pliku, jeśli chcesz je później łatwo znaleźć.
 
 Plik może mieć do 20 000 wierszy, a plików możesz zaimportować kilka. Jeśli ktoś już jest na twojej liście, jego dane zostaną uzupełnione, a puste pola niczego nie nadpiszą. Jeśli z pliku wynika, że ktoś się wypisał, wycofał zgodę albo nie potwierdził zapisu, tutaj też nie dostanie twoich newsletterów.
 
 ## Dowód zgody
 
-Gdy ktoś zgadza się na SMS-y albo zmienia zdanie, OpenFunnel zapisuje dokładną treść, którą ta osoba widziała, stronę i datę. Jeśli ktoś chce, żeby o nim zapomnieć, usunięcie kontaktu kasuje jego dane, wiadomości i historię. Zamówienia zostają na potrzeby twojej księgowości, już bez nazwiska.
+Gdy ktoś zgadza się na SMS-y albo zmienia zdanie, OpenFunnel zapisuje dokładną treść, którą ta osoba widziała, stronę i datę. Jeśli ktoś chce, żeby o nim zapomnieć, usunięcie kontaktu kasuje jego dane, wiadomości i historię. Zamówienia i prowizje zostają na potrzeby twojej księgowości, już bez nazwiska.
+
+Osoby, która wciąż płaci za subskrypcję, nie usuniesz, dopóki tej subskrypcji nie zakończysz. A jeśli ma konto w twojej strefie kursanta, to konto zostaje: nie można go jeszcze usunąć w panelu administratora.
 
 ## Czego jeszcze brakuje
 

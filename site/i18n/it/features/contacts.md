@@ -1,5 +1,5 @@
 ---
-source: 104a57fca2
+source: d0d685275d
 slug: gestione-contatti
 title: Gestione contatti, tag e cronologia sul tuo server | OpenFunnel
 h1: Una scheda per persona, con tutto quello che ha fatto.
@@ -33,14 +33,16 @@ Vieni da [systeme.io](/compare/systeme-io)? Non ti serve nessun file. Incolla la
 Da qualsiasi altro strumento:
 
 1. Esporta i tuoi contatti in un file CSV.
-2. In *Contacts*, apri *Import* e scegli il file. La prima riga dà il nome alle colonne: Email, First name, Last name, Phone, Tags, Status, più i nomi dei tuoi campi.
+2. In *Contacts*, apri *Import* e scegli il file. La prima riga dà il nome alle colonne: Email, First name, Last name, Phone, Tags, Status, più i nomi dei tuoi campi. Questi nomi possono essere in una qualsiasi delle venti lingue di questo sito.
 3. Se vuoi ritrovarli in seguito, aggiungi un tag a tutti i contatti del file.
 
 Un file contiene fino a 20.000 righe, e puoi importarne più di uno. Se una persona è già nella tua lista, la sua scheda viene completata, mai sovrascritta con campi vuoti. Se il file dice che una persona si è disiscritta, ha negato il consenso o non ha mai confermato, non riceverà le tue newsletter nemmeno qui.
 
 ## La prova del consenso
 
-Quando una persona accetta i tuoi SMS, o cambia idea, OpenFunnel conserva il testo esatto che ha visto, la pagina e la data. Se qualcuno chiede di essere dimenticato, elimini il contatto e spariscono i suoi dati, i messaggi e la cronologia. Gli ordini restano per la tua contabilità, senza il suo nome.
+Quando una persona accetta i tuoi SMS, o cambia idea, OpenFunnel conserva il testo esatto che ha visto, la pagina e la data. Se qualcuno chiede di essere dimenticato, elimini il contatto e spariscono i suoi dati, i messaggi e la cronologia. Gli ordini e le commissioni restano per la tua contabilità, senza il suo nome.
+
+Chi paga ancora un abbonamento non si può eliminare finché non lo termini. E se ha un account nella tua area membri, quell'account resta: non si può ancora cancellare dal pannello di amministrazione.
 
 ## Cosa non fa ancora
 

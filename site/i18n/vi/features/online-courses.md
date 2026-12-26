@@ -1,5 +1,5 @@
 ---
-source: 1a67f6a72a
+source: 055110a302
 slug: ban-khoa-hoc-online
 title: Nền tảng bán khóa học online miễn phí, mã nguồn mở | OpenFunnel
 h1: Nền tảng khóa học online, trên hosting của chính bạn.
@@ -48,6 +48,7 @@ Xuất bản một bài học rồi chọn cách báo cho học viên: trong khu
 - **Bài học mở dần theo thời gian**, chẳng hạn mỗi tuần một bài.
 - **Lưu trữ video.** Bạn để video trên YouTube, Vimeo hoặc dịch vụ khác, rồi dán link vào.
 - **Ứng dụng di động.** Khu vực thành viên chạy trên trình duyệt của điện thoại.
+- **Giao diện bằng ngôn ngữ khác.** Những gì khách hàng thấy xung quanh nội dung của bạn hiện chỉ có tiếng Anh.
 
 ## Câu hỏi thường gặp
 

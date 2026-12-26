@@ -1,5 +1,5 @@
 ---
-source: 6e31d46c19
+source: 12e3b165db
 title: Alternatief voor Kajabi, gratis en open source | OpenFunnel
 h1: OpenFunnel vs Kajabi
 description: OpenFunnel en Kajabi naast elkaar: prijzen per aantal contacten, kosten per verkoop, wie waar beter in is en hoe je je cursussen overzet.
@@ -42,6 +42,7 @@ Kajabi brengt cursussen, coaching, e-mails, pagina's en een community samen in Ã
 | A/B-tests | Nog niet | Pagina's en e-mails |
 | PayPal en omzetbelasting | Nog niet | Ja |
 | E-mails na een verlaten checkout | Nog niet | Ja |
+| Schermen in andere talen | Nog niet | 16 talen |
 
 ## Wat Kajabi kost
 
@@ -70,9 +71,12 @@ Kajabi houdt niets in op je verkopen. Met de eigen dienst, Kajabi Payments, lope
 - **De mobiele app.** Kajabi heeft er bij elk pakket een voor je cursisten, en verkoopt er een onder je eigen merk.
 - **Coaching**, met sessies die klanten in een agenda boeken.
 - **Live videoruimtes** in de community, met de opname erbij.
+- **Quizzen, certificaten en lessen die geleidelijk vrijkomen.**
 - **A/B-tests**, voor pagina's en voor e-mails.
 - **PayPal, en omzetbelasting** die in de checkout wordt berekend.
 - **Podcasts, nieuwsbrieven en een blog.**
+- **Je homepage kiezen.** In OpenFunnel opent je domein voorlopig de ledenomgeving of de salespagina daarvan.
+- **Schermen in andere talen.** In OpenFunnel is wat je klanten rond je eigen teksten zien voorlopig in het Engels: de inlogpagina, de checkout, de betaalbewijzen en de ledenomgeving.
 - **Een team dat alles voor je draaiend houdt.** Je OpenFunnel-site is van jou: je betaalt de hosting, en je drukt zelf op de knop om hem bij te werken.
 
 ## Zo stap je over van Kajabi
@@ -103,4 +107,4 @@ Alleen zolang je voor Kajabi betaalt. OpenFunnel host geen video's, dus kies een
 
 ## Bronnen
 
-De eigen pagina's van Kajabi, bekeken op 19 december 2026: [pakketten, limieten en kosten](https://help.kajabi.com/en/articles/18440112-kajabi-plans-and-pricing), [extra's](https://help.kajabi.com/en/articles/18440115-kajabi-paid-extras), [contactlimieten](https://help.kajabi.com/en/articles/17175292-understand-contact-usage-limits), [automatiseringen per pakket](https://help.kajabi.com/en/articles/17175196-compare-automations-on-each-kajabi-plan), [contacten exporteren](https://help.kajabi.com/en/articles/17175324-export-contacts) en [opzeggen](https://help.kajabi.com/en/articles/17174343-cancel-a-kajabi-subscription). Kajabi is een merk van de rechthebbende, en OpenFunnel heeft er geen banden mee.
+De eigen pagina's van Kajabi, bekeken op 19 en 24 december 2026: [pakketten, limieten en kosten](https://help.kajabi.com/en/articles/18440112-kajabi-plans-and-pricing), [talen](https://help.kajabi.com/en/articles/17174356-change-a-site-language), [homepage](https://help.kajabi.com/en/articles/17174794-customize-standard-website-pages), [quizzen](https://help.kajabi.com/en/articles/17175391-view-and-grade-assessment-results), [certificaten](https://help.kajabi.com/en/articles/17174484-course-completion-certificates), [lessen die geleidelijk vrijkomen](https://help.kajabi.com/en/articles/17174546-schedule-and-drip-content-in-courses), [extra's](https://help.kajabi.com/en/articles/18440115-kajabi-paid-extras), [contactlimieten](https://help.kajabi.com/en/articles/17175292-understand-contact-usage-limits), [automatiseringen per pakket](https://help.kajabi.com/en/articles/17175196-compare-automations-on-each-kajabi-plan), [contacten exporteren](https://help.kajabi.com/en/articles/17175324-export-contacts) en [opzeggen](https://help.kajabi.com/en/articles/17174343-cancel-a-kajabi-subscription). Kajabi is een merk van de rechthebbende, en OpenFunnel heeft er geen banden mee.

@@ -1,5 +1,5 @@
 ---
-source: 2ec77af01a
+source: 6c172b2922
 slug: editeur-landing-page
 title: Éditeur de landing pages open source et gratuit | OpenFunnel
 h1: Un éditeur de landing pages qui est à vous.
@@ -23,6 +23,7 @@ Glissez des blocs sur une page, publiez-la à votre adresse et changez-la quand 
 | Vidéo | YouTube, Vimeo, Wistia, Loom, Bunny Stream, Dailymotion, Google Drive, Cloudflare Stream, Mux ou un fichier vidéo |
 | Preuves | Des témoignages avec une photo, un nom et un métier |
 | Questions | Des réponses qui se déroulent au clic |
+| Boutons | Ils mènent à l'étape suivante, à une autre, à une partie de la page ou à l'adresse de votre choix |
 | Formulaire d'inscription | E-mail, prénom et nom, téléphone et vos propres champs, avec l'accord pour recevoir des SMS |
 | Compte à rebours | Jusqu'à une date, ou à partir de la première visite de chacun. À zéro, il reste en place, affiche un message ou ouvre une autre page |
 | Prix | Jusqu'à quatre formules côte à côte, dont une mise en avant |
@@ -39,7 +40,7 @@ Glissez des blocs sur une page, publiez-la à votre adresse et changez-la quand 
 
 ## Sur Google seulement si vous le voulez
 
-Une page reste cachée des moteurs de recherche tant que vous ne l'ouvrez pas. Quand vous le faites, vous écrivez vous-même son titre et sa description pour Google. Une page de paiement ou de remerciement n'apparaît donc jamais par accident dans une recherche.
+Une page reste cachée des moteurs de recherche tant que vous ne l'ouvrez pas. Quand vous le faites, vous écrivez vous-même son titre et sa description pour Google. Une page de paiement ou de remerciement n'apparaît donc jamais par accident dans une recherche. Les pages reprises de systeme.io gardent le réglage qu'elles avaient là-bas, sauf les upsells, les downsells et les pages de remerciement, qui restent cachés.
 
 ## Ce qu'il ne fait pas encore
 
@@ -47,6 +48,7 @@ Une page reste cachée des moteurs de recherche tant que vous ne l'ouvrez pas. Q
 - **Une bibliothèque de modèles.** Chaque étape s'ouvre sur une page de départ, que vous adaptez.
 - **Un bloc pour votre propre code.** Le code est ouvert : un développeur peut ajouter un bloc à l'éditeur.
 - **Un domaine pour chaque tunnel.** Tout le site répond à une seule adresse, avec autant de tunnels que vous voulez.
+- **Choisir votre page d'accueil.** Pour l'instant, votre domaine ouvre l'espace membre ou sa page de vente.
 
 ## Questions
 

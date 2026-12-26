@@ -4,7 +4,7 @@ order: 4
 title: Kajabi alternative, free and open source | OpenFunnel
 h1: OpenFunnel vs Kajabi
 description: OpenFunnel and Kajabi side by side: prices by number of contacts, fees on your sales, what each one does better, and how to move your courses.
-updated: 2026-12-19
+updated: 2026-12-24
 price: From $179
 price_note: A month, for 2,500 contacts and 5 products. $143 a month if you pay for the year.
 from: From $179 a month
@@ -44,6 +44,7 @@ Kajabi puts courses, coaching, emails, pages and a community in one subscription
 | A/B tests | Not yet | Pages and emails |
 | PayPal and sales tax | Not yet | Yes |
 | Emails after an abandoned checkout | Not yet | Yes |
+| Screens in other languages | Not yet | 16 languages |
 
 ## What Kajabi costs
 
@@ -72,9 +73,12 @@ Kajabi takes no share of your sales. With its own service, Kajabi Payments, card
 - **The mobile app.** Kajabi has one for your students on every plan, and sells one under your own brand.
 - **Coaching**, with sessions that clients book on a calendar.
 - **Live video rooms** inside the community, with the recording.
+- **Quizzes, certificates and lessons released over time.**
 - **A/B tests**, on pages and on emails.
 - **PayPal, and sales tax** worked out at the checkout.
 - **Podcasts, newsletters and a blog.**
+- **Choosing your home page.** In OpenFunnel, your domain opens the members area or its sales page for now.
+- **Screens in other languages.** In OpenFunnel, what your customers see around your own words is in English for now: the login page, the checkout, the receipts and the members area.
 - **A team that runs it for you.** Your OpenFunnel site is yours: you pay its host, and you press the button that updates it.
 
 ## How to move from Kajabi
@@ -105,4 +109,4 @@ Only while you pay for Kajabi. OpenFunnel doesn't host videos, so choose a video
 
 ## Sources
 
-Kajabi's own pages, read on December 19, 2026: [plans, limits and fees](https://help.kajabi.com/en/articles/18440112-kajabi-plans-and-pricing), [extras](https://help.kajabi.com/en/articles/18440115-kajabi-paid-extras), [contact limits](https://help.kajabi.com/en/articles/17175292-understand-contact-usage-limits), [automations by plan](https://help.kajabi.com/en/articles/17175196-compare-automations-on-each-kajabi-plan), [exporting contacts](https://help.kajabi.com/en/articles/17175324-export-contacts) and [canceling](https://help.kajabi.com/en/articles/17174343-cancel-a-kajabi-subscription). Kajabi is a trademark of its owner, and OpenFunnel isn't connected to it.
+Kajabi's own pages, read on December 19 and 24, 2026: [plans, limits and fees](https://help.kajabi.com/en/articles/18440112-kajabi-plans-and-pricing), [languages](https://help.kajabi.com/en/articles/17174356-change-a-site-language), [home page](https://help.kajabi.com/en/articles/17174794-customize-standard-website-pages), [quizzes](https://help.kajabi.com/en/articles/17175391-view-and-grade-assessment-results), [certificates](https://help.kajabi.com/en/articles/17174484-course-completion-certificates), [lessons released over time](https://help.kajabi.com/en/articles/17174546-schedule-and-drip-content-in-courses), [extras](https://help.kajabi.com/en/articles/18440115-kajabi-paid-extras), [contact limits](https://help.kajabi.com/en/articles/17175292-understand-contact-usage-limits), [automations by plan](https://help.kajabi.com/en/articles/17175196-compare-automations-on-each-kajabi-plan), [exporting contacts](https://help.kajabi.com/en/articles/17175324-export-contacts) and [canceling](https://help.kajabi.com/en/articles/17174343-cancel-a-kajabi-subscription). Kajabi is a trademark of its owner, and OpenFunnel isn't connected to it.

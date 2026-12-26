@@ -1,5 +1,5 @@
 ---
-source: c8fdb84ced
+source: 057e6f2346
 title: Podiaの代替ツール、無料のオープンソース | OpenFunnel
 h1: OpenFunnelとPodiaの比較
 description: OpenFunnelとPodiaを並べて比較。5%の手数料、メールリストが増えたときの費用、小テストやイベント、ワンクリックアップセルの有無、乗り換えの手順をまとめました。
@@ -46,6 +46,7 @@ Podiaは、サイト、ショップ、講座、コミュニティ、メールを
 | カゴ落ちした人へのメール | 未対応 | あり |
 | ブログ | 未対応 | あり |
 | 動画の保管 | なし、リンクを貼ります | 500本、1,000本、または無制限 |
+| 英語以外の画面表示 | 未対応 | 12言語 |
 
 ## Podiaの料金
 
@@ -80,6 +81,8 @@ OpenFunnelの金額は、動かすのにかかる費用です。[ExtraOrbital](h
 - **売上税**。納税登録した地域では、決済ページで加算されます。
 - **PayPal**。月額99ドルから使えます。Affirm、Klarna、Afterpayの後払いもあります。
 - **ブログと自動メール**。メールは、決済ページを離れた人に送られます。
+- **トップページの選択**。OpenFunnelでは今のところ、自分のドメインを開くと会員サイトか、その販売ページが表示されます。
+- **英語以外の画面表示**。OpenFunnelでは今のところ、お客様が見る画面のうち、自分で書いた文章以外は英語です。ログインページ、決済ページ、購入明細、会員サイトがそうです。
 - **商品を手作業で移してくれるチーム**。無料で頼めます。
 
 ## Podiaから乗り換える手順
@@ -112,4 +115,4 @@ OpenFunnelのソフトウェアは無料で、オープンソースです。か�
 
 ## 出典
 
-Podiaの公式ページを、2026年12月19日に確認しました。[料金](https://www.podia.com/pricing)、[プランの上限](https://help.podia.com/en/articles/15350975-understanding-podia-plan-limits)、[月払いの料金](https://www.podia.com/podia-vs-skool)、[アップセル](https://help.podia.com/en/articles/11370406-offering-upsells)、[APIとWebhook](https://help.podia.com/en/articles/11371075-does-podia-have-a-public-api-or-webhooks)、[コンタクトの書き出し](https://help.podia.com/en/articles/11370285-exporting-your-contacts)、[解約後の扱い](https://help.podia.com/en/articles/11370476-what-happens-when-i-cancel-my-account)。Podiaは権利者の商標です。OpenFunnelとは関係ありません。
+Podiaの公式ページを、2026年12月19日と24日に確認しました。[料金](https://www.podia.com/pricing)、[対応言語](https://help.podia.com/en/articles/11370274-setting-your-site-s-default-language)、[トップページ](https://help.podia.com/en/articles/11370815-setting-a-custom-homepage-for-your-site)、[プランの上限](https://help.podia.com/en/articles/15350975-understanding-podia-plan-limits)、[月払いの料金](https://www.podia.com/podia-vs-skool)、[アップセル](https://help.podia.com/en/articles/11370406-offering-upsells)、[APIとWebhook](https://help.podia.com/en/articles/11371075-does-podia-have-a-public-api-or-webhooks)、[コンタクトの書き出し](https://help.podia.com/en/articles/11370285-exporting-your-contacts)、[解約後の扱い](https://help.podia.com/en/articles/11370476-what-happens-when-i-cancel-my-account)。Podiaは権利者の商標です。OpenFunnelとは関係ありません。

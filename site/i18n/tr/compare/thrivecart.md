@@ -1,5 +1,5 @@
 ---
-source: 5829237a0a
+source: e8b2d2474c
 title: ThriveCart alternatifi: ücretsiz, açık kaynak | OpenFunnel
 h1: OpenFunnel ve ThriveCart karşılaştırması
 description: OpenFunnel ve ThriveCart yan yana: bir kez 495 $ ya da ayda 47 $, neler Pro+ gerektiriyor, e-postaları kim gönderiyor, müşterilerinizi nasıl taşırsınız.
@@ -41,6 +41,7 @@ ThriveCart, satış hunileri ve kursları olan bir ödeme sayfası aracı. Ayda 
 | A/B testi | Henüz yok | İki ödeme sayfası arasında |
 | Satış ortaklarına otomatik ödeme | Henüz yok | PayPal üzerinden, Pro+ ile |
 | Video barındırma | Yok, bağlantı yapıştırırsınız | Abonelikle, 100 GB veya 500 GB |
+| Başka dillerde arayüz | Henüz yok | 10 dil ya da kendi metinleriniz |
 
 ## ThriveCart fiyatları
 
@@ -69,9 +70,11 @@ ThriveCart satışlarınızdan pay almıyor, ama birkaç seçeneğin fiyatı var
 - **Bir kez ödenen fiyat.** OpenFunnel ücretsiz, ama hosting ücreti her ay yeniden geliyor.
 - **PayPal**, Pay Later ve Venmo ile birlikte; bir de Authorize.net.
 - Ödeme sayfasında hesaplanan **satış vergisi ve KDV**.
+- Kargoyla bir şey gönderiyorsanız **kargo ücretleri ve tek siparişte birden fazla adet**.
 - Kazananı kendiliğinden yayında tutan **A/B testleri**.
 - **Quizler, sertifikalar ve zamana yayılan dersler.**
 - PayPal üzerinden **satış ortaklarına otomatik ödeme**.
+- **Başka dillerde arayüz.** OpenFunnel'da müşterilerinizin sizin metinlerinizin dışında gördükleri şimdilik İngilizce: giriş sayfası, ödeme sayfası, makbuzlar ve üye alanı.
 - **Şablonlar** ve her şeyle ilgilenen bir ekip.
 
 ## ThriveCart'tan nasıl geçersiniz
@@ -103,4 +106,4 @@ OpenFunnel ücretsiz ve açık kaynaklı. Karar vermeden önce order bump'ı ve 
 
 ## Kaynaklar
 
-ThriveCart'ın kendi sayfaları, erişim tarihi 19 Aralık 2026: [paketler ve fiyatlar](https://support.thrivecart.com/help/what-are-the-current-plan-tiers-and-subscription-options/), [kesintiler](https://thrivecart.com/company/processorfees/), [order bump'lar](https://support.thrivecart.com/help/multiple-bumps-setup/), [e-posta araçları](https://support.thrivecart.com/help/connecting-an-autoresponder/), [verileri dışa aktarma](https://support.thrivecart.com/help/exporting-data-from-thrivecart/) ve [abonelikler](https://support.thrivecart.com/help/how-subscriptions-are-processed-within-thrivecart/). ThriveCart, sahibinin ticari markasıdır; OpenFunnel'ın onunla bir bağlantısı yoktur.
+ThriveCart'ın kendi sayfaları, erişim tarihleri 19 ve 24 Aralık 2026: [paketler ve fiyatlar](https://support.thrivecart.com/help/what-are-the-current-plan-tiers-and-subscription-options/), [diller](https://support.thrivecart.com/help/setting-your-carts-language/), [kendi çevirileriniz](https://support.thrivecart.com/help/creating-your-own-custom-language-translations/), [tek siparişte birden fazla adet](https://support.thrivecart.com/help/enable-multiple-quantity-selector/), [kargo ücretleri](https://support.thrivecart.com/help/setting-your-physical-fulfilment-shipping-options/), [kesintiler](https://thrivecart.com/company/processorfees/), [order bump'lar](https://support.thrivecart.com/help/multiple-bumps-setup/), [e-posta araçları](https://support.thrivecart.com/help/connecting-an-autoresponder/), [verileri dışa aktarma](https://support.thrivecart.com/help/exporting-data-from-thrivecart/) ve [abonelikler](https://support.thrivecart.com/help/how-subscriptions-are-processed-within-thrivecart/). ThriveCart, sahibinin ticari markasıdır; OpenFunnel'ın onunla bir bağlantısı yoktur.

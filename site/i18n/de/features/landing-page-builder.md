@@ -1,5 +1,5 @@
 ---
-source: 2ec77af01a
+source: 6c172b2922
 slug: landingpage-builder
 title: Landingpage-Builder: kostenlos und Open Source | OpenFunnel
 h1: Ein Landingpage-Builder, der dir gehört.
@@ -23,6 +23,7 @@ Zieh Blöcke auf deine Landingpage, veröffentliche sie unter deiner eigenen Adr
 | Video | YouTube, Vimeo, Wistia, Loom, Bunny Stream, Dailymotion, Google Drive, Cloudflare Stream, Mux oder eine Videodatei |
 | Social Proof | Kundenstimmen mit Foto, Name und Position |
 | Fragen | Antworten, die beim Anklicken aufklappen |
+| Buttons | Sie führen zum nächsten Schritt, zu einem anderen, zu einem Teil der Seite oder zu einer beliebigen Adresse |
 | Anmeldeformular | E-Mail, Vor- und Nachname, Telefon und deine eigenen Felder, samt Einwilligung für SMS |
 | Countdown | Bis zu einem Datum oder ab dem ersten Besuch jeder Person. Bei null bleibt er stehen, zeigt eine Nachricht oder öffnet eine andere Seite |
 | Preise | Bis zu vier Pakete nebeneinander, eines davon hervorgehoben |
@@ -39,7 +40,7 @@ Zieh Blöcke auf deine Landingpage, veröffentliche sie unter deiner eigenen Adr
 
 ## Bei Google nur, wenn du es willst
 
-Eine Seite bleibt für Suchmaschinen unsichtbar, bis du sie freigibst. Dann schreibst du Titel und Beschreibung für Google selbst. So taucht ein Checkout oder eine Danke-Seite nie aus Versehen in den Suchergebnissen auf.
+Eine Seite bleibt für Suchmaschinen unsichtbar, bis du sie freigibst. Dann schreibst du Titel und Beschreibung für Google selbst. So taucht ein Checkout oder eine Danke-Seite nie aus Versehen in den Suchergebnissen auf. Seiten, die aus systeme.io kommen, behalten die Einstellung von dort. Nur Upsells, Downsells und Danke-Seiten bleiben verborgen.
 
 ## Was noch fehlt
 
@@ -47,6 +48,7 @@ Eine Seite bleibt für Suchmaschinen unsichtbar, bis du sie freigibst. Dann schr
 - **Eine Auswahl an Designvorlagen.** Zu jedem Schritt gibt es genau eine fertig angelegte Seite, die du dir anpasst.
 - **Ein Block für eigenen Code.** Der Quellcode ist offen, ein Entwickler kann den Editor also um einen Block erweitern.
 - **Eine Domain pro Funnel.** Die ganze Website läuft unter einer Adresse, mit so vielen Funnels, wie du willst.
+- **Die Startseite selbst wählen.** Deine Domain öffnet vorerst den Mitgliederbereich oder dessen Verkaufsseite.
 
 ## Häufige Fragen
 

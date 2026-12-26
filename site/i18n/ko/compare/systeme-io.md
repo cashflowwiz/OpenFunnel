@@ -1,5 +1,5 @@
 ---
-source: 01e09a3ae3
+source: 890aec1cf5
 title: systeme.io 대안, 무료 오픈소스 | OpenFunnel
 h1: OpenFunnel vs systeme.io 비교
 description: OpenFunnel과 systeme.io를 나란히 비교합니다. 무료 요금제의 한계, 연락처 수에 따른 실제 비용, 계정을 옮겨 오는 방법까지 정리했습니다.
@@ -37,15 +37,20 @@ from: 무료, 이후 월 17~97달러
 | 강의 운영 | | |
 | 강의 | 무제한 | 1개, 5개, 20개, 또는 무제한 |
 | 수강생 | 무제한 | 무료 요금제는 500명, 그다음은 무제한 |
-| 커뮤니티 | 지원 | 1개, 5개, 20개, 또는 무제한 |
+| 커뮤니티 | 지원, 한 개 | 1개, 5개, 20개, 또는 무제한 |
 | 내 손에 남는 것 | | |
 | 코드 | 고치고 재판매해도 됨 | 비공개 |
 | 페이지와 강의 | 내 데이터베이스에 | systeme.io 서버에 있고, 파일로 받을 수 없음 |
 | 아직 OpenFunnel에 없는 기능 | | |
 | PayPal | 아직 없음 | 지원 |
 | 캘린더, A/B 테스트, 블로그 | 아직 없음 | 모든 요금제에 포함 |
+| 영업 파이프라인, 헬프데스크 | 아직 없음 | 모든 요금제에 포함 |
+| 배송비, 주문 수량 선택 | 아직 없음 | 모든 요금제에 포함 |
+| 퀴즈와 수료증 | 아직 없음 | 지원 |
 | 녹화 웨비나 | 아직 없음 | 월 47달러부터 |
+| 결제를 마치지 않은 주문 알림 | 아직 없음 | 지원 |
 | 유럽 부가세(VAT) | 아직 없음 | 디지털 상품에 자동으로 추가 |
+| 다른 언어로 된 화면 | 아직 없음 | 지원, 사이트·강의·수강생별 |
 
 ## 무료 요금제는 어디까지인가
 
@@ -86,8 +91,13 @@ OpenFunnel 금액에는 운영에 필요한 것을 모두 넣었습니다. [Extr
 
 - **대신 운영해 주는 곳.** systeme.io는 호스팅까지 해 주고, 고객지원이 일주일 내내 답합니다. OpenFunnel 사이트는 내 것인 만큼, 호스팅비도 직접 내고 업데이트 버튼도 직접 눌러야 합니다.
 - **PayPal**, 그리고 Razorpay, Flutterwave, Mercado Pago 같은 결제 대행사
-- **예약 캘린더, A/B 테스트, 블로그**: 모든 요금제에 들어 있습니다.
+- **예약 캘린더, A/B 테스트, 블로그, 영업 파이프라인, 헬프데스크**: 모든 요금제에 들어 있습니다.
 - **녹화 웨비나**: 월 47달러부터 쓸 수 있습니다.
+- **결제를 마치지 않은 주문 알림**: systeme.io에서는 체크박스를 선택한 구매자가 결제를 마치지 않으면 이메일을 받습니다.
+- **퀴즈, 과제, 수료증, 시간차로 공개되는 수업**
+- **배송비 설정과 주문 수량 선택**: 배송하는 상품이 있을 때 필요합니다.
+- **첫 화면 직접 고르기**: OpenFunnel에서는 아직 내 도메인을 열면 회원 전용 공간이나 그 판매 페이지가 나옵니다. systeme.io에서 그 주소로 열리던 페이지를 옮겨 오면, 다시 그 페이지가 열립니다.
+- **다른 언어로 된 화면**: OpenFunnel에서 고객이 보는 화면은 내가 쓴 글을 빼면 아직 영어입니다. 로그인 페이지, 결제 페이지, 영수증, 회원 전용 공간이 그렇습니다.
 - **부가세(VAT)**: 유럽에서 팔리는 디지털 상품에 자동으로 붙습니다.
 - **무료로 옮겨 주는 팀**: 연간 요금제나 97달러 요금제에서 제공합니다.
 
@@ -95,11 +105,12 @@ OpenFunnel 금액에는 운영에 필요한 것을 모두 넣었습니다. [Extr
 
 systeme.io에서는 요금제에 상관없이 다른 툴과 연결하는 키를 만들 수 있습니다. OpenFunnel은 이 키로 계정을 읽어 내 사이트에 같은 내용을 만듭니다. systeme.io 쪽은 아무것도 바뀌지 않습니다.
 
-1. **키 만들기.** systeme.io의 프로필 설정에서 *MCP & API keys*를 열고 키를 만드세요.
+1. **키 만들기.** systeme.io의 프로필 설정에서 *MCP & API keys*를 열고 키를 만드세요. MCP 키가 아니라 API 키를 선택하세요.
 2. **OpenFunnel에 붙여 넣기.** *Settings*에서 *Connections*와 *systeme.io*를 차례로 열어 키를 붙여 넣고, 무엇을 가져올지 고르세요.
 3. **찾은 내용 살펴보기.** 넘어오는 것, 확인할 것, systeme.io에 남는 것이 나옵니다. 아직은 아무것도 추가되지 않은 상태입니다.
 4. **승인하기.** 작업하는 동안 페이지를 닫아도 됩니다. systeme.io가 계정을 읽는 속도를 제한하므로, 내용이 많은 계정은 시간이 더 걸립니다.
 5. **확인하고 공개하기.** 확인할 항목은 보고서에 링크와 함께 하나씩 정리되어 있습니다. 다 끝나면 systeme.io에서 키를 삭제하세요.
+6. **도메인 옮기기.** 도메인을 OpenFunnel 사이트에 연결하면 예전 페이지 링크로 새 페이지가 열립니다.
 
 강의와 페이지는 비공개로, 자동화는 꺼진 채로 들어오고, 아무에게도 이메일이 가지 않습니다. 수신 거부한 사람은 수신 거부 상태가 유지됩니다. 실제로 갈아타는 날 한 번 더 가져오세요. 그사이 들어온 사람은 추가되고, 같은 것이 두 번 들어오지는 않습니다.
 
@@ -108,13 +119,16 @@ systeme.io에서는 요금제에 상관없이 다른 툴과 연결하는 키를 
 | | 넘어오는 것 | 직접 챙길 것 |
 | --- | --- | --- |
 | 연락처 | 이름, 이메일, 전화번호, 태그, 필드, 등록일, 수신 거부 여부 | 국가 번호가 없는 전화번호 |
-| 강의 | 제목, 설명, 이미지, 모듈, 수업 제목, 강의 전체를 이용하는 수강생 | 각 수업의 영상과 글, 강의 일부만 이용하는 수강생 |
-| 상품 | 가격, 구독, 분할 결제, 무료 체험, 쿠폰 코드, 그리고 구매하면 열리는 강의와 파일, 붙는 태그 | 재고, 배송비, 상품 이미지 |
-| 퍼널 | 모든 단계와 단계별 페이지, 주문서와 오더범프 | 확인이 필요한 팝업, 카운트다운, 버튼, 그리고 직접 넣은 코드와 배경 이미지 |
-| 이메일 | 발송 간격과 시간대까지 포함한 캠페인, 아직 보내지 않은 뉴스레터 | 비주얼 편집기로 만든 이메일의 레이아웃 |
+| 강의 | 제목, 설명, 이미지, 모듈, 수업 제목, 강의 전체를 이용하는 수강생 | 각 수업의 영상과 글, 강의 일부만 이용하는 수강생, 퀴즈, 과제, 수료증, 수강생에게 보내는 알림 |
+| 커뮤니티 | 이름, 이미지, 회원 | 주제, 글, 댓글 |
+| 상품 | 이미지, 재고, 가격, 구독, 분할 결제, 무료 체험, 쿠폰 코드, 그리고 구매하면 열리는 강의와 파일, 붙는 태그 | 배송비, 사이즈나 색상별 재고, 나머지 이미지, 확인 이메일, 카드 명세서에 표시되는 문구, 주문서가 구매자에게 붙이는 태그 |
+| 퍼널 | 모든 단계와 단계별 페이지, 주문서와 오더범프 | 확인이 필요한 팝업, 카운트다운, 버튼, 그리고 직접 넣은 코드와 광고 픽셀, 배경 이미지와 공유용 이미지, 설문, 오디오 플레이어, 마감 기한, A/B 테스트 |
+| 이메일 | 발송 간격과 시간대까지 포함한 캠페인, 아직 보내지 않은 뉴스레터 | 비주얼 편집기로 만든 이메일의 레이아웃, 보내는 사람의 이름과 주소, 예약해 둔 뉴스레터의 발송일 |
 | 자동화 | OpenFunnel에도 있는 트리거와 동작을 쓰는 규칙 | 워크플로 |
 
-페이지는 하나씩 공개 주소에서 읽어 오므로, 온라인에 공개되어 있어야 합니다. 텍스트, 이미지, 영상, 버튼, 폼, 질문은 OpenFunnel 블록으로 바뀌고, 버튼과 배경의 색은 그대로 가져옵니다. 글꼴과 간격은 OpenFunnel 스타일을 따릅니다.
+OpenFunnel의 커뮤니티는 하나이고, 어떤 강의로든 들어갈 수 있습니다. 그래서 기존 커뮤니티는 각각 수업이 없는 강의로 넘어오고, 회원은 그 강의로 커뮤니티에 들어갑니다.
+
+페이지는 하나씩 공개 주소에서 읽어 오므로, 온라인에 공개되어 있어야 합니다. 텍스트, 이미지, 영상, 버튼, 폼, 질문은 같은 순서, 같은 단 구성(나란히 최대 3단)으로 OpenFunnel 블록이 됩니다. 이미지 크기와 섹션 배경색은 그대로 유지됩니다. 글꼴, 글자 색, 상자는 OpenFunnel 스타일을 따르고, 한 페이지의 버튼은 모두 같은 색입니다. 페이지를 공개하면, 전에 검색엔진에 나올 수 있었던 페이지는 여기서도 나올 수 있습니다. 업셀, 다운셀, 감사 페이지는 계속 숨겨집니다.
 
 ### systeme.io에 남는 것
 
@@ -124,7 +138,9 @@ systeme.io에서는 요금제에 상관없이 다른 툴과 연결하는 키를 
 - **수강생의 진도.** *Assets*, *Courses*, *Students* 순서로 들어가 *Export to CSV*를 누르면 받을 수 있습니다. OpenFunnel에서는 누구나 완료한 수업 없이 처음부터 시작합니다.
 - **진행 중인 구독.** 내 Stripe 계정을 확인하세요. 거기 있는 구독은 다음 결제부터 OpenFunnel의 강의를 열 수 있습니다. 강의에 그 구독의 Stripe 상품 ID를 입력하면 됩니다.
 - **직접 올린 파일과 영상.** 다른 곳으로 옮기기 전까지, 내 페이지와 상품은 systeme.io에 저장된 파일을 씁니다. 강의와 상품에 들어 있는 파일은 보고서에 다운로드 링크와 함께 나옵니다.
-- **커뮤니티 글, 블로그 글, 제휴 파트너, 예약**
+- **웹사이트와 링크 인 바이오 페이지.** systeme.io에서 읽어 올 수 있는 것은 퍼널 페이지뿐입니다. 나머지는 퍼널에서 다시 만드세요.
+- **Zapier 같은 다른 도구와의 연결.** OpenFunnel에서 다시 설정하세요.
+- **커뮤니티 글, 수업 댓글, 블로그 글, 제휴 파트너, 예약, 영업 파이프라인, 헬프데스크 메시지, 통계**
 
 요금제를 해지해도 다음 결제일까지는 유지되고, 그다음 무료 요금제로 돌아갑니다. 이때 무료 요금제의 한도를 넘은 상태라면 계정이 제한됩니다.
 
@@ -152,4 +168,4 @@ OpenFunnel이 바로 그 용도입니다. 퍼널, 결제 페이지, 이메일, �
 
 ## 출처
 
-2026년 12월 19일에 확인한 systeme.io의 공식 페이지입니다: [가격과 한도](https://systeme.io/pricing), [매출 상한이 나온 약관](https://systeme.io/terms-and-conditions), [한도를 넘으면 생기는 일](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted), [연락처 내보내기](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list), [환불](https://help.systeme.io/article/259-how-to-refund-a-customer), [화이트 라벨](https://systeme.io/white-label), [API가 제공하는 정보](https://developer.systeme.io/reference/api). systeme.io는 해당 소유자의 상표이며, OpenFunnel과는 관련이 없습니다.
+2026년 12월 19일과 24일에 확인한 systeme.io의 공식 페이지입니다: [가격과 한도](https://systeme.io/pricing), [매출 상한이 나온 약관](https://systeme.io/terms-and-conditions), [한도를 넘으면 생기는 일](https://help.systeme.io/article/1086-what-happens-when-my-account-gets-restricted), [연락처 내보내기](https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list), [환불](https://help.systeme.io/article/259-how-to-refund-a-customer), [수료증](https://help.systeme.io/article/3031-how-to-provide-your-students-with-a-certificate-of-completion), [시간차로 공개되는 수업](https://help.systeme.io/article/301-what-is-the-difference-between-full-drip-content-access-and-partial-access-type), [강의 설정](https://help.systeme.io/article/275-how-to-manage-your-course-settings-and-theme), [퀴즈](https://help.systeme.io/article/1717-create-a-quiz), [과제](https://help.systeme.io/article/10578-how-to-create-an-assignment-for-a-course-lecture), [커뮤니티](https://help.systeme.io/article/1935-how-to-create-a-community), [영업 파이프라인](https://help.systeme.io/article/3900-how-to-create-a-pipeline), [배송비](https://help.systeme.io/article/3756-how-to-add-shipping-costs-to-the-sale-of-a-physical-product), [지원 언어](https://help.systeme.io/article/4526-how-to-create-a-website), [첫 화면](https://help.systeme.io/article/143-how-to-define-a-blog-or-a-page-created-with-systeme-io), [화이트 라벨](https://systeme.io/white-label), [API가 제공하는 정보](https://developer.systeme.io/reference/api). 결제를 마치지 않은 주문 알림은 2026년 12월 25일에 주문서 설정에서 확인했습니다. systeme.io는 해당 소유자의 상표이며, OpenFunnel과는 관련이 없습니다.

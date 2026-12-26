@@ -1,5 +1,5 @@
 ---
-source: 39c3aec462
+source: 13fc0732c4
 slug: prodejni-trychtyr
 title: Prodejní trychtýř zdarma, open source nástroj | OpenFunnel
 h1: Prodejní trychtýře zdarma, i se zdrojovým kódem.
@@ -47,6 +47,7 @@ Tržby jsou peníze, které jste za objednávky z trychtýře opravdu dostali, p
 - **Evergreen webináře**, jejichž záznam se přehrává v pevných časech.
 - **Připomínka lidem, kteří odešli z pokladny** bez zaplacení.
 - **Další hotové trychtýře** kromě tří uvedených výše.
+- **Volba úvodní stránky.** Vaše doména zatím otevírá členskou sekci nebo její prodejní stránku.
 
 ## Časté dotazy
 

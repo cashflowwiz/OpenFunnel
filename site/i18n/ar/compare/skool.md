@@ -1,5 +1,5 @@
 ---
-source: 9090a3e755
+source: 109ec3b852
 title: بديل Skool مجاني ومفتوح المصدر | OpenFunnel
 h1: مقارنة بين OpenFunnel وSkool
 description: مقارنة بين OpenFunnel وSkool: رسوم 10% ورسوم 2.9%، ومن يجلب لك الأعضاء، وما يقدّمه المجتمع في كل منهما، وكيف تنقل مجتمعك إلى موقعك أنت.
@@ -41,6 +41,7 @@ from: ابتداءً من 9 دولارات شهريًا و10% من المبيع�
 | دليل عام للمجتمعات | لا | نعم، مقابل 30% مما يدفعه الأعضاء القادمون منه |
 | تطبيق للهاتف | ليس بعد، يعمل في المتصفح | نعم |
 | ضريبة القيمة المضافة | ليس بعد | تُضاف إلى سعرك، وتُحصَّل وتُسدَّد |
+| واجهة بلغات أخرى | ليس بعد | 11 لغة |
 
 ## كم تكلّف Skool
 
@@ -74,6 +75,7 @@ from: ابتداءً من 9 دولارات شهريًا و10% من المبيع�
 - **تطبيق الهاتف** وإشعاراته.
 - **من يتولى ضريبة القيمة المضافة عنك.** تضيفها Skool وتحصّلها وتسدّدها.
 - **استضافة الفيديو**، وهي ضمن الباقتين.
+- **واجهة بلغات أخرى.** في OpenFunnel، ما يراه عملاؤك حول نصوصك بالإنجليزية في الوقت الحالي: صفحة تسجيل الدخول، وصفحة الدفع، والإيصالات، ومنطقة الأعضاء.
 - **خدمة بلا صيانة من جانبك.** تشغّل Skool الموقع بدلًا منك. أما مع OpenFunnel [فيُنشر موقعك في نحو دقيقة](/launch)، ثم يصبح ملكك: تدفع ثمن استضافته، وتحدّثه بنفسك بضغطة زر.
 
 ## كيف تنتقل من Skool
@@ -105,4 +107,4 @@ from: ابتداءً من 9 دولارات شهريًا و10% من المبيع�
 
 ## المصادر
 
-صفحات Skool نفسها، كما قرأناها يوم 19 ديسمبر 2026: [الأسعار](https://www.skool.com/pricing)، و[الرسوم والتحويلات](https://help.skool.com/article/86-subscriptions-faq)، و[مصادر الأعضاء ونسبة 30%](https://help.skool.com/article/226-traffic-sources)، و[طرق التسعير](https://help.skool.com/article/215-how-to-setup-pricing-for-the-group)، و[نسخ دورة](https://help.skool.com/article/199-how-to-duplicate-a-course-to-another-group)، و[شروط الدفع](https://help.skool.com/article/227-payment-terms-and-policy). واسم Skool علامة تجارية مملوكة لصاحبها، ولا صلة بينها وبين OpenFunnel.
+صفحات Skool نفسها، كما قرأناها يومي 19 و24 ديسمبر 2026: [الأسعار](https://www.skool.com/pricing)، و[اللغات](https://help.skool.com/article/241-supported-languages-on-skool)، و[الرسوم والتحويلات](https://help.skool.com/article/86-subscriptions-faq)، و[مصادر الأعضاء ونسبة 30%](https://help.skool.com/article/226-traffic-sources)، و[طرق التسعير](https://help.skool.com/article/215-how-to-setup-pricing-for-the-group)، و[نسخ دورة](https://help.skool.com/article/199-how-to-duplicate-a-course-to-another-group)، و[شروط الدفع](https://help.skool.com/article/227-payment-terms-and-policy). واسم Skool علامة تجارية مملوكة لصاحبها، ولا صلة بينها وبين OpenFunnel.

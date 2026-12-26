@@ -1,5 +1,5 @@
 ---
-source: f45f5e73c5
+source: 0959cc61ec
 title: Thinkificの代替、無料のオープンソース | OpenFunnel
 h1: OpenFunnelとThinkificの比較
 description: OpenFunnelとThinkificを並べて比較。月額109ドルからのプラン、自分のStripeアカウントにかかる手数料、それぞれの得意なこと、乗り換えの手順をまとめました。
@@ -46,6 +46,7 @@ Thinkificは、教えるためのサービスです。講座、ライブ授業�
 | 売上税 | 未対応 | 米国とカナダでは納付を代行 |
 | PayPal | 未対応 | あり |
 | 動画の保管 | なし、リンクを貼ります | 転送量が月200 GB〜1,000 GB |
+| 英語以外の画面表示 | 未対応 | あり（[対応言語の一覧](https://support.thinkific.com/hc/en-us/articles/360030725073-Change-Site-Language)） |
 
 ## Thinkificの料金
 
@@ -72,10 +73,13 @@ Thinkificは、独自の決済サービスで受けた売上からは手数料�
 ## 乗り換えると失うもの
 
 - **小テストと資格認定**。資格認定は、受講生が購入し、保持し、更新できます。
+- **レッスンの段階公開**。たとえば、1週間ごとに1つずつ公開できます。
 - **グループ注文**。企業が受講枠をまとめて購入し、自社で管理できます。
 - **ライブ授業**。Zoomで行い、出席も記録されます。
 - **スマホアプリ**
 - **売上税**。米国とカナダでは徴収と納付を代行し、欧州ではVAT（付加価値税）を計算します。
+- **トップページの選択**。OpenFunnelでは今のところ、自分のドメインを開くと会員サイトか、その販売ページが表示されます。
+- **英語以外の画面表示**。OpenFunnelでは今のところ、お客様が見る画面のうち、自分で書いた文章以外は英語です。ログインページ、決済ページ、購入明細、会員サイトがそうです。
 - **動画の保管**と、全体を運用してくれるチーム。
 
 ## Thinkificから乗り換える手順
@@ -108,4 +112,4 @@ Thinkific Paymentsなら取りません。自分のStripeやPayPalアカウン�
 
 ## 出典
 
-Thinkificの公式ページを、2026年12月19日に確認しました。料金と上限を載せた[プランの案内](https://www.thinkific.com/blog/which-thinkific-plan-for-you/)、[よくある質問](https://www.thinkific.com/faq/)、[Thinkific Payments](https://www.thinkific.com/features/thinkific-payments/)、[自社ブランドのアプリ](https://www.thinkific.com/features/branded-mobile/)、[有料の資格認定](https://www.thinkific.com/updates/november-2026-product-updates/)、[利用規約](https://www.thinkific.com/terms-of-service/)。Thinkificは権利者の商標です。OpenFunnelとは関係ありません。
+Thinkificの公式ページを、2026年12月19日と24日に確認しました。料金と上限を載せた[プランの案内](https://www.thinkific.com/blog/which-thinkific-plan-for-you/)、[よくある質問](https://www.thinkific.com/faq/)、[レッスンの段階公開](https://support.thinkific.com/hc/en-us/articles/360030741033-Drip-Schedule)、[トップページ](https://support.thinkific.com/hc/en-us/articles/360030361394-How-to-Redirect-Your-Home-Page)、[Thinkific Payments](https://www.thinkific.com/features/thinkific-payments/)、[自社ブランドのアプリ](https://www.thinkific.com/features/branded-mobile/)、[有料の資格認定](https://www.thinkific.com/updates/november-2026-product-updates/)、[利用規約](https://www.thinkific.com/terms-of-service/)。Thinkificは権利者の商標です。OpenFunnelとは関係ありません。

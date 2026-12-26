@@ -98,7 +98,8 @@ async function lireSession(id: string): Promise<SessionLue> {
     devise: txt(pi.currency)?.toUpperCase() ?? null,
     reference: txt(pi.id),
     client: idDe(s.customer),
-    moyen: idDe(pi.payment_method) ?? idDe(si.payment_method),
+    // Une carte qui ne devait servir qu'à ce paiement n'est pas gardée.
+    moyen: idDe(si.payment_method) ?? (txt(pi.setup_future_usage) ? idDe(pi.payment_method) : null),
   };
 }
 
@@ -163,7 +164,7 @@ export const stripe: FournisseurVentes = {
     await verifier();
     return ouvrirCheckout({
       venteId: d.venteId, ligneId: d.ligneId, lignes: [{ titre: d.titre, montant_cents: d.montant_cents }], devise: d.devise, total: d.montant_cents,
-      garder: true, mention: d.mention, expire: d.expire, retour: d.retour, email: d.email, client: d.client, idempotence: `secours:${d.ligneId}:${d.tentative}`,
+      garder: d.garderCarte, mention: d.mention, expire: d.expire, retour: d.retour, email: d.email, client: d.client, idempotence: `secours:${d.ligneId}:${d.tentative}`,
     });
   },
 

@@ -1,5 +1,5 @@
 ---
-source: 104a57fca2
+source: d0d685275d
 slug: kontakte-verwalten
 title: Kontaktverwaltung mit Tags, selbst gehostet | OpenFunnel
 h1: Ein Profil pro Person, mit allem, was sie getan hat.
@@ -33,14 +33,16 @@ Du kommst von [systeme.io](/compare/systeme-io)? Dann brauchst du keine Datei. F
 Aus jedem anderen Tool geht es so:
 
 1. Exportiere deine Kontakte als CSV-Datei.
-2. Öffne unter *Contacts* den Punkt *Import* und wähle die Datei aus. Die erste Zeile nennt die Spalten: Email, First name, Last name, Phone, Tags, Status und die Namen deiner eigenen Felder.
+2. Öffne unter *Contacts* den Punkt *Import* und wähle die Datei aus. Die erste Zeile nennt die Spalten: Email, First name, Last name, Phone, Tags, Status und die Namen deiner eigenen Felder. Die Namen dürfen in jeder der zwanzig Sprachen dieser Website stehen.
 3. Gib allen in der Datei ein gemeinsames Tag, wenn du sie später wiederfinden willst.
 
 Eine Datei fasst bis zu 20.000 Zeilen, und du kannst mehrere importieren. Wer schon in deiner Liste steht, wird ergänzt und nie mit leeren Feldern überschrieben. Wer in der Datei als abgemeldet, ausgetragen oder nie bestätigt markiert ist, bekommt deine Newsletter auch hier nicht.
 
 ## Nachweis der Einwilligung
 
-Willigt jemand in deine SMS ein oder überlegt es sich anders, hält OpenFunnel den genauen Wortlaut, die Seite und das Datum fest. Möchte jemand vergessen werden, löschst du den Kontakt, und seine Angaben, Nachrichten und sein Verlauf sind weg. Die Bestellungen bleiben für deine Buchhaltung, ohne Namen.
+Willigt jemand in deine SMS ein oder überlegt es sich anders, hält OpenFunnel den genauen Wortlaut, die Seite und das Datum fest. Möchte jemand vergessen werden, löschst du den Kontakt, und seine Angaben, Nachrichten und sein Verlauf sind weg. Die Bestellungen und Provisionen bleiben für deine Buchhaltung, ohne Namen.
+
+Wer noch ein Abo bezahlt, lässt sich erst löschen, wenn du es beendet hast. Und hat die Person ein Konto in deinem Mitgliederbereich, bleibt es bestehen: Im Adminbereich lässt es sich noch nicht löschen.
 
 ## Was noch fehlt
 

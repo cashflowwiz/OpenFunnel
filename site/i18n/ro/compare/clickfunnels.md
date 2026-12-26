@@ -1,5 +1,5 @@
 ---
-source: 0c601cd302
+source: a541a5d413
 title: Alternativă la ClickFunnels, gratuită și open source | OpenFunnel
 h1: OpenFunnel vs ClickFunnels
 description: OpenFunnel și ClickFunnels, față în față: planuri și limite, ce începe abia de la 197 sau 297 $, ce face mai bine fiecare și cum îți muți contactele.
@@ -44,6 +44,7 @@ ClickFunnels îți închiriază funneluri, un checkout, emailuri și cursuri de 
 | PayPal și taxa pe vânzări | Încă nu | Da |
 | Mai multe site-uri într-un cont | Un site per instalare | 1, 5 sau 10 spații de lucru |
 | API public | Încă nu | De la 197 $ pe lună |
+| Ecrane în alte limbi | Încă nu | Japoneză; checkoutul, dacă îi rescrii textele |
 
 ## Cât costă ClickFunnels
 
@@ -71,10 +72,15 @@ Niciunul nu oprește o parte din vânzările tale. Serviciul de plăți ClickFun
 
 - **Testele A/B** din funneluri.
 - **Programările**, legate de Google Calendar sau Outlook.
+- **Pipeline-uri de vânzări**, cu oportunități care trec dintr-o coloană în alta.
 - **PayPal și taxa pe vânzări** calculată în checkout.
 - **Reminderele pentru coșurile abandonate**, pe care acolo le construiești ca automatizare.
 - **Funnelurile gata făcute, funnelurile de webinar și blogul.**
+- **Certificatele și lecțiile deblocate treptat.**
+- **Costurile de livrare și mai multe bucăți într-o comandă**, dacă trimiți ceva prin curier.
 - **Mai multe branduri la un loc.** OpenFunnel ține un singur site pe un singur domeniu, deci pentru al doilea brand îți trebuie încă o instalare.
+- **Alegerea paginii principale.** În OpenFunnel, domeniul tău deschide deocamdată zona de membri sau pagina ei de vânzare.
+- **Ecranele în alte limbi.** În OpenFunnel, ce văd clienții în jurul textelor tale este deocamdată în engleză: pagina de conectare, checkoutul, confirmările de plată și zona de membri.
 - **O echipă de suport** și servere de care nu trebuie să ai grijă.
 
 ## Cum te muți de pe ClickFunnels
@@ -106,4 +112,4 @@ Face mai puține lucruri, deci ai mai puțin de învățat. ClickFunnels are mai
 
 ## Surse
 
-Paginile ClickFunnels, consultate pe 19 decembrie 2026: [prețuri](https://www.clickfunnels.com/pricing), [planuri și limite](https://support.myclickfunnels.com/docs/clickfunnels-pricing), [programul de afiliere](https://support.myclickfunnels.com/docs/affiliate-center-create-your-affiliate-program-in-clickfunnels), [plăți](https://support.myclickfunnels.com/docs/accepting-payments-introduction-to-payments-ai), [exportul contactelor](https://support.myclickfunnels.com/docs/contacts-how-to-export-contacts) și [anularea](https://support.myclickfunnels.com/docs/billing-cancel-a-clickfunnels-account). ClickFunnels este o marcă a proprietarului său, iar OpenFunnel nu are nicio legătură cu ea.
+Paginile ClickFunnels, consultate pe 19 și 24 decembrie 2026: [prețuri](https://www.clickfunnels.com/pricing), [checkout](https://support.myclickfunnels.com/docs/checkout-enable-users-to-complete-their-purchase/), [limbi](https://support.myclickfunnels.com/docs/navigating-the-teams-dashboard/), [pagina principală](https://support.myclickfunnels.com/docs/setting-funnel-as-the-domain-default-page/), [pipeline-uri de vânzări](https://support.myclickfunnels.com/docs/how-to-create-and-manage-pipelines/), [certificate](https://support.myclickfunnels.com/docs/how-to-enable-and-manage-course-completion-certificates/), [lecții deblocate treptat](https://support.myclickfunnels.com/docs/courses-module-settings/), [mai multe bucăți într-o comandă](https://support.myclickfunnels.com/docs/adding-a-checkout-order-form-page-in-a-funnel/), [costuri de livrare](https://support.myclickfunnels.com/docs/shipping-shipping-overview/), [planuri și limite](https://support.myclickfunnels.com/docs/clickfunnels-pricing), [programul de afiliere](https://support.myclickfunnels.com/docs/affiliate-center-create-your-affiliate-program-in-clickfunnels), [plăți](https://support.myclickfunnels.com/docs/accepting-payments-introduction-to-payments-ai), [exportul contactelor](https://support.myclickfunnels.com/docs/contacts-how-to-export-contacts) și [anularea](https://support.myclickfunnels.com/docs/billing-cancel-a-clickfunnels-account). ClickFunnels este o marcă a proprietarului său, iar OpenFunnel nu are nicio legătură cu ea.

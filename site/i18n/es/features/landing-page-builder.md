@@ -1,5 +1,5 @@
 ---
-source: 2ec77af01a
+source: 6c172b2922
 slug: creador-de-landing-pages
 title: Creador de landing pages gratis y de código abierto | OpenFunnel
 h1: Un creador de landing pages que es tuyo.
@@ -23,6 +23,7 @@ Arrastra bloques a una página, publícala en tu propia dirección y cámbiala c
 | Video | YouTube, Vimeo, Wistia, Loom, Bunny Stream, Dailymotion, Google Drive, Cloudflare Stream, Mux o un archivo de video |
 | Prueba social | Testimonios con foto, nombre y cargo |
 | Preguntas | Respuestas que se despliegan al hacer clic |
+| Botones | Llevan al paso siguiente, a otro paso, a una parte de la página o a la dirección que quieras |
 | Formulario de registro | Email, nombre, apellido, teléfono y tus propios campos, con el permiso para recibir SMS |
 | Cuenta regresiva | Hasta una fecha, o desde la primera visita de cada persona. Al llegar a cero se queda ahí, muestra un mensaje o abre otra página |
 | Precios | Hasta cuatro planes, uno al lado del otro, con uno destacado |
@@ -39,7 +40,7 @@ Arrastra bloques a una página, publícala en tu propia dirección y cámbiala c
 
 ## En Google, solo si tú quieres
 
-Una página queda oculta para los buscadores hasta que tú la abres. Cuando lo haces, tú escribes el título y la descripción que verá Google. Así, una página de pago o de gracias nunca aparece en una búsqueda por accidente.
+Una página queda oculta para los buscadores hasta que tú la abres. Cuando lo haces, tú escribes el título y la descripción que verá Google. Así, una página de pago o de gracias nunca aparece en una búsqueda por accidente. Las páginas que vienen de systeme.io conservan el ajuste que tenían allí, salvo los upsells, los downsells y las páginas de gracias, que siguen ocultos.
 
 ## Lo que aún no hace
 
@@ -47,6 +48,7 @@ Una página queda oculta para los buscadores hasta que tú la abres. Cuando lo h
 - **Una biblioteca de plantillas.** Cada paso empieza con una página básica, y tú la haces tuya.
 - **Un bloque para código propio.** El código es abierto, así que un desarrollador puede añadir un bloque al editor.
 - **Un dominio para cada embudo.** Todo el sitio está en una sola dirección, con todos los embudos que quieras.
+- **Elegir tu página de inicio.** Por ahora, tu dominio abre el área de miembros o su página de ventas.
 
 ## Preguntas frecuentes
 

@@ -1,5 +1,5 @@
 ---
-source: 1a67f6a72a
+source: 055110a302
 slug: online-kurs-platformu
 title: Açık kaynak online kurs platformu, ücretsiz | OpenFunnel
 h1: Kendi sunucunuzda bir online kurs platformu.
@@ -48,6 +48,7 @@ Bir ders yayınlarken öğrencilerinize haber vermeyi seçebilirsiniz: üye alan
 - **Zamana yayılan dersler**, örneğin her hafta yeni bir ders.
 - **Videolarınızı barındırmak.** Videolar YouTube, Vimeo ya da başka bir serviste durur, siz bağlantısını yapıştırırsınız.
 - **Mobil uygulama.** Üye alanı telefonun tarayıcısında çalışır.
+- **Başka dillerde arayüz.** Müşterilerinizin sizin metinlerinizin dışında gördükleri şimdilik İngilizce.
 
 ## Sık sorulan sorular
 

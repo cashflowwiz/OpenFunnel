@@ -13,9 +13,10 @@ import { ajouterIntervalle, calculer, phraseAccord, phraseSuite, type CouponVent
 import { q, one } from '../src/lib/db';
 import { passerCommande, type Commande, type Visiteur } from '../src/lib/studio/ventes/caisse';
 import { caisseParJeton, type Caisse } from '../src/lib/studio/ventes/jeton';
-import { accepterOffre, payerLigneEssai, refuserOffre, verifierLigne } from '../src/lib/studio/ventes/offre';
+import { accepterOffre, accordOffre, payerLigneEssai, refuserOffre, verifierLigne } from '../src/lib/studio/ventes/offre';
 import { renouveler, resilierAbonnement, changerCarteEssai, lireAbonnement, periodeSuivante } from '../src/lib/studio/ventes/abonnements';
 import { rembourser, repartir } from '../src/lib/studio/ventes/remboursements';
+import { bonAvant } from '../src/lib/studio/ventes/lecture';
 import { envoyerRecu } from '../src/lib/studio/ventes/recu';
 import { lignesDuDebit } from '../src/lib/studio/ventes/lignes';
 import { ecrireReglagesVentes } from '../src/lib/studio/ventes/reglages';
@@ -25,6 +26,8 @@ import { finaliserSession } from '../src/lib/studio/ventes/caisse';
 import { ajouterPrix, creerOffre, ecrireCoupon, lireDons, lireOffre, lirePrix, listeCoupons, modifierPrix, prixDeLOffre } from '../src/lib/studio/ventes/catalogue';
 import { chercherAbonnements, chercherVentes, debitsDeFiche, lireFiche, resumeVentes } from '../src/lib/studio/ventes/liste';
 import { ecrireCsv } from '../src/lib/studio/contacts-outils/csv';
+import { importerContacts } from '../src/lib/studio/contacts-outils/import';
+import { effacerContact } from '../src/lib/studio/contacts';
 
 // ── Le calcul ───────────────────────────────────────────────────────────────────────────────────────────────
 const prix = (o: Partial<PrixVente> = {}): PrixVente => ({ id: randomUUID(), offer_id: 'o1', offre: 'Course', label: '', type: 'one_time', amount_cents: 10000, currency: 'USD', interval: null, interval_count: 1, installments: null, trial_days: 0, setup_fee_cents: 0, ...o });
@@ -242,9 +245,65 @@ test('places limitées : deux achats simultanés ne prennent pas la même, un re
   const [l] = await q<{ id: string }>(`select id from sale_items where sale_id = $1`, [vente]);
   await rembourser(d.id, [{ sale_item_id: l.id, amount_cents: 10000 }], null, null);
   assert.ok((await passerCommande(bon(m, p, 10000), VISITEUR)).ok);
+  // Une limite de zéro : épuisée avant la première vente.
+  const vide = await prixDe(await offre({ nom: 'Gone', limite: 0 })), rien = await passerCommande(bon(await tunnel([vide]), vide, 10000), VISITEUR);
+  assert.ok(!rien.ok && /sold out/.test(rien.erreur));
 });
 
 // ── L'offre en un clic ──────────────────────────────────────────────────────────────────────────────────────
+test('un deuxième bon de commande, placé après l\'offre en plus : ni adresse de livraison, ni carte gardée pour elle', async () => {
+  const cours = await prixDe(await offre({ nom: 'Photo course' })), tirage = await prixDe(await offre({ nom: 'Print', kind: 'physical' }));
+  const m = await tunnel([cours], [], tirage);
+  const second = (await one<{ id: string }>(`insert into funnel_steps (funnel_id, kind, name, slug, position) values ($1, 'checkout', 'Second order form', 'second', 5) returning id`, [m.tunnel]))!.id;
+  await q(`insert into step_prices (step_id, price_id, role) values ($1, $2, 'main')`, [second, cours]);
+  const accord = async (caisse: Caisse) => (await one<{ agreement: string | null }>(`select agreement from checkouts where id = $1`, [caisse.id]))!.agreement ?? '';
+  // Le premier mène au tirage : il faut savoir où l'envoyer.
+  const sans = await passerCommande(bon(m, cours, 10000), VISITEUR);
+  assert.equal(!sans.ok && sans.champ, 'country');
+  const adresse = { line1: '1 Main Street', line2: '', city: 'Austin', state: 'TX', zip: '78701', country: 'US' };
+  assert.match(await accord((await acheter(bon(m, cours, 10000, { adresse }))).caisse), /card is saved/);
+  // Personne ne revient en arrière : du second, on ne rencontre plus le tirage.
+  const { caisse } = await acheter(bon({ ...m, caisse: second }, cours, 10000));
+  assert.deepEqual([await accord(caisse), caisse.payment_method_ref], ['', null]);
+  // Le même tirage proposé après le second : c'est le premier qui ne le rencontre plus.
+  await q(`update funnel_steps set position = 6 where id = $1`, [m.upsell]);
+  assert.equal(await accord((await acheter(bon(m, cours, 10000))).caisse), '');
+  const autre = await passerCommande(bon({ ...m, caisse: second }, cours, 10000), VISITEUR);
+  assert.equal(!autre.ok && autre.champ, 'country');
+  // Une réponse à une offre peut mener plus loin que le bon suivant : le premier le rencontre de nouveau.
+  await q(`insert into step_prices (step_id, price_id, role) values ($1, $2, 'main')`, [m.downsell, cours]);
+  await q(`update funnel_steps set published = true, settings = jsonb_build_object('no_step', $2::text) where id = $1`, [m.downsell, m.upsell]);
+  const loin = await passerCommande(bon(m, cours, 10000), VISITEUR);
+  assert.equal(!loin.ok && loin.champ, 'country');
+});
+
+test('un produit à envoyer ne s\'ajoute pas à une commande sans adresse de livraison', async () => {
+  const cours = await prixDe(await offre({ nom: 'Photo course' })), tirage = await prixDe(await offre({ nom: 'Print', kind: 'physical' }));
+  const m = await tunnel([cours], [], tirage);
+  const second = (await one<{ id: string }>(`insert into funnel_steps (funnel_id, kind, name, slug, position) values ($1, 'checkout', 'Second order form', 'second', 5) returning id`, [m.tunnel]))!.id;
+  await q(`insert into step_prices (step_id, price_id, role) values ($1, $2, 'main')`, [second, cours]);
+  const lignes = async (caisse: Caisse) => (await q(`select 1 from sale_items where sale_id = $1 and step_id = $2`, [caisse.sale_id, m.upsell])).length;
+  // Le second bon ne mène pas au tirage et n'a pas demandé d'adresse : sa page, ouverte autrement, reste fermée à cet acheteur.
+  const sans = (await acheter(bon({ ...m, caisse: second }, cours, 10000))).caisse;
+  const r = await accepterOffre(m.upsell, sans, { prixId: tirage, montantVu: 10000 });
+  assert.deepEqual([r.ok, await lignes(sans)], [false, 0]);
+  // Le premier y mène, et l'a demandée.
+  const avec = (await acheter(bon(m, cours, 10000, { adresse: { line1: '1 Main Street', line2: '', city: 'Austin', state: 'TX', zip: '78701', country: 'US' } }))).caisse;
+  assert.deepEqual([(await accepterOffre(m.upsell, avec, { prixId: tirage, montantVu: 10000 })).ok, await lignes(avec)], [true, 1]);
+});
+
+test('une offre fermée ramène au bon de commande qui y mène, pas au premier du tunnel', async () => {
+  const cours = await prixDe(await offre()), m = await tunnel([cours], [], cours);
+  const second = (await one<{ id: string }>(`insert into funnel_steps (funnel_id, kind, name, slug, position) values ($1, 'checkout', 'Second order form', 'second', 5) returning id`, [m.tunnel]))!.id;
+  const offre2 = (await one<{ id: string }>(`insert into funnel_steps (funnel_id, kind, name, slug, position) values ($1, 'upsell', 'Second offer', 'second-offer', 6) returning id`, [m.tunnel]))!.id;
+  assert.equal((await bonAvant(m.upsell))!.id, m.caisse);
+  assert.equal((await bonAvant(m.merci))!.id, m.caisse);
+  assert.match((await bonAvant(offre2))!.chemin, /\/second$/);
+  // Hors ligne, il ne se propose pas : un autre bon de commande publié passe devant.
+  await q(`update funnel_steps set published = false where id = $1`, [second]);
+  assert.equal((await bonAvant(offre2))!.id, m.caisse);
+});
+
 test('upsell : un double clic, un rechargement et un retour arrière ne débitent qu\'une fois', async () => {
   const p = await prixDe(await offre()), u = await prixDe(await offre({ nom: 'Coaching' }), { amount_cents: 29700 }), dn = await prixDe(await offre({ nom: 'Lite' }), { amount_cents: 9700 });
   const m = await tunnel([p], [], u, dn);
@@ -300,6 +359,55 @@ test('première commande gratuite, sans carte : l\'offre suivante passe par la p
   assert.ok((await payerLigneEssai(ligne, caisse, 'ok')).ok);
   assert.ok((await payerLigneEssai(ligne, caisse, 'ok')).ok);
   assert.deepEqual((await debits(caisse.sale_id)).map((d) => d.amount_cents), [10000]);
+  // Rien ne suit cette offre : la page ne parle pas de garder la carte, et elle ne l'est pas.
+  assert.equal(await accordOffre(m.upsell, { titre: 'Up', suite: null }, 'USD'), '');
+  assert.equal((await one<Caisse>(`select payment_method_ref from checkouts where id = $1`, [caisse.id]))!.payment_method_ref, null);
+});
+test('mode d\'essai : une carte tapée pour une offre que d\'autres suivent est gardée, et la page le dit', async () => {
+  const p = await prixDe(await offre(), { amount_cents: 0 }), u = await prixDe(await offre()), u2 = await prixDe(await offre(), { amount_cents: 5000 });
+  const m = await tunnel([p], [], u, u2);
+  await q(`update funnel_steps set kind = 'upsell' where id = $1`, [m.downsell]);
+  const { caisse } = await acheter(bon(m, p, 0, { carteEssai: undefined }));
+  const r = await accepterOffre(m.upsell, caisse, { prixId: u, montantVu: 10000 });
+  assert.ok(r.ok);
+  assert.match(await accordOffre(m.upsell, { titre: 'Up', suite: null }, 'USD'), /your card is saved so you can add the next offers/);
+  assert.ok((await payerLigneEssai(r.url.split('=')[1], caisse, 'ok')).ok);
+  assert.equal((await one<Caisse>(`select payment_method_ref from checkouts where id = $1`, [caisse.id]))!.payment_method_ref, 'essai:ok');
+});
+
+test('une commande gratuite n\'abonne que le contact qu\'elle a fait naître', async () => {
+  const etat = async (email: string) => (await one<{ email_status: string }>(`select email_status from contacts where email = $1`, [email]))!.email_status;
+  const gratuit = await prixDe(await offre(), { amount_cents: 0 }), payant = await prixDe(await offre());
+  const m = await tunnel([gratuit]), cher = await tunnel([payant]);
+  const libre = (email: string) => acheter(bon(m, gratuit, 0, { email, carteEssai: undefined }));
+  await libre('free-new@example.com');
+  assert.equal(await etat('free-new@example.com'), 'active');
+  // Né d'une commande dont la carte a été refusée, deux fois sur le même formulaire : c'est toujours lui.
+  const refusee = bon(cher, payant, 10000, { email: 'free-later@example.com', carteEssai: 'refus' });
+  for (let i = 0; i < 2; i++) assert.equal((await passerCommande(refusee, VISITEUR)).ok, false);
+  assert.equal(await etat('free-later@example.com'), 'unconfirmed');
+  await libre('free-later@example.com');
+  assert.equal(await etat('free-later@example.com'), 'active');
+  // Venu d'un fichier, sans accord clair : n'importe qui peut taper son adresse ; une carte, elle, vaut confirmation.
+  await importerContacts('Email,Status\nfree-import@example.com,Pending\nfree-odd@example.com,Archived', {});
+  await libre('free-import@example.com'); await libre('free-odd@example.com');
+  assert.deepEqual([await etat('free-import@example.com'), await etat('free-odd@example.com')], ['unconfirmed', 'unconfirmed']);
+  const { caisse } = await acheter(bon(cher, payant, 10000, { email: 'free-import@example.com' }));
+  assert.equal(await etat('free-import@example.com'), 'active');
+  // Effacée, elle ne laisse ni le nom qu'elle avait tapé ni son adresse de livraison : le pays seul reste sur la commande.
+  await q(`update sales set shipping = '{"line1":"1 Example Street","city":"Paris","zip":"75001","country":"FR"}' where id = $1`, [caisse.sale_id]);
+  await effacerContact(caisse.contact_id);
+  assert.deepEqual([...await q(`select distinct buyer from checkouts where contact_id = $1`, [caisse.contact_id])], [{ buyer: null }]);
+  assert.deepEqual((await one<{ shipping: unknown }>(`select shipping from sales where id = $1`, [caisse.sale_id]))!.shipping, { country: 'FR' });
+});
+
+test('le code postal n\'est demandé que dans les pays où une adresse ne part pas sans lui', async () => {
+  const p = await prixDe(await offre({ kind: 'physical' })), m = await tunnel([p]);
+  const chez = async (country: string, zip = '') => {
+    const r = await passerCommande(bon(m, p, 10000, { adresse: { line1: '1 Example Street', line2: '', city: 'Example City', zip, state: '', country } }), VISITEUR);
+    return r.ok ? 'ok' : r.champ;
+  };
+  assert.deepEqual([await chez('CI'), await chez('AE'), await chez('FR', '75001'), await chez('FR'), await chez('US'), await chez('')], ['ok', 'ok', 'ok', 'zip', 'zip', 'country']);
 });
 
 // ── Remboursements et accès ─────────────────────────────────────────────────────────────────────────────────
@@ -384,6 +492,24 @@ test('paiement refusé au renouvellement : e-mails, reprises, nouvelle carte ; s
   assert.equal(await ouvert(perdu.email, c1), false);
   assert.equal((await q(`select 1 from events where type = 'subscription.canceled' and data->>'subscription_id' = $1`, [id2])).length, 1);
 });
+test('effacer un client : pas tant qu\'il paie un abonnement ; ensuite, son accès finit à la date prévue, sans membre fantôme', async () => {
+  const c1 = await cours('Members only');
+  const p = await prixDe(await offre({ grants: { courses: [c1] } }), { type: 'subscription', interval: 'month', amount_cents: 4900 });
+  const commande = bon(await tunnel([p]), p, 4900);
+  const { caisse } = await acheter(commande);
+  const id = await aboDe(caisse.sale_id);
+  assert.equal(await effacerContact(caisse.contact_id), false);
+  assert.equal((await one<{ email: string }>(`select email from contacts where id = $1`, [caisse.contact_id]))!.email, commande.email);
+  await resilierAbonnement(id, 'periode');
+  assert.equal(await effacerContact(caisse.contact_id), true);
+  // Elle se cherche sous le nom que les écrans lui donnent.
+  assert.ok((await chercherAbonnements({ texte: 'Deleted contact' })).some((a) => a.id === id));
+  assert.ok((await chercherVentes({ texte: 'deleted contact' }, 'UTC', 1)).some((v) => v.id === caisse.sale_id));
+  assert.ok(await ouvert(commande.email, c1));
+  await avancer(id); await renouveler(id);
+  assert.deepEqual([(await lireAbonnement(id))!.status, (await debits(caisse.sale_id)).length, await ouvert(commande.email, c1)], ['canceled', 1, false]);
+  assert.equal(await one(`select 1 from users where email like 'deleted-%'`), null);
+});
 test('résilier : en fin de période l\'accès court encore, tout de suite il se ferme', async () => {
   const c1 = await cours('Member area');
   const p = await prixDe(await offre({ grants: { courses: [c1] } }), { type: 'subscription', interval: 'month', amount_cents: 4900 });
@@ -446,7 +572,7 @@ class FauxStripe {
       const id = this.id('cs_test');
       let total = 0;
       for (let i = 0; c[`line_items[${i}][quantity]`]; i++) total += Number(c[`line_items[${i}][price_data][unit_amount]`]);
-      const s = { id, url: `https://checkout.stripe.com/c/${id}`, status: 'open', mode: c.mode, payment_status: 'unpaid', livemode: false, customer: c.customer ?? null, total, meta: { sale: c['metadata[sale]'], ...(c['metadata[line]'] ? { line: c['metadata[line]'] } : {}) }, devise: c['line_items[0][price_data][currency]'] };
+      const s = { id, url: `https://checkout.stripe.com/c/${id}`, status: 'open', mode: c.mode, payment_status: 'unpaid', livemode: false, customer: c.customer ?? null, creer: c.customer_creation === 'always', garder: c['payment_intent_data[setup_future_usage]'] ?? null, total, meta: { sale: c['metadata[sale]'], ...(c['metadata[line]'] ? { line: c['metadata[line]'] } : {}) }, devise: c['line_items[0][price_data][currency]'] };
       this.sessions.set(id, s); return garder(s);
     }
     if (p[0] === 'checkout') {
@@ -484,8 +610,8 @@ class FauxStripe {
   litiges = new Map<string, Objet>();
   payer(id: string) {
     const s = this.sessions.get(id)!;
-    s.status = 'complete'; s.customer ??= this.id('cus');
-    if (s.mode === 'payment') { s.payment_status = 'paid'; s.payment_intent = { id: this.id('pi'), status: 'succeeded', amount_received: s.total, currency: s.devise, payment_method: this.id('pm') }; }
+    s.status = 'complete'; s.customer ??= s.creer ? this.id('cus') : null;
+    if (s.mode === 'payment') { s.payment_status = 'paid'; s.payment_intent = { id: this.id('pi'), status: 'succeeded', amount_received: s.total, currency: s.devise, payment_method: this.id('pm'), setup_future_usage: s.garder }; }
     else s.setup_intent = { id: this.id('seti'), status: 'succeeded', payment_method: this.id('pm') };
     return s;
   }
@@ -552,6 +678,22 @@ test('Stripe : lignes exactes, carte gardée, retour et webhook ensemble ne livr
   assert.equal((await debits(caisse.sale_id)).length, 2);
 }));
 
+test('Stripe : une carte que la page n\'a pas dit garder ne l\'est pas, et l\'offre d\'après en redemande une', () => avecStripe(async (s) => {
+  const p = await prixDe(await offre()), u = await prixDe(await offre({ nom: 'Up' }), { amount_cents: 29700 }), m = await tunnel([p], [], u);
+  // L'offre se place avant ce bon de commande : son acheteur ne la rencontre pas.
+  await q(`update funnel_steps set position = 0 where id = $1`, [m.upsell]);
+  const { caisse, url } = await acheter(bon(m, p, 10000, { carteEssai: undefined }));
+  const [envoi] = s.ecritures('/checkout/sessions');
+  assert.deepEqual([envoi.corps['payment_intent_data[setup_future_usage]'], envoi.corps.customer_creation, envoi.corps['custom_text[submit][message]']], [undefined, undefined, undefined]);
+  s.payer(sessionDe(url));
+  assert.equal((await finaliserSession(sessionDe(url))).etat, 'payee');
+  const k = (await one<Caisse>(`select customer_ref, payment_method_ref, status, one_click_until from checkouts where id = $1`, [caisse.id]))!;
+  assert.deepEqual([k.customer_ref, k.payment_method_ref], [null, null]);
+  const r = await accepterOffre(m.upsell, { ...caisse, ...k, statut_vente: 'paid' }, { prixId: u, montantVu: 29700 });
+  assert.ok(r.ok && r.url.startsWith('https://checkout.stripe.com/'));
+  assert.equal(s.ecritures('/payment_intents').length, 0);
+}));
+
 test('Stripe : un montant reçu différent du dû ne livre rien', () => avecStripe(async (s) => {
   const p = await prixDe(await offre());
   const m = await tunnel([p]);
@@ -587,6 +729,28 @@ test('Stripe : la banque demande une authentification, la page de secours prend 
   s.payer(sessionDe(r.url));
   await Promise.all([finaliserSession(sessionDe(r.url)), finaliserSession(sessionDe(r.url))]);
   assert.deepEqual((await debits(caisse.sale_id)).filter((d) => d.status === 'succeeded').map((d) => d.amount_cents), [10000, 29700]);
+  // Rien ne suit cette offre : la carte donnée pour elle ne sert qu'une fois, et celle de la commande reste.
+  assert.deepEqual([secours.corps['payment_intent_data[setup_future_usage]'], secours.corps['custom_text[submit][message]']], [undefined, undefined]);
+  assert.equal((await one<Caisse>(`select payment_method_ref from checkouts where id = $1`, [caisse.id]))!.payment_method_ref, payee.payment_method_ref);
+}));
+
+test('Stripe : une autre carte, donnée pour une offre que d\'autres suivent, est gardée et la page le dit', () => avecStripe(async (s) => {
+  const p = await prixDe(await offre()), u = await prixDe(await offre({ nom: 'Up' }), { amount_cents: 29700 }), u2 = await prixDe(await offre({ nom: 'Up 2' }), { amount_cents: 5000 });
+  const m = await tunnel([p], [], u, u2);
+  await q(`update funnel_steps set kind = 'upsell' where id = $1`, [m.downsell]);
+  const { caisse, url } = await acheter(bon(m, p, 10000));
+  s.payer(sessionDe(url)); await finaliserSession(sessionDe(url));
+  const lue = async () => ({ ...caisse, ...(await one<Caisse>(`select customer_ref, payment_method_ref, status, one_click_until from checkouts where id = $1`, [caisse.id]))!, statut_vente: 'paid' });
+  const r = await accepterOffre(m.upsell, await lue(), { prixId: u, montantVu: 29700, autreCarte: true });
+  const page = s.ecritures('/checkout/sessions')[1].corps;
+  assert.equal(page['payment_intent_data[setup_future_usage]'], 'off_session');
+  assert.match(page['custom_text[submit][message]'], /your card is saved so you can add the next offers/);
+  assert.ok(r.ok);
+  const neuve = (s.payer(sessionDe(r.url)).payment_intent as Objet).payment_method;
+  await finaliserSession(sessionDe(r.url));
+  // La seconde offre se paie en un clic, avec la nouvelle carte.
+  assert.ok((await accepterOffre(m.downsell, await lue(), { prixId: u2, montantVu: 5000 })).ok);
+  assert.equal(s.ecritures('/payment_intents').at(-1)!.corps.payment_method, neuve);
 }));
 
 test('Stripe : un débit dont la réponse s\'est perdue est retrouvé, pas refait', () => avecStripe(async (s) => {
@@ -645,6 +809,10 @@ test('Stripe : essai gratuit sans rien à payer, carte enregistrée, échec puis
   assert.ok(s.ecritures('/subscriptions')[0].corps.trial_end);
   assert.equal(s.ecritures('/invoiceitems')[0].corps.amount, '-1000');
   assert.ok(await ouvert(commande.email, c1));
+  // Un état que Stripe n'a pas encore inventé ne change rien ici.
+  Object.assign(s.abonnements.get(ref)!, { status: 'resting' });
+  await evenement('customer.subscription.updated', { id: ref, status: 'resting' });
+  assert.equal((await lireAbonnement(id))!.status, 'trialing');
   s.facture(ref, 0, { billing_reason: 'subscription_create' });
   Object.assign(s.abonnements.get(ref)!, { status: 'past_due' });
   const impayee = s.facture(ref, 0, { status: 'open', amount_due: 3900, payment_intent: { id: 'pi_echec', last_payment_error: { code: 'card_declined', decline_code: 'expired_card' } }, next_payment_attempt: Math.floor(Date.now() / 1000) + 86400 });
@@ -688,6 +856,32 @@ test('Stripe : remboursement fait chez Stripe, litige ouvert puis gagné, puis p
   assert.equal(await ouvert(commande.email, c1), false);
   assert.deepEqual((await evenements('charge.refunded', caisse.sale_id)).map((e) => e.amount_cents), [2500, 500, 7000]);
   assert.equal((await one<{ status: string }>(`select status from sales where id = $1`, [caisse.sale_id]))!.status, 'refunded');
+}));
+
+test('Stripe : un litige perdu sur une seule échéance ferme l\'accès, et arrête aussi l\'abonnement', () => avecStripe(async (s) => {
+  const c1 = await cours('Disputed month');
+  const p = await prixDe(await offre({ grants: { courses: [c1] } }), { type: 'subscription', interval: 'month', amount_cents: 4900 });
+  const m = await tunnel([p]);
+  const commande = bon(m, p, 4900);
+  const { caisse, url } = await acheter(commande);
+  s.payer(sessionDe(url)); await finaliserSession(sessionDe(url));
+  const id = await aboDe(caisse.sale_id), ref = (await lireAbonnement(id))!.provider_ref!;
+  await evenement('invoice.paid', s.facture(ref, 4900));
+  const deuxieme = (await debits(caisse.sale_id)).find((d) => d.kind === 'renewal')!;
+  const litige = { id: 'dp_mois', payment_intent: deuxieme.provider_ref, status: 'needs_response', amount: 4900 };
+  s.litiges.set('dp_mois', litige);
+  await evenement('charge.dispute.created', litige);
+  assert.equal(await ouvert(commande.email, c1), false);
+  assert.equal((await lireAbonnement(id))!.status, 'active');
+  litige.status = 'won';
+  await evenement('charge.dispute.closed', litige);
+  assert.equal(await ouvert(commande.email, c1), true);
+  litige.status = 'lost';
+  await evenement('charge.dispute.closed', litige); await evenement('charge.dispute.closed', litige);
+  assert.equal(await ouvert(commande.email, c1), false);
+  assert.equal((await lireAbonnement(id))!.status, 'canceled');
+  assert.equal(s.abonnements.get(ref)!.status, 'canceled');
+  assert.deepEqual((await evenements('charge.refunded', caisse.sale_id)).map((e) => e.amount_cents), [4900]);
 }));
 
 test('Stripe : les événements de l\'espace membre et les signatures fausses ne sont pas pris', () => avecStripe(async () => {

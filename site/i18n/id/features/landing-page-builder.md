@@ -1,5 +1,5 @@
 ---
-source: 2ec77af01a
+source: 6c172b2922
 slug: landing-page-builder-gratis
 title: Landing page builder gratis dan open source | OpenFunnel
 h1: Landing page builder milik Anda sendiri.
@@ -23,6 +23,7 @@ Buat landing page dengan menyeret blok, terbitkan di alamat Anda sendiri, lalu u
 | Video | YouTube, Vimeo, Wistia, Loom, Bunny Stream, Dailymotion, Google Drive, Cloudflare Stream, Mux, atau file video |
 | Bukti | Testimoni dengan foto, nama, dan profesi |
 | Tanya jawab | Jawaban yang terbuka saat diklik |
+| Tombol | Mengarah ke tahap berikutnya, tahap lain, bagian tertentu di halaman, atau alamat mana pun |
 | Formulir pendaftaran | Email, nama, nomor HP, dan kolom buatan Anda sendiri, termasuk persetujuan menerima SMS |
 | Hitung mundur | Sampai tanggal tertentu, atau dihitung sejak kunjungan pertama tiap pengunjung. Saat waktunya habis, hitung mundur tetap tampil, menampilkan pesan, atau membuka halaman lain |
 | Harga | Sampai empat paket berdampingan, salah satunya ditonjolkan |
@@ -39,7 +40,7 @@ Buat landing page dengan menyeret blok, terbitkan di alamat Anda sendiri, lalu u
 
 ## Muncul di Google hanya kalau Anda mau
 
-Halaman tersembunyi dari mesin pencari sampai Anda membukanya. Saat itu, Anda sendiri yang menulis judul dan deskripsinya untuk Google. Dengan begitu, halaman checkout atau halaman terima kasih tidak akan muncul di hasil pencarian tanpa sengaja.
+Halaman tersembunyi dari mesin pencari sampai Anda membukanya. Saat itu, Anda sendiri yang menulis judul dan deskripsinya untuk Google. Dengan begitu, halaman checkout atau halaman terima kasih tidak akan muncul di hasil pencarian tanpa sengaja. Halaman yang dipindahkan dari systeme.io mempertahankan pengaturannya di sana, kecuali upsell, downsell, dan halaman terima kasih, yang tetap tersembunyi.
 
 ## Yang belum ada
 
@@ -47,6 +48,7 @@ Halaman tersembunyi dari mesin pencari sampai Anda membukanya. Saat itu, Anda se
 - **Koleksi desain.** Setiap tahap dibuka dengan satu halaman awal, lalu Anda sesuaikan sendiri.
 - **Blok untuk kode kustom.** Kode sumbernya terbuka, jadi developer bisa menambahkan blok ke editor.
 - **Domain tersendiri untuk tiap funnel.** Seluruh website memakai satu alamat, dengan funnel sebanyak yang Anda mau di dalamnya.
+- **Memilih halaman utama sendiri.** Untuk saat ini, domain Anda membuka member area atau halaman penjualannya.
 
 ## Tanya jawab
 

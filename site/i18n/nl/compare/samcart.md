@@ -1,5 +1,5 @@
 ---
-source: ac4f124083
+source: 4fc7e6f4cd
 title: Alternatief voor SamCart, gratis en open source | OpenFunnel
 h1: OpenFunnel vs SamCart
 description: OpenFunnel en SamCart naast elkaar: order bumps, upsells en affiliates met of zonder het pakket van $ 199, wie de e-mails verstuurt en hoe je overstapt.
@@ -42,6 +42,7 @@ SamCart is een checkout, met salespagina's en cursussen eromheen. OpenFunnel hee
 | A/B-tests | Nog niet | Vanaf $ 199 per maand |
 | Een tijdstip boeken | Nog niet | Via Google Agenda of Calendly |
 | Achteraf betalen met Klarna of Affirm | Nog niet | Ja |
+| Schermen in andere talen | Nog niet | Alleen de checkout |
 
 ## Wat SamCart kost
 
@@ -69,10 +70,14 @@ SamCart houdt nu niets in op je verkopen. Volgens de voorwaarden mag het op elk 
 
 - **PayPal**, en andere betaalproviders bij het pakket van $ 199.
 - **Omzetbelasting** die wordt berekend en geïnd voor de Verenigde Staten, Canada, Australië, het Verenigd Koninkrijk en Europa.
+- **Verzendkosten, en meerdere exemplaren per bestelling**, als je iets met de post verstuurt.
 - **A/B-tests.**
 - **Achteraf betalen** met Klarna, Affirm of Afterpay.
 - **Upsellroutes die meeveranderen met de winkelwagen.** In OpenFunnel volgen ze een ja of een nee.
 - **Paginatemplates en een AI die met je meeschrijft.**
+- **Quizzen, en lessen die geleidelijk vrijkomen.**
+- **Je homepage kiezen.** In OpenFunnel opent je domein voorlopig de ledenomgeving of de salespagina daarvan.
+- **De checkout in andere talen.** In OpenFunnel is wat je klanten rond je eigen teksten zien voorlopig in het Engels: de inlogpagina, de checkout, de betaalbewijzen en de ledenomgeving.
 - **Een team dat je bedrijf kan overzetten**, bij het pakket op maat.
 
 ## Zo stap je over van SamCart
@@ -104,4 +109,4 @@ Ja, als je het als Stripe hebt gekoppeld. SamPay werkt met een apart Stripe-acco
 
 ## Bronnen
 
-De eigen pagina's van SamCart, bekeken op 19 december 2026: [prijzen](https://www.samcart.com/pricing), [wat er in elk pakket zit](https://help.samcart.com/support/solutions/articles/60001525818-a-guide-to-samcart-s-updated-plans), [betaaldiensten](https://help.samcart.com/support/solutions/articles/60001643791-payment-processors-on-samcart), [voorwaarden](https://www.samcart.com/terms-and-conditions), [bestellingen exporteren](https://help.samcart.com/support/solutions/articles/60000650286-export-orders) en [een account sluiten](https://help.samcart.com/support/solutions/articles/60001119291-how-to-cancel-in-app). SamCart is een merk van de rechthebbende, en OpenFunnel heeft er geen banden mee.
+De eigen pagina's van SamCart, bekeken op 19 en 24 december 2026: [prijzen](https://www.samcart.com/pricing), [talen van de checkout](https://help.samcart.com/support/solutions/articles/60000666591-language-settings), [homepage](https://help.samcart.com/support/solutions/articles/60000650306-custom-domains), [quizzen](https://help.samcart.com/support/solutions/articles/60000699962-quizzes), [lessen die geleidelijk vrijkomen](https://help.samcart.com/support/solutions/articles/60000700008-scheduling-your-units-lessons-drip-content-), [meerdere exemplaren per bestelling](https://help.samcart.com/support/solutions/articles/60000648151-quantity), [verzendkosten](https://help.samcart.com/support/solutions/articles/60000648132-shipping-for-physical-products), [wat er in elk pakket zit](https://help.samcart.com/support/solutions/articles/60001525818-a-guide-to-samcart-s-updated-plans), [betaaldiensten](https://help.samcart.com/support/solutions/articles/60001643791-payment-processors-on-samcart), [voorwaarden](https://www.samcart.com/terms-and-conditions), [bestellingen exporteren](https://help.samcart.com/support/solutions/articles/60000650286-export-orders) en [een account sluiten](https://help.samcart.com/support/solutions/articles/60001119291-how-to-cancel-in-app). SamCart is een merk van de rechthebbende, en OpenFunnel heeft er geen banden mee.

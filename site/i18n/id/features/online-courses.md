@@ -1,5 +1,5 @@
 ---
-source: 1a67f6a72a
+source: 055110a302
 slug: platform-kursus-online
 title: Platform kursus online open source, gratis | OpenFunnel
 h1: Platform kursus online di server Anda sendiri.
@@ -48,6 +48,7 @@ Saat menerbitkan materi, Anda bisa memilih untuk mengabari pesertanya di member 
 - **Materi yang terbuka bertahap**, misalnya satu setiap minggu.
 - **Hosting video.** Video Anda tetap disimpan di YouTube, Vimeo, atau layanan lain, dan Anda cukup menempelkan linknya.
 - **Aplikasi mobile.** Member area dibuka lewat browser di HP.
+- **Tampilan dalam bahasa lain.** Tulisan bawaan yang dilihat pelanggan Anda untuk saat ini berbahasa Inggris.
 
 ## Tanya jawab
 

@@ -4,6 +4,7 @@ import 'server-only';
 import { q, one, tx } from '../db';
 import { jeton, normaliserEmail, empreinte } from '../securite';
 import { emettre } from './evenements';
+import { nomCherche, numeroCherche } from './recherche';
 
 export interface Contact {
   id: string;
@@ -45,21 +46,6 @@ export function provenance(params: URLSearchParams | Record<string, string | und
   if (referrer) p.referrer = referrer.slice(0, 300);
   if (landing) p.landing = landing.slice(0, 300);
   return p;
-}
-
-// Un numéro au format international (E.164), seul format accepté par Twilio. Un numéro sans indicatif (06…) n'est
-// accepté qu'avec l'indicatif du pays choisi dans le formulaire : jamais un pays supposé.
-export function normaliserTelephone(v: unknown, indicatif?: string | null): string | null {
-  if (typeof v !== 'string') return null;
-  let s = v.trim().replace(/[\s().-]/g, '');
-  if (!s) return null;
-  if (s.startsWith('00')) s = `+${s.slice(2)}`;
-  if (!s.startsWith('+')) {
-    const ind = indicatif?.replace(/\D/g, '');
-    if (!ind) return null;
-    s = `+${ind}${s.replace(/^0+/, '')}`;
-  }
-  return /^\+[1-9]\d{6,14}$/.test(s) ? s : null;
 }
 
 export function nomComplet(c: Pick<Contact, 'first_name' | 'last_name' | 'email' | 'phone'>): string {
@@ -248,26 +234,42 @@ export async function changerStatutSms(contactId: string, statut: 'opted_in' | '
   await emettre(contactId, statut === 'opted_in' ? 'sms.opted_in' : 'sms.opted_out', { source: p.source ?? null });
 }
 
-// Efface une personne. Sans achat, la ligne et tout ce qui s'y rattache disparaissent ; avec un achat, la commande doit
-// rester (comptabilité) : le contact devient anonyme, son historique et ses messages sont effacés.
-export async function effacerContact(id: string): Promise<void> {
+/** Une commande de cette personne dont l'abonnement ou les échéances courent encore. */
+export const paiementsAVenir = async (contactId: string): Promise<string | null> =>
+  (await one<{ sale_id: string }>(`select sale_id from subscriptions where contact_id = $1 and status in ('trialing','active','past_due') order by created_at limit 1`, [contactId]))?.sale_id ?? null;
+
+// Efface une personne. Sans achat ni commission, la ligne et tout ce qui s'y rattache disparaissent ; sinon, les montants
+// doivent rester (comptabilité) : le contact devient anonyme, son historique et ses messages sont effacés.
+/** Faux, et rien n'est effacé, tant qu'elle a des paiements à venir : on la débiterait sans plus savoir qui elle est. */
+export async function effacerContact(id: string): Promise<boolean> {
+  if (await paiementsAVenir(id)) return false;
   // La reprise d'un compte (studio/reprise) ne garde d'elle que le lien : c'est lui qui empêche un passage suivant, ou celui
   // qui est en train de se faire, de la ramener.
   await q(
     `update import_items i set name = '', data = null, local_id = case when i.kind = 'contact' then c.id else i.local_id end, state = case when i.state = 'read' then 'skipped' else i.state end,
        notes = case when i.kind = 'contact' and i.state = 'read' then '[{"c":"contact_efface"}]'::jsonb else '[]'::jsonb end
      from contacts c where c.id = $1 and ((i.kind = 'contact' and i.local_id = c.id) or (i.kind in ('contact','enrollment') and i.name <> '' and i.name = c.email))`, [id]);
-  const achete = await one(`select 1 from sales where contact_id = $1 limit 1`, [id]);
-  if (!achete) { await q(`delete from contacts where id = $1`, [id]); return; }
+  const compte = await one(`select 1 from sales where contact_id = $1 union all select 1 from commissions k join affiliates a on a.id = k.affiliate_id where a.contact_id = $1 limit 1`, [id]);
+  if (!compte) { await q(`delete from contacts where id = $1`, [id]); return true; }
   await tx(async (t) => {
     for (const table of ['events', 'messages_out', 'messages_in', 'contact_tags', 'consents', 'sequence_enrollments', 'automation_runs']) {
       await t(`delete from ${table} where contact_id = $1`, [id]);
     }
+    // Le nom tapé sur le bon de commande et l'adresse de livraison partent aussi ; le pays reste, pour la comptabilité.
+    await t(`update checkouts set buyer = null where contact_id = $1`, [id]);
+    await t(`update sales set shipping = jsonb_build_object('country', shipping->'country') where contact_id = $1 and shipping is not null`, [id]);
+    // Un affilié ne garde que ses montants : ni adresse de versement, ni lien tiré de son nom, ni entrée dans son espace.
+    await t(`delete from affiliate_sessions where affiliate_id in (select id from affiliates where contact_id = $1)`, [id]);
+    await t(`update affiliates set status = 'blocked', payout_email = null, code = 'deleted-' || right(id::text, 12) where contact_id = $1`, [id]);
     await t(`update contacts set email = 'deleted-' || id || '@deleted.invalid', phone = null, first_name = null, last_name = null, fields = '{}',
                source_url = null, first_touch = null, last_touch = null, user_id = null, email_status = 'unsubscribed', sms_status = 'opted_out',
                deleted_at = now(), updated_at = now() where id = $1`, [id]);
   });
+  return true;
 }
+/** Le nom à montrer pour une vente ou une commission : une personne effacée n'en a plus. */
+export const estEfface = (email: string | null): boolean => Boolean(email?.endsWith('@deleted.invalid'));
+export const nomMontre = (nom: string | null, email: string | null): string | null => (estEfface(email) ? 'Deleted contact' : nom ?? email);
 
 // ── Recherche ───────────────────────────────────────────────────────────────────────────────────────────────
 export interface FiltreContacts { texte?: string; tag?: string; statut?: string; limite?: number; decalage?: number }
@@ -275,9 +277,11 @@ export interface FiltreContacts { texte?: string; tag?: string; statut?: string;
 export async function chercherContacts(f: FiltreContacts): Promise<{ lignes: (Contact & { tags: string[] })[]; total: number }> {
   const conds = ['c.deleted_at is null'];
   const args: unknown[] = [];
-  if (f.texte?.trim()) {
-    args.push(`%${f.texte.trim().toLowerCase().replace(/[%_\\]/g, (m) => `\\${m}`)}%`);
-    conds.push(`(c.email like $${args.length} or lower(coalesce(c.first_name,'') || ' ' || coalesce(c.last_name,'')) like $${args.length} or c.phone like $${args.length})`);
+  const texte = f.texte?.trim();
+  if (texte) {
+    const motif = `%${texte.replace(/[%_\\]/g, (m) => `\\${m}`)}%`, numero = numeroCherche(texte);
+    args.push(motif, numero ? `%${numero}%` : motif);
+    conds.push(`(c.email ilike $${args.length - 1} or ${nomCherche('c')} ilike $${args.length - 1} or c.phone like $${args.length})`);
   }
   if (f.tag && /^[0-9a-f-]{36}$/i.test(f.tag)) { args.push(f.tag); conds.push(`exists (select 1 from contact_tags ct where ct.contact_id = c.id and ct.tag_id = $${args.length})`); }
   if (f.statut === 'customers') conds.push(`exists (select 1 from sales s where s.contact_id = c.id and s.status in ('paid','partially_refunded'))`);

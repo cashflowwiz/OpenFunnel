@@ -1,5 +1,5 @@
 ---
-source: 39c3aec462
+source: 13fc0732c4
 slug: satis-hunisi-olusturucu
 title: Ücretsiz satış hunisi oluşturucu, açık kaynak | OpenFunnel
 h1: Kodu da sizin olan ücretsiz satış hunisi oluşturucu.
@@ -47,6 +47,7 @@ Ciro, huniden gelen siparişlerden gerçekten tahsil ettiğiniz paradır, iadele
 - **Evergreen (otomatik) webinar**: belirli saatlerde yeniden oynatılan yayınlar.
 - Ödemeyi tamamlamadan **ayrılanlara hatırlatma**.
 - Yukarıdaki üçünün dışında **daha fazla hazır huni**.
+- **Ana sayfanızı seçmek.** Alan adınız şimdilik üye alanını veya onun satış sayfasını açar.
 
 ## Sık sorulan sorular
 

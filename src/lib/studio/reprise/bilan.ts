@@ -3,10 +3,13 @@ import 'server-only';
 import { q, one } from '../../db';
 import { DEJA_LA, type Sorte } from './base';
 import type { Passage } from './moteur';
-import { LISTE_CHAPITRES, PARTIES, phrase, type Chapitre } from './phrases';
+import { direEcarts } from './formes';
+import { LISTE_CHAPITRES, LISTES, PARTIES, phrase, type Chapitre } from './phrases';
 
-/** Un genre d'élément en clair : au singulier, au pluriel, et l'endroit d'ici où le retrouver. */
-const SORTES_DITES: Partial<Record<Sorte, { chapitre: Chapitre; un: string; des: string; ou: string }>> = {
+/** Un genre d'élément en clair : au singulier, au pluriel, et l'endroit d'ici où le retrouver. Une communauté et ses membres
+ *  s'écrivent comme une formation et ses élèves (traduire.ts), mais se comptent à part. */
+type Dite = Sorte | 'community' | 'member';
+const SORTES_DITES: Partial<Record<Dite, { chapitre: Chapitre; un: string; des: string; ou: string }>> = {
   contact: { chapitre: 'contacts', un: 'contact', des: 'contacts', ou: '/studio/contacts' },
   tag: { chapitre: 'contacts', un: 'tag', des: 'tags', ou: '/studio/contacts?onglet=tags' },
   field: { chapitre: 'contacts', un: 'contact field', des: 'contact fields', ou: '/studio/reglages?onglet=fields' },
@@ -14,6 +17,8 @@ const SORTES_DITES: Partial<Record<Sorte, { chapitre: Chapitre; un: string; des:
   module: { chapitre: 'courses', un: 'module', des: 'modules', ou: '/admin?onglet=contenu' },
   lesson: { chapitre: 'courses', un: 'lesson title', des: 'lesson titles', ou: '/admin?onglet=contenu' },
   enrollment: { chapitre: 'courses', un: 'enrollment', des: 'enrollments', ou: '/admin?onglet=abonnes' },
+  community: { chapitre: 'courses', un: 'community', des: 'communities', ou: '/admin?onglet=contenu' },
+  member: { chapitre: 'courses', un: 'community member', des: 'community members', ou: '/admin?onglet=abonnes' },
   product: { chapitre: 'products', un: 'product', des: 'products', ou: '/studio/offres' },
   price: { chapitre: 'products', un: 'price', des: 'prices', ou: '/studio/offres' },
   coupon: { chapitre: 'products', un: 'coupon code', des: 'coupon codes', ou: '/studio/offres?onglet=coupons' },
@@ -25,15 +30,20 @@ const SORTES_DITES: Partial<Record<Sorte, { chapitre: Chapitre; un: string; des:
   rule: { chapitre: 'rules', un: 'automation rule', des: 'automation rules', ou: '/studio/automatisations' },
 };
 
-export interface LigneBilan { sorte: Sorte; nom: string; ou: string; /** Dans le compte. */ lus: number; crees: number; deja: number; laisses: number; restants: number }
+export interface LigneBilan { sorte: Dite; nom: string; ou: string; /** Dans le compte. */ lus: number; crees: number; deja: number; laisses: number; restants: number }
 export interface Manque { code: string; titre: string; aide: string; n: number; details: { texte: string; lien: string | null }[] }
 export interface Fichier { nom: string; url: string }
 export interface Bilan {
-  chapitres: { chapitre: Chapitre; lignes: LigneBilan[] }[];
+  /** `refuse` : une de ses listes n'a pas pu être lue. */
+  chapitres: { chapitre: Chapitre; lignes: LigneBilan[]; refuse: boolean }[];
   manques: { chapitre: Chapitre; manques: Manque[] }[];
   /** Ce que systeme.io n'a pas voulu montrer avec cette clé. */
   refus: string[];
+  /** Ce qu'il a dit d'une façon que sa documentation n'annonce pas. */
+  ecarts: string[];
   fichiers: Fichier[];
+  /** Ceux qui dépassent la liste. */
+  autresFichiers: number;
 }
 
 // Un élément laissé de côté sans rien à en dire n'existe plus là-bas, ou n'a jamais servi (un champ d'office vide).
@@ -41,14 +51,14 @@ const COMPTE = `not (i.state = 'skipped' and i.notes = '[]'::jsonb)`;
 
 async function lignes(p: Passage): Promise<LigneBilan[]> {
   // Avant l'écriture, ce qui est déjà là se reconnaît à son lien d'un passage précédent, ou à son adresse, son nom ou sa clé.
-  const r = await q<{ kind: Sorte; lus: number; crees: number; deja: number; laisses: number; restants: number }>(
-    `select i.kind, count(*)::int as lus, count(*) filter (where i.state = 'done')::int as crees, count(*) filter (where i.state = 'skipped')::int as laisses,
+  const r = await q<{ kind: Dite; lus: number; crees: number; deja: number; laisses: number; restants: number }>(
+    `select case when i.kind = 'course' and i.remote_id like 'c%' then 'community' when i.kind = 'enrollment' and i.remote_id like 'm%' then 'member' else i.kind end as kind, count(*)::int as lus, count(*) filter (where i.state = 'done')::int as crees, count(*) filter (where i.state = 'skipped')::int as laisses,
        count(*) filter (where i.state = 'kept' or (i.state = 'read' and case i.kind
          when 'contact' then i.local_id is not null or exists (select 1 from contacts c where c.email = i.data->>'email' and c.deleted_at is null)
          when 'tag' then i.local_id is not null or exists (select 1 from tags t where lower(t.name) = lower(trim(left(i.name, 60))))
          when 'field' then exists (select 1 from contact_fields f where f.key = i.data->>'cle') else ${DEJA_LA} end))::int as deja,
        count(*) filter (where i.state = 'read')::int as restants
-     from import_items i where i.import_id = $1 and ${COMPTE} group by i.kind`, [p.id]);
+     from import_items i where i.import_id = $1 and ${COMPTE} group by 1`, [p.id]);
   return r.flatMap((l) => { const s = SORTES_DITES[l.kind]; return s ? [{ sorte: l.kind, nom: l.lus === 1 ? s.un : s.des, ou: s.ou, lus: l.lus, crees: l.crees, deja: l.deja, laisses: l.laisses, restants: l.restants }] : []; });
 }
 
@@ -91,8 +101,8 @@ async function manques(p: Passage): Promise<Bilan['manques']> {
     const ph = phrase(t.c);
     if (!ph) continue;
     const propre = t.c === 'illisible' || t.c === 'echec' ? SORTES_DITES[t.kind]?.chapitre ?? 'funnels' : ph.chapitre;
-    // Une image peut venir d'un e-mail ou d'une formation quand les tunnels n'ont pas été demandés.
-    const chapitre = t.kind === 'image' && !p.choices.chapters.includes(propre) ? (p.choices.chapters.includes('emails') ? 'emails' : 'courses') : propre;
+    // Une image peut venir d'un e-mail, d'une formation, d'un produit ou d'une règle quand les tunnels n'ont pas été demandés.
+    const chapitre = t.kind === 'image' ? (['funnels', 'emails', 'courses', 'products', 'rules'] as const).find((c) => p.choices.chapters.includes(c)) ?? propre : propre;
     const m = dansChapitre.get(chapitre) ?? new Map<string, Manque>();
     dansChapitre.set(chapitre, m);
     const deja = m.get(t.c);
@@ -113,12 +123,12 @@ async function manques(p: Passage): Promise<Bilan['manques']> {
 export async function bilan(p: Passage): Promise<Bilan> {
   const [l, m, f] = await Promise.all([
     lignes(p), manques(p),
-    q<Fichier>(`select name as nom, data->>'url' as url from import_items where import_id = $1 and kind = 'file' and data ? 'url' order by position limit 500`, [p.id]),
+    q<Fichier & { total: number }>(`select name as nom, data->>'url' as url, count(*) over ()::int as total from import_items where import_id = $1 and kind = 'file' and data ? 'url' order by position limit 1000`, [p.id]),
   ]);
-  const ordre = Object.keys(SORTES_DITES);
+  const ordre = Object.keys(SORTES_DITES), refus = p.cursor.refus ?? [];
   return {
-    chapitres: LISTE_CHAPITRES.filter((c) => p.choices.chapters.includes(c)).map((chapitre) => ({ chapitre, lignes: l.filter((x) => SORTES_DITES[x.sorte]!.chapitre === chapitre).sort((a, b) => ordre.indexOf(a.sorte) - ordre.indexOf(b.sorte)) })),
-    manques: m, refus: (p.cursor.refus ?? []).map((r) => PARTIES[r] ?? r), fichiers: f,
+    chapitres: LISTE_CHAPITRES.filter((c) => p.choices.chapters.includes(c)).map((chapitre) => ({ chapitre, refuse: LISTES[chapitre].some((r) => refus.includes(r)), lignes: l.filter((x) => SORTES_DITES[x.sorte]!.chapitre === chapitre).sort((a, b) => ordre.indexOf(a.sorte) - ordre.indexOf(b.sorte)) })),
+    manques: m, refus: refus.map((r) => PARTIES[r] ?? r), ecarts: direEcarts(p.cursor.ecarts), fichiers: f.map(({ nom, url }) => ({ nom, url })), autresFichiers: (f[0]?.total ?? 0) - f.length,
   };
 }
 

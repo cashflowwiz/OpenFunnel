@@ -181,12 +181,23 @@ what it is doing, how far it is, and "You can close this page, it keeps going." 
 
 - The end isn't known yet: numbers that grow, no bar. It is known: "120 of 340" and a bar (`fill` track, `tint` fill, 6px).
 - The button that stops it is quiet, at the bottom right, and asks to confirm in place.
-- It ends on a report in tabs: what is here, what to check, what stayed behind. Each thing to check says what to do, and links
-  to the place to do it.
+- It ends on a report in tabs: what is here, what to check, what stayed behind. Each tab holds one card. What to check has a
+  sub-tab per part of the account, and each thing says what to do and links to the place to do it.
 
 ## Empty state
 
 What an empty list shows: one bold line saying what is missing, one sentence saying what to do (`vide`).
+
+## Funnel page
+
+What a visitor sees, built from blocks (`src/components/studio/tunnels/Rendu.tsx`, `page.css`). Its colors are the owner's:
+one background, one color for all the buttons, and a background per section.
+
+- **Image**: its width is a share of its column, from 2 to 100%. On phones it keeps the size it has on a computer, as long as
+  it fits: a logo stays a logo, a photo takes the full width.
+- **Button**: in the color of the page. Where that color would disappear into the background (`seConfond`: hardly any
+  contrast and a neighboring color), it turns black or white. A bright color on white is only pale: it stays.
+- **Unpublished step**: its owner walks through the funnel as a visitor will. A visitor gets "not found".
 
 ## Public site
 

@@ -1,5 +1,5 @@
 ---
-source: ac4f124083
+source: 4fc7e6f4cd
 title: Безкоштовна альтернатива SamCart з відкритим кодом | OpenFunnel
 h1: OpenFunnel і SamCart: порівняння
 description: OpenFunnel і SamCart поруч: order bump, апсели й партнери з тарифом за 199 $ або без нього, хто надсилає листи і як перейти зі своїми клієнтами.
@@ -42,6 +42,7 @@ SamCart — це сторінка оплати, навколо якої є ст�
 | A/B-тести | Поки немає | Від 199 $ на місяць |
 | Бронювання часу | Поки немає | Через Google Календар або Calendly |
 | Оплата пізніше через Klarna або Affirm | Поки немає | Так |
+| Інтерфейс іншими мовами | Поки немає | Лише сторінка оплати |
 
 ## Скільки коштує SamCart
 
@@ -69,10 +70,14 @@ Core коштує 79 $ на місяць або 710 $ на рік. Він про
 
 - **PayPal** та інші платіжні системи на тарифі за 199 $.
 - **Податок з продажу**, порахований і зібраний для США, Канади, Австралії, Великої Британії та Європи.
+- **Вартість доставки й кілька штук в одному замовленні**, якщо ви щось надсилаєте поштою.
 - **A/B-тести.**
 - **Оплату пізніше** через Klarna, Affirm або Afterpay.
 - **Апсели, які змінюються залежно від кошика.** В OpenFunnel шлях визначає відповідь "так" або "ні".
 - **Шаблони сторінок і ШІ, який пише разом із вами.**
+- **Тести й уроки, що відкриваються поступово.**
+- **Вибір головної сторінки.** В OpenFunnel за адресою вашого домену поки відкривається кабінет учасника або його сторінка продажу.
+- **Сторінку оплати іншими мовами.** В OpenFunnel усе, що ваші клієнти бачать навколо ваших текстів, поки англійською: сторінка входу, сторінка оплати, чеки й кабінет учасника.
 - **Команду, яка може перенести ваш бізнес**, на індивідуальному тарифі.
 
 ## Як перейти із SamCart
@@ -104,4 +109,4 @@ Core коштує 79 $ на місяць або 710 $ на рік. Він про
 
 ## Джерела
 
-Власні сторінки SamCart, переглянуті 19 грудня 2026 року: [ціни](https://www.samcart.com/pricing), [що входить у кожен тариф](https://help.samcart.com/support/solutions/articles/60001525818-a-guide-to-samcart-s-updated-plans), [платіжні сервіси](https://help.samcart.com/support/solutions/articles/60001643791-payment-processors-on-samcart), [умови](https://www.samcart.com/terms-and-conditions), [експорт замовлень](https://help.samcart.com/support/solutions/articles/60000650286-export-orders) і [закриття акаунта](https://help.samcart.com/support/solutions/articles/60001119291-how-to-cancel-in-app). SamCart — торговельна марка свого власника, і OpenFunnel із нею не пов'язаний.
+Власні сторінки SamCart, переглянуті 19 і 24 грудня 2026 року: [ціни](https://www.samcart.com/pricing), [мови сторінки оплати](https://help.samcart.com/support/solutions/articles/60000666591-language-settings), [головна сторінка](https://help.samcart.com/support/solutions/articles/60000650306-custom-domains), [тести](https://help.samcart.com/support/solutions/articles/60000699962-quizzes), [поступове відкриття уроків](https://help.samcart.com/support/solutions/articles/60000700008-scheduling-your-units-lessons-drip-content-), [кілька штук в одному замовленні](https://help.samcart.com/support/solutions/articles/60000648151-quantity), [вартість доставки](https://help.samcart.com/support/solutions/articles/60000648132-shipping-for-physical-products), [що входить у кожен тариф](https://help.samcart.com/support/solutions/articles/60001525818-a-guide-to-samcart-s-updated-plans), [платіжні сервіси](https://help.samcart.com/support/solutions/articles/60001643791-payment-processors-on-samcart), [умови](https://www.samcart.com/terms-and-conditions), [експорт замовлень](https://help.samcart.com/support/solutions/articles/60000650286-export-orders) і [закриття акаунта](https://help.samcart.com/support/solutions/articles/60001119291-how-to-cancel-in-app). SamCart — торговельна марка свого власника, і OpenFunnel із нею не пов'язаний.

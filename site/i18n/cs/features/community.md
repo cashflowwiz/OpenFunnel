@@ -1,5 +1,5 @@
 ---
-source: 74e7ed8b3b
+source: 2de05a3a5b
 slug: online-komunita
 title: Open source platforma pro komunitu ke kurzům | OpenFunnel
 h1: Komunita hned vedle vašich kurzů.
@@ -56,6 +56,7 @@ Víc najdete v [podrobném srovnání se Skoolem](/compare/skool).
 - **Akce** s kalendářem a připomínkami.
 - **Živé hovory** přímo v komunitě. Vložíte do ní odkaz na Zoom nebo YouTube.
 - **Několik oddělených komunit** na jednom webu.
+- **Rozhraní v jiných jazycích.** To, co zákazníci vidí kolem vašich textů, je zatím v angličtině.
 
 ## Časté dotazy
 
@@ -73,4 +74,4 @@ Ano, [OpenSkool](https://github.com/cashflowwiz/OpenSkool). Je to stejný softwa
 
 ### Můžu si přivést členy ze Skoolu nebo z Circle?
 
-Jména a e-maily naimportujete ze souboru CSV a pak jim pošlete odkaz s pozvánkou. Příspěvky a komentáře zůstanou na staré platformě.
+Jména a e-maily naimportujete ze souboru CSV a pak jim pošlete odkaz s pozvánkou. U [systeme.io](/compare/systeme-io) místo souboru vložíte klíč a členové se dostanou dovnitř se stejnou e-mailovou adresou. Příspěvky a komentáře zůstanou na staré platformě.

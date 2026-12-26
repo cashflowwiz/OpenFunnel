@@ -83,13 +83,20 @@ export async function chiffres(): Promise<Chiffres> {
   };
 }
 
+/** Un montant par monnaie, du plus gros au plus petit : des euros et des dollars ne s'additionnent pas. */
+export type Somme = { devise: string; montant: number }[];
+
 export interface Abonne {
   id: string; email: string; name: string | null; created_at: Date; last_seen_at: Date | null;
   produits: string | null; statut: 'actif' | 'resilie' | 'retard' | 'parti' | 'client';
-  arr: number; total: number; depuis: Date | null; fin: Date | null; progression: number;
+  arr: Somme; total: Somme; depuis: Date | null; fin: Date | null; progression: number;
   sessions: number; premiere: Date | null; derniere: Date | null; ips: number;
 }
 
+const parMonnaie = (monnaie: string, montant: string, source: string): string => `(select coalesce(json_agg(json_build_object('devise', x.d, 'montant', x.m) order by x.m desc), '[]')
+         from (select coalesce(${monnaie}, $2) as d, sum(${montant}) as m from ${source} group by 1 having sum(${montant}) <> 0) x)`;
+
+// Le nom est mis deux fois à la suite dans la recherche : « Dupont Jean » s'y trouve aussi bien que « Jean Dupont ».
 export async function abonnes(filtre: 'tous' | 'actifs' | 'partis', recherche: string): Promise<Abonne[]> {
   const rows = await q<Record<string, unknown>>(
     `select u.id, u.email, u.name, u.created_at, u.last_seen_at,
@@ -97,9 +104,9 @@ export async function abonnes(filtre: 'tous' | 'actifs' | 'partis', recherche: s
           left join acces_global g on g.product_uuid = i.product_uuid
           left join products p on p.payment_ref = i.product_uuid or 'formation:' || p.id::text = i.product_uuid
           where o.user_id = u.id) as produits,
-       (select coalesce(sum(${CAS_PAR_AN}),0) from orders o where o.user_id = u.id and ${ABONNEMENT_PAYANT} and ${EN_COURS}) as arr,
-       (select coalesce(sum(p.amount_excl_tax - coalesce(p.refunded_amount_excl_tax,0)),0) from payments p join orders o on o.uuid = p.order_uuid
-          where o.user_id = u.id and p.status in ('succeeded','refunded') and o.access_granted_at is null) as total,
+       ${parMonnaie('o.currency', CAS_PAR_AN, `orders o where o.user_id = u.id and ${ABONNEMENT_PAYANT} and ${EN_COURS}`)} as arr,
+       ${parMonnaie('p.currency', 'p.amount_excl_tax - coalesce(p.refunded_amount_excl_tax,0)', `payments p join orders o on o.uuid = p.order_uuid
+          where o.user_id = u.id and p.status in ('succeeded','refunded') and o.access_granted_at is null`)} as total,
        (select min(o.first_paid_at) from orders o where o.user_id = u.id) as depuis,
        (select max(o.ended_at) from orders o where o.user_id = u.id) as fin,
        exists (select 1 from orders o join order_items i on i.order_uuid = o.uuid and i.is_fulfillable where o.user_id = u.id and o.deleted_at is null) as a_acces,
@@ -112,17 +119,17 @@ export async function abonnes(filtre: 'tous' | 'actifs' | 'partis', recherche: s
        (select max(v.fin) from visites v where v.user_id = u.id) as derniere,
        (select count(*)::int from user_ips i where i.user_id = u.id) as ips
      from users u
-     where ($1 = '' or u.email like '%' || $1 || '%' or lower(coalesce(u.name,'')) like '%' || $1 || '%')
+     where ($1 = '%%' or u.email ilike $1 or concat_ws(' ', u.name, u.name) ilike $1)
        and exists (select 1 from orders o where o.user_id = u.id)
      order by u.created_at desc limit 500`,
-    [recherche.trim().toLowerCase().replace(/[%_\\]/g, '')],
+    [`%${recherche.trim().replace(/[\\%_]/g, '\\$&')}%`, deviseParDefaut()],
   );
   const liste: Abonne[] = rows.map((r) => {
     const statut: Abonne['statut'] = r.retard ? 'retard' : r.resilie ? 'resilie' : r.abonne ? 'actif' : r.a_acces ? 'client' : 'parti';
     return {
       id: r.id as string, email: r.email as string, name: r.name as string | null, created_at: r.created_at as Date,
       last_seen_at: r.last_seen_at as Date | null, produits: r.produits as string | null, statut,
-      arr: num(r.arr), total: num(r.total), depuis: r.depuis as Date | null, fin: r.fin as Date | null, progression: Number(r.faites),
+      arr: r.arr as Somme, total: r.total as Somme, depuis: r.depuis as Date | null, fin: r.fin as Date | null, progression: Number(r.faites),
       sessions: Number(r.sessions), premiere: r.premiere as Date | null, derniere: (r.derniere ?? r.last_seen_at) as Date | null, ips: Number(r.ips),
     };
   });

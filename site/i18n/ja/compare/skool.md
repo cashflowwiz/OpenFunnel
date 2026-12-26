@@ -1,5 +1,5 @@
 ---
-source: 9090a3e755
+source: 109ec3b852
 title: Skoolの代替ツール、無料のオープンソース | OpenFunnel
 h1: OpenFunnelとSkoolの比較
 description: OpenFunnelとSkoolを並べて比較。10%と2.9%の手数料、会員を集めるのは誰か、それぞれのコミュニティでできること、乗り換えの手順をまとめました。
@@ -41,6 +41,7 @@ Skoolは、コミュニティ、講座、カレンダーをまとめたサービ
 | 公開ディレクトリ | なし | あり、そこから来た会員の支払いの30%がかかります |
 | スマホアプリ | 未対応、ブラウザで使えます | あり |
 | VAT（付加価値税） | 未対応 | 価格に加算し、徴収と納付も代行 |
+| 英語以外の画面表示 | 未対応 | 11言語 |
 
 ## Skoolの料金
 
@@ -74,6 +75,7 @@ OpenFunnelの金額は、[ExtraOrbital](https://extraorbital.dev/pricing)で動�
 - **スマホアプリ**と、その通知。
 - **VATの処理**。Skoolが加算し、徴収し、納付します。
 - **動画の保管**。どちらのプランにも含まれます。
+- **英語以外の画面表示**。OpenFunnelでは今のところ、お客様が見る画面のうち、自分で書いた文章以外は英語です。ログインページ、決済ページ、購入明細、会員サイトがそうです。
 - **管理の手間がないこと**。Skoolでは、サイトの運用を任せられます。OpenFunnelのサイトは[約1分で公開できます](/launch)が、そのあとは自分のもの。サーバー代を払うのも、更新のボタンを押すのも自分です。
 
 ## Skoolから乗り換える手順
@@ -105,4 +107,4 @@ OpenFunnelの金額は、[ExtraOrbital](https://extraorbital.dev/pricing)で動�
 
 ## 出典
 
-Skoolの公式ページを、2026年12月19日に確認しました。[料金](https://www.skool.com/pricing)、[手数料と支払い](https://help.skool.com/article/86-subscriptions-faq)、[流入元と30%の手数料](https://help.skool.com/article/226-traffic-sources)、[課金の方法](https://help.skool.com/article/215-how-to-setup-pricing-for-the-group)、[講座のコピー](https://help.skool.com/article/199-how-to-duplicate-a-course-to-another-group)、[支払いの規約](https://help.skool.com/article/227-payment-terms-and-policy)。Skoolは権利者の商標です。OpenFunnelとは関係ありません。
+Skoolの公式ページを、2026年12月19日と24日に確認しました。[料金](https://www.skool.com/pricing)、[対応言語](https://help.skool.com/article/241-supported-languages-on-skool)、[手数料と支払い](https://help.skool.com/article/86-subscriptions-faq)、[流入元と30%の手数料](https://help.skool.com/article/226-traffic-sources)、[課金の方法](https://help.skool.com/article/215-how-to-setup-pricing-for-the-group)、[講座のコピー](https://help.skool.com/article/199-how-to-duplicate-a-course-to-another-group)、[支払いの規約](https://help.skool.com/article/227-payment-terms-and-policy)。Skoolは権利者の商標です。OpenFunnelとは関係ありません。

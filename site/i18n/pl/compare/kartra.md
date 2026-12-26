@@ -1,5 +1,5 @@
 ---
-source: 8b351d2553
+source: 9c85bddbc7
 title: Darmowa alternatywa dla platformy Kartra, open source | OpenFunnel
 h1: OpenFunnel vs Kartra
 description: OpenFunnel i Kartra obok siebie: co się dzieje po przekroczeniu limitu kontaktów, co zaczyna się od 229 USD miesięcznie, kto w czym wygrywa i jak się przenieść.
@@ -43,6 +43,7 @@ Na papierze Kartra i OpenFunnel są podobne: strony, lejki, strona zamówienia, 
 | PayPal i inni operatorzy płatności | Jeszcze nie | Tak |
 | Helpdesk, ankiety i quizy | Jeszcze nie | Od 229 USD miesięcznie |
 | Podatek od sprzedaży | Jeszcze nie | Według stawek, które wpiszesz |
+| Interfejs w innych językach | Jeszcze nie | 24 języki |
 
 ## Ile kosztuje Kartra
 
@@ -72,8 +73,12 @@ Przy płatności za cały rok Kartra kosztuje 52, 99, 189 i 429 USD miesięcznie
 - **Testy A/B** nawet czterech wersji strony, a także e-maili.
 - **Kalendarz rezerwacji**, od 119 USD miesięcznie.
 - **PayPal, Square, Braintree i Authorize.net.**
+- **Koszty wysyłki i kilka sztuk w jednym zamówieniu**, jeśli wysyłasz coś pocztą.
 - **Helpdesk, ankiety i quizy.**
+- **Certyfikaty i lekcje odblokowywane stopniowo.**
 - **Setki szablonów** i kampanie gotowe do wczytania.
+- **Wybór strony głównej.** W OpenFunnelu twoja domena otwiera na razie strefę kursanta albo jej stronę sprzedażową.
+- **Interfejs w innych językach.** W OpenFunnelu to, co twoi klienci widzą wokół twoich własnych treści, jest na razie po angielsku: strona logowania, strona zamówienia, potwierdzenia zakupu i strefa kursanta.
 - **Hosting**, także filmów.
 
 ## Jak przenieść się z Kartry
@@ -106,4 +111,4 @@ Po opłaconym okresie już ich nie otworzysz, a Kartra nie obiecuje, że je zach
 
 ## Źródła
 
-Strony Kartry, sprawdzone 19 grudnia 2026: [plany i ceny](https://kartra.com/plans-and-pricing/), [prowizja 5%](https://support.kartra.com/en/articles/15368884-understand-essentials-transaction-fees), [podstawowe i zaawansowane automatyzacje](https://support.kartra.com/en/articles/15368689-basic-vs-advanced-automation), [order bumpy](https://support.kartra.com/en/articles/15368574-bump-offers-explained), [eksport kontaktów](https://support.kartra.com/en/articles/15368627-exporting-contacts), [rezygnacja lub wstrzymanie konta](https://support.kartra.com/en/articles/15368877-freeze-or-cancel-your-account) i [regulamin](https://kartra.com/terms-conditions/). Kartra to znak towarowy swojego właściciela, a OpenFunnel nie jest z nim powiązany.
+Strony Kartry, sprawdzone 19 i 24 grudnia 2026: [plany i ceny](https://kartra.com/plans-and-pricing/), [języki](https://support.kartra.com/en/articles/15368867-set-your-account-language), [certyfikaty](https://support.kartra.com/en/articles/15368808-reward-users-with-completion-certificates), [lekcje odblokowywane stopniowo](https://support.kartra.com/en/articles/15368741-guide-progress-and-pacing-in-your-membership), [koszty wysyłki](https://support.kartra.com/en/articles/15368549-overview-product-settings), [strona główna](https://support.kartra.com/en/articles/15368910-set-up-domain-index-and-404-error-pages), [prowizja 5%](https://support.kartra.com/en/articles/15368884-understand-essentials-transaction-fees), [podstawowe i zaawansowane automatyzacje](https://support.kartra.com/en/articles/15368689-basic-vs-advanced-automation), [order bumpy](https://support.kartra.com/en/articles/15368574-bump-offers-explained), [eksport kontaktów](https://support.kartra.com/en/articles/15368627-exporting-contacts), [rezygnacja lub wstrzymanie konta](https://support.kartra.com/en/articles/15368877-freeze-or-cancel-your-account) i [regulamin](https://kartra.com/terms-conditions/). Kartra to znak towarowy swojego właściciela, a OpenFunnel nie jest z nim powiązany.

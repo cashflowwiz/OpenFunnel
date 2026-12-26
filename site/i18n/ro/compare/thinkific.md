@@ -1,5 +1,5 @@
 ---
-source: f45f5e73c5
+source: 0959cc61ec
 title: Alternativă la Thinkific, gratuită și open source | OpenFunnel
 h1: OpenFunnel vs Thinkific
 description: OpenFunnel și Thinkific, față în față: planuri de la 109 $ pe lună, comisionul cu propriul cont Stripe, ce face mai bine fiecare și cum te muți.
@@ -46,6 +46,7 @@ Thinkific este făcut pentru predare: cursuri, lecții live, certificări și co
 | Taxa pe vânzări | Încă nu | Plătită în locul tău în Statele Unite și Canada |
 | PayPal | Încă nu | Da |
 | Găzduire video | Nu, pui un link | De la 200 GB la 1.000 GB de trafic pe lună |
+| Ecrane în alte limbi | Încă nu | Da, [o listă lungă](https://support.thinkific.com/hc/en-us/articles/360030725073-Change-Site-Language) |
 
 ## Cât costă Thinkific
 
@@ -72,10 +73,13 @@ Thinkific nu ia nimic din vânzările făcute prin serviciul lor de plăți. Cu 
 ## Ce ai pierde
 
 - **Quizurile și certificările** pe care cursanții le cumpără, le păstrează și le reînnoiesc.
+- **Lecții deblocate treptat**, de exemplu câte una pe săptămână.
 - **Comenzile de grup**, în care o firmă cumpără locuri și le gestionează.
 - **Lecțiile live** prin Zoom, cu evidența prezenței.
 - **Aplicația mobilă.**
 - **Taxa pe vânzări** încasată și plătită în Statele Unite și Canada, plus TVA-ul calculat în Europa.
+- **Alegerea paginii principale.** În OpenFunnel, domeniul tău deschide deocamdată zona de membri sau pagina ei de vânzare.
+- **Ecranele în alte limbi.** În OpenFunnel, ce văd clienții în jurul textelor tale este deocamdată în engleză: pagina de conectare, checkoutul, confirmările de plată și zona de membri.
 - **Găzduirea videoclipurilor** și o echipă care se ocupă de tot.
 
 ## Cum te muți de pe Thinkific
@@ -108,4 +112,4 @@ Nu. Cu Thinkific Payments, banii din vânzări ajung de obicei la banca ta după
 
 ## Surse
 
-Paginile Thinkific, consultate pe 19 decembrie 2026: [ghidul planurilor](https://www.thinkific.com/blog/which-thinkific-plan-for-you/), cu prețuri și limite, [întrebări și răspunsuri](https://www.thinkific.com/faq/), [Thinkific Payments](https://www.thinkific.com/features/thinkific-payments/), [aplicația cu brandul tău](https://www.thinkific.com/features/branded-mobile/), [certificările plătite](https://www.thinkific.com/updates/november-2026-product-updates/) și [termenii](https://www.thinkific.com/terms-of-service/). Thinkific este o marcă a proprietarului său, iar OpenFunnel nu are nicio legătură cu ea.
+Paginile Thinkific, consultate pe 19 și 24 decembrie 2026: [ghidul planurilor](https://www.thinkific.com/blog/which-thinkific-plan-for-you/), cu prețuri și limite, [întrebări și răspunsuri](https://www.thinkific.com/faq/), [lecții deblocate treptat](https://support.thinkific.com/hc/en-us/articles/360030741033-Drip-Schedule), [pagina principală](https://support.thinkific.com/hc/en-us/articles/360030361394-How-to-Redirect-Your-Home-Page), [Thinkific Payments](https://www.thinkific.com/features/thinkific-payments/), [aplicația cu brandul tău](https://www.thinkific.com/features/branded-mobile/), [certificările plătite](https://www.thinkific.com/updates/november-2026-product-updates/) și [termenii](https://www.thinkific.com/terms-of-service/). Thinkific este o marcă a proprietarului său, iar OpenFunnel nu are nicio legătură cu ea.

@@ -1,5 +1,5 @@
 ---
-source: ac4f124083
+source: 4fc7e6f4cd
 title: Alternatif SamCart gratis dan open source | OpenFunnel
 h1: OpenFunnel vs SamCart
 description: Perbandingan OpenFunnel dan SamCart: order bump, upsell, dan afiliasi dengan atau tanpa paket $199, siapa yang mengirim emailnya, dan cara pindah.
@@ -42,6 +42,7 @@ SamCart adalah tool checkout yang dilengkapi halaman penjualan dan kursus. OpenF
 | A/B testing | Belum | Mulai $199 per bulan |
 | Booking jadwal | Belum | Lewat Google Calendar atau Calendly |
 | Paylater dengan Klarna atau Affirm | Belum | Ya |
+| Tampilan dalam bahasa lain | Belum | Hanya checkout |
 
 ## Berapa biaya SamCart
 
@@ -69,10 +70,14 @@ Saat ini SamCart tidak mengambil bagian dari penjualan Anda. Tapi menurut ketent
 
 - **PayPal**, dan payment gateway lain di paket $199.
 - **Pajak penjualan** yang dihitung dan dipungut untuk Amerika Serikat, Kanada, Australia, Inggris, dan Eropa.
+- **Ongkos kirim, dan beberapa unit dalam satu pesanan**, kalau ada barang yang dikirim.
 - **A/B testing.**
 - **Paylater** dengan Klarna, Affirm, atau Afterpay.
 - **Jalur upsell yang berubah sesuai isi keranjang.** Di OpenFunnel, jalurnya mengikuti jawaban ya atau tidak.
 - **Template halaman dan AI yang membantu Anda menulis.**
+- **Kuis, dan materi yang terbuka bertahap.**
+- **Memilih halaman utama sendiri.** Di OpenFunnel, domain Anda untuk saat ini membuka member area atau halaman penjualannya.
+- **Checkout dalam bahasa lain.** Di OpenFunnel, tulisan bawaan yang dilihat pelanggan Anda untuk saat ini berbahasa Inggris: di halaman login, checkout, bukti pembayaran, dan member area.
 - **Tim yang bisa memindahkan bisnis Anda**, di paket kustomnya.
 
 ## Cara pindah dari SamCart
@@ -104,4 +109,4 @@ Bisa, kalau akun itu terhubung sebagai Stripe. SamPay memakai akun Stripe terpis
 
 ## Sumber
 
-Halaman resmi SamCart, dicek pada 19 Desember 2026: [harga](https://www.samcart.com/pricing), [isi setiap paket](https://help.samcart.com/support/solutions/articles/60001525818-a-guide-to-samcart-s-updated-plans), [layanan pembayaran](https://help.samcart.com/support/solutions/articles/60001643791-payment-processors-on-samcart), [ketentuan](https://www.samcart.com/terms-and-conditions), [ekspor pesanan](https://help.samcart.com/support/solutions/articles/60000650286-export-orders), dan [menutup akun](https://help.samcart.com/support/solutions/articles/60001119291-how-to-cancel-in-app). SamCart adalah merek dagang milik pemiliknya, dan OpenFunnel tidak berafiliasi dengannya.
+Halaman resmi SamCart, dicek pada 19 dan 24 Desember 2026: [harga](https://www.samcart.com/pricing), [bahasa di checkout](https://help.samcart.com/support/solutions/articles/60000666591-language-settings), [halaman utama](https://help.samcart.com/support/solutions/articles/60000650306-custom-domains), [kuis](https://help.samcart.com/support/solutions/articles/60000699962-quizzes), [materi yang terbuka bertahap](https://help.samcart.com/support/solutions/articles/60000700008-scheduling-your-units-lessons-drip-content-), [beberapa unit dalam satu pesanan](https://help.samcart.com/support/solutions/articles/60000648151-quantity), [ongkos kirim](https://help.samcart.com/support/solutions/articles/60000648132-shipping-for-physical-products), [isi setiap paket](https://help.samcart.com/support/solutions/articles/60001525818-a-guide-to-samcart-s-updated-plans), [layanan pembayaran](https://help.samcart.com/support/solutions/articles/60001643791-payment-processors-on-samcart), [ketentuan](https://www.samcart.com/terms-and-conditions), [ekspor pesanan](https://help.samcart.com/support/solutions/articles/60000650286-export-orders), dan [menutup akun](https://help.samcart.com/support/solutions/articles/60001119291-how-to-cancel-in-app). SamCart adalah merek dagang milik pemiliknya, dan OpenFunnel tidak berafiliasi dengannya.

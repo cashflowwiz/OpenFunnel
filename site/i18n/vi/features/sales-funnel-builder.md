@@ -1,5 +1,5 @@
 ---
-source: 39c3aec462
+source: 13fc0732c4
 slug: tao-pheu-ban-hang
 title: Phần mềm tạo phễu bán hàng miễn phí, mã nguồn mở | OpenFunnel
 h1: Tạo phễu bán hàng miễn phí, có cả mã nguồn.
@@ -47,6 +47,7 @@ Doanh thu là số tiền bạn thực thu từ các đơn hàng của phễu, �
 - **Webinar tự động (evergreen)**, phát lại vào những giờ cố định.
 - **Lời nhắc cho người rời trang thanh toán** mà chưa trả tiền.
 - **Nhiều phễu dựng sẵn hơn** ba loại ở trên.
+- **Tự chọn trang chủ.** Hiện tại, tên miền của bạn mở khu vực thành viên hoặc trang bán hàng của khu vực đó.
 
 ## Câu hỏi thường gặp
 

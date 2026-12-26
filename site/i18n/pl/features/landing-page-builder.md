@@ -1,5 +1,5 @@
 ---
-source: 2ec77af01a
+source: 6c172b2922
 slug: kreator-landing-page
 title: Darmowy kreator landing page'y, open source | OpenFunnel
 h1: Kreator landing page'y, który należy do ciebie.
@@ -23,6 +23,7 @@ Układasz landing page z gotowych bloków, publikujesz go pod własnym adresem i
 | Wideo | YouTube, Vimeo, Wistia, Loom, Bunny Stream, Dailymotion, Dysk Google, Cloudflare Stream, Mux albo plik wideo |
 | Opinie | Opinie klientów ze zdjęciem, imieniem i stanowiskiem |
 | Pytania | Odpowiedzi, które rozwijają się po kliknięciu |
+| Przyciski | Prowadzą do następnego etapu, do innego etapu, do części strony albo pod dowolny adres |
 | Formularz zapisu | E-mail, imię i nazwisko, telefon i twoje własne pola, razem ze zgodą na SMS-y |
 | Odliczanie | Do konkretnej daty albo od pierwszej wizyty każdej osoby. Po dojściu do zera zostaje na stronie, pokazuje komunikat lub otwiera inną stronę |
 | Cennik | Do czterech wariantów obok siebie, jeden z nich wyróżniony |
@@ -39,7 +40,7 @@ Układasz landing page z gotowych bloków, publikujesz go pod własnym adresem i
 
 ## W Google tylko wtedy, gdy tego chcesz
 
-Strona jest ukryta przed wyszukiwarkami, dopóki jej nie odsłonisz. Kiedy to zrobisz, wpisujesz własny tytuł i opis dla Google. Dzięki temu strona zamówienia czy podziękowania nie trafi do wyników wyszukiwania przez przypadek.
+Strona jest ukryta przed wyszukiwarkami, dopóki jej nie odsłonisz. Kiedy to zrobisz, wpisujesz własny tytuł i opis dla Google. Dzięki temu strona zamówienia czy podziękowania nie trafi do wyników wyszukiwania przez przypadek. Strony przeniesione z systeme.io zachowują ustawienie, które miały tam, oprócz upselli, downselli i stron z podziękowaniem. Te pozostają ukryte.
 
 ## Czego jeszcze brakuje
 
@@ -47,6 +48,7 @@ Strona jest ukryta przed wyszukiwarkami, dopóki jej nie odsłonisz. Kiedy to zr
 - **Biblioteka szablonów.** Każdy etap ma jedną stronę startową, którą przerabiasz po swojemu.
 - **Blok na własny kod.** Kod źródłowy jest otwarty, więc programista może dodać do edytora nowy blok.
 - **Osobna domena dla każdego lejka.** Cała strona działa pod jednym adresem, a lejków może na niej być tyle, ile chcesz.
+- **Wybór strony głównej.** Na razie twoja domena otwiera strefę kursanta albo jej stronę sprzedażową.
 
 ## Pytania i odpowiedzi
 

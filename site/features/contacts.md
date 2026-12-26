@@ -4,7 +4,7 @@ order: 7
 title: Contacts, tags and history, self-hosted | OpenFunnel
 h1: One record per person, with everything they did.
 description: Keep every lead, buyer and member in one self-hosted contact list, with tags, custom fields, notes and full history. Import and export in CSV, no limit.
-updated: 2026-12-19
+updated: 2026-12-26
 image: contact.webp
 alt: A contact in OpenFunnel, with sign-ups, orders and emails on one timeline
 ---
@@ -35,14 +35,16 @@ Coming from [systeme.io](/compare/systeme-io)? You don't need a file. Paste the 
 From any other tool:
 
 1. Export your contacts as a CSV file.
-2. In *Contacts*, open *Import* and choose the file. The first row names the columns: Email, First name, Last name, Phone, Tags, Status, and the names of your own fields.
+2. In *Contacts*, open *Import* and choose the file. The first row names the columns: Email, First name, Last name, Phone, Tags, Status, and the names of your own fields. They can be in any of the twenty languages of this site.
 3. Add a tag to everyone in the file if you want to find them later.
 
 A file holds up to 20,000 rows, and you can import several. Someone already in your list is completed and never overwritten with blanks. If the file says that a person unsubscribed, opted out or never confirmed, they won't get your newsletters here either.
 
 ## Proof of consent
 
-When a person agrees to your texts, or changes their mind, OpenFunnel keeps the exact wording they saw, the page and the date. If someone asks to be forgotten, deleting their contact erases their details, messages and history. Their orders stay for your accounts, with no name on them.
+When a person agrees to your texts, or changes their mind, OpenFunnel keeps the exact wording they saw, the page and the date. If someone asks to be forgotten, deleting their contact erases their details, messages and history. Their orders and commissions stay for your accounts, with no name on them.
+
+Someone who's still paying for a subscription can't be deleted until you end it. And if they have an account in your members area, that account stays: it can't be erased from the screens yet.
 
 ## What it doesn't do yet
 

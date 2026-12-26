@@ -1,5 +1,5 @@
 ---
-source: 74e7ed8b3b
+source: 2de05a3a5b
 slug: nen-tang-cong-dong
 title: Nền tảng cộng đồng mã nguồn mở cho khóa học | OpenFunnel
 h1: Cộng đồng ngay bên cạnh khóa học của bạn.
@@ -56,6 +56,7 @@ Khách chưa phải thành viên thấy một trang có video và hình ảnh c�
 - **Sự kiện** có lịch và lời nhắc.
 - **Gọi video trực tiếp** trong cộng đồng. Bạn đăng link Zoom hoặc YouTube.
 - **Nhiều cộng đồng tách biệt** trên cùng một website.
+- **Giao diện bằng ngôn ngữ khác.** Những gì khách hàng thấy xung quanh nội dung của bạn hiện chỉ có tiếng Anh.
 
 ## Câu hỏi thường gặp
 
@@ -73,4 +74,4 @@ Có, đó là [OpenSkool](https://github.com/cashflowwiz/OpenSkool). Vẫn là p
 
 ### Tôi mang thành viên từ Skool hay Circle sang được không?
 
-Bạn nhập được tên và email của họ từ file CSV, rồi gửi cho họ link mời. Bài đăng và bình luận thì ở lại nền tảng cũ.
+Bạn nhập được tên và email của họ từ file CSV, rồi gửi cho họ link mời. Riêng với [systeme.io](/compare/systeme-io), bạn chỉ cần dán một khóa API, và họ vào bằng chính địa chỉ email cũ. Bài đăng và bình luận thì ở lại nền tảng cũ.

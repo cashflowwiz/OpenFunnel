@@ -1,5 +1,5 @@
 ---
-source: 75fd2b5e56
+source: 94cfb465e5
 title: Teachable-Alternative: kostenlos und Open Source | OpenFunnel
 h1: OpenFunnel vs. Teachable
 description: OpenFunnel und Teachable im Vergleich: die Gebühr von 7,5 %, Produktlimits, wer deine Umsatzsteuer abführt, was jedes Tool besser kann und wie du umziehst.
@@ -43,6 +43,7 @@ Teachable hostet deine Kurse, wickelt die Zahlungen ab und kümmert sich um die 
 | Umsatzsteuer und Sales Tax | Noch nicht | Werden berechnet, eingezogen und abgeführt |
 | PayPal | Noch nicht | Mit deinem eigenen Stripe-Konto, für Einmalzahlungen in Dollar |
 | Video-Hosting | Nein, du fügst einen Link ein | Bis zu 1 TB |
+| Oberfläche in anderen Sprachen | Noch nicht | 11 Sprachen, 34 im Checkout |
 
 ## Was Teachable kostet
 
@@ -70,9 +71,11 @@ Achte auf die Teilnehmer, die nichts bezahlen. Schulen, die seit dem 3. Septembe
 
 - **Jemanden, der dir die Steuer abnimmt.** Teachable berechnet die Sales Tax in 30 US-Bundesstaaten, die Umsatzsteuer in Europa und Großbritannien und ähnliche Steuern in mehr als 20 weiteren Märkten, zieht sie ein und führt sie ab. Bei OpenFunnel ist das deine Aufgabe oder die deines Steuerberaters.
 - **Die Apps** für iPhone und Android, mit Lektionen, die auch offline laufen.
-- **Quizze und Zertifikate.**
+- **Quizze, Zertifikate und Lektionen, die nach und nach freigeschaltet werden.**
 - **Video-Hosting.** Du brauchst dann einen Hoster wie Vimeo, Bunny Stream oder YouTube.
 - **Zoom und Calendly**, verbunden mit deinen Lektionen und deinem Coaching.
+- **Die Startseite selbst wählen.** In OpenFunnel öffnet deine Domain vorerst den Mitgliederbereich oder dessen Verkaufsseite.
+- **Die Oberfläche in anderen Sprachen.** In OpenFunnel ist alles, was deine Kunden rund um deine eigenen Texte sehen, vorerst auf Englisch: Login-Seite, Checkout, Belege und Mitgliederbereich.
 - **Support per E-Mail in jedem Tarif**, und jemanden, der die Server betreibt.
 
 ## So ziehst du von Teachable um
@@ -105,4 +108,4 @@ Ja, eines nach dem anderen, außer denen in Coaching-Produkten.
 
 ## Quellen
 
-Die eigenen Seiten von Teachable, gelesen am 19. Dezember 2026: [Preise](https://www.teachable.com/pricing), [Nutzungsgebühren](https://www.teachable.com/legal/usage-fees), [Transaktionsgebühren](https://support.teachable.com/en/articles/15661316-understand-your-transaction-fees-and-bundles), [was sich mit Teachable Payments geändert hat](https://support.teachable.com/en/articles/15646505-from-teachable-pay-to-teachable-payments-what-s-changing), [Steuern](https://support.teachable.com/en/articles/15663382-how-teachable-handles-tax), [deine Schule exportieren](https://support.teachable.com/en/articles/12053250-how-to-export-school-content-and-data) und [Kündigung](https://support.teachable.com/en/articles/11682421-cancel-your-paid-school-plan). Teachable ist eine Marke des jeweiligen Inhabers, und OpenFunnel steht in keiner Verbindung dazu.
+Die eigenen Seiten von Teachable, gelesen am 19. und 24. Dezember 2026: [Preise](https://www.teachable.com/pricing), [Sprachen](https://support.teachable.com/en/articles/11682512-how-do-i-translate-my-school), [Sprachen im Checkout](https://support.teachable.com/en/articles/15646496-customize-your-checkout-page), [Startseite](https://support.teachable.com/en/articles/11682496-personalize-your-navigation), [Lektionen nach und nach freischalten](https://support.teachable.com/en/articles/11682465-drip-content), [Nutzungsgebühren](https://www.teachable.com/legal/usage-fees), [Transaktionsgebühren](https://support.teachable.com/en/articles/15661316-understand-your-transaction-fees-and-bundles), [was sich mit Teachable Payments geändert hat](https://support.teachable.com/en/articles/15646505-from-teachable-pay-to-teachable-payments-what-s-changing), [Steuern](https://support.teachable.com/en/articles/15663382-how-teachable-handles-tax), [deine Schule exportieren](https://support.teachable.com/en/articles/12053250-how-to-export-school-content-and-data) und [Kündigung](https://support.teachable.com/en/articles/11682421-cancel-your-paid-school-plan). Teachable ist eine Marke des jeweiligen Inhabers, und OpenFunnel steht in keiner Verbindung dazu.

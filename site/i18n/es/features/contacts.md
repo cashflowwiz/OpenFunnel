@@ -1,5 +1,5 @@
 ---
-source: 104a57fca2
+source: d0d685275d
 slug: contactos-y-etiquetas
 title: Contactos, etiquetas e historial en tu servidor | OpenFunnel
 h1: Una ficha por persona, con todo lo que ha hecho.
@@ -33,14 +33,16 @@ Busca por nombre, email o teléfono. Filtra por etiqueta, o muestra solo a los c
 Desde cualquier otra herramienta:
 
 1. Exporta tus contactos en un archivo CSV.
-2. En *Contacts*, abre *Import* y elige el archivo. La primera fila nombra las columnas: Email, First name, Last name, Phone, Tags, Status, y los nombres de tus propios campos.
+2. En *Contacts*, abre *Import* y elige el archivo. La primera fila nombra las columnas: Email, First name, Last name, Phone, Tags, Status, y los nombres de tus propios campos. Pueden estar en cualquiera de los veinte idiomas de este sitio.
 3. Ponle una etiqueta a todo el archivo si quieres encontrar a esas personas más adelante.
 
 Un archivo admite hasta 20 000 filas, y puedes importar varios. Si alguien ya está en tu lista, sus datos se completan y nunca se reemplazan por casillas vacías. Si el archivo indica que una persona se dio de baja, pidió no recibir emails o nunca confirmó, aquí tampoco recibirá tus newsletters.
 
 ## Prueba del consentimiento
 
-Cuando una persona acepta recibir tus SMS, o cambia de opinión, OpenFunnel guarda el texto exacto que vio, la página y la fecha. Si alguien te pide que lo borres todo, al eliminar su contacto desaparecen sus datos, sus mensajes y su historial. Sus pedidos se quedan para tu contabilidad, sin su nombre.
+Cuando una persona acepta recibir tus SMS, o cambia de opinión, OpenFunnel guarda el texto exacto que vio, la página y la fecha. Si alguien te pide que lo borres todo, al eliminar su contacto desaparecen sus datos, sus mensajes y su historial. Sus pedidos y sus comisiones se quedan para tu contabilidad, sin su nombre.
+
+Si alguien todavía paga una suscripción, no puedes eliminarlo hasta que la canceles. Y si tiene una cuenta en tu área de miembros, esa cuenta se queda: todavía no se puede borrar desde la administración.
 
 ## Lo que aún no hace
 

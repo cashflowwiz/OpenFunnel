@@ -1,5 +1,5 @@
 ---
-source: 104a57fca2
+source: d0d685275d
 slug: contacts
 title: Contacts, tags et historique, hébergés chez vous | OpenFunnel
 h1: Une fiche par personne, avec tout ce qu'elle a fait.
@@ -33,14 +33,16 @@ Vous venez de [systeme.io](/compare/systeme-io) ? Pas besoin de fichier. Collez 
 Depuis un autre outil :
 
 1. Exportez vos contacts en fichier CSV.
-2. Dans *Contacts*, ouvrez *Import* et choisissez le fichier. La première ligne nomme les colonnes : Email, First name, Last name, Phone, Tags, Status, et les noms de vos propres champs.
+2. Dans *Contacts*, ouvrez *Import* et choisissez le fichier. La première ligne nomme les colonnes : Email, First name, Last name, Phone, Tags, Status, et les noms de vos propres champs. Ces noms peuvent être dans n'importe laquelle des vingt langues de ce site.
 3. Ajoutez un tag à tout le fichier si vous voulez retrouver ces personnes plus tard.
 
 Un fichier contient jusqu'à 20 000 lignes, et vous pouvez en importer plusieurs. Une personne déjà dans votre liste est complétée, jamais effacée par des cases vides. Si le fichier dit qu'une personne s'est désinscrite ou n'a jamais confirmé, elle ne recevra pas non plus vos newsletters ici.
 
 ## La preuve de l'accord
 
-Quand une personne accepte vos SMS, ou change d'avis, OpenFunnel garde le texte exact qu'elle a vu, la page et la date. Si quelqu'un demande à être oublié, supprimer sa fiche efface ses coordonnées, ses messages et son historique. Ses commandes restent pour votre comptabilité, sans son nom.
+Quand une personne accepte vos SMS, ou change d'avis, OpenFunnel garde le texte exact qu'elle a vu, la page et la date. Si quelqu'un demande à être oublié, supprimer sa fiche efface ses coordonnées, ses messages et son historique. Ses commandes et ses commissions restent pour votre comptabilité, sans son nom.
+
+Une personne qui paie encore un abonnement ne peut être supprimée qu'une fois cet abonnement arrêté. Et si elle a un compte dans votre espace membre, ce compte reste : il ne s'efface pas encore depuis l'administration.
 
 ## Ce qu'il ne fait pas encore
 

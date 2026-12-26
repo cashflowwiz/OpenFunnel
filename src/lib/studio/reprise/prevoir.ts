@@ -7,7 +7,7 @@ import type { Choix } from '../automatisations/modele';
 import { AJOUTER_NOTES, DEJA_LA, enJson, type Contexte, type Ligne, type Sorte } from './base';
 import { monter, nommer, sansRien, type Trouver } from './regles';
 import { Carnet, type Note } from './phrases';
-import { ceQueVend, genreEtape, type CodeLu, type PrixConnu, type ProduitLu, type RegleLue } from './traduire';
+import { ceQueVend, estCommunaute, genreEtape, type CodeLu, type CoursLu, type OptionVendue, type PrixConnu, type ProduitLu, type RegleLue } from './traduire';
 
 // Où vit ici chaque élément entier. Supprimé ici, il revient avec toutes ses parties ; une partie supprimée seule, non.
 const ENTIERS: [Sorte, string][] = [['tag', 'tags t'], ['course', 'products t'], ['product', 'offers t'], ['coupon', 'coupons t'], ['funnel', 'funnels t'], ['campaign', 'sequences t where t.archived_at is null'], ['newsletter', 'broadcasts t'], ['rule', 'automations t']];
@@ -53,13 +53,17 @@ export async function prevoir(x: Contexte): Promise<void> {
     [l.kind, l.remote_id, enJson(notes), o.name ?? null, o.laisser ?? false]));
   const neufs = <T>(kind: Sorte, data = 'data') => q<Ligne<T>>(`select kind, remote_id, name, notes, ${data} as data from import_items i where import_id = $1 and kind = $2 and state = 'read' and not (${DEJA_LA}) order by position`, [x.id, kind]);
 
+  // La page qui vend chaque formation.
+  for (const c of await neufs<CoursLu>('course')) if (c.data.vente && !la.ids.has(`step:${c.data.vente}`)) await noter(c, [{ c: 'cours_vente' }]);
+
   // Les offres, leurs codes, et ce que vend chaque page.
   for (const p of await neufs<ProduitLu>('product')) {
     const carnet = new Carnet();
-    for (const c of p.data.cours) if (!la.ids.has(`course:${c}`)) carnet.noter('produit_cours', la.noms.get(`course:${c}`));
+    for (const c of p.data.cours) if (!la.ids.has(`course:${c}`)) carnet.noter(estCommunaute(c) ? 'produit_communaute' : 'produit_cours', la.noms.get(`course:${c}`));
+    for (const t of p.data.tags) if (!la.ids.has(`tag:${t}`)) carnet.noter('produit_tag', la.noms.get(`tag:${t}`));
     await noter(p, carnet.notes());
   }
-  const etapes = await neufs<{ type: string; produit: string | null; prix: string[]; options: string[]; codes: string[] }>('step', `jsonb_build_object('type', data->'type', 'produit', data->'produit', 'prix', data->'prix', 'options', data->'options', 'codes', data->'codes')`);
+  const etapes = await neufs<{ type: string; produit: string | null; prix: string[]; options: OptionVendue[]; codes: string[] }>('step', `jsonb_build_object('type', data->'type', 'produit', data->'produit', 'prix', data->'prix', 'options', data->'options', 'codes', data->'codes')`);
   const prix = await prixAVenir(x.id), acceptes = new Set<string>();
   for (const e of etapes) {
     const carnet = new Carnet(), genre = genreEtape(e.data.type);
@@ -73,6 +77,9 @@ export async function prevoir(x: Contexte): Promise<void> {
     else if (c.data.actif && !acceptes.has(c.remote_id)) await noter(c, [{ c: 'code_detache', v: c.data.code }]);
     pris.add(c.data.code);
   }
+
+  // Une newsletter sans l'un de ses tags partirait à d'autres personnes que là-bas.
+  for (const l of await neufs<{ inclure: string[]; exclure: string[] }>('newsletter', `jsonb_build_object('inclure', data->'inclure', 'exclure', data->'exclure')`)) if ([...l.data.inclure, ...l.data.exclure].some((t) => !la.ids.has(`tag:${t}`))) await noter(l, [{ c: 'mail_public' }]);
 
   // Les règles : leur nom, ce qui leur manquera, et celles dont il ne resterait rien.
   const regles = await neufs<RegleLue>('rule');
@@ -108,7 +115,7 @@ async function presents(id: string): Promise<{ ids: Set<string>; noms: Map<strin
 // Les prix que chaque produit aura ici, dans l'ordre où ils s'y rangeront.
 async function prixAVenir(id: string): Promise<Map<string, PrixConnu[]>> {
   const lus = await q<PrixConnu & { produit: string }>(
-    `select i.parent_id as produit, i.remote_id as id, i.data->>'plan' as plan, coalesce(p.currency, i.data->>'currency') as devise from import_items i left join prices p on p.id = i.local_id left join offers o on o.id = p.offer_id
+    `select i.parent_id as produit, i.remote_id as id, i.data->>'plan' as plan, coalesce(p.currency, i.data->>'currency') as devise, i.data ? 'epuise' as epuise from import_items i left join prices p on p.id = i.local_id left join offers o on o.id = p.offer_id
      where i.kind = 'price' and case when i.local_id is null then i.import_id = $1 and i.state = 'read' else p.archived_at is null and o.archived_at is null and p.id is not null end order by p.position nulls last, i.position`, [id]);
   const r = new Map<string, PrixConnu[]>();
   for (const { produit, ...p } of lus) r.set(produit, [...(r.get(produit) ?? []), p]);

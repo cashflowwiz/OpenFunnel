@@ -1,5 +1,5 @@
 ---
-source: 422880f881
+source: 6b6ae720a4
 slug: pembayaran-stripe-whop
 title: Jualan dengan akun Stripe atau Whop sendiri | OpenFunnel
 h1: Akun Stripe atau Whop Anda sendiri, tanpa biaya transaksi tambahan.
@@ -29,7 +29,7 @@ Biaya dicek di halaman harga [Stripe](https://stripe.com/pricing) dan [Whop](htt
 ## Yang sudah diurus untuk Anda
 
 - **Refund.** Kembalikan seluruh atau sebagian dana pesanan dari OpenFunnel, atau dari Stripe maupun Whop. Dari mana pun Anda melakukannya, pesanan, akses, dan [komisi afiliasi](/features/affiliate-program) ikut disesuaikan.
-- **Sengketa (dispute).** Akses ditutup saat sengketa dibuka. Kalau Anda menang, aksesnya dibuka lagi. Kalau kalah, penjualannya dihitung sebagai refund.
+- **Sengketa (dispute).** Akses ditutup saat sengketa dibuka. Kalau Anda menang, aksesnya dibuka lagi. Kalau kalah, pembayarannya dihitung sebagai refund dan langganannya berakhir. Selama bank belum memutuskan, pembayaran berikutnya tetap ditagih, kecuali Anda mengakhiri langganannya.
 - **Pembayaran ditolak.** Pelanggan menerima link untuk mengganti kartu, dan pembayarannya dicoba lagi.
 - **Notifikasi yang terlambat.** Stripe dan Whop kadang mengirim notifikasi yang sama dua kali, atau dengan urutan yang salah. Tidak ada yang dihitung atau dibuka dua kali.
 
@@ -54,7 +54,7 @@ Tidak, dan tidak ada versi berbayar yang mengambilnya. Beberapa platform memungu
 
 ### Bisa pindah dari satu ke yang lain?
 
-Bisa, di *Offers*. Pesanan baru masuk ke akun yang Anda pilih, dan pesanan yang sudah dibayar tetap di akun yang menerimanya, jadi refund dan perpanjangan tetap berjalan.
+Bisa, di *Sales*, lalu *Payments*. Pesanan baru masuk ke akun yang Anda pilih, dan pesanan yang sudah dibayar tetap di akun yang menerimanya, jadi refund dan perpanjangan tetap berjalan.
 
 ### Bisa pakai payment gateway lain?
 

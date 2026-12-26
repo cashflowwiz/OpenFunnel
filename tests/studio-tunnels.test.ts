@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import { q, one } from '../src/lib/db';
 import { changerStatutEmail, changerStatutSms, contactParEmail, enregistrerContact, tagParNom, tagsDuContact } from '../src/lib/studio/contacts';
 import { journal } from '../src/lib/studio/evenements';
-import { LIMITES, contient, estSombre, lirePage, nouveauBloc, pagePourRendu, personnaliser, personnaliserHtml, trouverBloc, verifierPage, TYPES_BLOC, type Bloc, type Page } from '../src/lib/studio/tunnels/pages';
+import { LIMITES, contient, estSombre, lirePage, nouveauBloc, pagePourRendu, partiesDe, personnaliser, personnaliserHtml, trouverBloc, verifierPage, TYPES_BLOC, type Bloc, type Page } from '../src/lib/studio/tunnels/pages';
 import { copier, deposer, dupliquer, deplacer, envoyer, inserer, modifier, ouAjouter, peutDeposer, places, positionDe, retirer } from '../src/lib/studio/tunnels/edition';
 import { viser, vitesseDefilement, zoneDe, type Rect } from '../src/lib/studio/tunnels/depot';
 import { annuler, debuter, poser, refaire } from '../src/lib/studio/tunnels/historique';
@@ -118,6 +118,32 @@ test('les gestes de l\'éditeur laissent la page d\'avant intacte', () => {
   assert.equal(new Set(tous).size, tous.length);
   assert.notEqual(copier(titre).id, titre.id);
   assert.equal(retirer(d.page, section.id).blocks.length, 1);
+});
+
+test('un bouton peut mener à une partie de sa page', () => {
+  const style = pageModele('page', 'x').style, form = { ...nouveauBloc('optin'), title: 'Join us' } as Bloc, titre = { ...nouveauBloc('heading'), text: 'A title that is much longer than what fits in a list' } as Bloc;
+  const bas = { ...nouveauBloc('section'), blocks: [titre, form] } as Bloc, vers = (block: unknown): Bloc => ({ ...nouveauBloc('button'), action: 'block', block }) as Bloc;
+  const bon = { blocks: [vers(form.id), bas], style }, formules = nouveauBloc('pricing');
+  assert.ok(formules.type === 'pricing');
+  const plans = { ...formules, plans: [{ ...formules.plans[0], button: 'Buy', action: 'block' as const, block: bas.id }] } as Bloc;
+  assert.deepEqual(verifierPage(bon), { ok: true, page: bon }, 'le bloc visé peut être plus bas, dans une section');
+  assert.deepEqual(verifierPage({ blocks: [plans, bas], style }), { ok: true, page: { blocks: [plans, bas], style } });
+  for (const faux of ['gone', '', undefined, '"><script>']) {
+    const v = verifierPage({ blocks: [vers(faux), bas], style });
+    assert.deepEqual([v.ok, !v.ok && v.erreur], [false, 'Button: choose which part of the page it goes to.']);
+  }
+  // Un autre choix ne garde pas l'ancien bloc visé.
+  const b = lirePage({ blocks: [{ ...vers(form.id), action: 'next' }], style }).page.blocks[0];
+  assert.equal(b.type === 'button' && 'block' in b, false);
+  // Les parties se nomment par leurs premiers mots ; ni filet, ni espace, ni l'intérieur des sections, sauf les formulaires et ce qui est déjà visé.
+  assert.deepEqual(partiesDe({ blocks: [nouveauBloc('divider'), vers(titre.id), bas, nouveauBloc('spacer')], style }).map((x) => x.nom),
+    ['Button · Continue', 'Section · A title that is much longer than what f…', 'Heading · A title that is much longer than what f…', 'Sign-up form · Join us']);
+  // Une section copiée garde ses liens pour elle.
+  const lien = (id: string) => `[See](#b-${id}) and [there](#b-elsewhere)`;
+  const p: Page = { blocks: [{ ...bas, blocks: [vers(form.id), { ...nouveauBloc('text'), md: lien(form.id) }, form] } as Bloc], style };
+  const copie = dupliquer(p, bas.id).page.blocks[1];
+  assert.ok(copie.type === 'section' && copie.blocks[0].type === 'button' && copie.blocks[1].type === 'text' && copie.blocks[2].id !== form.id);
+  assert.deepEqual([copie.blocks[0].block, copie.blocks[1].md], [copie.blocks[2].id, lien(copie.blocks[2].id)]);
 });
 
 test('un bloc neuf se pose près du bloc choisi, à la première place qui l\'accepte', () => {
@@ -286,6 +312,10 @@ test('l\'étape suivante : oui saute le downsell, non y mène, une étape dépub
   await q(`update funnel_steps set settings = jsonb_build_object('yes_step', $2::text, 'no_step', $1::text) where id = $1::uuid`, [e.downsell.id, e.upsell.id]);
   assert.equal(await etapeSuivante(e.downsell.id, 'yes'), '/f/sell/thank-you');
   assert.equal(await etapeSuivante(e.downsell.id, 'no'), '/f/sell/thank-you');
+
+  // Un tunnel pas encore publié : l'administrateur qui l'essaie passe d'une étape à l'autre, un visiteur non.
+  for (const k of ['sales', 'checkout']) await publierEtape(e[k].id, false);
+  assert.deepEqual([await etapeSuivante(e.sales.id), await etapeSuivante(e.sales.id, undefined, true)], ['/f/sell/upgrade', '/f/sell/checkout']);
 
   assert.equal(await etapeSuivante('pas-un-id'), null);
   await archiverTunnel(id, true);
@@ -457,6 +487,11 @@ test('SMS : rien sans la case cochée, le texte exact est gardé, le pays n\'est
   assert.equal(!sans.ok && sans.erreur, 'Choose the country of your phone number.');
   assert.equal(await contactParEmail('noa@example.com'), null);
   assert.ok((await envoyer2({ email: 'noa@example.com', phone: '06 12 34 56 78', phone_country: 'FR' })).ok);
+  // Chacun tape son numéro comme chez lui : en Côte d'Ivoire, le zéro du début en fait partie.
+  assert.ok((await envoyer2({ email: 'awa@example.com', phone: '07 01 23 45 67', phone_country: 'CI' })).ok);
+  assert.equal((await contactParEmail('awa@example.com'))!.phone, '+2250701234567');
+  const court = await envoyer2({ email: 'awa@example.com', phone: '07 01', phone_country: 'CI' });
+  assert.equal(!court.ok && court.erreur, 'Enter a valid phone number.');
   let c = (await contactParEmail('noa@example.com'))!;
   assert.equal(c.phone, '+33612345678');
   assert.equal(c.sms_status, 'none');

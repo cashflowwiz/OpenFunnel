@@ -1,5 +1,5 @@
 ---
-source: f45f5e73c5
+source: 0959cc61ec
 title: Alternativa a Thinkific, gratis e open source | OpenFunnel
 h1: OpenFunnel vs Thinkific
 description: OpenFunnel e Thinkific a confronto: piani da 109 $ al mese, la commissione se usi il tuo account Stripe, cosa fa meglio ognuno dei due e come cambiare.
@@ -46,6 +46,7 @@ Thinkific è fatto per insegnare: corsi, lezioni dal vivo, certificazioni e ordi
 | Imposte sulle vendite | Non ancora | Versate per te negli Stati Uniti e in Canada |
 | PayPal | Non ancora | Sì |
 | Hosting dei video | No, incolli un link | Da 200 GB a 1.000 GB di traffico al mese |
+| Schermate in altre lingue | Non ancora | Sì, [un lungo elenco](https://support.thinkific.com/hc/en-us/articles/360030725073-Change-Site-Language) |
 
 ## Quanto costa Thinkific
 
@@ -72,10 +73,13 @@ Thinkific non trattiene niente sulle vendite che passano dal suo servizio di pag
 ## Cosa ci perdi
 
 - **I quiz, e le certificazioni** che gli studenti comprano, conservano e rinnovano.
+- **Lezioni a rilascio graduale**, per esempio una a settimana.
 - **Gli ordini di gruppo**, con un'azienda che compra dei posti e li gestisce.
 - **Le lezioni dal vivo** su Zoom, con il registro delle presenze.
 - **L'app mobile.**
 - **Le imposte sulle vendite** incassate e versate negli Stati Uniti e in Canada, e l'IVA calcolata in Europa.
+- **Scegliere la tua home page.** In OpenFunnel, per ora il tuo dominio apre l'area membri o la sua pagina di vendita.
+- **Le schermate in altre lingue.** In OpenFunnel, quello che i tuoi clienti vedono intorno ai tuoi testi per ora è in inglese: la pagina di accesso, il checkout, le ricevute e l'area membri.
 - **L'hosting dei video** e un team che fa girare tutto.
 
 ## Come passare da Thinkific a OpenFunnel
@@ -108,4 +112,4 @@ No. Con Thinkific Payments, gli incassi arrivano di solito sul tuo conto dopo du
 
 ## Fonti
 
-Le pagine di Thinkific, lette il 19 dicembre 2026: [la sua guida ai piani](https://www.thinkific.com/blog/which-thinkific-plan-for-you/), con prezzi e limiti, [le sue domande e risposte](https://www.thinkific.com/faq/), [Thinkific Payments](https://www.thinkific.com/features/thinkific-payments/), [l'app con il tuo brand](https://www.thinkific.com/features/branded-mobile/), [le sue certificazioni a pagamento](https://www.thinkific.com/updates/november-2026-product-updates/) e [le sue condizioni](https://www.thinkific.com/terms-of-service/). Thinkific è un marchio del suo proprietario, con cui OpenFunnel non ha alcun legame.
+Le pagine di Thinkific, lette il 19 e il 24 dicembre 2026: [la sua guida ai piani](https://www.thinkific.com/blog/which-thinkific-plan-for-you/), con prezzi e limiti, [le sue domande e risposte](https://www.thinkific.com/faq/), [lezioni a rilascio graduale](https://support.thinkific.com/hc/en-us/articles/360030741033-Drip-Schedule), [home page](https://support.thinkific.com/hc/en-us/articles/360030361394-How-to-Redirect-Your-Home-Page), [Thinkific Payments](https://www.thinkific.com/features/thinkific-payments/), [l'app con il tuo brand](https://www.thinkific.com/features/branded-mobile/), [le sue certificazioni a pagamento](https://www.thinkific.com/updates/november-2026-product-updates/) e [le sue condizioni](https://www.thinkific.com/terms-of-service/). Thinkific è un marchio del suo proprietario, con cui OpenFunnel non ha alcun legame.

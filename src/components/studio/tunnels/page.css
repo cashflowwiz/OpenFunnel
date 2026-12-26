@@ -79,6 +79,13 @@
 .tp-image img { height: auto; }
 .tp-image a img { width: 100%; }
 .tp-image [data-rond] { border-radius: var(--tp-carte); }
+/* Sur un téléphone, une image garde la taille qu'elle a sur un ordinateur tant qu'elle tient : un logo n'y devient pas un
+   point, une photo prend toute la largeur. --tp-i : la largeur de sa colonne sur un ordinateur. */
+.tp-image { --tp-i: var(--tp-l); }
+.tp-colonne .tp-image { --tp-i: calc((var(--tp-l) - 40px) / 2); }
+.tp-colonnes[data-n="3"] > .tp-colonne .tp-image, .tp-colonnes[data-ratio="2-1"] > :last-child .tp-image, .tp-colonnes[data-ratio="1-2"] > :first-child .tp-image { --tp-i: calc((var(--tp-l) - 40px) / 3); }
+.tp-colonnes[data-ratio="2-1"] > :first-child .tp-image, .tp-colonnes[data-ratio="1-2"] > :last-child .tp-image { --tp-i: calc((var(--tp-l) - 40px) * 2 / 3); }
+@container tp (max-width: 699.9px) { .tp-image > * { min-width: min(100%, calc(var(--tp-i) * var(--part) / 100)); } }
 .tp-video { position: relative; aspect-ratio: 16 / 9; border-radius: var(--tp-carte); overflow: hidden; background: #000; }
 .tp-video :is(iframe, video) { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 .tp-video iframe { color-scheme: light; } /* transparent in dark mode: no white bars around a wide video */
@@ -108,6 +115,7 @@
 .tp-champ :is(input, select) { width: 100%; min-width: 0; height: 50px; padding: 0 14px; font-size: 16px; font-family: inherit; color: var(--label); background: var(--surface); border: 1px solid var(--label-4); border-radius: var(--tp-champ); transition: border-color .15s, box-shadow .15s; }
 .tp-champ :is(input, select):focus { outline: none; border-color: var(--tint); box-shadow: 0 0 0 3px var(--tint-soft-2); }
 .tp-tel { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 8px; }
+.tp-champ .tp-tel select[name] { padding: 0 28px 0 12px; background-position: right 10px center; }
 .tp-accord { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 11px; font-size: 13.5px; line-height: 1.5; color: var(--label-2); cursor: pointer; }
 .tp-accord input { width: 20px; height: 20px; margin-top: 1px; accent-color: var(--tint); }
 .tp-mention { font-size: 13px; line-height: 1.5; color: var(--label-3); text-align: center; }
@@ -169,6 +177,9 @@
 .tp-rebours-fin { font-weight: 600; }
 .tp-filet { border: 0; border-top: 1px solid var(--sep); margin-block: 10px; }
 .tp-vide { padding: 22px 16px; text-align: center; font: 14px/1.45 var(--font); color: var(--label-2); border: 1px dashed var(--label-4); border-radius: 12px; }
+/* Un bouton ou un lien peut descendre dans la page. */
+.tp-bloc:not(.tp-b-section) { scroll-margin-top: 24px; }
+@media (prefers-reduced-motion: no-preference) { html:has(.tp-publique) { scroll-behavior: smooth; } }
 @media (prefers-reduced-motion: reduce) { .tp * { transition: none !important; } }
 
 /* La page publique remplit l'écran. */

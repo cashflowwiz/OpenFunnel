@@ -1,5 +1,5 @@
 ---
-source: 2ec77af01a
+source: 6c172b2922
 slug: criador-de-landing-page
 title: Criador de landing page grátis e open source | OpenFunnel
 h1: Um criador de landing pages que é seu.
@@ -23,6 +23,7 @@ Arraste blocos para a página, publique no seu próprio endereço e mude quando 
 | Vídeo | YouTube, Vimeo, Wistia, Loom, Bunny Stream, Dailymotion, Google Drive, Cloudflare Stream, Mux ou um arquivo de vídeo |
 | Prova social | Depoimentos com foto, nome e cargo |
 | Perguntas | Respostas que se abrem quando a pessoa clica |
+| Botões | Levam à próxima etapa, a outra etapa, a uma parte da página ou ao endereço que você quiser |
 | Formulário de cadastro | E-mail, nome e sobrenome, telefone e seus próprios campos, com o aceite para receber SMS |
 | Contagem regressiva | Até uma data, ou a partir da primeira visita de cada pessoa. Quando zera, ela continua lá, mostra uma mensagem ou abre outra página |
 | Preços | Até quatro planos lado a lado, com um em destaque |
@@ -39,7 +40,7 @@ Arraste blocos para a página, publique no seu próprio endereço e mude quando 
 
 ## No Google, só se você quiser
 
-A página fica escondida dos buscadores até você liberar. Quando libera, é você quem escreve o título e a descrição que vão para o Google. Assim, um checkout ou uma página de obrigado nunca aparece em uma busca por acidente.
+A página fica escondida dos buscadores até você liberar. Quando libera, é você quem escreve o título e a descrição que vão para o Google. Assim, um checkout ou uma página de obrigado nunca aparece em uma busca por acidente. As páginas trazidas da systeme.io mantêm a configuração que tinham lá, menos os upsells, os downsells e as páginas de obrigado, que continuam escondidos.
 
 ## O que ele ainda não faz
 
@@ -47,6 +48,7 @@ A página fica escondida dos buscadores até você liberar. Quando libera, é vo
 - **Uma biblioteca de modelos.** Cada etapa abre com uma página inicial, e você deixa com a sua cara.
 - **Um bloco para código personalizado.** O código é aberto, então um desenvolvedor pode acrescentar um bloco ao editor.
 - **Um domínio para cada funil.** O site inteiro responde em um só endereço, com quantos funis você quiser.
+- **Escolher a sua página inicial.** Por enquanto, o seu domínio abre a área de membros ou a página de vendas dela.
 
 ## Perguntas frequentes
 

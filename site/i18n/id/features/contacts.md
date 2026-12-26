@@ -1,5 +1,5 @@
 ---
-source: 104a57fca2
+source: d0d685275d
 slug: kontak-pelanggan
 title: Kontak, tag, dan riwayat pelanggan, self-hosted | OpenFunnel
 h1: Satu profil per orang, dengan seluruh riwayatnya.
@@ -33,14 +33,16 @@ Pindah dari [systeme.io](/compare/systeme-io)? Anda tidak perlu file apa pun. Te
 Dari tool lain:
 
 1. Ekspor kontak Anda dalam bentuk file CSV.
-2. Di *Contacts*, buka *Import* dan pilih filenya. Baris pertama berisi nama kolom: Email, First name, Last name, Phone, Tags, Status, dan nama kolom kustom Anda.
+2. Di *Contacts*, buka *Import* dan pilih filenya. Baris pertama berisi nama kolom: Email, First name, Last name, Phone, Tags, Status, dan nama kolom kustom Anda. Nama-nama itu boleh dalam salah satu dari dua puluh bahasa di situs ini.
 3. Beri tag ke semua orang di file itu kalau nanti Anda ingin mudah menemukannya.
 
 Satu file bisa berisi sampai 20.000 baris, dan Anda bisa mengimpor beberapa file. Kontak yang sudah ada akan dilengkapi, dan tidak pernah ditimpa dengan isian kosong. Kalau di filenya tertulis bahwa seseorang sudah unsubscribe, menolak email, atau belum pernah konfirmasi, di sini pun ia tidak akan menerima newsletter Anda.
 
 ## Bukti persetujuan
 
-Saat seseorang setuju menerima SMS Anda, atau berubah pikiran, OpenFunnel menyimpan kalimat persis yang dilihatnya, halamannya, dan tanggalnya. Kalau ada yang meminta datanya dihapus, hapus saja kontaknya: data diri, pesan, dan riwayatnya ikut hilang. Pesanannya tetap ada untuk pembukuan Anda, tanpa nama.
+Saat seseorang setuju menerima SMS Anda, atau berubah pikiran, OpenFunnel menyimpan kalimat persis yang dilihatnya, halamannya, dan tanggalnya. Kalau ada yang meminta datanya dihapus, hapus saja kontaknya: data diri, pesan, dan riwayatnya ikut hilang. Pesanan dan komisinya tetap ada untuk pembukuan Anda, tanpa nama.
+
+Orang yang masih membayar langganan baru bisa dihapus setelah Anda mengakhirinya. Dan kalau ia punya akun di member area Anda, akun itu tetap ada: akunnya belum bisa dihapus dari halaman admin.
 
 ## Yang belum ada
 

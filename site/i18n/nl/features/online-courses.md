@@ -1,5 +1,5 @@
 ---
-source: 1a67f6a72a
+source: 055110a302
 slug: online-cursus-platform
 title: Online cursusplatform, gratis en open source | OpenFunnel
 h1: Een platform voor online cursussen dat je zelf host.
@@ -48,6 +48,7 @@ Publiceer je een les, dan kun je dat de cursisten laten weten: in de ledenomgevi
 - **Lessen die geleidelijk vrijkomen**, bijvoorbeeld elke week een.
 - **Je video's hosten.** Die laat je op YouTube, Vimeo of een ander videoplatform staan, en je plakt de link.
 - **Een mobiele app.** De ledenomgeving werkt in de browser van een telefoon.
+- **Schermen in andere talen.** Wat je klanten rond je eigen teksten zien, is voorlopig in het Engels.
 
 ## Veelgestelde vragen
 

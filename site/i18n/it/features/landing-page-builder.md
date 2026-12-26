@@ -1,5 +1,5 @@
 ---
-source: 2ec77af01a
+source: 6c172b2922
 slug: creare-landing-page
 title: Creare landing page gratis con un editor open source | OpenFunnel
 h1: Un editor di landing page tutto tuo.
@@ -23,6 +23,7 @@ Trascini i blocchi su una landing page, la pubblichi sul tuo dominio e la cambi 
 | Video | YouTube, Vimeo, Wistia, Loom, Bunny Stream, Dailymotion, Google Drive, Cloudflare Stream, Mux o un file video |
 | Riprova sociale | Testimonianze con foto, nome e ruolo |
 | Domande | Risposte che si aprono con un clic |
+| Pulsanti | Portano al passaggio successivo, a un altro, a una parte della pagina o all'indirizzo che vuoi |
 | Modulo di iscrizione | Email, nome e cognome, telefono e i tuoi campi, con il consenso a ricevere SMS |
 | Conto alla rovescia | Fino a una data, oppure a partire dalla prima visita di ciascuno. Arrivato a zero resta lì, mostra un messaggio o apre un'altra pagina |
 | Prezzi | Fino a quattro piani fianco a fianco, con uno in evidenza |
@@ -39,7 +40,7 @@ Trascini i blocchi su una landing page, la pubblichi sul tuo dominio e la cambi 
 
 ## Su Google solo se lo vuoi tu
 
-Una pagina resta nascosta ai motori di ricerca finché non decidi di renderla visibile. A quel punto scrivi tu il titolo e la descrizione per Google. Così un checkout o una pagina di ringraziamento non spunta mai per sbaglio tra i risultati.
+Una pagina resta nascosta ai motori di ricerca finché non decidi di renderla visibile. A quel punto scrivi tu il titolo e la descrizione per Google. Così un checkout o una pagina di ringraziamento non spunta mai per sbaglio tra i risultati. Le pagine che arrivano da systeme.io mantengono l'impostazione che avevano lì, tranne upsell, downsell e pagine di ringraziamento, che restano nascosti.
 
 ## Cosa non fa ancora
 
@@ -47,6 +48,7 @@ Una pagina resta nascosta ai motori di ricerca finché non decidi di renderla vi
 - **Una libreria di template.** Ogni passaggio si apre su una pagina di partenza, e da lì la fai tua.
 - **Un blocco per il codice personalizzato.** Il codice sorgente è aperto, quindi uno sviluppatore può aggiungere un blocco all'editor.
 - **Un dominio per ogni funnel.** Tutto il sito ha un solo indirizzo, con tutti i funnel che vuoi.
+- **Scegliere la tua home page.** Per ora il tuo dominio apre l'area membri o la sua pagina di vendita.
 
 ## Domande frequenti
 

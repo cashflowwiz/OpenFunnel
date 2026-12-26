@@ -7,12 +7,14 @@ import { lireVideo } from '@/lib/video';
 import type { Champ } from '@/lib/studio/contacts-outils/champs';
 import type { PrixAffiche } from '@/lib/studio/tunnels/etapes';
 import { PAYS } from '@/lib/studio/tunnels/pays';
-import { adresseSure, formuleVide, LIMITES, type Alignement, type Bloc, type BlocInscription, type ChampInscription, type Destination, type Formule, type StylePage } from '@/lib/studio/tunnels/pages';
+import { adresseSure, formuleVide, IMAGE_MIN, LIMITES, type Alignement, type Bloc, type BlocInscription, type ChampInscription, type Destination, type Formule, type StylePage } from '@/lib/studio/tunnels/pages';
 import { deposerImage } from '@/app/studio/tunnels/actions';
 import { Croix } from '@/components/icones';
 
 export interface OutilsBloc {
   etapes: { id: string; nom: string; publiee: boolean }[];
+  /** Où un bouton peut descendre dans la page. */
+  parties: { id: string; nom: string }[];
   champs: Champ[];
   prix: PrixAffiche[];
   /** L'adresse des réglages de l'étape, et si un prix y est déjà choisi. */
@@ -118,10 +120,21 @@ const MAUVAISE = <span className="ed-erreur">The address must start with https:/
 function Vers({ d, maj, cle, outils, label = 'Leads to' }: { d: Destination; maj: Maj; cle: string; outils: OutilsBloc; label?: string }) {
   return (
     <>
-      <Choix label={label} valeur={d.action} change={(action) => maj({ action })} options={[['next', 'The next step'], ['step', 'A step of this funnel'], ['url', 'An address']] as const} />
+      <Choix label={label} valeur={d.action} change={(action) => maj({ action })} options={[['next', 'The next step'], ['step', 'A step of this funnel'], ['block', 'A part of this page'], ['url', 'An address']] as const} />
       {d.action === 'step' ? <ChoixEtape valeur={d.step} change={(step) => maj({ step })} outils={outils} /> : null}
+      {d.action === 'block' ? <ChoixPartie valeur={d.block ?? ''} change={(block) => maj({ block })} outils={outils} /> : null}
       {d.action === 'url' ? <Ligne label="Address" type="url" max={1000} placeholder="https://example.com" valeur={d.url} change={(url) => maj({ url }, `${cle}:url`)} aide={d.url && !adresseSure(d.url) ? MAUVAISE : undefined} /> : null}
     </>
+  );
+}
+function ChoixPartie({ valeur, change, outils }: { valeur: string; change: (v: string) => void; outils: OutilsBloc }) {
+  return (
+    <label className="champ"><span>Part</span>
+      <select className="select" value={outils.parties.some((x) => x.id === valeur) ? valeur : ''} onChange={(e) => change(e.target.value)}>
+        <option value="">Choose a part</option>
+        {outils.parties.map((x) => <option key={x.id} value={x.id}>{x.nom}</option>)}
+      </select>
+    </label>
   );
 }
 function ChoixEtape({ valeur, change, outils }: { valeur: string; change: (v: string) => void; outils: OutilsBloc }) {
@@ -174,7 +187,7 @@ export default function ReglagesBloc({ b, maj, outils }: { b: Bloc; maj: Maj; ou
       <>
         <ChampImage label="Image" valeur={b.url} change={ecrire('url')} />
         <Ligne label="Description" valeur={b.alt} change={ecrire('alt')} aide="Read aloud to people who can’t see the image." />
-        <div className="grille-2"><Nombre label="Width" min={10} max={100} suffixe="%" valeur={b.width} change={(width) => maj({ width }, `${b.id}:width`)} /><Aligner valeur={b.align} maj={maj} /></div>
+        <div className="grille-2"><Nombre label="Width" min={IMAGE_MIN} max={100} suffixe="%" valeur={b.width} change={(width) => maj({ width }, `${b.id}:width`)} /><Aligner valeur={b.align} maj={maj} /></div>
         <Cases label="Rounded corners" coche={b.rounded} change={(rounded) => maj({ rounded })} />
         <Ligne label="Link" type="url" max={1000} placeholder="https://example.com" valeur={b.link} change={ecrire('link')} aide={b.link && !adresseSure(b.link) ? MAUVAISE : undefined} />
       </>

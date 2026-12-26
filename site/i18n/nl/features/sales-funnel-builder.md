@@ -1,5 +1,5 @@
 ---
-source: 39c3aec462
+source: 13fc0732c4
 slug: sales-funnel-bouwen
 title: Gratis salesfunnel bouwen, open source | OpenFunnel
 h1: Gratis salesfunnels bouwen, met de code erbij.
@@ -47,6 +47,7 @@ De omzet is het geld dat je echt hebt ontvangen voor de bestellingen van de funn
 - **Evergreen webinars**, met sessies die op vaste tijden opnieuw worden afgespeeld.
 - **Een herinnering aan mensen die de checkout verlieten** zonder te betalen.
 - **Meer kant-en-klare funnels** dan de drie hierboven.
+- **Je homepage kiezen.** Je domein opent voorlopig de ledenomgeving of de salespagina daarvan.
 
 ## Veelgestelde vragen
 

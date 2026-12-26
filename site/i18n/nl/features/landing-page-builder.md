@@ -1,5 +1,5 @@
 ---
-source: 2ec77af01a
+source: 6c172b2922
 slug: landingspagina-maken
 title: Gratis landingspagina maken, open source | OpenFunnel
 h1: Landingspagina's maken met een editor die van jou is.
@@ -23,6 +23,7 @@ Sleep blokken op je landingspagina, publiceer hem op je eigen adres en pas hem a
 | Video | YouTube, Vimeo, Wistia, Loom, Bunny Stream, Dailymotion, Google Drive, Cloudflare Stream, Mux of een videobestand |
 | Bewijs | Testimonials met een foto, een naam en een functie |
 | Vragen | Antwoorden die uitklappen als je erop klikt |
+| Knoppen | Ze leiden naar de volgende stap, naar een andere stap, naar een deel van de pagina of naar een adres naar keuze |
 | Aanmeldformulier | E-mailadres, voor- en achternaam, telefoonnummer en je eigen velden, met de toestemming om sms'jes te ontvangen |
 | Afteltimer | Tot een datum, of vanaf het eerste bezoek van elke bezoeker. Op nul blijft de timer staan, toont hij een bericht of opent hij een andere pagina |
 | Prijzen | Tot vier pakketten naast elkaar, waarvan één uitgelicht |
@@ -39,7 +40,7 @@ Sleep blokken op je landingspagina, publiceer hem op je eigen adres en pas hem a
 
 ## Alleen in Google als jij dat wilt
 
-Een pagina blijft verborgen voor zoekmachines tot jij hem openzet. Dan schrijf je zelf de titel en de beschrijving voor Google. Zo duikt een checkout of een bedankpagina nooit per ongeluk op in de zoekresultaten.
+Een pagina blijft verborgen voor zoekmachines tot jij hem openzet. Dan schrijf je zelf de titel en de beschrijving voor Google. Zo duikt een checkout of een bedankpagina nooit per ongeluk op in de zoekresultaten. Pagina's die van systeme.io komen, houden de instelling die ze daar hadden. Alleen upsells, downsells en bedankpagina's blijven verborgen.
 
 ## Wat het nog niet kan
 
@@ -47,6 +48,7 @@ Een pagina blijft verborgen voor zoekmachines tot jij hem openzet. Dan schrijf j
 - **Een bibliotheek met ontwerpen.** Elke stap begint met één basispagina, die je naar je hand zet.
 - **Een blok voor eigen code.** De broncode is open, dus een ontwikkelaar kan een blok aan de editor toevoegen.
 - **Een domein per funnel.** De hele site draait op één adres, met zoveel funnels als je wilt.
+- **Je homepage kiezen.** Je domein opent voorlopig de ledenomgeving of de salespagina daarvan.
 
 ## Veelgestelde vragen
 

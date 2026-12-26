@@ -1,5 +1,5 @@
 ---
-source: 39c3aec462
+source: 13fc0732c4
 slug: kreator-lejkow-sprzedazowych
 title: Darmowy kreator lejków sprzedażowych, open source | OpenFunnel
 h1: Darmowy kreator lejków sprzedażowych, razem z kodem.
@@ -47,6 +47,7 @@ Przychód to pieniądze, które naprawdę wpłynęły z zamówień w tym lejku, 
 - **Webinary evergreen**, czyli nagrania odtwarzane o stałych porach.
 - **Przypomnienie dla osób, które porzuciły stronę zamówienia** bez płacenia.
 - **Więcej gotowych lejków** niż te trzy powyżej.
+- **Wybór strony głównej.** Na razie twoja domena otwiera strefę kursanta albo jej stronę sprzedażową.
 
 ## Pytania i odpowiedzi
 

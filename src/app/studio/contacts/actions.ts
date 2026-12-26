@@ -5,9 +5,11 @@ import { redirect } from 'next/navigation';
 import { q, one } from '@/lib/db';
 import { exigerAdmin } from '@/lib/auth';
 import { normaliserEmail } from '@/lib/securite';
-import { enregistrerContact, contactParId, normaliserTelephone, ajouterTag, retirerTag, effacerContact, changerStatutEmail, changerStatutSms } from '@/lib/studio/contacts';
+import { enregistrerContact, contactParId, ajouterTag, retirerTag, effacerContact, changerStatutEmail, changerStatutSms } from '@/lib/studio/contacts';
+import { normaliserTelephone } from '@/lib/studio/telephone';
 import { champsPersonnalises, lireValeur } from '@/lib/studio/contacts-outils/champs';
-import { importerContacts } from '@/lib/studio/contacts-outils/import';
+import { lireOctets } from '@/lib/studio/contacts-outils/csv';
+import { importerContacts, resumerImport } from '@/lib/studio/contacts-outils/import';
 import { emettre } from '@/lib/studio/evenements';
 import { inscrireSequence } from '@/lib/studio/messages/sequences';
 
@@ -44,7 +46,10 @@ export async function modifierContact(_: Etat, f: FormData): Promise<Etat> {
   if (email && email !== c.email && await one(`select 1 from contacts where email = $1 and id <> $2`, [email, c.id])) return { erreur: 'Another contact already has this email address.' };
   const champs: Record<string, unknown> = {};
   for (const ch of await champsPersonnalises()) {
-    const v = lireValeur(ch, f.get(`champ_${ch.key}`));
+    // Un champ laissé tel quel ne se relit pas ; une date qu'un ancien import a gardée telle quelle ne s'affiche pas, elle ne s'efface pas non plus.
+    const recu = f.get(`champ_${ch.key}`), avant = c.fields?.[ch.key];
+    if ((typeof avant === 'number' && recu === String(avant)) || (ch.type === 'date' && !recu && typeof avant === 'string' && !/^\d{4}-\d{2}-\d{2}$/.test(avant))) continue;
+    const v = lireValeur(ch, recu);
     if (v === undefined) return { erreur: `“${ch.label}” is not valid.` };
     champs[ch.key] = v;
   }
@@ -108,7 +113,7 @@ export async function mettreEnSequence(_: Etat, f: FormData): Promise<Etat> {
 export async function supprimerContact(f: FormData): Promise<void> {
   await exigerAdmin();
   const c = id(f, 'id');
-  if (c) await effacerContact(c);
+  if (c && !(await effacerContact(c))) redirect(`/studio/contacts/${c}`);
   revalidatePath('/studio/contacts');
   redirect('/studio/contacts');
 }
@@ -118,8 +123,15 @@ export async function enLot(_: Etat, f: FormData): Promise<Etat> {
   const ids = f.getAll('c').filter((v): v is string => typeof v === 'string' && UUID.test(v)).slice(0, 200);
   const geste = txt(f, 'geste', 20), tag = txt(f, 'tag', 60);
   if (ids.length === 0) return { erreur: 'Select at least one contact.' };
-  if (geste === 'supprimer') for (const c of ids) await effacerContact(c);
-  else {
+  const nombre = (x: number) => `${x} ${x > 1 ? 'contacts' : 'contact'}`;
+  if (geste === 'supprimer') {
+    let restent = 0;
+    for (const c of ids) if (!(await effacerContact(c))) restent++;
+    revalidatePath('/studio/contacts');
+    const faits = ids.length - restent;
+    const suite = `${nombre(restent)} still ${restent > 1 ? 'have' : 'has'} payments to come. End ${restent > 1 ? 'their subscriptions' : 'the subscription'} before you delete them.`;
+    return !restent ? { ok: `${nombre(faits)} deleted.` } : faits ? { ok: `${nombre(faits)} deleted. ${suite}` } : { erreur: suite };
+  } else {
     if (!tag) return { erreur: 'Enter a tag.' };
     if (geste === 'retirer') {
       const t = await one<{ id: string }>(`select id from tags where lower(name) = lower($1)`, [tag]);
@@ -128,8 +140,7 @@ export async function enLot(_: Etat, f: FormData): Promise<Etat> {
     } else for (const c of ids) await ajouterTag(c, { name: tag });
   }
   revalidatePath('/studio/contacts');
-  const n = `${ids.length} ${ids.length > 1 ? 'contacts' : 'contact'}`;
-  return { ok: geste === 'supprimer' ? `${n} deleted.` : geste === 'retirer' ? `Tag removed from ${n}.` : `Tag added to ${n}.` };
+  return { ok: `Tag ${geste === 'retirer' ? 'removed from' : 'added to'} ${nombre(ids.length)}.` };
 }
 
 export async function importer(_: Etat, f: FormData): Promise<Etat> {
@@ -138,10 +149,12 @@ export async function importer(_: Etat, f: FormData): Promise<Etat> {
   if (!(fichier instanceof File) || fichier.size === 0) return { erreur: 'Choose a CSV file.' };
   if (fichier.size > 4e6) return { erreur: 'This file is larger than 4 MB. Split it and import each part.' };
   if (f.get('accord') !== 'on') return { erreur: 'Confirm that these people agreed to hear from you.' };
-  const r = await importerContacts(await fichier.text(), { tag: txt(f, 'tag', 60), indicatif: txt(f, 'indicatif', 5) });
+  const texte = lireOctets(await fichier.arrayBuffer());
+  if (texte === null) return { erreur: 'This file isn’t saved in UTF-8, so its accents would be lost. In Excel, save it as “CSV UTF-8”, then import it again.' };
+  const r = await importerContacts(texte, { tag: txt(f, 'tag', 60), indicatif: txt(f, 'indicatif', 5) });
   if (r.erreur) return { erreur: r.erreur };
   revalidatePath('/studio/contacts');
-  return { ok: `${r.lus} rows read: ${r.crees} added, ${r.completes} completed, ${r.ignores} skipped (no valid email or phone).` };
+  return { ok: resumerImport(r) };
 }
 
 export async function renommerTag(_: Etat, f: FormData): Promise<Etat> {

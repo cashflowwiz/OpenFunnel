@@ -1,5 +1,5 @@
 ---
-source: 104a57fca2
+source: d0d685275d
 slug: contacten-beheren
 title: Contactbeheer met tags en historie, zelf gehost | OpenFunnel
 h1: Eén contactkaart per persoon, met alles wat er is gebeurd.
@@ -33,14 +33,16 @@ Kom je van [systeme.io](/compare/systeme-io)? Dan heb je geen bestand nodig. Pla
 Vanuit elke andere tool:
 
 1. Exporteer je contacten als CSV-bestand.
-2. Open *Import* in *Contacts* en kies het bestand. In de eerste rij staan de namen van de kolommen: Email, First name, Last name, Phone, Tags, Status, en de namen van je eigen velden.
+2. Open *Import* in *Contacts* en kies het bestand. In de eerste rij staan de namen van de kolommen: Email, First name, Last name, Phone, Tags, Status, en de namen van je eigen velden. Die namen mogen in elk van de twintig talen van deze site zijn.
 3. Geef iedereen in het bestand een tag als je die mensen later wilt terugvinden.
 
 Een bestand mag tot 20.000 rijen hebben, en je kunt er meerdere importeren. Wie al in je lijst staat, wordt aangevuld en nooit met lege velden overschreven. Staat in het bestand dat iemand is afgemeld, geen e-mail meer wil of nooit heeft bevestigd, dan krijgt die ook hier je nieuwsbrieven niet.
 
 ## Bewijs van toestemming
 
-Geeft iemand toestemming voor je sms'jes, of trekt iemand die weer in, dan bewaart OpenFunnel de precieze tekst die erbij stond, de pagina en de datum. Wil iemand vergeten worden, dan verwijder je het contact: de gegevens, de berichten en de historie worden gewist. De bestellingen blijven staan voor je boekhouding, zonder naam erop.
+Geeft iemand toestemming voor je sms'jes, of trekt iemand die weer in, dan bewaart OpenFunnel de precieze tekst die erbij stond, de pagina en de datum. Wil iemand vergeten worden, dan verwijder je het contact: de gegevens, de berichten en de historie worden gewist. De bestellingen en commissies blijven staan voor je boekhouding, zonder naam erop.
+
+Iemand die nog een abonnement betaalt, kun je pas verwijderen als je dat hebt stopgezet. En heeft die persoon een account in je ledenomgeving, dan blijft dat bestaan: je kunt het nog niet wissen vanuit het beheer.
 
 ## Wat het nog niet kan
 

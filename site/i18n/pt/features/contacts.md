@@ -1,5 +1,5 @@
 ---
-source: 104a57fca2
+source: d0d685275d
 slug: gestao-de-contatos
 title: Gestão de contatos, tags e histórico no seu servidor | OpenFunnel
 h1: Uma ficha por pessoa, com tudo o que ela fez.
@@ -33,14 +33,16 @@ Já usa a [systeme.io](/compare/systeme-io)? Você não precisa de arquivo. Cole
 De qualquer outra ferramenta:
 
 1. Exporte os seus contatos em um arquivo CSV.
-2. Em *Contacts*, abra *Import* e escolha o arquivo. A primeira linha traz o nome das colunas: Email, First name, Last name, Phone, Tags, Status e os nomes dos seus próprios campos.
+2. Em *Contacts*, abra *Import* e escolha o arquivo. A primeira linha traz o nome das colunas: Email, First name, Last name, Phone, Tags, Status e os nomes dos seus próprios campos. Esses nomes podem estar em qualquer um dos vinte idiomas deste site.
 3. Adicione uma tag a todos os contatos do arquivo, se quiser encontrá-los depois.
 
 Cada arquivo aceita até 20.000 linhas, e você pode importar vários. Quem já está na sua lista tem a ficha completada, e um campo vazio nunca apaga o que já estava lá. Se o arquivo diz que a pessoa se descadastrou, recusou os e-mails ou nunca confirmou, ela também não recebe as suas newsletters aqui.
 
 ## Prova de consentimento
 
-Quando alguém aceita receber seus SMS, ou muda de ideia, o OpenFunnel guarda o texto exato que a pessoa viu, a página e a data. Se alguém pede para ser esquecido, excluir o contato apaga os dados, as mensagens e o histórico. Os pedidos ficam para a sua contabilidade, sem nome nenhum.
+Quando alguém aceita receber seus SMS, ou muda de ideia, o OpenFunnel guarda o texto exato que a pessoa viu, a página e a data. Se alguém pede para ser esquecido, excluir o contato apaga os dados, as mensagens e o histórico. Os pedidos e as comissões ficam para a sua contabilidade, sem nome nenhum.
+
+Quem ainda paga uma assinatura só pode ser excluído depois que você a encerrar. E, se a pessoa tiver uma conta na sua área de membros, essa conta continua lá: ela ainda não pode ser excluída pelo painel de administração.
 
 ## O que ele ainda não faz
 

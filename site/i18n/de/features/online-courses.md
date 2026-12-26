@@ -1,5 +1,5 @@
 ---
-source: 1a67f6a72a
+source: 055110a302
 slug: online-kurs-plattform
 title: Online-Kurs-Plattform: kostenlos und Open Source | OpenFunnel
 h1: Eine Online-Kurs-Plattform, die du selbst hostest.
@@ -48,6 +48,7 @@ Wenn du eine Lektion veröffentlichst, kannst du die Teilnehmer gleich informier
 - **Lektionen, die nach und nach freigeschaltet werden** (Drip-Content), zum Beispiel jede Woche eine.
 - **Hosting für deine Videos.** Du lässt sie bei YouTube, Vimeo oder einem anderen Hoster und fügst den Link ein.
 - **Eine Handy-App.** Der Mitgliederbereich läuft auf dem Handy im Browser.
+- **Die Oberfläche in anderen Sprachen.** Alles, was deine Kunden rund um deine eigenen Texte sehen, ist vorerst auf Englisch.
 
 ## Häufige Fragen
 

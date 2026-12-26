@@ -1,5 +1,5 @@
 ---
-source: 74e7ed8b3b
+source: 2de05a3a5b
 slug: comunitate-online
 title: Platformă de comunitate online, open source | OpenFunnel
 h1: O comunitate lângă cursurile tale.
@@ -56,6 +56,7 @@ Vizitatorii care nu sunt membri văd o pagină cu videoclipul tău, imaginile ta
 - **Evenimente** cu calendar și remindere.
 - **Apeluri live** în comunitate. Postezi un link de Zoom sau de YouTube.
 - **Mai multe comunități separate** pe același site.
+- **Ecrane în alte limbi.** Ce văd clienții în jurul textelor tale este deocamdată în engleză.
 
 ## Întrebări frecvente
 
@@ -73,4 +74,4 @@ Da, [OpenSkool](https://github.com/cashflowwiz/OpenSkool). Este același program
 
 ### Îmi pot aduce membrii de pe Skool sau Circle?
 
-Le poți importa numele și emailurile dintr-un fișier CSV, apoi le trimiți un link de invitație. Postările și comentariile rămân pe platforma veche.
+Le poți importa numele și emailurile dintr-un fișier CSV, apoi le trimiți un link de invitație. Dacă vii de pe [systeme.io](/compare/systeme-io), în loc de fișier lipești o cheie, iar ei intră cu aceeași adresă de email. Postările și comentariile rămân pe platforma veche.

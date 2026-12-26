@@ -1,5 +1,5 @@
 ---
-source: 39c3aec462
+source: 13fc0732c4
 slug: tunnel-de-vente
 title: Créer un tunnel de vente, gratuit et open source | OpenFunnel
 h1: Des tunnels de vente gratuits, code compris.
@@ -47,6 +47,7 @@ Le chiffre d'affaires est l'argent réellement encaissé sur les commandes du tu
 - **Des webinaires automatiques**, rejoués à heures fixes.
 - **Une relance à ceux qui quittent la page de paiement** sans payer.
 - **D'autres tunnels tout prêts** que les trois ci-dessus.
+- **Choisir votre page d'accueil.** Pour l'instant, votre domaine ouvre l'espace membre ou sa page de vente.
 
 ## Questions
 

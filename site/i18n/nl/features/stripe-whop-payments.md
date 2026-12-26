@@ -1,5 +1,5 @@
 ---
-source: 422880f881
+source: 6b6ae720a4
 slug: betalingen-stripe-whop
 title: Verkopen met je eigen Stripe- of Whop-account | OpenFunnel
 h1: Je eigen Stripe- of Whop-account, zonder extra kosten.
@@ -29,7 +29,7 @@ Kosten volgens de prijspagina's van [Stripe](https://stripe.com/pricing) en [Who
 ## Wat er voor je wordt geregeld
 
 - **Terugbetalingen.** Betaal een bestelling helemaal of gedeeltelijk terug, vanuit OpenFunnel of vanuit Stripe of Whop. De bestelling, de toegang en de [affiliatecommissie](/features/affiliate-program) veranderen hoe dan ook mee.
-- **Betwistingen.** Betwist een klant een betaling, dan sluit de toegang. Win je, dan gaat die weer open. Verlies je, dan telt de verkoop als terugbetaald.
+- **Betwistingen.** Betwist een klant een betaling, dan sluit de toegang. Win je, dan gaat die weer open. Verlies je, dan telt de betaling als terugbetaald en stopt het abonnement. Zolang de bank nog niet heeft beslist, worden de volgende betalingen gewoon afgeschreven, tenzij je het abonnement stopzet.
 - **Geweigerde betalingen.** De klant krijgt een link om de kaart te wijzigen, en de betaling wordt opnieuw geprobeerd.
 - **Late berichten.** Stripe en Whop sturen hetzelfde bericht soms twee keer, of in de verkeerde volgorde. Er wordt niets dubbel geteld of dubbel geopend.
 
@@ -54,7 +54,7 @@ Nee, en er is ook geen betaalde versie die dat wel doet. Sommige platforms doen 
 
 ### Kan ik van de ene naar de andere overstappen?
 
-Ja, in *Offers*. Nieuwe bestellingen gaan naar het account dat je kiest. Een bestelling die al is betaald, blijft bij het account waar de betaling binnenkwam, dus terugbetalingen en verlengingen blijven werken.
+Ja, in *Sales*, dan *Payments*. Nieuwe bestellingen gaan naar het account dat je kiest. Een bestelling die al is betaald, blijft bij het account waar de betaling binnenkwam, dus terugbetalingen en verlengingen blijven werken.
 
 ### Werkt het ook met andere betaalproviders?
 

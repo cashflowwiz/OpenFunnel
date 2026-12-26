@@ -1,5 +1,5 @@
 ---
-source: 9090a3e755
+source: 109ec3b852
 title: Alternativa à Skool, grátis e open source | OpenFunnel
 h1: OpenFunnel vs Skool
 description: OpenFunnel e Skool lado a lado: as taxas de 10% e 2,9%, quem traz os membros, o que cada comunidade permite fazer e como migrar a sua.
@@ -41,6 +41,7 @@ A Skool é uma comunidade, com cursos e calendário, tudo no site dela. O OpenFu
 | Diretório público | Não | Sim, por 30% do que esses membros pagam |
 | Aplicativo de celular | Ainda não, funciona no navegador | Sim |
 | IVA | Ainda não | Somado ao seu preço, cobrado e pago |
+| Telas em outros idiomas | Ainda não | 11 idiomas |
 
 ## Quanto custa a Skool
 
@@ -74,6 +75,7 @@ Há mais uma taxa, fácil de passar despercebida. Quando é a Skool que encontra
 - **O aplicativo de celular** e as notificações dele.
 - **O IVA resolvido.** A Skool soma, cobra e paga.
 - **A hospedagem de vídeos**, incluída nos dois planos.
+- **Telas em outros idiomas.** No OpenFunnel, o que os seus clientes veem além dos seus próprios textos está em inglês por enquanto: a página de login, o checkout, os recibos e a área de membros.
 - **Não ter que cuidar de nada.** A Skool mantém o site no ar para você. Um site com o OpenFunnel entra [no ar em cerca de um minuto](/launch), e depois é seu: é você que paga a hospedagem e clica no botão para atualizar.
 
 ## Como migrar da Skool
@@ -105,4 +107,4 @@ Sim. Uma curtida de outro membro vale um ponto, e há nove níveis, com os nomes
 
 ## Fontes
 
-Páginas da própria Skool, consultadas em 19 de dezembro de 2026: [preços](https://www.skool.com/pricing), [taxas e repasses](https://help.skool.com/article/86-subscriptions-faq), [origens de tráfego e a parte de 30%](https://help.skool.com/article/226-traffic-sources), [formas de cobrar](https://help.skool.com/article/215-how-to-setup-pricing-for-the-group), [cópia de um curso](https://help.skool.com/article/199-how-to-duplicate-a-course-to-another-group) e [termos de pagamento](https://help.skool.com/article/227-payment-terms-and-policy). Skool é uma marca de seu proprietário, e o OpenFunnel não tem ligação com ela.
+Páginas da própria Skool, consultadas em 19 e 24 de dezembro de 2026: [preços](https://www.skool.com/pricing), [idiomas](https://help.skool.com/article/241-supported-languages-on-skool), [taxas e repasses](https://help.skool.com/article/86-subscriptions-faq), [origens de tráfego e a parte de 30%](https://help.skool.com/article/226-traffic-sources), [formas de cobrar](https://help.skool.com/article/215-how-to-setup-pricing-for-the-group), [cópia de um curso](https://help.skool.com/article/199-how-to-duplicate-a-course-to-another-group) e [termos de pagamento](https://help.skool.com/article/227-payment-terms-and-policy). Skool é uma marca de seu proprietário, e o OpenFunnel não tem ligação com ela.

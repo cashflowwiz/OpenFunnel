@@ -1,7 +1,7 @@
 // Lire et écrire des fichiers CSV, sans dépendance. La lecture accepte la virgule, le point-virgule et la tabulation,
-// les guillemets, les retours à la ligne dans une cellule, et les fins de ligne Windows.
+// les guillemets, les retours à la ligne dans une cellule, et les fins de ligne Windows. « sep=; » en première ligne est un mot d'Excel.
 export function lireCsv(texte: string, maxLignes = 20_001): string[][] {
-  const t = texte.replace(/^﻿/, '');
+  const t = texte.replace(/^﻿/, '').replace(/^sep=[,;\t]\r?\n/i, '');
   const premiere = t.slice(0, t.search(/\r|\n|$/));
   const compte = (c: string) => premiere.split(c).length - 1;
   const sep = [',', ';', '\t'].sort((a, b) => compte(b) - compte(a))[0];
@@ -23,6 +23,14 @@ export function lireCsv(texte: string, maxLignes = 20_001): string[][] {
   }
   if ((cellule !== '' || ligne.length) && lignes.length < maxLignes) finir();
   return lignes;
+}
+
+// Les octets d'un fichier, lus comme du texte : de l'UTF-8, ou de l'UTF-16 (Facebook, « Texte Unicode » d'Excel), reconnu à sa marque.
+// null : le fichier est écrit dans l'alphabet d'un seul pays, comme le « CSV » simple d'Excel, et ses accents seraient perdus.
+export function lireOctets(octets: ArrayBuffer): string | null {
+  const [a, b] = new Uint8Array(octets.slice(0, 2));
+  const texte = new TextDecoder(a === 0xff && b === 0xfe ? 'utf-16le' : a === 0xfe && b === 0xff ? 'utf-16be' : 'utf-8').decode(octets);
+  return texte.split('\ufffd').length - 1 > (texte.match(/[^\x00-\x7f\ufffd]/g)?.length ?? 0) ? null : texte;
 }
 
 // Une cellule qui commence par = + - @ serait lue comme une formule par un tableur : une apostrophe la neutralise.

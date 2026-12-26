@@ -1,5 +1,5 @@
 ---
-source: 5829237a0a
+source: e8b2d2474c
 title: ThriveCart का मुफ़्त ओपन सोर्स विकल्प | OpenFunnel
 h1: OpenFunnel vs ThriveCart
 description: OpenFunnel और ThriveCart आमने-सामने: एक बार $495 या हर महीने $47, किन चीज़ों के लिए Pro+ चाहिए, ईमेल कौन भेजता है, और अपने ग्राहक कैसे शिफ़्ट करें।
@@ -41,6 +41,7 @@ ThriveCart एक चेकआउट है, फ़नल और कोर्स
 | A/B टेस्ट | अभी नहीं | दो चेकआउट के बीच |
 | एफ़िलिएट्स को अपने आप पेआउट | अभी नहीं | PayPal से, Pro+ पर |
 | वीडियो होस्टिंग | नहीं, आप लिंक पेस्ट करते हैं | 100 GB या 500 GB, सब्सक्रिप्शन के साथ |
+| दूसरी भाषाओं में स्क्रीन | अभी नहीं | 10 भाषाएँ, या आपका अपना टेक्स्ट |
 
 ## ThriveCart का खर्च कितना है
 
@@ -69,9 +70,11 @@ ThriveCart आपकी बिक्री में हिस्सा नह�
 - **एक ही बार का पेमेंट।** OpenFunnel मुफ़्त है, पर उसकी होस्टिंग का पैसा हर महीने लगता है।
 - **PayPal**, Pay Later और Venmo के साथ, और Authorize.net।
 - **सेल्स टैक्स और VAT**, जिनका हिसाब चेकआउट पर ही हो जाता है।
+- **शिपिंग फ़ीस, और एक ऑर्डर में एक से ज़्यादा पीस**, अगर आप कुछ डाक से भेजते हैं।
 - **A/B टेस्ट**, जो जीतने वाला वर्शन खुद ही चुन लेते हैं।
 - **क्विज़, सर्टिफ़िकेट और धीरे-धीरे खुलने वाले लेसन।**
 - **एफ़िलिएट्स को अपने आप पैसे**, PayPal से।
+- **दूसरी भाषाओं में स्क्रीन।** OpenFunnel में आपके लिखे टेक्स्ट को छोड़कर आपके ग्राहकों को जो कुछ दिखता है, वह फ़िलहाल अंग्रेज़ी में है: लॉग इन पेज, चेकआउट, रसीद और मेंबर्स एरिया।
 - **टेम्पलेट**, और एक टीम जो सब कुछ संभालती है।
 
 ## ThriveCart से कैसे शिफ़्ट करें
@@ -103,4 +106,4 @@ OpenFunnel मुफ़्त और ओपन सोर्स है। फ़�
 
 ## स्रोत
 
-ThriveCart के अपने पेज, जो 19 दिसंबर 2026 को देखे गए: [प्लान और कीमतें](https://support.thrivecart.com/help/what-are-the-current-plan-tiers-and-subscription-options/), [फ़ीस](https://thrivecart.com/company/processorfees/), [ऑर्डर बंप](https://support.thrivecart.com/help/multiple-bumps-setup/), [ईमेल टूल](https://support.thrivecart.com/help/connecting-an-autoresponder/), [डेटा एक्सपोर्ट करना](https://support.thrivecart.com/help/exporting-data-from-thrivecart/) और [सब्सक्रिप्शन](https://support.thrivecart.com/help/how-subscriptions-are-processed-within-thrivecart/)। ThriveCart अपने मालिक का ट्रेडमार्क है, और OpenFunnel का उससे कोई संबंध नहीं है।
+ThriveCart के अपने पेज, जो 19 और 24 दिसंबर 2026 को देखे गए: [प्लान और कीमतें](https://support.thrivecart.com/help/what-are-the-current-plan-tiers-and-subscription-options/), [भाषाएँ](https://support.thrivecart.com/help/setting-your-carts-language/), [अपने अनुवाद](https://support.thrivecart.com/help/creating-your-own-custom-language-translations/), [एक ऑर्डर में एक से ज़्यादा पीस](https://support.thrivecart.com/help/enable-multiple-quantity-selector/), [शिपिंग फ़ीस](https://support.thrivecart.com/help/setting-your-physical-fulfilment-shipping-options/), [फ़ीस](https://thrivecart.com/company/processorfees/), [ऑर्डर बंप](https://support.thrivecart.com/help/multiple-bumps-setup/), [ईमेल टूल](https://support.thrivecart.com/help/connecting-an-autoresponder/), [डेटा एक्सपोर्ट करना](https://support.thrivecart.com/help/exporting-data-from-thrivecart/) और [सब्सक्रिप्शन](https://support.thrivecart.com/help/how-subscriptions-are-processed-within-thrivecart/)। ThriveCart अपने मालिक का ट्रेडमार्क है, और OpenFunnel का उससे कोई संबंध नहीं है।

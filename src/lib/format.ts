@@ -23,8 +23,11 @@ export function ilYa(d: Date | string): string {
   return dateCourte(d);
 }
 
+// Jamais plus de décimales que la monnaie n'en a : « ¥500 », pas « ¥500.00 ».
 export function euros(montant: number, devise = deviseParDefaut(), decimales = 0): string {
-  return new Intl.NumberFormat('en-US', { style: 'currency', currency: devise || deviseParDefaut(), maximumFractionDigits: decimales, minimumFractionDigits: decimales }).format(montant);
+  const monnaie = { style: 'currency', currency: devise || deviseParDefaut() } as const;
+  const d = Math.min(decimales, new Intl.NumberFormat('en-US', monnaie).resolvedOptions().maximumFractionDigits ?? decimales);
+  return new Intl.NumberFormat('en-US', { ...monnaie, maximumFractionDigits: d, minimumFractionDigits: d }).format(montant);
 }
 
 export function pourcent(x: number): string {

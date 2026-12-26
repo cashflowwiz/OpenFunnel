@@ -7,7 +7,7 @@ import { useRouter } from 'next/navigation';
 import { appliquerCoupon, commander } from '@/app/paiement/actions';
 import { montant } from '@/lib/studio/argent';
 import { calculer, phraseAccord, phrasePrix, phraseSuite, texteBouton, type CouponVente, type PrixVente } from '@/lib/studio/ventes/calcul';
-import { PAYS } from '@/lib/studio/tunnels/pays';
+import { PAYS, codePostalRequis } from '@/lib/studio/tunnels/pays';
 import { reprendre, reprendreCoche } from '@/components/reprendre';
 import ChampCarteEssai, { CARTE_VIDE, scenario } from './ChampCarteEssai';
 
@@ -131,15 +131,16 @@ export default function FormCommande({ etapeId, cle: cleServeur, prix, acheteur,
           <div className="ve-partie">
             <h3>Shipping address</h3>
             <div className="ve-champs">
+              {/* Le pays d'abord : c'est lui qui dit si un code postal est nécessaire. */}
+              <label className="ve-champ large" data-faux={erreur?.champ === 'country' ? '' : undefined}><span>Country</span>
+                <select ref={reprendre(saisie.country, noter('country'))} name="country" autoComplete="country" required value={saisie.country} onChange={(e) => { noter('country')(e.target.value); if (erreur?.champ === 'country' || erreur?.champ === 'zip') setErreur(null); }}>
+                  <option value="">Choose</option>{PAYS.map((p) => <option key={p.code} value={p.code}>{p.nom}</option>)}
+                </select></label>
               {champ('line1', 'Address', 'address-line1', { large: true })}
               {champ('line2', 'Apartment, suite', 'address-line2', { large: true, facultatif: true })}
               {champ('city', 'City', 'address-level2')}
-              {champ('zip', 'Postal code', 'postal-code')}
-              {champ('state', 'State or region', 'address-level1', { facultatif: true })}
-              <label className="ve-champ" data-faux={erreur?.champ === 'country' ? '' : undefined}><span>Country</span>
-                <select ref={reprendre(saisie.country, noter('country'))} name="country" autoComplete="country" required value={saisie.country} onChange={(e) => noter('country')(e.target.value)}>
-                  <option value="">Choose</option>{PAYS.map((p) => <option key={p.code} value={p.code}>{p.nom}</option>)}
-                </select></label>
+              {champ('zip', 'Postal code', 'postal-code', { facultatif: saisie.country !== '' && !codePostalRequis(saisie.country) })}
+              {champ('state', 'State or region', 'address-level1', { large: true, facultatif: true })}
             </div>
           </div>
         ) : null}

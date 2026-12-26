@@ -1,5 +1,5 @@
 ---
-source: 2ec77af01a
+source: 6c172b2922
 slug: landing-page-olusturucu
 title: Açık kaynak landing page oluşturucu, ücretsiz | OpenFunnel
 h1: Tamamen size ait bir landing page oluşturucu.
@@ -23,6 +23,7 @@ Blokları sayfaya sürükleyin, landing page'inizi (açılış sayfanızı) kend
 | Video | YouTube, Vimeo, Wistia, Loom, Bunny Stream, Dailymotion, Google Drive, Cloudflare Stream, Mux ya da bir video dosyası |
 | Sosyal kanıt | Fotoğraf, ad ve unvanla birlikte müşteri yorumları |
 | Sorular | Tıklayınca açılan yanıtlar |
+| Butonlar | Bir sonraki adıma, başka bir adıma, sayfanın bir bölümüne ya da istediğiniz adrese götürür |
 | Kayıt formu | E-posta, ad, soyad, telefon, sizin eklediğiniz alanlar ve SMS izni |
 | Geri sayım | Bir tarihe kadar ya da her ziyaretçinin ilk ziyaretinden itibaren. Sıfıra gelince öylece kalır, bir mesaj gösterir ya da başka bir sayfa açar |
 | Fiyatlar | Yan yana en fazla dört paket, biri öne çıkarılmış |
@@ -39,7 +40,7 @@ Blokları sayfaya sürükleyin, landing page'inizi (açılış sayfanızı) kend
 
 ## Google'da yalnızca siz isterseniz görünür
 
-Sayfalar, siz açana kadar arama motorlarından gizli kalır. Açtığınızda Google'da görünecek başlığı ve açıklamayı kendiniz yazarsınız. Böylece bir ödeme ya da teşekkür sayfası arama sonuçlarına yanlışlıkla düşmez.
+Sayfalar, siz açana kadar arama motorlarından gizli kalır. Açtığınızda Google'da görünecek başlığı ve açıklamayı kendiniz yazarsınız. Böylece bir ödeme ya da teşekkür sayfası arama sonuçlarına yanlışlıkla düşmez. systeme.io'dan gelen sayfalar oradaki ayarını korur. Yalnızca upsell, downsell ve teşekkür sayfaları gizli kalır.
 
 ## Henüz yapamadıkları
 
@@ -47,6 +48,7 @@ Sayfalar, siz açana kadar arama motorlarından gizli kalır. Açtığınızda G
 - **Tasarım kütüphanesi.** Her adım tek bir başlangıç sayfasıyla açılır, siz onu kendinize göre düzenlersiniz.
 - **Özel kod bloğu.** Kaynak kodu açık olduğu için bir yazılımcı editöre yeni blok ekleyebilir.
 - **Her huniye ayrı alan adı.** Sitenin tamamı tek adreste çalışır, o adreste istediğiniz kadar huni açabilirsiniz.
+- **Ana sayfanızı seçmek.** Alan adınız şimdilik üye alanını veya onun satış sayfasını açar.
 
 ## Sık sorulan sorular
 

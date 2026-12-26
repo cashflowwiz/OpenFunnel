@@ -1,5 +1,5 @@
 ---
-source: 9090a3e755
+source: 109ec3b852
 title: Alternativa ke Skoolu, zdarma a open source | OpenFunnel
 h1: OpenFunnel vs. Skool
 description: Srovnání OpenFunnelu a Skoolu: poplatky 10 % a 2,9 %, kdo vám přivede členy, co která komunita umí a jak tu svou přestěhovat.
@@ -41,6 +41,7 @@ Skool je komunita, kurzy a kalendář, všechno na jeho vlastním webu. OpenFunn
 | Veřejný katalog | Ne | Ano, za 30 % z toho, co tito členové zaplatí |
 | Mobilní aplikace | Zatím ne, funguje v prohlížeči | Ano |
 | DPH | Zatím ne | Připočítá se k vaší ceně, Skool ji vybere a odvede |
+| Rozhraní v jiných jazycích | Zatím ne | 11 jazyků |
 
 ## Kolik stojí Skool
 
@@ -74,6 +75,7 @@ Jeden poplatek se dá snadno přehlédnout. Když vám členy najde Skool sám, 
 - **Mobilní aplikaci** a její oznámení.
 - **DPH vyřešenou za vás.** Skool ji připočítá, vybere a odvede.
 - **Hosting videí**, který je součástí obou tarifů.
+- **Rozhraní v jiných jazycích.** V OpenFunnelu je to, co zákazníci vidí kolem vašich textů, zatím v angličtině: přihlašovací stránka, pokladna, potvrzení o platbě a členská sekce.
 - **Provoz bez starostí.** Skool se o web stará za vás. OpenFunnel máte [online asi za minutu](/launch) a pak už je to váš web: hosting si platíte sami a aktualizaci spouštíte tlačítkem.
 
 ## Jak přejít ze Skoolu
@@ -105,4 +107,4 @@ Ano. Jeden lajk od jiného člena je jeden bod, devět úrovní si můžete pojm
 
 ## Zdroje
 
-Oficiální stránky Skoolu, stav k 19. prosinci 2026: [ceník](https://www.skool.com/pricing), [poplatky a výplaty](https://help.skool.com/article/86-subscriptions-faq), [zdroje návštěvnosti a podíl 30 %](https://help.skool.com/article/226-traffic-sources), [způsoby placení](https://help.skool.com/article/215-how-to-setup-pricing-for-the-group), [kopírování kurzu](https://help.skool.com/article/199-how-to-duplicate-a-course-to-another-group) a [platební podmínky](https://help.skool.com/article/227-payment-terms-and-policy). Skool je ochranná známka svého vlastníka a OpenFunnel s ním není nijak spojený.
+Oficiální stránky Skoolu, stav k 19. a 24. prosinci 2026: [ceník](https://www.skool.com/pricing), [jazyky](https://help.skool.com/article/241-supported-languages-on-skool), [poplatky a výplaty](https://help.skool.com/article/86-subscriptions-faq), [zdroje návštěvnosti a podíl 30 %](https://help.skool.com/article/226-traffic-sources), [způsoby placení](https://help.skool.com/article/215-how-to-setup-pricing-for-the-group), [kopírování kurzu](https://help.skool.com/article/199-how-to-duplicate-a-course-to-another-group) a [platební podmínky](https://help.skool.com/article/227-payment-terms-and-policy). Skool je ochranná známka svého vlastníka a OpenFunnel s ním není nijak spojený.

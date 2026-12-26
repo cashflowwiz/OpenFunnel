@@ -1,5 +1,5 @@
 ---
-source: 74e7ed8b3b
+source: 2de05a3a5b
 slug: communaute-en-ligne
 title: Communauté open source à côté de vos formations | OpenFunnel
 h1: Une communauté à côté de vos formations.
@@ -56,6 +56,7 @@ Les visiteurs qui ne sont pas membres voient une page avec votre vidéo, vos ima
 - **Des événements** avec un calendrier et des rappels.
 - **Des appels en direct** dans la communauté. Vous publiez un lien Zoom ou YouTube.
 - **Plusieurs communautés séparées** sur un même site.
+- **Des écrans dans d'autres langues.** Ce que vos clients voient autour de vos textes est en anglais pour l'instant.
 
 ## Questions
 
@@ -73,4 +74,4 @@ Oui, [OpenSkool](https://github.com/cashflowwiz/OpenSkool). C'est le même logic
 
 ### Est-ce que je peux faire venir mes membres de Skool ou de Circle ?
 
-Vous pouvez importer leurs noms et leurs e-mails depuis un fichier CSV, puis leur envoyer un lien d'invitation. Les publications et les commentaires restent sur l'ancienne plateforme.
+Vous pouvez importer leurs noms et leurs e-mails depuis un fichier CSV, puis leur envoyer un lien d'invitation. Depuis [systeme.io](/compare/systeme-io), une clé à coller suffit, et ils entrent avec la même adresse e-mail. Les publications et les commentaires restent sur l'ancienne plateforme.

@@ -1,5 +1,5 @@
 ---
-source: 74e7ed8b3b
+source: 2de05a3a5b
 slug: platform-komunitas-online
 title: Platform komunitas open source untuk kursus | OpenFunnel
 h1: Komunitas, satu tempat dengan kursus Anda.
@@ -56,6 +56,7 @@ Pengunjung yang belum menjadi member melihat halaman berisi video dan gambar And
 - **Acara** dengan kalender dan pengingat.
 - **Live call** di dalam komunitas. Sebagai gantinya, posting link Zoom atau YouTube.
 - **Beberapa komunitas terpisah** di satu website.
+- **Tampilan dalam bahasa lain.** Tulisan bawaan yang dilihat pelanggan Anda untuk saat ini berbahasa Inggris.
 
 ## Tanya jawab
 
@@ -73,4 +74,4 @@ Ada, [OpenSkool](https://github.com/cashflowwiz/OpenSkool). Software-nya sama, t
 
 ### Bisa membawa member dari Skool atau Circle?
 
-Nama dan email mereka bisa diimpor dari file CSV, lalu Anda kirim link undangan ke mereka. Postingan dan komentar tetap tertinggal di platform lama.
+Nama dan email mereka bisa diimpor dari file CSV, lalu Anda kirim link undangan ke mereka. Dari [systeme.io](/compare/systeme-io), Anda cukup menempelkan kunci API, dan mereka masuk dengan alamat email yang sama. Postingan dan komentar tetap tertinggal di platform lama.

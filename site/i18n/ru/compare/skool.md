@@ -1,5 +1,5 @@
 ---
-source: 9090a3e755
+source: 109ec3b852
 title: Бесплатная альтернатива Skool с открытым кодом | OpenFunnel
 h1: OpenFunnel vs Skool
 description: Сравнение OpenFunnel и Skool: комиссии 10% и 2,9%, кто приводит участников, что умеет каждое сообщество и как перенести своё.
@@ -41,6 +41,7 @@ Skool — это сообщество, курсы и календарь, и вс
 | Публичный каталог | Нет | Есть, за 30% от того, что платят такие участники |
 | Мобильное приложение | Пока нет, всё работает в браузере | Есть |
 | НДС | Пока нет | Добавляется к вашей цене, собирается и уплачивается |
+| Интерфейс на других языках | Пока нет | 11 языков |
 
 ## Сколько стоит Skool
 
@@ -74,6 +75,7 @@ Skool — это сообщество, курсы и календарь, и вс
 - **Мобильное приложение** и его уведомления.
 - **НДС без ваших забот.** Skool сам добавляет его, собирает и платит.
 - **Хостинг видео**, который входит в оба тарифа.
+- **Интерфейс на других языках.** В OpenFunnel всё, что окружает ваши тексты, клиенты пока видят на английском: страницу входа, страницу оплаты, квитанции и закрытый раздел.
 - **Возможность не думать о технике.** За сайтом следит сам Skool. Сайт на OpenFunnel [появляется в сети примерно за минуту](/launch), а дальше он ваш: вы сами платите за хостинг и сами нажимаете кнопку обновления.
 
 ## Как переехать со Skool
@@ -105,4 +107,4 @@ Skool — это сообщество, курсы и календарь, и вс
 
 ## Источники
 
-Страницы самого Skool на 19 декабря 2026 года: [цены](https://www.skool.com/pricing), [комиссии и выплаты](https://help.skool.com/article/86-subscriptions-faq), [источники трафика и доля 30%](https://help.skool.com/article/226-traffic-sources), [способы брать оплату](https://help.skool.com/article/215-how-to-setup-pricing-for-the-group), [копирование курса](https://help.skool.com/article/199-how-to-duplicate-a-course-to-another-group) и [условия оплаты](https://help.skool.com/article/227-payment-terms-and-policy). Skool — товарный знак своего владельца, и OpenFunnel с ним никак не связан.
+Страницы самого Skool на 19 и 24 декабря 2026 года: [цены](https://www.skool.com/pricing), [языки](https://help.skool.com/article/241-supported-languages-on-skool), [комиссии и выплаты](https://help.skool.com/article/86-subscriptions-faq), [источники трафика и доля 30%](https://help.skool.com/article/226-traffic-sources), [способы брать оплату](https://help.skool.com/article/215-how-to-setup-pricing-for-the-group), [копирование курса](https://help.skool.com/article/199-how-to-duplicate-a-course-to-another-group) и [условия оплаты](https://help.skool.com/article/227-payment-terms-and-policy). Skool — товарный знак своего владельца, и OpenFunnel с ним никак не связан.

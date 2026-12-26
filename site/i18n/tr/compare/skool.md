@@ -1,5 +1,5 @@
 ---
-source: 9090a3e755
+source: 109ec3b852
 title: Skool alternatifi: ücretsiz, açık kaynak | OpenFunnel
 h1: OpenFunnel ve Skool karşılaştırması
 description: OpenFunnel ve Skool yan yana: %10'luk ve %2,9'luk kesintiler, üyeleri kim getiriyor, toplulukta neler yapılabiliyor, kendi topluluğunuzu nasıl taşırsınız.
@@ -41,6 +41,7 @@ Skool; topluluk, kurslar ve takvimden oluşuyor, hepsi Skool'un kendi sitesinde.
 | Herkese açık dizin | Yok | Var, o üyelerin ödediğinin %30'u karşılığında |
 | Mobil uygulama | Henüz yok, tarayıcıda çalışır | Var |
 | KDV | Henüz yok | Fiyatınıza eklenir, tahsil edilir ve ödenir |
+| Başka dillerde arayüz | Henüz yok | 11 dil |
 
 ## Skool fiyatları
 
@@ -74,6 +75,7 @@ Kolayca gözden kaçan bir kesinti daha var. Skool, sizin için bulduğu üyeler
 - **Mobil uygulama** ve bildirimleri.
 - **Sizin yerinize halledilen KDV.** Skool ekliyor, tahsil ediyor ve ödüyor.
 - **Video barındırma**, iki pakete de dahil.
+- **Başka dillerde arayüz.** OpenFunnel'da müşterilerinizin sizin metinlerinizin dışında gördükleri şimdilik İngilizce: giriş sayfası, ödeme sayfası, makbuzlar ve üye alanı.
 - **Bakım derdi olmaması.** Skool siteyle sizin yerinize ilgileniyor. Bir OpenFunnel sitesi [yaklaşık bir dakikada yayına girer](/launch), sonra sizindir: hosting'i siz ödersiniz, güncelleme butonuna siz basarsınız.
 
 ## Skool'dan nasıl geçersiniz
@@ -105,4 +107,4 @@ Evet. Başka bir üyeden gelen her beğeni bir puan. Adını sizin koyabileceği
 
 ## Kaynaklar
 
-Skool'un kendi sayfaları, erişim tarihi 19 Aralık 2026: [fiyatlar](https://www.skool.com/pricing), [kesintiler ve ödemeler](https://help.skool.com/article/86-subscriptions-faq), [trafik kaynakları ve %30'luk pay](https://help.skool.com/article/226-traffic-sources), [ücretlendirme yolları](https://help.skool.com/article/215-how-to-setup-pricing-for-the-group), [kurs kopyalama](https://help.skool.com/article/199-how-to-duplicate-a-course-to-another-group) ve [ödeme koşulları](https://help.skool.com/article/227-payment-terms-and-policy). Skool, sahibinin ticari markasıdır; OpenFunnel'ın onunla bir bağlantısı yoktur.
+Skool'un kendi sayfaları, erişim tarihleri 19 ve 24 Aralık 2026: [fiyatlar](https://www.skool.com/pricing), [diller](https://help.skool.com/article/241-supported-languages-on-skool), [kesintiler ve ödemeler](https://help.skool.com/article/86-subscriptions-faq), [trafik kaynakları ve %30'luk pay](https://help.skool.com/article/226-traffic-sources), [ücretlendirme yolları](https://help.skool.com/article/215-how-to-setup-pricing-for-the-group), [kurs kopyalama](https://help.skool.com/article/199-how-to-duplicate-a-course-to-another-group) ve [ödeme koşulları](https://help.skool.com/article/227-payment-terms-and-policy). Skool, sahibinin ticari markasıdır; OpenFunnel'ın onunla bir bağlantısı yoktur.

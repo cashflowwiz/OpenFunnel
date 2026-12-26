@@ -1,5 +1,5 @@
 ---
-source: 75fd2b5e56
+source: 94cfb465e5
 title: بديل Teachable مجاني ومفتوح المصدر | OpenFunnel
 h1: مقارنة بين OpenFunnel وTeachable
 description: مقارنة بين OpenFunnel وTeachable: رسوم 7.5%، وحدود عدد المنتجات، ومن يسدّد ضريبة مبيعاتك، وما يتفوق فيه كل منهما، وكيف تنتقل.
@@ -43,6 +43,7 @@ from: ابتداءً من 39 دولارًا شهريًا و7.5% من المبي�
 | ضريبة المبيعات وضريبة القيمة المضافة | ليس بعد | تُحسب وتُحصَّل وتُسدَّد |
 | PayPal | ليس بعد | بحسابك في Stripe، للدفع مرة واحدة وبالدولار |
 | استضافة الفيديو | لا، تضع رابط الفيديو | حتى 1 تيرابايت |
+| واجهة بلغات أخرى | ليس بعد | 11 لغة، و34 في صفحة الدفع |
 
 ## كم تكلّف Teachable
 
@@ -70,9 +71,11 @@ from: ابتداءً من 39 دولارًا شهريًا و7.5% من المبي�
 
 - **من يتولى الضرائب عنك.** تحسب Teachable ضريبة المبيعات وتحصّلها وتسدّدها في 30 ولاية أمريكية، وتفعل مثل ذلك مع ضريبة القيمة المضافة في أوروبا والمملكة المتحدة، ومع ضرائب مشابهة في أكثر من 20 سوقًا أخرى. أما مع OpenFunnel، فهذه مهمتك أنت أو مهمة محاسبك.
 - **تطبيقات الهاتف** على iPhone وAndroid، بدروس تعمل دون إنترنت.
-- **الاختبارات القصيرة والشهادات.**
+- **الاختبارات القصيرة والشهادات والدروس التي تُفتح تدريجيًا.**
 - **استضافة الفيديو.** ستحتاج إلى منصة مثل Vimeo أو Bunny Stream أو YouTube.
 - **الربط مع Zoom وCalendly** في دروسك وفي جلسات الكوتشينج.
+- **اختيار صفحتك الرئيسية.** في OpenFunnel، يفتح نطاقك في الوقت الحالي منطقة الأعضاء أو صفحة البيع الخاصة بها.
+- **واجهة بلغات أخرى.** في OpenFunnel، ما يراه عملاؤك حول نصوصك بالإنجليزية في الوقت الحالي: صفحة تسجيل الدخول، وصفحة الدفع، والإيصالات، ومنطقة الأعضاء.
 - **الدعم عبر البريد في كل الباقات**، ومن يشغّل الخوادم بدلًا منك.
 
 ## كيف تنتقل من Teachable
@@ -105,4 +108,4 @@ from: ابتداءً من 39 دولارًا شهريًا و7.5% من المبي�
 
 ## المصادر
 
-صفحات Teachable نفسها، كما قرأناها يوم 19 ديسمبر 2026: [الأسعار](https://www.teachable.com/pricing)، و[رسوم الاستخدام](https://www.teachable.com/legal/usage-fees)، و[رسوم المعاملات](https://support.teachable.com/en/articles/15661316-understand-your-transaction-fees-and-bundles)، و[ما تغيّر مع Teachable Payments](https://support.teachable.com/en/articles/15646505-from-teachable-pay-to-teachable-payments-what-s-changing)، و[الضرائب](https://support.teachable.com/en/articles/15663382-how-teachable-handles-tax)، و[تصدير محتوى الأكاديمية](https://support.teachable.com/en/articles/12053250-how-to-export-school-content-and-data)، و[الإلغاء](https://support.teachable.com/en/articles/11682421-cancel-your-paid-school-plan). واسم Teachable علامة تجارية مملوكة لصاحبها، ولا صلة بينها وبين OpenFunnel.
+صفحات Teachable نفسها، كما قرأناها يومي 19 و24 ديسمبر 2026: [الأسعار](https://www.teachable.com/pricing)، و[اللغات](https://support.teachable.com/en/articles/11682512-how-do-i-translate-my-school)، و[لغات صفحة الدفع](https://support.teachable.com/en/articles/15646496-customize-your-checkout-page)، و[الصفحة الرئيسية](https://support.teachable.com/en/articles/11682496-personalize-your-navigation)، و[الدروس التي تُفتح تدريجيًا](https://support.teachable.com/en/articles/11682465-drip-content)، و[رسوم الاستخدام](https://www.teachable.com/legal/usage-fees)، و[رسوم المعاملات](https://support.teachable.com/en/articles/15661316-understand-your-transaction-fees-and-bundles)، و[ما تغيّر مع Teachable Payments](https://support.teachable.com/en/articles/15646505-from-teachable-pay-to-teachable-payments-what-s-changing)، و[الضرائب](https://support.teachable.com/en/articles/15663382-how-teachable-handles-tax)، و[تصدير محتوى الأكاديمية](https://support.teachable.com/en/articles/12053250-how-to-export-school-content-and-data)، و[الإلغاء](https://support.teachable.com/en/articles/11682421-cancel-your-paid-school-plan). واسم Teachable علامة تجارية مملوكة لصاحبها، ولا صلة بينها وبين OpenFunnel.

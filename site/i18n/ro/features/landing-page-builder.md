@@ -1,5 +1,5 @@
 ---
-source: 2ec77af01a
+source: 6c172b2922
 slug: creare-landing-page
 title: Editor de landing page gratuit și open source | OpenFunnel
 h1: Un editor de landing page care îți aparține.
@@ -23,6 +23,7 @@ Faci un landing page trăgând blocuri pe pagină, îl publici la adresa ta și 
 | Video | YouTube, Vimeo, Wistia, Loom, Bunny Stream, Dailymotion, Google Drive, Cloudflare Stream, Mux sau un fișier video |
 | Dovadă socială | Testimoniale cu poză, nume și ocupație |
 | Întrebări | Răspunsuri care se deschid la clic |
+| Butoane | Duc la pasul următor, la altul, la o parte din pagină sau la orice adresă |
 | Formular de înscriere | Email, nume, telefon și câmpurile tale, cu acordul de a primi SMS-uri |
 | Numărătoare inversă | Până la o dată sau calculată de la prima vizită a fiecăruia. La zero rămâne pe loc, arată un mesaj sau deschide altă pagină |
 | Prețuri | Până la patru planuri alăturate, unul dintre ele scos în evidență |
@@ -39,7 +40,7 @@ Faci un landing page trăgând blocuri pe pagină, îl publici la adresa ta și 
 
 ## Apare pe Google doar dacă vrei tu
 
-Motoarele de căutare nu văd o pagină până când nu le dai tu voie. Atunci îi scrii chiar tu titlul și descrierea pentru Google. Așa, un checkout sau o pagină de mulțumire nu ajunge niciodată din greșeală în rezultatele căutării.
+Motoarele de căutare nu văd o pagină până când nu le dai tu voie. Atunci îi scrii chiar tu titlul și descrierea pentru Google. Așa, un checkout sau o pagină de mulțumire nu ajunge niciodată din greșeală în rezultatele căutării. Paginile aduse din systeme.io păstrează setarea pe care o aveau acolo, în afară de upselluri, downselluri și paginile de mulțumire, care rămân ascunse.
 
 ## Ce nu face încă
 
@@ -47,6 +48,7 @@ Motoarele de căutare nu văd o pagină până când nu le dai tu voie. Atunci �
 - **O bibliotecă de șabloane.** Fiecare pas se deschide cu o singură pagină de pornire, pe care o aranjezi după gustul tău.
 - **Un bloc pentru cod propriu.** Codul sursă este deschis, deci un programator poate adăuga un bloc în editor.
 - **Un domeniu pentru fiecare funnel.** Tot site-ul stă la o singură adresă, cu oricâte funneluri vrei.
+- **Alegerea paginii principale.** Deocamdată, domeniul tău deschide zona de membri sau pagina ei de vânzare.
 
 ## Întrebări frecvente
 

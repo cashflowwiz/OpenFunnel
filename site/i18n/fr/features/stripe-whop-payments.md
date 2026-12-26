@@ -1,5 +1,5 @@
 ---
-source: 422880f881
+source: 6b6ae720a4
 slug: paiements-stripe-whop
 title: Vendre avec votre propre compte Stripe ou Whop | OpenFunnel
 h1: Votre compte Stripe ou Whop, sans commission en plus.
@@ -29,7 +29,7 @@ Frais lus sur les pages de prix de [Stripe](https://stripe.com/pricing) et de [W
 ## Ce qui est géré pour vous
 
 - **Les remboursements.** Remboursez tout ou partie d'une commande depuis OpenFunnel, ou depuis Stripe ou Whop. La commande, l'accès et la [commission d'affiliation](/features/affiliate-program) suivent dans tous les cas.
-- **Les litiges.** L'accès se ferme quand un litige s'ouvre. Il revient si vous gagnez, et la vente compte comme remboursée si vous perdez.
+- **Les litiges.** L'accès se ferme quand un litige s'ouvre. Il revient si vous gagnez. Si vous perdez, le paiement compte comme remboursé et l'abonnement s'arrête. En attendant la décision de la banque, les paiements suivants sont encore prélevés, sauf si vous arrêtez l'abonnement.
 - **Les paiements refusés.** Le client reçoit un lien pour changer sa carte, et le paiement est retenté.
 - **Les messages en retard.** Stripe et Whop envoient parfois le même message deux fois, ou dans le désordre. Rien n'est compté ni ouvert en double.
 
@@ -54,7 +54,7 @@ Non, et il n'existe pas de version payante qui en prendrait une. Certaines plate
 
 ### Est-ce que je peux passer de l'un à l'autre ?
 
-Oui, dans *Offers*. Les nouvelles commandes vont au compte que vous choisissez, et une commande déjà payée reste chez celui qui l'a encaissée : les remboursements et les renouvellements continuent de marcher.
+Oui, dans *Sales*, puis *Payments*. Les nouvelles commandes vont au compte que vous choisissez, et une commande déjà payée reste chez celui qui l'a encaissée : les remboursements et les renouvellements continuent de marcher.
 
 ### Y a-t-il d'autres prestataires de paiement ?
 

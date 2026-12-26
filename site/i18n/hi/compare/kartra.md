@@ -1,5 +1,5 @@
 ---
-source: 8b351d2553
+source: 9c85bddbc7
 title: Kartra का मुफ़्त ओपन सोर्स विकल्प | OpenFunnel
 h1: OpenFunnel vs Kartra
 description: OpenFunnel और Kartra आमने-सामने: कॉन्टैक्ट की लिमिट पार होने पर क्या होता है, $229 महीने पर क्या शुरू होता है, कौन कहाँ जीतता है, और शिफ़्ट कैसे करें।
@@ -43,6 +43,7 @@ Kartra और OpenFunnel कागज़ पर एक जैसे लगते
 | PayPal और दूसरे पेमेंट गेटवे | अभी नहीं | हाँ |
 | हेल्पडेस्क, सर्वे और क्विज़ | अभी नहीं | $229 महीने वाले प्लान से |
 | सेल्स टैक्स | अभी नहीं | उस रेट से, जो आप खुद भरते हैं |
+| दूसरी भाषाओं में स्क्रीन | अभी नहीं | 24 भाषाएँ |
 
 ## Kartra का खर्च कितना है
 
@@ -72,8 +73,12 @@ OpenFunnel वाले कॉलम में उसे चलाने का 
 - **A/B टेस्ट**, एक पेज के चार वर्शन तक, और ईमेल के भी।
 - **बुकिंग कैलेंडर**, $119 महीने वाले प्लान से।
 - **PayPal, Square, Braintree और Authorize.net।**
+- **शिपिंग फ़ीस, और एक ऑर्डर में एक से ज़्यादा पीस**, अगर आप कुछ डाक से भेजते हैं।
 - **हेल्पडेस्क, सर्वे और क्विज़।**
+- **सर्टिफ़िकेट, और धीरे-धीरे खुलने वाले लेसन।**
 - **सैकड़ों टेम्पलेट**, और लोड करने के लिए तैयार कैंपेन।
+- **अपना होम पेज चुनना।** OpenFunnel में आपके डोमेन पर फ़िलहाल मेंबर्स एरिया या उसका सेल्स पेज खुलता है।
+- **दूसरी भाषाओं में स्क्रीन।** OpenFunnel में आपके लिखे टेक्स्ट को छोड़कर आपके ग्राहकों को जो कुछ दिखता है, वह फ़िलहाल अंग्रेज़ी में है: लॉग इन पेज, चेकआउट, रसीद और मेंबर्स एरिया।
 - **होस्टिंग**, वीडियो की भी।
 
 ## Kartra से कैसे शिफ़्ट करें
@@ -106,4 +111,4 @@ $59 वाले प्लान पर हर बिक्री और हर 
 
 ## स्रोत
 
-Kartra के अपने पेज, जो 19 दिसंबर 2026 को देखे गए: [प्लान और कीमतें](https://kartra.com/plans-and-pricing/), [5% फ़ीस](https://support.kartra.com/en/articles/15368884-understand-essentials-transaction-fees), [बेसिक और एडवांस ऑटोमेशन](https://support.kartra.com/en/articles/15368689-basic-vs-advanced-automation), [ऑर्डर बंप](https://support.kartra.com/en/articles/15368574-bump-offers-explained), [कॉन्टैक्ट एक्सपोर्ट करना](https://support.kartra.com/en/articles/15368627-exporting-contacts), [कैंसिल करना या पॉज़ पर रखना](https://support.kartra.com/en/articles/15368877-freeze-or-cancel-your-account) और [शर्तें](https://kartra.com/terms-conditions/)। Kartra अपने मालिक का ट्रेडमार्क है, और OpenFunnel का उससे कोई संबंध नहीं है।
+Kartra के अपने पेज, जो 19 और 24 दिसंबर 2026 को देखे गए: [प्लान और कीमतें](https://kartra.com/plans-and-pricing/), [भाषाएँ](https://support.kartra.com/en/articles/15368867-set-your-account-language), [सर्टिफ़िकेट](https://support.kartra.com/en/articles/15368808-reward-users-with-completion-certificates), [धीरे-धीरे खुलने वाले लेसन](https://support.kartra.com/en/articles/15368741-guide-progress-and-pacing-in-your-membership), [शिपिंग फ़ीस](https://support.kartra.com/en/articles/15368549-overview-product-settings), [होम पेज](https://support.kartra.com/en/articles/15368910-set-up-domain-index-and-404-error-pages), [5% फ़ीस](https://support.kartra.com/en/articles/15368884-understand-essentials-transaction-fees), [बेसिक और एडवांस ऑटोमेशन](https://support.kartra.com/en/articles/15368689-basic-vs-advanced-automation), [ऑर्डर बंप](https://support.kartra.com/en/articles/15368574-bump-offers-explained), [कॉन्टैक्ट एक्सपोर्ट करना](https://support.kartra.com/en/articles/15368627-exporting-contacts), [कैंसिल करना या पॉज़ पर रखना](https://support.kartra.com/en/articles/15368877-freeze-or-cancel-your-account) और [शर्तें](https://kartra.com/terms-conditions/)। Kartra अपने मालिक का ट्रेडमार्क है, और OpenFunnel का उससे कोई संबंध नहीं है।

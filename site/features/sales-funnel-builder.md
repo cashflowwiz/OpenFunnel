@@ -49,6 +49,7 @@ Revenue is the money you really collected on the orders of the funnel, with refu
 - **Evergreen webinars**, with sessions that replay at fixed times.
 - **A reminder to people who left the checkout** without paying.
 - **More ready-made funnels** than the three above.
+- **Choosing your home page.** For now, your domain opens the members area or its sales page.
 
 ## Questions
 

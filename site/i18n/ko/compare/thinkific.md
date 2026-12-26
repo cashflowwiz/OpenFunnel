@@ -1,5 +1,5 @@
 ---
-source: f45f5e73c5
+source: 0959cc61ec
 title: Thinkific 대안, 무료 오픈소스 | OpenFunnel
 h1: OpenFunnel vs Thinkific 비교
 description: OpenFunnel과 Thinkific을 나란히 비교합니다. 월 109달러부터 시작하는 요금제, 내 Stripe 계정에 붙는 수수료, 각각의 강점, 옮기는 방법까지.
@@ -46,6 +46,7 @@ Thinkific은 가르치는 일에 맞춘 툴입니다. 강의와 라이브 수업
 | 판매세 | 아직 없음 | 미국과 캐나다에서 대신 납부 |
 | PayPal | 아직 없음 | 지원 |
 | 영상 호스팅 | 없음, 링크를 붙여 넣음 | 한 달 트래픽 200GB~1,000GB |
+| 다른 언어로 된 화면 | 아직 없음 | 지원, [언어 목록](https://support.thinkific.com/hc/en-us/articles/360030725073-Change-Site-Language) |
 
 ## Thinkific 요금
 
@@ -72,10 +73,13 @@ Thinkific은 자체 결제 서비스로 받은 판매에서는 아무것도 떼�
 ## 바꾸면 잃는 것
 
 - **퀴즈와 인증 과정**: 수강생이 인증 과정을 구매하고, 받은 인증을 보관하고 갱신할 수 있습니다.
+- **시간차로 공개되는 수업**: 예를 들어 일주일마다 하나씩 여는 방식입니다.
 - **단체 주문**: 회사가 수강권을 사서 직접 관리합니다.
 - **라이브 수업**: Zoom으로 하고, 출석도 확인합니다.
 - **모바일 앱**
 - **판매세**: 미국과 캐나다에서 걷고 납부해 주며, 유럽의 부가세(VAT)도 계산해 줍니다.
+- **첫 화면 직접 고르기**: OpenFunnel에서는 아직 내 도메인을 열면 회원 전용 공간이나 그 판매 페이지가 나옵니다.
+- **다른 언어로 된 화면**: OpenFunnel에서 고객이 보는 화면은 내가 쓴 글을 빼면 아직 영어입니다. 로그인 페이지, 결제 페이지, 영수증, 회원 전용 공간이 그렇습니다.
 - **영상 호스팅**, 그리고 모든 것을 돌려 주는 팀
 
 ## Thinkific에서 옮기는 방법
@@ -108,4 +112,4 @@ Thinkific Payments를 쓰면 떼지 않습니다. 내 Stripe나 PayPal 계정을
 
 ## 출처
 
-2026년 12월 19일에 확인한 Thinkific의 공식 페이지입니다: 가격과 한도가 나온 [요금제 안내](https://www.thinkific.com/blog/which-thinkific-plan-for-you/), [자주 묻는 질문](https://www.thinkific.com/faq/), [Thinkific Payments](https://www.thinkific.com/features/thinkific-payments/), [내 브랜드 앱](https://www.thinkific.com/features/branded-mobile/), [유료 인증 과정](https://www.thinkific.com/updates/november-2026-product-updates/), [약관](https://www.thinkific.com/terms-of-service/). Thinkific은 해당 소유자의 상표이며, OpenFunnel과는 관련이 없습니다.
+2026년 12월 19일과 24일에 확인한 Thinkific의 공식 페이지입니다: 가격과 한도가 나온 [요금제 안내](https://www.thinkific.com/blog/which-thinkific-plan-for-you/), [자주 묻는 질문](https://www.thinkific.com/faq/), [시간차로 공개되는 수업](https://support.thinkific.com/hc/en-us/articles/360030741033-Drip-Schedule), [첫 화면](https://support.thinkific.com/hc/en-us/articles/360030361394-How-to-Redirect-Your-Home-Page), [Thinkific Payments](https://www.thinkific.com/features/thinkific-payments/), [내 브랜드 앱](https://www.thinkific.com/features/branded-mobile/), [유료 인증 과정](https://www.thinkific.com/updates/november-2026-product-updates/), [약관](https://www.thinkific.com/terms-of-service/). Thinkific은 해당 소유자의 상표이며, OpenFunnel과는 관련이 없습니다.

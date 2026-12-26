@@ -1,5 +1,5 @@
 ---
-source: 0c601cd302
+source: a541a5d413
 title: Alternativa a ClickFunnels, gratis e open source | OpenFunnel
 h1: OpenFunnel vs ClickFunnels
 description: OpenFunnel e ClickFunnels a confronto: piani e limiti, cosa parte da 197 o 297 $, cosa fa meglio ognuno dei due e come spostare i tuoi contatti.
@@ -44,6 +44,7 @@ ClickFunnels ti affitta funnel, checkout, email e corsi a partire da 97 $ al mes
 | PayPal e imposte sulle vendite | Non ancora | Sì |
 | Più siti in un solo account | Un sito per installazione | 1, 5 o 10 workspace |
 | API pubblica | Non ancora | Da 197 $ al mese |
+| Schermate in altre lingue | Non ancora | Giapponese; il checkout, se ne riscrivi i testi |
 
 ## Quanto costa ClickFunnels
 
@@ -71,10 +72,15 @@ Nessuno dei due trattiene una quota sulle tue vendite. Il servizio di pagamento 
 
 - **I test A/B** dentro i tuoi funnel.
 - **Gli appuntamenti**, collegati a Google Calendar o a Outlook.
+- **Pipeline di vendita**, con trattative che passano da una colonna all'altra.
 - **PayPal e le imposte sulle vendite** calcolate nel checkout.
 - **I promemoria per i carrelli abbandonati**, che lì si creano con un'automazione.
 - **Funnel già pronti, funnel per webinar e un blog.**
+- **I certificati e le lezioni a rilascio graduale.**
+- **Le spese di spedizione, e più pezzi per ordine**, se mandi qualcosa per posta.
 - **Più brand nello stesso posto.** OpenFunnel fa girare un sito su un dominio, quindi per un secondo brand serve una seconda installazione.
+- **Scegliere la tua home page.** In OpenFunnel, per ora il tuo dominio apre l'area membri o la sua pagina di vendita.
+- **Le schermate in altre lingue.** In OpenFunnel, quello che i tuoi clienti vedono intorno ai tuoi testi per ora è in inglese: la pagina di accesso, il checkout, le ricevute e l'area membri.
 - **Un team di assistenza** e dei server a cui non devi pensare.
 
 ## Come passare da ClickFunnels a OpenFunnel
@@ -106,4 +112,4 @@ Fa meno cose, quindi c'è meno da imparare. ClickFunnels ha più template e più
 
 ## Fonti
 
-Le pagine di ClickFunnels, lette il 19 dicembre 2026: [prezzi](https://www.clickfunnels.com/pricing), [piani e limiti](https://support.myclickfunnels.com/docs/clickfunnels-pricing), [programma di affiliazione](https://support.myclickfunnels.com/docs/affiliate-center-create-your-affiliate-program-in-clickfunnels), [pagamenti](https://support.myclickfunnels.com/docs/accepting-payments-introduction-to-payments-ai), [esportazione dei contatti](https://support.myclickfunnels.com/docs/contacts-how-to-export-contacts) e [disdetta](https://support.myclickfunnels.com/docs/billing-cancel-a-clickfunnels-account). ClickFunnels è un marchio del suo proprietario, con cui OpenFunnel non ha alcun legame.
+Le pagine di ClickFunnels, lette il 19 e il 24 dicembre 2026: [prezzi](https://www.clickfunnels.com/pricing), [checkout](https://support.myclickfunnels.com/docs/checkout-enable-users-to-complete-their-purchase/), [lingue](https://support.myclickfunnels.com/docs/navigating-the-teams-dashboard/), [home page](https://support.myclickfunnels.com/docs/setting-funnel-as-the-domain-default-page/), [pipeline di vendita](https://support.myclickfunnels.com/docs/how-to-create-and-manage-pipelines/), [certificati](https://support.myclickfunnels.com/docs/how-to-enable-and-manage-course-completion-certificates/), [lezioni a rilascio graduale](https://support.myclickfunnels.com/docs/courses-module-settings/), [più pezzi per ordine](https://support.myclickfunnels.com/docs/adding-a-checkout-order-form-page-in-a-funnel/), [spese di spedizione](https://support.myclickfunnels.com/docs/shipping-shipping-overview/), [piani e limiti](https://support.myclickfunnels.com/docs/clickfunnels-pricing), [programma di affiliazione](https://support.myclickfunnels.com/docs/affiliate-center-create-your-affiliate-program-in-clickfunnels), [pagamenti](https://support.myclickfunnels.com/docs/accepting-payments-introduction-to-payments-ai), [esportazione dei contatti](https://support.myclickfunnels.com/docs/contacts-how-to-export-contacts) e [disdetta](https://support.myclickfunnels.com/docs/billing-cancel-a-clickfunnels-account). ClickFunnels è un marchio del suo proprietario, con cui OpenFunnel non ha alcun legame.

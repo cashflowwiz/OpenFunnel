@@ -1,5 +1,5 @@
 ---
-source: 1a67f6a72a
+source: 055110a302
 slug: platforma-kursow-online
 title: Platforma do kursów online, open source i za darmo | OpenFunnel
 h1: Platforma do kursów online na twoim własnym hostingu.
@@ -48,6 +48,7 @@ Gdy publikujesz lekcję, możesz powiadomić o niej kursantów: w strefie kursan
 - **Lekcje odblokowywane stopniowo**, na przykład co tydzień jedna.
 - **Hosting filmów.** Trzymasz je na YouTube, Vimeo lub w innym serwisie i wklejasz link.
 - **Aplikacja mobilna.** Strefa kursanta działa w przeglądarce telefonu.
+- **Interfejs w innych językach.** To, co twoi klienci widzą wokół twoich własnych treści, jest na razie po angielsku.
 
 ## Pytania i odpowiedzi
 

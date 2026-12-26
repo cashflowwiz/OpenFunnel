@@ -1,5 +1,5 @@
 ---
-source: 75fd2b5e56
+source: 94cfb465e5
 title: Alternatief voor Teachable, gratis en open source | OpenFunnel
 h1: OpenFunnel vs Teachable
 description: OpenFunnel en Teachable naast elkaar: de 7,5% per verkoop, de productlimiet, wie je omzetbelasting afdraagt, wie waar beter in is en hoe je overstapt.
@@ -43,6 +43,7 @@ Teachable host je cursussen, ontvangt de betalingen en regelt de omzetbelasting.
 | Btw en andere omzetbelasting | Nog niet | Berekend, geïnd en afgedragen |
 | PayPal | Nog niet | Met je eigen Stripe-account, voor eenmalige betalingen in dollars |
 | Videohosting | Nee, je plakt een link | Tot 1 TB |
+| Schermen in andere talen | Nog niet | 11 talen, 34 in de checkout |
 
 ## Wat Teachable kost
 
@@ -70,9 +71,11 @@ Let op je gratis cursisten. Scholen die sinds 3 september 2026 zijn geopend, bet
 
 - **Het werk met de belasting.** Teachable berekent, int en betaalt de omzetbelasting in 30 Amerikaanse staten, de btw in Europa en het Verenigd Koninkrijk, en vergelijkbare belastingen in meer dan 20 andere markten. Met OpenFunnel doe jij dat, of je boekhouder.
 - **De apps** voor iPhone en Android, met lessen die ook offline werken.
-- **Quizzen en certificaten.**
+- **Quizzen, certificaten en lessen die geleidelijk vrijkomen.**
 - **Videohosting.** Je hebt een platform nodig zoals Vimeo, Bunny Stream of YouTube.
 - **Zoom en Calendly**, gekoppeld aan je lessen en je coaching.
+- **Je homepage kiezen.** In OpenFunnel opent je domein voorlopig de ledenomgeving of de salespagina daarvan.
+- **Schermen in andere talen.** In OpenFunnel is wat je klanten rond je eigen teksten zien voorlopig in het Engels: de inlogpagina, de checkout, de betaalbewijzen en de ledenomgeving.
 - **Hulp per e-mail bij elk pakket**, en iemand anders die de servers draaiend houdt.
 
 ## Zo stap je over van Teachable
@@ -105,4 +108,4 @@ Ja, een voor een, behalve die in coachingproducten.
 
 ## Bronnen
 
-De eigen pagina's van Teachable, bekeken op 19 december 2026: [prijzen](https://www.teachable.com/pricing), [kosten naar gebruik](https://www.teachable.com/legal/usage-fees), [transactiekosten](https://support.teachable.com/en/articles/15661316-understand-your-transaction-fees-and-bundles), [wat er veranderde met Teachable Payments](https://support.teachable.com/en/articles/15646505-from-teachable-pay-to-teachable-payments-what-s-changing), [belasting](https://support.teachable.com/en/articles/15663382-how-teachable-handles-tax), [je school exporteren](https://support.teachable.com/en/articles/12053250-how-to-export-school-content-and-data) en [opzeggen](https://support.teachable.com/en/articles/11682421-cancel-your-paid-school-plan). Teachable is een merk van de rechthebbende, en OpenFunnel heeft er geen banden mee.
+De eigen pagina's van Teachable, bekeken op 19 en 24 december 2026: [prijzen](https://www.teachable.com/pricing), [talen](https://support.teachable.com/en/articles/11682512-how-do-i-translate-my-school), [talen van de checkout](https://support.teachable.com/en/articles/15646496-customize-your-checkout-page), [homepage](https://support.teachable.com/en/articles/11682496-personalize-your-navigation), [lessen die geleidelijk vrijkomen](https://support.teachable.com/en/articles/11682465-drip-content), [kosten naar gebruik](https://www.teachable.com/legal/usage-fees), [transactiekosten](https://support.teachable.com/en/articles/15661316-understand-your-transaction-fees-and-bundles), [wat er veranderde met Teachable Payments](https://support.teachable.com/en/articles/15646505-from-teachable-pay-to-teachable-payments-what-s-changing), [belasting](https://support.teachable.com/en/articles/15663382-how-teachable-handles-tax), [je school exporteren](https://support.teachable.com/en/articles/12053250-how-to-export-school-content-and-data) en [opzeggen](https://support.teachable.com/en/articles/11682421-cancel-your-paid-school-plan). Teachable is een merk van de rechthebbende, en OpenFunnel heeft er geen banden mee.

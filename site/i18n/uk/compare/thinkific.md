@@ -1,5 +1,5 @@
 ---
-source: f45f5e73c5
+source: 0959cc61ec
 title: Безкоштовна альтернатива Thinkific з відкритим кодом | OpenFunnel
 h1: OpenFunnel і Thinkific: порівняння
 description: OpenFunnel і Thinkific поруч: тарифи від 109 $ на місяць, комісія за власний акаунт Stripe, у чому сильніший кожен і як перенести курси.
@@ -46,6 +46,7 @@ Thinkific створено для навчання: курси, живі уро�
 | Податок з продажу | Поки немає | У США та Канаді сплачують за вас |
 | PayPal | Поки немає | Так |
 | Хостинг відео | Ні, ви вставляєте посилання | Від 200 ГБ до 1 000 ГБ трафіку на місяць |
+| Інтерфейс іншими мовами | Поки немає | Так, [довгий список](https://support.thinkific.com/hc/en-us/articles/360030725073-Change-Site-Language) |
 
 ## Скільки коштує Thinkific
 
@@ -72,10 +73,13 @@ Thinkific нічого не бере з продажів через власни
 ## Що ви втратите
 
 - **Тести й сертифікацію**, яку учні купують, зберігають і поновлюють.
+- **Уроки, які відкриваються поступово**, наприклад по одному на тиждень.
 - **Групові замовлення**, коли компанія купує місця й керує ними.
 - **Живі уроки** через Zoom, з обліком відвідуваності.
 - **Мобільний застосунок.**
 - **Податок з продажу**, зібраний і сплачений у США та Канаді, і ПДВ, порахований у Європі.
+- **Вибір головної сторінки.** В OpenFunnel за адресою вашого домену поки відкривається кабінет учасника або його сторінка продажу.
+- **Інтерфейс іншими мовами.** В OpenFunnel усе, що ваші клієнти бачать навколо ваших текстів, поки англійською: сторінка входу, сторінка оплати, чеки й кабінет учасника.
 - **Хостинг відео** й команду, яка все це обслуговує.
 
 ## Як перейти з Thinkific
@@ -108,4 +112,4 @@ Thinkific нічого не бере з продажів через власни
 
 ## Джерела
 
-Власні сторінки Thinkific, переглянуті 19 грудня 2026 року: [його путівник тарифами](https://www.thinkific.com/blog/which-thinkific-plan-for-you/) з цінами та обмеженнями, [його запитання та відповіді](https://www.thinkific.com/faq/), [Thinkific Payments](https://www.thinkific.com/features/thinkific-payments/), [застосунок під вашим брендом](https://www.thinkific.com/features/branded-mobile/), [платна сертифікація](https://www.thinkific.com/updates/november-2026-product-updates/) і [його умови](https://www.thinkific.com/terms-of-service/). Thinkific — торговельна марка свого власника, і OpenFunnel із нею не пов'язаний.
+Власні сторінки Thinkific, переглянуті 19 і 24 грудня 2026 року: [його путівник тарифами](https://www.thinkific.com/blog/which-thinkific-plan-for-you/) з цінами та обмеженнями, [його запитання та відповіді](https://www.thinkific.com/faq/), [поступове відкриття уроків](https://support.thinkific.com/hc/en-us/articles/360030741033-Drip-Schedule), [головна сторінка](https://support.thinkific.com/hc/en-us/articles/360030361394-How-to-Redirect-Your-Home-Page), [Thinkific Payments](https://www.thinkific.com/features/thinkific-payments/), [застосунок під вашим брендом](https://www.thinkific.com/features/branded-mobile/), [платна сертифікація](https://www.thinkific.com/updates/november-2026-product-updates/) і [його умови](https://www.thinkific.com/terms-of-service/). Thinkific — торговельна марка свого власника, і OpenFunnel із нею не пов'язаний.

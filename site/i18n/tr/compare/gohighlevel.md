@@ -1,5 +1,5 @@
 ---
-source: 13cdd65ec0
+source: ff194dfa87
 title: GoHighLevel alternatifi: ücretsiz, açık kaynak | OpenFunnel
 h1: OpenFunnel ve GoHighLevel karşılaştırması
 description: OpenFunnel ve GoHighLevel yan yana: tek işletme mi, çok sayıda müşteri mi, e-posta ve SMS ile gerçek maliyet ne, kim nerede önde, nasıl geçiş yaparsınız.
@@ -43,6 +43,7 @@ GoHighLevel, yeni adıyla HighLevel, çok sayıda müşteriyi tek yerden yönete
 | A/B testi ve webinar | Henüz yok | Var |
 | PayPal ve satış vergisi | Henüz yok | Var |
 | Mobil uygulama | Henüz yok, tarayıcıda çalışır | Var |
+| Başka dillerde arayüz | Henüz yok | 12 dil, ödeme sayfasında 11 |
 
 ## GoHighLevel fiyatları
 
@@ -73,7 +74,11 @@ OpenFunnel sütununda [ExtraOrbital](https://extraorbital.dev/pricing) hesabı i
 - **Takvimler ve satış hatları**: satış hattında fırsatlar bir aşamadan diğerine ilerliyor.
 - Sohbetlere ve aramalara yanıt veren **yapay zekâ asistanları**.
 - **Webinar ve A/B testleri.**
+- **Quizler, sertifikalar ve zamana yayılan dersler.**
 - **PayPal, diğer ödeme altyapıları ve ödeme sayfasında hesaplanan vergi.**
+- Kargoyla bir şey gönderiyorsanız **kargo ücretleri ve tek siparişte birden fazla adet**.
+- **Ana sayfanızı seçmek.** OpenFunnel'da alan adınız şimdilik üye alanını veya onun satış sayfasını açar.
+- **Başka dillerde arayüz.** OpenFunnel'da müşterilerinizin sizin metinlerinizin dışında gördükleri şimdilik İngilizce: giriş sayfası, ödeme sayfası, makbuzlar ve üye alanı.
 - İlk paketten itibaren **sohbet ve telefon desteği**.
 
 ## GoHighLevel'den nasıl geçersiniz
@@ -105,4 +110,4 @@ Evet, müşteri başına bir kurulumla. Kaç kurulum yapacağınızı ya da ne k
 
 ## Kaynaklar
 
-HighLevel'in kendi sayfaları, erişim tarihi 19 Aralık 2026: [fiyatlar](https://www.gohighlevel.com/pricing), [e-posta fiyatı](https://help.gohighlevel.com/support/solutions/articles/48001220605-what-is-lc-email-), [SMS ve arama fiyatları](https://help.gohighlevel.com/support/solutions/articles/48001223556), [kişileri dışa aktarma](https://help.gohighlevel.com/support/solutions/articles/48001238482-contacts-export-as-csv-upgrade), [web sitelerini dışa aktarma](https://help.gohighlevel.com/support/solutions/articles/155000007342-can-highlevel-websites-be-exported-) ve [iptalden sonra veriler](https://help.gohighlevel.com/support/solutions/articles/155000004281-what-happen-s-to-your-data-when-you-cancel-your-highlevel-subscription-). HighLevel ve GoHighLevel, sahibinin ticari markalarıdır; OpenFunnel'ın onunla bir bağlantısı yoktur.
+HighLevel'in kendi sayfaları, erişim tarihleri 19 ve 24 Aralık 2026: [fiyatlar](https://www.gohighlevel.com/pricing), [diller](https://help.gohighlevel.com/support/solutions/articles/155000004907-internationalization-for-client-portal-child-apps), [ödeme sayfasının dilleri](https://help.gohighlevel.com/support/solutions/articles/48000982605-business-profile-settings), [ana sayfa](https://help.gohighlevel.com/support/solutions/articles/48001153720-how-to-set-up-root-domain-subdomain-for-funnels-websites), [quizler](https://help.gohighlevel.com/support/solutions/articles/48001224429-how-to-create-assessments-quizzes-for-membership-courses), [sertifikalar](https://help.gohighlevel.com/support/solutions/articles/155000001236-issue-certificates-on-course-completion), [zamana yayılan dersler](https://help.gohighlevel.com/support/solutions/articles/155000006758-course-preview-and-drip-scheduling-improvements), [tek siparişte birden fazla adet](https://help.gohighlevel.com/support/solutions/articles/155000009109-how-to-set-up-and-customize-the-new-order-form-in-highlevel), [kargo ücretleri](https://help.gohighlevel.com/support/solutions/articles/155000002428-how-to-configure-shipping-delivery-rates-in-ecommerce-stores), [e-posta fiyatı](https://help.gohighlevel.com/support/solutions/articles/48001220605-what-is-lc-email-), [SMS ve arama fiyatları](https://help.gohighlevel.com/support/solutions/articles/48001223556), [kişileri dışa aktarma](https://help.gohighlevel.com/support/solutions/articles/48001238482-contacts-export-as-csv-upgrade), [web sitelerini dışa aktarma](https://help.gohighlevel.com/support/solutions/articles/155000007342-can-highlevel-websites-be-exported-) ve [iptalden sonra veriler](https://help.gohighlevel.com/support/solutions/articles/155000004281-what-happen-s-to-your-data-when-you-cancel-your-highlevel-subscription-). HighLevel ve GoHighLevel, sahibinin ticari markalarıdır; OpenFunnel'ın onunla bir bağlantısı yoktur.
