@@ -57,9 +57,11 @@ Requirements: Node.js 20.9 or later.
 
 ```bash
 npm install
-npm run db:seed     # optional: demo data (64 contacts, two funnels, orders, emails, courses)
+npm run db:seed
 npm run dev
 ```
+
+The second line is optional: it fills the site with demo data (64 contacts, two funnels, orders, emails, courses).
 
 Open http://localhost:3210. A built-in database (PGlite, stored in `.data/`) is created on the spot: nothing else to
 install. With the demo data, log in as `admin@example.com`. Without it, the first visit opens the setup (see 2).
@@ -100,12 +102,14 @@ members and your settings stay. The access you give lasts an hour at most, is us
 **From a terminal**, in this folder:
 
 ```bash
-npx extraorbital add neon          # a Postgres database for the project
-npx extraorbital deploy            # builds and puts the site online, prints its address
-npx extraorbital logs --prod       # the server log: the setup code is there
+npx extraorbital add neon
+npx extraorbital deploy
+npx extraorbital logs --prod
 ```
 
-`npm run deploy` does the same as the second line. Then open the printed address: it starts the first run.
+The first line adds a Postgres database to the project. The second builds the site, puts it online and prints its address;
+`npm run deploy` does the same. The third shows the server log, where the setup code is. Then open the printed address: it
+starts the first run.
 
 What ExtraOrbital fills for you, at every deploy:
 - `SITE_URL`: the site's address (your own domain once it is live);
@@ -115,13 +119,22 @@ What ExtraOrbital fills for you, at every deploy:
 
 **Your own domain and e-mails.** Login codes must be e-mailed, so the site needs a sending domain. In your browser: open
 your project on ExtraOrbital, connect or buy a domain in its *Domains* tab and make it the primary one, then choose
-*Update a site* on the launch page. From a terminal:
+*Update a site* on the launch page. From a terminal, look at the names still free and their prices:
 
 ```bash
-npx extraorbital domains check myacademy        # available names and prices
-npx extraorbital domains buy myacademy.com      # or: domains attach courses.example.com --wait
-npx extraorbital emails                         # sending status
-npx extraorbital deploy                         # once more, so the site picks up the domain
+npx extraorbital domains check myacademy
+```
+
+Buy the one you want, or connect a domain you already own with `npx extraorbital domains attach courses.example.com --wait`:
+
+```bash
+npx extraorbital domains buy myacademy.com
+```
+
+Then deploy once more, so the site picks up the domain. `npx extraorbital emails` tells you where your sending stands.
+
+```bash
+npx extraorbital deploy
 ```
 
 With a domain, `SES_API_URL`, `SES_API_KEY` and `SES_FROM_DOMAIN` are set for you: e-mails leave from
@@ -135,9 +148,20 @@ Before deploying, `npx extraorbital deploy --check` lists any variable productio
 #### Docker (your own server)
 
 ```bash
-cp .env.example .env      # fill SITE_URL, REGLAGES_CLE, MAIL_FROM and an email service
-docker compose up -d      # the site on port 3000, with its Postgres database
-docker compose logs app | grep -i installation    # the setup code
+cp .env.example .env
+```
+
+In `.env`, fill `SITE_URL`, `REGLAGES_CLE`, `MAIL_FROM` and an email service. Then start the site on port 3000, with its
+Postgres database:
+
+```bash
+docker compose up -d
+```
+
+The setup code is in its log:
+
+```bash
+docker compose logs app | grep -i installation
 ```
 
 Set `POSTGRES_PASSWORD` in your shell or in `.env`. Put a reverse proxy with HTTPS (Caddy, Nginx, Traefik) in front of
@@ -324,12 +348,14 @@ The same in plain words, with what stays up to you: [six levels of security](htt
 ### 9. Development
 
 ```bash
-npm run typecheck    # TypeScript
-npm test             # tests on an in-memory database
-npm run test:pilote  # the same tests through the real Postgres driver
-npm run db:seed      # demo data
-npm run build        # production build
+npm run typecheck
+npm test
+npm run test:pilote
+npm run build
 ```
+
+In order: TypeScript, the tests on an in-memory database, the same tests through the real Postgres driver, the production
+build. `npm run db:seed` fills your local database with demo data.
 
 | Where | What |
 | --- | --- |
@@ -496,9 +522,12 @@ Il faut Node.js 20.9 ou plus récent.
 
 ```bash
 npm install
-npm run db:seed     # facultatif : données de démonstration (64 contacts, deux tunnels, commandes, e-mails, formations)
+npm run db:seed
 npm run dev
 ```
+
+La deuxième ligne est facultative : elle remplit le site de données de démonstration (64 contacts, deux tunnels, commandes,
+e-mails, formations).
 
 Ouvrez http://localhost:3210. Une base intégrée (PGlite, rangée dans `.data/`) se crée toute seule. Avec la démonstration,
 connectez-vous avec `admin@example.com`. Sans elle, la première visite ouvre l'installation (voir 2).
@@ -540,13 +569,14 @@ n'est jamais gardé ([son code](site/launch)). Avec plusieurs équipes chez Extr
 **Depuis un terminal**, dans ce dossier :
 
 ```bash
-npx extraorbital add neon          # une base Postgres pour le projet
-npx extraorbital deploy            # construit et met en ligne, affiche l'adresse du site
-npx extraorbital logs --prod       # le journal du serveur : le code d'installation s'y trouve
+npx extraorbital add neon
+npx extraorbital deploy
+npx extraorbital logs --prod
 ```
 
-`npm run deploy` fait la même chose que la deuxième ligne. Ouvrez ensuite l'adresse affichée : le premier
-démarrage commence.
+La première ligne ajoute une base Postgres au projet. La deuxième construit le site, le met en ligne et affiche son
+adresse ; `npm run deploy` fait la même chose. La troisième montre le journal du serveur, où se trouve le code
+d'installation. Ouvrez ensuite l'adresse affichée : le premier démarrage commence.
 
 Ce qu'ExtraOrbital remplit pour vous, à chaque mise en ligne :
 - `SITE_URL` : l'adresse du site (votre domaine dès qu'il est actif) ;
@@ -556,13 +586,25 @@ Ce qu'ExtraOrbital remplit pour vous, à chaque mise en ligne :
 
 **Votre domaine et vos e-mails.** Les codes de connexion partent par e-mail : le site a besoin d'un domaine d'envoi. Dans
 votre navigateur : ouvrez votre projet chez ExtraOrbital, reliez ou achetez un domaine dans son onglet *Domains* et faites-en
-le domaine principal, puis choisissez *Update a site* sur la page de lancement. Depuis un terminal :
+le domaine principal, puis choisissez *Update a site* sur la page de lancement. Depuis un terminal, regardez les noms encore
+libres et leur prix :
 
 ```bash
-npx extraorbital domains check monecole          # noms libres et prix
-npx extraorbital domains buy monecole.fr         # ou : domains attach cours.exemple.fr --wait
-npx extraorbital emails                          # état de l'envoi
-npx extraorbital deploy                          # une fois de plus, pour que le site prenne le domaine
+npx extraorbital domains check monecole
+```
+
+Achetez celui que vous voulez, ou reliez un domaine que vous avez déjà avec
+`npx extraorbital domains attach cours.exemple.fr --wait` :
+
+```bash
+npx extraorbital domains buy monecole.fr
+```
+
+Mettez ensuite en ligne une fois de plus, pour que le site prenne le domaine. `npx extraorbital emails` dit où en est votre
+envoi.
+
+```bash
+npx extraorbital deploy
 ```
 
 Avec un domaine, `SES_API_URL`, `SES_API_KEY` et `SES_FROM_DOMAIN` sont posées pour vous : les e-mails
@@ -577,9 +619,20 @@ Avant de mettre en ligne, `npx extraorbital deploy --check` liste les variables 
 #### Docker (votre serveur)
 
 ```bash
-cp .env.example .env      # remplir SITE_URL, REGLAGES_CLE, MAIL_FROM et un service d'e-mail
-docker compose up -d      # le site sur le port 3000, avec sa base Postgres
-docker compose logs app | grep -i installation    # le code d'installation
+cp .env.example .env
+```
+
+Dans `.env`, remplissez `SITE_URL`, `REGLAGES_CLE`, `MAIL_FROM` et un service d'e-mail. Démarrez ensuite le site sur le port
+3000, avec sa base Postgres :
+
+```bash
+docker compose up -d
+```
+
+Le code d'installation est dans son journal :
+
+```bash
+docker compose logs app | grep -i installation
 ```
 
 Posez `POSTGRES_PASSWORD` dans votre terminal ou dans `.env`. Placez devant le port 3000 un proxy en HTTPS (Caddy, Nginx,
@@ -776,12 +829,14 @@ La même chose en mots simples, avec ce qui reste entre vos mains : [six niveaux
 ### 9. Développement
 
 ```bash
-npm run typecheck    # TypeScript
-npm test             # les tests, sur une base en mémoire
-npm run test:pilote  # les mêmes tests, par le vrai pilote Postgres
-npm run db:seed      # données de démonstration
-npm run build        # construction de production
+npm run typecheck
+npm test
+npm run test:pilote
+npm run build
 ```
+
+Dans l'ordre : TypeScript, les tests sur une base en mémoire, les mêmes tests par le vrai pilote Postgres, la construction de
+production. `npm run db:seed` remplit votre base locale de données de démonstration.
 
 | Où | Quoi |
 | --- | --- |
