@@ -11,17 +11,17 @@ alt: The login page of an OpenFunnel site, asking for the six-digit code sent by
 
 Your site holds your customers' details, your courses and the keys to your payment account. Here is what protects them, level by level, and what stays up to you.
 
-> - **Card numbers never reach your site.** Stripe or Whop takes them.
+> - **Card numbers never reach your site.** Stripe, Whop or SquidLane takes them.
 > - **There's no password to steal.** People log in with a code sent by email.
 > - **Each person sees only what's theirs**, and your server checks it every time.
 > - **Your keys are encrypted**, and your database belongs to you alone.
 
 ## Level 1: payments
 
-Buyers type their card on Stripe's page or in Whop's form. Your site never sees the number. For renewals and one-click offers, it keeps a reference that only works with your own account.
+Buyers type their card on the page of Stripe or SquidLane, or in Whop's form. Your site never sees the number. For renewals and one-click offers, it keeps a reference that only works with your own account.
 
 - **Nobody can change a price.** For every order, your server works out the offer, the discount and the total again.
-- **Nobody can fake a payment.** Messages from Stripe and Whop are signed, and your site asks them directly before it opens a course.
+- **Nobody can fake a payment.** Messages from Stripe, Whop and SquidLane are signed, and your site asks them directly before it opens a course.
 - **Nobody pays twice by mistake.** A double click, or the same message sent twice, counts once.
 
 ## Level 2: logging in
@@ -44,7 +44,7 @@ On every page and for every action, your server checks who is asking.
 
 ## Level 4: your keys
 
-The keys you paste, from Stripe, Whop, Twilio or systeme.io, are encrypted before they're saved.
+The keys you paste, from Stripe, Whop, SquidLane, Twilio or systeme.io, are encrypted before they're saved.
 
 - **What opens them isn't in the database.** It stays in your server's settings, so a stolen copy of the database can't read your keys.
 - **They're never shown again**, not even to you. The screen only says that a key is in place.

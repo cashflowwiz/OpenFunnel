@@ -1,5 +1,5 @@
 ---
-source: 6b6ae720a4
+source: 7c0d0f5ae1
 title: 내 Stripe·Whop 계정으로 판매하기 | OpenFunnel
 h1: 내 Stripe나 Whop 계정으로, 추가 수수료 없이
 description: 내 Stripe나 Whop 계정을 연결하면 돈이 바로 나에게 들어옵니다. 환불, 결제 분쟁, 결제 실패를 처리하고 이용 권한도 자동으로 맞춥니다.
@@ -24,6 +24,12 @@ OpenFunnel은 내 돈을 맡아 두지 않습니다. 내 Stripe나 Whop 계정�
 | 거절된 카드 재시도 | Stripe에서 설정한 일정대로 | 1일, 3일, 5일, 7일 뒤 |
 
 수수료는 2026년 12월 19일에 [Stripe](https://stripe.com/pricing)와 [Whop](https://docs.whop.com/fees)의 요금 페이지에서 확인했습니다.
+
+## 일회성 결제를 위한 SquidLane
+
+SquidLane도 연결할 수 있습니다. 구매자는 SquidLane 페이지에서 유로, 달러, 파운드로 결제하며, 금액은 3 이상이어야 하고 오더 범프도 포함됩니다. 원클릭 업셀은 방금 쓴 카드로 그 페이지를 다시 열고, 은행이 확인을 요청할 수 있습니다.
+
+퍼널의 구독, 무료 체험, 할부 결제에는 Stripe나 Whop이 필요합니다. SquidLane에서 직접 판매한 구독으로도 [강의](/features/online-courses)를 열 수 있습니다.
 
 ## 대신 처리해 주는 일
 
@@ -57,7 +63,7 @@ OpenFunnel은 내 돈을 맡아 두지 않습니다. 내 Stripe나 Whop 계정�
 
 ### 다른 결제 서비스도 지원하나요?
 
-아직 지원하지 않습니다. 결제 서비스가 해야 할 일은 코드의 파일 하나에 정리되어 있고, Stripe와 Whop이 예시로 들어 있습니다. 개발자라면 다른 서비스를 추가할 수 있습니다.
+SquidLane을 일회성 결제용으로 지원합니다. 결제 서비스가 해야 할 일은 코드의 파일 하나에 정리되어 있어서, 개발자라면 다른 서비스를 추가할 수 있습니다.
 
 ### 내 돈이 OpenFunnel을 거쳐 가기도 하나요?
 

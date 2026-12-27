@@ -20,7 +20,8 @@ import { carteChangee } from './abonnements';
 import { confirmerLigne, confirmerVente, noterRefus, planifierDans } from './confirmation';
 import { fournisseurActif, fournisseurVentes } from './fournisseurs';
 import { FERME } from './fournisseurs/essai';
-import { ErreurVente, type CarteEssai, type IdFournisseur } from './fournisseurs/types';
+import { contenuDe, estPageSquidlane, lirePage, lirePageSquidlane, rendreDouble } from './fournisseurs/squidlane';
+import { ErreurVente, PAS_D_ABONNEMENT, type CarteEssai, type IdFournisseur } from './fournisseurs/types';
 import type { Caisse } from './jeton';
 import { estUuid, lireCoupon, lireEtapeVente, normaliserCode, offresApres, placesPrises, type PrixEtape, type Requete } from './lecture';
 import { allerApres } from './parcours';
@@ -95,6 +96,7 @@ export async function passerCommande(d: Commande, v: Visiteur): Promise<Issue> {
   if (!prenom) return refus('Enter your first name.', 'prenom');
   const choix = await calculerChoix(etape.prix, d.prixId, d.bumps, null);
   if (!choix) return { ok: false, erreur: 'This offer has changed. Check it and try again.', recharger: true };
+  if (fournisseurVentes(actif.id).uneFois && choix.choisis.some((p) => p.type !== 'one_time')) return refus(PAS_D_ABONNEMENT);
   const suites = await offresApres(etape.id);
   let adresse: Adresse | null = null;
   if (choix.choisis.some((p) => p.physique) || suites.physique) {
@@ -280,7 +282,7 @@ async function ouvrir(o: Ouverture): Promise<{ caisseId: string; saleId: string;
   });
 }
 
-export interface Finalisation { etat: 'payee' | 'ouverte' | 'expiree' | 'en_cours' | 'inconnue'; caisseId?: string; saleId?: string; ligneId?: string; /** La page changeait la carte de cet abonnement. */ abonnementId?: string; etapeId?: string | null; url?: string | null }
+export interface Finalisation { etat: 'payee' | 'ouverte' | 'expiree' | 'en_cours' | 'inconnue' | 'remboursee'; caisseId?: string; saleId?: string; ligneId?: string; /** La page changeait la carte de cet abonnement. */ abonnementId?: string; etapeId?: string | null; url?: string | null }
 
 /**
  * Relit une page de paiement chez son prestataire et applique son état : paiement du bon de commande, d'une offre
@@ -288,11 +290,11 @@ export interface Finalisation { etat: 'payee' | 'ouverte' | 'expiree' | 'en_cour
  * Appelé par le retour du navigateur, le webhook et la tâche de reprise, dans n'importe quel ordre.
  */
 export async function finaliserSession(session: string): Promise<Finalisation> {
-  if (!/^(cs_[A-Za-z0-9_]{10,200}|wp_[A-Za-z0-9_-]{32})$/.test(session)) return { etat: 'inconnue' };
+  if (!/^(cs_[A-Za-z0-9_]{10,200}|(wp|sq)_[A-Za-z0-9_-]{32})$/.test(session)) return { etat: 'inconnue' };
   const caisse = await one<{ id: string; sale_id: string; step_id: string | null; session_url: string | null }>(`select id, sale_id, step_id, session_url from checkouts where session_ref = $1`, [session]);
   const ligne = caisse ? null : await one<{ id: string; sale_id: string; step_id: string | null; session_url: string | null }>(`select id, sale_id, step_id, session_url from sale_items where session_ref = $1`, [session]);
   const cible = caisse ?? ligne;
-  if (!cible) return carteChangee(session);
+  if (!cible) return estPageSquidlane(session) ? paiementTardif(session) : carteChangee(session);
   const base = { caisseId: caisse?.id, saleId: cible.sale_id, ligneId: ligne?.id, etapeId: cible.step_id, url: cible.session_url };
   const v = (await one<{ currency: string; provider: string }>(`select currency, provider from sales where id = $1`, [cible.sale_id]))!;
   const pages = fournisseurVentes(v.provider).pages;
@@ -307,7 +309,31 @@ export async function finaliserSession(session: string): Promise<Finalisation> {
   const p = { reference: s.etat === 'payee' ? s.reference : null, montant_cents: s.etat === 'payee' ? s.montant_cents : 0, client: s.client, moyen: s.moyen };
   if (s.etat === 'payee' && v.currency !== s.devise) throw new Error(`Session ${session}: paid in ${s.devise}, expected ${v.currency}.`);
   if (caisse) await confirmerVente(cible.sale_id, p); else await confirmerLigne(ligne!.id, p);
+  // SquidLane : une page d'avant a pu être payée aussi. Le second paiement n'est écrit nulle part, et se rend.
+  if (estPageSquidlane(session) && !(await one(`select 1 from charges where provider_ref = $1`, [s.reference]))) return paiementTardif(session);
   return { etat: 'payee', ...base };
+}
+
+// Une page de SquidLane remplacée ou expirée ici reste payable chez lui. Payée quand même : la vente l'attend toujours, et
+// elle est livrée ; ou elle a changé ou été payée autrement, et l'argent est rendu.
+async function paiementTardif(session: string): Promise<Finalisation> {
+  const p = await lirePageSquidlane(session);
+  if (!p) return { etat: 'inconnue' };
+  const s = await lirePage(session);
+  if (s.etat !== 'payee') return { etat: s.etat === 'enregistree' ? 'inconnue' : s.etat };
+  const v = (await one<{ status: string; step_id: string | null; currency: string }>(
+    `select coalesce(i.status, s.status) as status, coalesce(i.step_id, c.step_id) as step_id, s.currency from sales s left join checkouts c on c.sale_id = s.id left join sale_items i on i.id = $2 where s.id = $1`, [p.sale_id, p.sale_item_id]))!;
+  const base = { saleId: p.sale_id, ligneId: p.sale_item_id ?? undefined, etapeId: v.step_id };
+  const fait = () => one(`select 1 from charges where provider_ref = $1`, [s.reference]);
+  if (await fait()) return { etat: 'payee', ...base };
+  if ((v.status === 'pending' || v.status === 'failed') && v.currency === s.devise && (await contenuDe(p.sale_id, p.sale_item_id)) === p.contenu) {
+    const paiement = { reference: s.reference, montant_cents: s.montant_cents };
+    if (p.sale_item_id) await confirmerLigne(p.sale_item_id, paiement); else await confirmerVente(p.sale_id, paiement);
+    // Un autre paiement a pu passer juste avant : celui-ci n'est alors écrit nulle part.
+    if (await fait()) return { etat: 'payee', ...base };
+  }
+  await rendreDouble(p, s.reference!);
+  return { etat: 'remboursee', ...base };
 }
 
 /** La tâche de fin de réservation : applique un paiement que personne n'a ramené, ou rend la place. Rejouable. */
@@ -318,7 +344,7 @@ export async function verifierCaisse(caisseId: string, tentative: number): Promi
   if (c.session_ref) {
     let r = await finaliserSession(c.session_ref);
     if (r.etat === 'ouverte') { await fournisseurVentes(c.provider).pages?.fermer(c.session_ref); r = await finaliserSession(c.session_ref); }
-    if (r.etat === 'payee' || r.etat === 'expiree') return;
+    if (r.etat === 'payee' || r.etat === 'expiree' || r.etat === 'remboursee') return;
     throw new Error(`Checkout session still ${r.etat}.`);
   }
   await liberer(caisseId);

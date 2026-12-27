@@ -6,7 +6,8 @@ import { dateCourte } from '@/lib/format';
 import { montant } from '@/lib/studio/argent';
 import { chaque } from '@/lib/studio/ventes/calcul';
 import { chercherAbonnements, chercherVentes, ETATS, ETATS_ABO, PAR_PAGE, resumeVentes } from '@/lib/studio/ventes/liste';
-import { cleStripe, cleWhop, DEVISES, enProduction, lireReglagesVentes, UN_CLIC } from '@/lib/studio/ventes/reglages';
+import { cleSquidlane, cleStripe, cleWhop, DEVISES, enProduction, lireReglagesVentes, UN_CLIC } from '@/lib/studio/ventes/reglages';
+import { offresHorsSquidlane } from '@/lib/studio/ventes/catalogue';
 import FormAdmin from '@/components/FormAdmin';
 import Onglets from '@/components/Onglets';
 import ReglagesPaiements from '@/components/ReglagesPaiements';
@@ -106,11 +107,11 @@ async function Abonnements({ sp }: { sp: Recherche }) {
   );
 }
 
-const PARTIES = [['settings', 'Settings'], ['stripe', 'Stripe'], ['whop', 'Whop']] as const;
+const PARTIES = [['settings', 'Settings'], ['stripe', 'Stripe'], ['whop', 'Whop'], ['squidlane', 'SquidLane']] as const;
 type Partie = (typeof PARTIES)[number][0];
 
 async function Paiements({ partie }: { partie: Partie }) {
-  const [r, stripe, whop] = await Promise.all([lireReglagesVentes(), cleStripe(), cleWhop()]);
+  const [r, stripe, whop, squidlane, bloquees] = await Promise.all([lireReglagesVentes(), cleStripe(), cleWhop(), cleSquidlane(), offresHorsSquidlane()]);
   const adresse = (p: Partie) => `/studio/ventes?onglet=payments${p === 'settings' ? '' : `&partie=${p}`}`;
   const ajouter = (p: Partie) => <>. <Link className="lien" href={adresse(p)}>Add your keys</Link></>;
   return (
@@ -124,6 +125,8 @@ async function Paiements({ partie }: { partie: Partie }) {
             <fieldset className="va-bloc"><legend>Take payments with</legend>
               <label className="case"><input type="radio" name="fournisseur" value="stripe" defaultChecked={r.fournisseur === 'stripe'} /><span>Stripe{stripe === 'test' ? ', with your test key. Only you can place an order.' : stripe ? '' : ajouter('stripe')}</span></label>
               <label className="case"><input type="radio" name="fournisseur" value="whop" defaultChecked={r.fournisseur === 'whop'} /><span>Whop{whop === 'test' ? ', with your sandbox key. Only you can place an order.' : whop ? '' : ajouter('whop')}</span></label>
+              <label className="case"><input type="radio" name="fournisseur" value="squidlane" defaultChecked={r.fournisseur === 'squidlane'} /><span>SquidLane, for one-time payments only{squidlane ? '' : ajouter('squidlane')}
+                {squidlane && bloquees.length ? <small className="muted" style={{ display: 'block' }}>On your pages, with a price SquidLane can’t take: {bloquees.join(', ')}.</small> : null}</span></label>
               <label className="case"><input type="radio" name="fournisseur" value="test" defaultChecked={r.fournisseur === 'test'} /><span>Test cards. Nothing is charged, and only you can place an order.</span></label>
             </fieldset>
             <div className="grille-2">

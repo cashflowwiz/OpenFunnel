@@ -1,5 +1,5 @@
 ---
-source: 7c152a7451
+source: d8f144809e
 slug: assinaturas-e-parcelamento
 title: Assinaturas e parcelamento, grátis e open source | OpenFunnel
 h1: Assinaturas, parcelamento e teste grátis.
@@ -46,6 +46,7 @@ Você define o número de parcelas. Quando a última é paga, a cobrança termin
 
 - **Deixar o cliente trocar de plano** sozinho. Você encerra um, e ele compra o outro.
 - **Calcular imposto sobre vendas e IVA**, nem emitir nota fiscal em nome da sua empresa.
+- **Cobrar assinaturas pela SquidLane.** Elas precisam da Stripe ou da Whop.
 - **PayPal.**
 
 ## Perguntas frequentes

@@ -1,5 +1,5 @@
 ---
-source: 6b6ae720a4
+source: 7c0d0f5ae1
 title: 用自己的 Stripe 或 Whop 账户收款 | OpenFunnel
 h1: 用你自己的 Stripe 或 Whop 账户收款，不另外抽成。
 description: 接入你自己的 Stripe 或 Whop 账户，钱直接到你手里。退款、拒付争议和扣款失败都有处理，权限自动跟着变。
@@ -24,6 +24,12 @@ OpenFunnel 从不经手你的钱。你接入自己的 Stripe 或 Whop 账户，�
 | 扣款失败后重试 | 按你在 Stripe 里设的日程 | 1、3、5、7 天后 |
 
 手续费数据来自 [Stripe](https://stripe.com/pricing) 和 [Whop](https://docs.whop.com/fees) 的价格页，截至 2026 年 12 月 19 日。
+
+## SquidLane：用于一次性付款
+
+你也可以接入 SquidLane。买家在它的页面上付款，支持欧元、美元或英镑，金额 3 起，加价购也包括在内。一键追加销售会用刚刚用过的卡再次打开这个页面，银行可能会要求确认。
+
+漏斗里的订阅、免费试用和分期付款需要 Stripe 或 Whop。直接在 SquidLane 上卖出的订阅，仍然可以开通[课程](/features/online-courses)。
 
 ## 这些都替你处理好
 
@@ -57,7 +63,7 @@ OpenFunnel 从不经手你的钱。你接入自己的 Stripe 或 Whop 账户，�
 
 ### 支持其他支付服务商吗？
 
-暂时不支持。代码里有一个文件，写明了接入一家支付服务商要做到哪些事，还附上了 Stripe 和 Whop 两个例子，开发者可以照着再加一家。
+支持 SquidLane，用于一次性付款。代码里有一个文件，写明了接入一家支付服务商要做到哪些事，开发者可以照着再加一家。
 
 ### 我的钱会经过你们那里吗？
 

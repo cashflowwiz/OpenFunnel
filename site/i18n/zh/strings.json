@@ -393,5 +393,9 @@
   "OpenSkool is now OpenFunnel": "OpenSkool 更名为 OpenFunnel",
   "OpenSkool was this same software, starting with courses and community alone. You now choose that start when you set up OpenFunnel.": "OpenSkool 就是这套软件，只是一开始只打开课程和社群。现在，设置 OpenFunnel 时就可以选择这种起步方式。",
   "A site launched as OpenSkool updates from [the launch page](https://openfunnel.org/launch) like any other, and keeps its content, its members and its settings.": "以 OpenSkool 名义上线的网站，和其他网站一样，在[上线页面](https://openfunnel.org/launch)更新。内容、会员和设置都会保留。",
-  "The members area becomes open source": "会员区正式开源"
+  "The members area becomes open source": "会员区正式开源",
+  "One-time payments with SquidLane": "用 SquidLane 收一次性付款",
+  "Your funnels can now take one-time payments through SquidLane, order bumps and one-click offers included. Set it up in *Sales*, then *Payments*.": "你的漏斗现在可以通过 SquidLane 收一次性付款，加价购和一键追加销售也包括在内。在 *Sales* 里的 *Payments* 设置。",
+  "A purchase made on SquidLane, subscriptions included, can open a course.": "在 SquidLane 上的购买，包括订阅，都可以开通课程。",
+  "Subscriptions, free trials and payment plans in a funnel still need Stripe or Whop.": "漏斗里的订阅、免费试用和分期付款仍然需要 Stripe 或 Whop。"
 }

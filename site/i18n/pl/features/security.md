@@ -1,5 +1,5 @@
 ---
-source: 165049c2ca
+source: 514c49fc1e
 slug: bezpieczenstwo-strony
 title: Bezpieczeństwo strony i danych klientów | OpenFunnel
 h1: Sześć poziomów zabezpieczeń, od karty po serwer.
@@ -9,17 +9,17 @@ alt: Strona logowania w OpenFunnelu z polem na sześciocyfrowy kod wysłany e-ma
 
 Na twojej stronie są dane klientów, kursy i klucze do twojego konta płatniczego. Zobacz, co je chroni, poziom po poziomie, i co zależy już od ciebie.
 
-> - **Numery kart nigdy nie trafiają na twoją stronę.** Przyjmuje je Stripe lub Whop.
+> - **Numery kart nigdy nie trafiają na twoją stronę.** Przyjmuje je Stripe, Whop lub SquidLane.
 > - **Nie ma haseł do wykradzenia.** Do logowania służy kod wysłany e-mailem.
 > - **Każdy widzi tylko to, co do niego należy**, a twój serwer sprawdza to za każdym razem.
 > - **Twoje klucze są zaszyfrowane**, a baza danych należy tylko do ciebie.
 
 ## Poziom 1: płatności
 
-Klient wpisuje dane karty na stronie Stripe albo w formularzu Whop. Twoja strona nigdy nie widzi numeru karty. Na potrzeby odnowień i ofert przyjmowanych jednym kliknięciem zachowuje identyfikator, który działa tylko z twoim własnym kontem.
+Klient wpisuje dane karty na stronie Stripe lub SquidLane albo w formularzu Whop. Twoja strona nigdy nie widzi numeru karty. Na potrzeby odnowień i ofert przyjmowanych jednym kliknięciem zachowuje identyfikator, który działa tylko z twoim własnym kontem.
 
 - **Nikt nie podmieni ceny.** Przy każdym zamówieniu twój serwer od nowa ustala ofertę, rabat i kwotę do zapłaty.
-- **Nikt nie podrobi płatności.** Powiadomienia ze Stripe i Whop są podpisane, a twoja strona, zanim otworzy kurs, sprawdza płatność bezpośrednio u nich.
+- **Nikt nie podrobi płatności.** Powiadomienia ze Stripe, Whop i SquidLane są podpisane, a twoja strona, zanim otworzy kurs, sprawdza płatność bezpośrednio u nich.
 - **Nikt nie zapłaci dwa razy przez pomyłkę.** Podwójne kliknięcie albo to samo powiadomienie wysłane dwa razy liczy się tylko raz.
 
 ## Poziom 2: logowanie
@@ -42,7 +42,7 @@ Na każdej podstronie i przy każdej czynności twój serwer sprawdza, z kim ma 
 
 ## Poziom 4: twoje klucze
 
-Klucze ze Stripe, Whop, Twilio lub systeme.io, które wklejasz, są szyfrowane, zanim zostaną zapisane.
+Klucze ze Stripe, Whop, SquidLane, Twilio lub systeme.io, które wklejasz, są szyfrowane, zanim zostaną zapisane.
 
 - **Tego, co je otwiera, nie ma w bazie danych.** Zostaje w ustawieniach twojego serwera, więc ze skradzionej kopii bazy nie da się odczytać twoich kluczy.
 - **Już nigdy się nie wyświetlają**, nawet tobie. Na ekranie widać tylko, że klucz jest zapisany.

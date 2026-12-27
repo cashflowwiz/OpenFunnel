@@ -14,7 +14,7 @@ import '../contacts/contacts.css';
 export const metadata = { title: 'Settings' };
 const TYPES: Record<string, string> = { text: 'Text', number: 'Number', date: 'Date', select: 'List of choices', checkbox: 'Checkbox' };
 const BRANCHEMENTS: [string, string, string][] = [
-  ['Payments', 'Connect Stripe or Whop, or try orders with test cards.', '/studio/ventes?onglet=payments'],
+  ['Payments', 'Connect Stripe, Whop or SquidLane, or try orders with test cards.', '/studio/ventes?onglet=payments'],
   ['SMS', 'Connect Twilio and set the sending hours.', '/studio/sms?onglet=settings'],
   ['Webhooks', 'Tell your other tools when something happens.', '/studio/automatisations?onglet=webhooks'],
   ['systeme.io', 'Bring over your contacts, courses, products and funnels.', '/studio/reprise'],

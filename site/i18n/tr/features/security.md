@@ -1,5 +1,5 @@
 ---
-source: 165049c2ca
+source: 514c49fc1e
 slug: site-guvenligi
 title: Güvenlik: sitenizi ve müşterilerinizi neler koruyor | OpenFunnel
 h1: Karttan sunucuya altı katmanlı güvenlik.
@@ -9,17 +9,17 @@ alt: Bir OpenFunnel sitesinin giriş sayfası, e-postayla gönderilen altı hane
 
 Sitenizde müşterilerinizin bilgileri, kurslarınız ve ödeme hesabınızın anahtarları duruyor. Bu sayfa bunları neyin koruduğunu katman katman anlatıyor, size neyin düştüğünü de söylüyor.
 
-> - **Kart numaraları sitenize hiç ulaşmaz.** Onları Stripe ya da Whop alır.
+> - **Kart numaraları sitenize hiç ulaşmaz.** Onları Stripe, Whop ya da SquidLane alır.
 > - **Çalınacak bir şifre yok.** Herkes e-postayla gelen bir kodla giriş yapar.
 > - **Herkes yalnızca kendine ait olanı görür**, sunucunuz da bunu her seferinde kontrol eder.
 > - **Anahtarlarınız şifrelenir**, veritabanınız da yalnızca size aittir.
 
 ## 1. katman: ödemeler
 
-Alıcılar kart bilgilerini Stripe'ın sayfasına ya da Whop'un formuna yazar. Siteniz kart numarasını hiç görmez. Abonelik yenilemeleri ve tek tıkla kabul edilen teklifler için, yalnızca kendi hesabınızda işe yarayan bir referans kodu saklar.
+Alıcılar kart bilgilerini Stripe'ın veya SquidLane'in sayfasına ya da Whop'un formuna yazar. Siteniz kart numarasını hiç görmez. Abonelik yenilemeleri ve tek tıkla kabul edilen teklifler için, yalnızca kendi hesabınızda işe yarayan bir referans kodu saklar.
 
 - **Fiyatla kimse oynayamaz.** Sunucunuz her siparişte teklifi, indirimi ve toplamı yeniden hesaplar.
-- **Kimse ödemiş gibi yapamaz.** Stripe ve Whop'tan gelen bildirimler imzalıdır, siteniz de bir kursu açmadan önce doğrudan onlara sorar.
+- **Kimse ödemiş gibi yapamaz.** Stripe, Whop ve SquidLane'den gelen bildirimler imzalıdır, siteniz de bir kursu açmadan önce doğrudan onlara sorar.
 - **Kimse yanlışlıkla iki kez ödemez.** Çift tıklama ya da iki kez gönderilen aynı bildirim bir kez sayılır.
 
 ## 2. katman: giriş
@@ -42,7 +42,7 @@ Sunucunuz her sayfada ve her işlemde isteğin kimden geldiğini kontrol eder.
 
 ## 4. katman: anahtarlarınız
 
-Stripe, Whop, Twilio ya da systeme.io'dan alıp yapıştırdığınız anahtarlar kaydedilmeden önce şifrelenir.
+Stripe, Whop, SquidLane, Twilio ya da systeme.io'dan alıp yapıştırdığınız anahtarlar kaydedilmeden önce şifrelenir.
 
 - **Onları açan bilgi veritabanında değil.** Sunucunuzun ayarlarında durur, bu yüzden veritabanınızın çalınan bir kopyasıyla anahtarlarınız okunamaz.
 - **Bir daha hiç gösterilmez**, size bile. Ekranda yalnızca bir anahtarın kayıtlı olduğu yazar.

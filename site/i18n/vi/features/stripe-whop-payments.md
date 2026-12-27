@@ -1,5 +1,5 @@
 ---
-source: 6b6ae720a4
+source: 7c0d0f5ae1
 slug: thanh-toan-stripe-whop
 title: Bán hàng qua tài khoản Stripe hoặc Whop của bạn | OpenFunnel
 h1: Tài khoản Stripe hoặc Whop của chính bạn, không thu thêm phí.
@@ -25,6 +25,12 @@ OpenFunnel không bao giờ giữ tiền của bạn. Bạn kết nối tài kho
 | Thử lại thẻ bị từ chối | Theo lịch đặt trong Stripe | Sau 1, 3, 5 và 7 ngày |
 
 Mức phí theo trang giá của [Stripe](https://stripe.com/pricing) và [Whop](https://docs.whop.com/fees), truy cập ngày 19/12/2026.
+
+## SquidLane, cho thanh toán một lần
+
+Bạn cũng có thể kết nối SquidLane. Người mua trả tiền trên trang của SquidLane, bằng euro, đô la hoặc bảng Anh, từ 3 trở lên, gồm cả order bump. Upsell 1 click mở lại trang đó với chiếc thẻ vừa dùng, và ngân hàng có thể yêu cầu xác nhận.
+
+Gói đăng ký, dùng thử miễn phí và trả góp trong phễu của bạn cần Stripe hoặc Whop. Gói đăng ký bán thẳng trên SquidLane vẫn có thể mở [khóa học](/features/online-courses).
 
 ## Những việc OpenFunnel lo giúp bạn
 
@@ -58,7 +64,7 @@ Không, và cũng không có bản trả phí nào làm vậy. Một số nền 
 
 ### Có hỗ trợ cổng thanh toán khác không?
 
-Chưa. Mã nguồn mô tả những gì một cổng thanh toán phải làm trong một file, lấy Stripe và Whop làm ví dụ, nên lập trình viên có thể thêm cổng khác.
+SquidLane, cho thanh toán một lần. Mã nguồn mô tả những gì một cổng thanh toán phải làm trong một file, nên lập trình viên có thể thêm cổng khác.
 
 ### Có lúc nào các bạn giữ tiền của tôi không?
 

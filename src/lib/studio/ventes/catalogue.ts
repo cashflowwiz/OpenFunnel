@@ -7,6 +7,7 @@ import { enCentimes } from '../argent';
 import type { Commission } from '../affiliation/programme';
 import type { Dons } from './acces';
 import type { Intervalle } from './calcul';
+import { DEVISES_SQUIDLANE, MIN_SQUIDLANE } from './fournisseurs/squidlane';
 import { ErreurVente } from './fournisseurs/types';
 import { estUuid, normaliserCode, type Requete } from './lecture';
 import { DEVISES, ventesComptees } from './reglages';
@@ -21,6 +22,14 @@ export interface PrixOffre {
 }
 
 export const lireOffre = async (id: string): Promise<Offre | null> => (estUuid(id) ? one<Offre>(`select * from offers where id = $1`, [id]) : null);
+
+/** Les offres en ligne que SquidLane ne peut pas encaisser : payées en plusieurs fois, dans une autre devise, ou trop petites pour lui. */
+export async function offresHorsSquidlane(): Promise<string[]> {
+  const l = await q<{ name: string }>(
+    `select distinct o.name from step_prices sp join prices p on p.id = sp.price_id join offers o on o.id = p.offer_id join funnel_steps s on s.id = sp.step_id join funnels f on f.id = s.funnel_id
+     where s.published and f.archived_at is null and (p.type <> 'one_time' or (p.amount_cents > 0 and (not p.currency = any($1::text[]) or (sp.role = 'main' and p.amount_cents < $2)))) order by o.name`, [DEVISES_SQUIDLANE, MIN_SQUIDLANE]);
+  return l.map((x) => x.name);
+}
 
 export async function prixDeLOffre(offerId: string): Promise<PrixOffre[]> {
   return q<PrixOffre>(

@@ -41,9 +41,9 @@ export interface LigneNormalisee {
 }
 
 export interface CommandeNormalisee {
-  /** Identifiant stable de la commande dans l'espace, préfixé par le fournisseur (wh_…, st_…, of_…). */
+  /** Identifiant stable de la commande dans l'espace, préfixé par le fournisseur (wh_…, st_…, sl_…, of_…). */
   uuid: string;
-  provider: 'whop' | 'stripe' | 'manuel' | string;
+  provider: 'whop' | 'stripe' | 'squidlane' | 'manuel' | string;
   email: string | null;
   prenom?: string | null;
   nom?: string | null;
@@ -80,7 +80,7 @@ export interface Application {
   nouveauxProduits: { id: string; title: string; slug: string }[];
 }
 
-const DOMAINES_CLIENT = /(^|\.)(whop\.com|stripe\.com)$/;
+const DOMAINES_CLIENT = /(^|\.)(whop\.com|stripe\.com|squidlane\.com)$/;
 
 // Une page client chez le fournisseur (reçu, facture, gestion) : seulement en https, et sur un domaine connu.
 export function urlClient(v: unknown): string | null {

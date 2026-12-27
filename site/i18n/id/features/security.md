@@ -1,5 +1,5 @@
 ---
-source: 165049c2ca
+source: 514c49fc1e
 slug: keamanan-website
 title: Keamanan website dan data pembeli Anda | OpenFunnel
 h1: Enam lapis keamanan, dari kartu pembeli sampai server Anda.
@@ -9,17 +9,17 @@ alt: Halaman login sebuah website OpenFunnel, yang meminta kode enam digit dari 
 
 Website Anda menyimpan data pelanggan, kursus, dan kunci API akun pembayaran Anda. Berikut enam lapis keamanan website yang melindungi semua itu, dan apa yang tetap Anda urus sendiri.
 
-> - **Nomor kartu tidak pernah sampai ke website Anda.** Stripe atau Whop yang menerimanya.
+> - **Nomor kartu tidak pernah sampai ke website Anda.** Stripe, Whop, atau SquidLane yang menerimanya.
 > - **Tidak ada password yang bisa dicuri.** Orang login dengan kode yang dikirim lewat email.
 > - **Setiap orang hanya melihat yang menjadi haknya**, dan server Anda memeriksanya setiap kali.
 > - **Kunci API Anda dienkripsi**, dan database-nya hanya milik Anda.
 
 ## Lapis 1: pembayaran
 
-Pembeli mengetik nomor kartunya di halaman Stripe atau di formulir Whop. Website Anda tidak pernah melihat nomor itu. Untuk perpanjangan dan penawaran sekali klik, website Anda menyimpan kode referensi yang hanya berfungsi dengan akun Anda sendiri.
+Pembeli mengetik nomor kartunya di halaman Stripe atau SquidLane, atau di formulir Whop. Website Anda tidak pernah melihat nomor itu. Untuk perpanjangan dan penawaran sekali klik, website Anda menyimpan kode referensi yang hanya berfungsi dengan akun Anda sendiri.
 
 - **Harga tidak bisa diakali.** Untuk setiap pesanan, server Anda mengecek lagi penawaran dan diskonnya, lalu menghitung ulang totalnya.
-- **Pembayaran tidak bisa dipalsukan.** Notifikasi dari Stripe dan Whop punya tanda tangan digital, dan website Anda mengecek langsung ke mereka sebelum membuka akses kursus.
+- **Pembayaran tidak bisa dipalsukan.** Notifikasi dari Stripe, Whop, dan SquidLane punya tanda tangan digital, dan website Anda mengecek langsung ke mereka sebelum membuka akses kursus.
 - **Tidak ada yang membayar dua kali tanpa sengaja.** Klik ganda, atau notifikasi yang terkirim dua kali, hanya dihitung sekali.
 
 ## Lapis 2: login
@@ -42,7 +42,7 @@ Di setiap halaman dan untuk setiap tindakan, server Anda memeriksa siapa yang me
 
 ## Lapis 4: kunci API Anda
 
-Kunci API yang Anda tempel, dari Stripe, Whop, Twilio, atau systeme.io, dienkripsi sebelum disimpan.
+Kunci API yang Anda tempel, dari Stripe, Whop, SquidLane, Twilio, atau systeme.io, dienkripsi sebelum disimpan.
 
 - **Kode pembukanya tidak ada di database.** Kode itu disimpan di pengaturan server Anda, jadi orang yang mencuri salinan database tidak bisa membaca kunci API Anda.
 - **Kunci API tidak pernah ditampilkan lagi**, bahkan kepada Anda. Di layar hanya tertulis bahwa kuncinya sudah terpasang.

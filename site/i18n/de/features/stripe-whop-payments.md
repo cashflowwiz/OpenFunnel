@@ -1,5 +1,5 @@
 ---
-source: 6b6ae720a4
+source: 7c0d0f5ae1
 slug: zahlungen-stripe-whop
 title: Mit eigenem Stripe- oder Whop-Konto verkaufen | OpenFunnel
 h1: Dein eigenes Stripe- oder Whop-Konto, ohne Aufschlag.
@@ -25,6 +25,12 @@ OpenFunnel hat dein Geld nie in der Hand. Du verbindest dein eigenes Stripe- ode
 | Neue Versuche bei abgelehnter Karte | Nach dem Zeitplan, der in Stripe eingestellt ist | Nach 1, 3, 5 und 7 Tagen |
 
 Gebühren laut den Preisseiten von [Stripe](https://stripe.com/pricing) und [Whop](https://docs.whop.com/fees), Stand 19. Dezember 2026.
+
+## SquidLane, für Einmalzahlungen
+
+Du kannst auch SquidLane anbinden. Käufer zahlen auf der Seite von SquidLane, in Euro, Dollar oder Pfund, ab 3, Order Bumps inklusive. Ein One-Click-Angebot öffnet diese Seite noch einmal mit der gerade benutzten Karte, und die Bank kann eine Bestätigung verlangen.
+
+Abos, kostenlose Testphasen und Ratenzahlungen in deinen Funnels brauchen Stripe oder Whop. Ein Abo, das du direkt bei SquidLane verkaufst, kann trotzdem einen [Kurs](/features/online-courses) freischalten.
 
 ## Was dir abgenommen wird
 
@@ -58,7 +64,7 @@ Ja, unter *Sales*, dann *Payments*. Neue Bestellungen gehen an das Konto, das du
 
 ### Gehen auch andere Zahlungsanbieter?
 
-Noch nicht. Was ein Anbieter können muss, beschreibt der Code in einer einzigen Datei, mit Stripe und Whop als Beispielen. Ein Entwickler kann also einen weiteren hinzufügen.
+SquidLane, für Einmalzahlungen. Was ein Anbieter können muss, beschreibt der Code in einer einzigen Datei. Ein Entwickler kann also einen weiteren hinzufügen.
 
 ### Liegt mein Geld jemals bei euch?
 

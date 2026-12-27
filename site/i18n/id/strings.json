@@ -393,5 +393,9 @@
   "OpenSkool is now OpenFunnel": "OpenSkool kini menjadi OpenFunnel",
   "OpenSkool was this same software, starting with courses and community alone. You now choose that start when you set up OpenFunnel.": "OpenSkool adalah software yang sama, yang dimulai dengan kursus dan komunitas saja. Kini titik awal itu Anda pilih saat mengatur OpenFunnel.",
   "A site launched as OpenSkool updates from [the launch page](https://openfunnel.org/launch) like any other, and keeps its content, its members and its settings.": "Website yang diluncurkan sebagai OpenSkool diperbarui lewat [halaman peluncuran](https://openfunnel.org/launch), sama seperti website lainnya. Konten, member, dan pengaturannya tetap ada.",
-  "The members area becomes open source": "Member area menjadi open source"
+  "The members area becomes open source": "Member area menjadi open source",
+  "One-time payments with SquidLane": "Pembayaran sekali bayar dengan SquidLane",
+  "Your funnels can now take one-time payments through SquidLane, order bumps and one-click offers included. Set it up in *Sales*, then *Payments*.": "Funnel Anda sekarang bisa menerima pembayaran sekali bayar lewat SquidLane, termasuk order bump dan penawaran sekali klik. Aturlah di *Sales*, lalu *Payments*.",
+  "A purchase made on SquidLane, subscriptions included, can open a course.": "Pembelian di SquidLane, termasuk langganan, bisa membuka kursus.",
+  "Subscriptions, free trials and payment plans in a funnel still need Stripe or Whop.": "Langganan, uji coba gratis, dan cicilan di funnel tetap memerlukan Stripe atau Whop."
 }

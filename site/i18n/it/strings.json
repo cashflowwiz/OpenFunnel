@@ -393,5 +393,9 @@
   "OpenSkool is now OpenFunnel": "OpenSkool ora si chiama OpenFunnel",
   "OpenSkool was this same software, starting with courses and community alone. You now choose that start when you set up OpenFunnel.": "OpenSkool era questo stesso software, che partiva solo con corsi e community. Ora scegli questa partenza quando configuri OpenFunnel.",
   "A site launched as OpenSkool updates from [the launch page](https://openfunnel.org/launch) like any other, and keeps its content, its members and its settings.": "Un sito messo online come OpenSkool si aggiorna [dalla pagina di avvio](https://openfunnel.org/launch), come tutti gli altri. Contenuti, membri e impostazioni restano al loro posto.",
-  "The members area becomes open source": "L'area membri diventa open source"
+  "The members area becomes open source": "L'area membri diventa open source",
+  "One-time payments with SquidLane": "Pagamenti unici con SquidLane",
+  "Your funnels can now take one-time payments through SquidLane, order bumps and one-click offers included. Set it up in *Sales*, then *Payments*.": "I tuoi funnel ora possono incassare pagamenti unici con SquidLane, order bump e offerte in un clic compresi. Si imposta in *Sales*, poi *Payments*.",
+  "A purchase made on SquidLane, subscriptions included, can open a course.": "Un acquisto fatto su SquidLane, abbonamenti compresi, può aprire un corso.",
+  "Subscriptions, free trials and payment plans in a funnel still need Stripe or Whop.": "Gli abbonamenti, le prove gratuite e i pagamenti a rate di un funnel richiedono ancora Stripe o Whop."
 }

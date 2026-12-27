@@ -1,5 +1,5 @@
 ---
-source: 165049c2ca
+source: 514c49fc1e
 slug: securitate-site
 title: Securitate: ce îți protejează site-ul și clienții | OpenFunnel
 h1: Șase niveluri de securitate, de la card la server.
@@ -9,17 +9,17 @@ alt: Pagina de conectare a unui site OpenFunnel, care cere codul de șase cifre 
 
 Pe site-ul tău stau datele clienților, cursurile tale și cheile contului tău de plăți. Iată ce le protejează, nivel cu nivel, și ce rămâne în seama ta.
 
-> - **Numerele de card nu ajung niciodată pe site-ul tău.** Le preia Stripe sau Whop.
+> - **Numerele de card nu ajung niciodată pe site-ul tău.** Le preia Stripe, Whop sau SquidLane.
 > - **Nu există nicio parolă de furat.** Oamenii se conectează cu un cod primit pe email.
 > - **Fiecare vede doar ce este al lui**, iar serverul tău verifică asta de fiecare dată.
 > - **Cheile tale sunt criptate**, iar baza de date este doar a ta.
 
 ## Nivelul 1: plățile
 
-Cumpărătorii își scriu datele cardului pe pagina Stripe sau în formularul Whop. Site-ul tău nu vede niciodată numărul. Pentru reînnoiri și pentru ofertele cu un clic, păstrează un cod de referință care funcționează doar cu propriul tău cont.
+Cumpărătorii își scriu datele cardului pe pagina Stripe sau SquidLane ori în formularul Whop. Site-ul tău nu vede niciodată numărul. Pentru reînnoiri și pentru ofertele cu un clic, păstrează un cod de referință care funcționează doar cu propriul tău cont.
 
 - **Nimeni nu poate schimba un preț.** La fiecare comandă, serverul tău reface calculul: oferta, reducerea și totalul.
-- **Nimeni nu poate falsifica o plată.** Mesajele de la Stripe și Whop sunt semnate, iar site-ul tău verifică direct la ei înainte să deschidă un curs.
+- **Nimeni nu poate falsifica o plată.** Mesajele de la Stripe, Whop și SquidLane sunt semnate, iar site-ul tău verifică direct la ei înainte să deschidă un curs.
 - **Nimeni nu plătește de două ori din greșeală.** Un dublu clic sau același mesaj trimis de două ori se numără o singură dată.
 
 ## Nivelul 2: conectarea
@@ -42,7 +42,7 @@ La fiecare pagină și la fiecare acțiune, serverul tău verifică cine o cere.
 
 ## Nivelul 4: cheile tale
 
-Cheile pe care le introduci, de la Stripe, Whop, Twilio sau systeme.io, sunt criptate înainte să fie salvate.
+Cheile pe care le introduci, de la Stripe, Whop, SquidLane, Twilio sau systeme.io, sunt criptate înainte să fie salvate.
 
 - **Ce le deschide nu se află în baza de date.** Stă în setările serverului tău, așa că cine fură o copie a bazei de date nu îți poate citi cheile.
 - **Nu mai sunt afișate niciodată**, nici măcar ție. Pe ecran scrie doar că există o cheie.

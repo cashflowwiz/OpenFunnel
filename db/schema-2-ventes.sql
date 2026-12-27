@@ -160,6 +160,35 @@ create table if not exists whop_pages (
 );
 create index if not exists whop_pages_sale on whop_pages(sale_id);
 
+-- ── SquidLane ───────────────────────────────────────────────────────────────────────────────────────────────
+-- Une ligne par page de paiement ouverte chez SquidLane : ce qui y est dû, et sa commande chez lui. Elle reste après la
+-- fermeture : SquidLane laisse payer sept jours, et ce paiement tardif doit retrouver sa vente.
+create table if not exists squidlane_pages (
+  id text primary key,
+  cle text not null unique,
+  sale_id uuid not null references sales(id) on delete cascade,
+  sale_item_id uuid,
+  amount_cents int not null check (amount_cents > 0),
+  currency text not null,
+  -- Les prix et montants de la vente quand la page s'est ouverte.
+  contenu text not null,
+  order_ref text unique,
+  url text,
+  payment_ref text,
+  expires_at timestamptz not null,
+  closed_at timestamptz,
+  created_at timestamptz not null default now()
+);
+create index if not exists squidlane_pages_paiement on squidlane_pages(payment_ref) where payment_ref is not null;
+-- Un remboursement demandé, et ce qui était déjà rendu avant lui : rejoué, il ne part pas deux fois.
+create table if not exists squidlane_refunds (
+  id text primary key,
+  payment_ref text not null,
+  before_excl numeric not null,
+  amount_excl numeric not null,
+  created_at timestamptz not null default now()
+);
+
 -- Le débit d'une échéance tenue par le studio : son numéro, depuis quand il attend sa réponse, et jusqu'à quand un
 -- passage s'en occupe.
 alter table subscriptions add column if not exists charge_attempt int not null default 0;

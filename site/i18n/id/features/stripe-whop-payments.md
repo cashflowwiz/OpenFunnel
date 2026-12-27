@@ -1,5 +1,5 @@
 ---
-source: 6b6ae720a4
+source: 7c0d0f5ae1
 slug: pembayaran-stripe-whop
 title: Jualan dengan akun Stripe atau Whop sendiri | OpenFunnel
 h1: Akun Stripe atau Whop Anda sendiri, tanpa biaya transaksi tambahan.
@@ -25,6 +25,12 @@ OpenFunnel tidak pernah memegang uang Anda. Hubungkan akun Stripe atau Whop Anda
 | Percobaan ulang kartu yang ditolak | Sesuai jadwal yang diatur di Stripe | Setelah 1, 3, 5, dan 7 hari |
 
 Biaya dicek di halaman harga [Stripe](https://stripe.com/pricing) dan [Whop](https://docs.whop.com/fees) pada 19 Desember 2026.
+
+## SquidLane, untuk pembayaran sekali bayar
+
+Anda juga bisa menghubungkan SquidLane. Pembeli membayar di halamannya, dalam euro, dolar, atau pound, mulai dari 3, termasuk order bump. Penawaran sekali klik membuka halaman itu lagi dengan kartu yang baru dipakai, dan bank bisa meminta konfirmasi.
+
+Langganan, uji coba gratis, dan cicilan di funnel Anda memerlukan Stripe atau Whop. Langganan yang dijual langsung di SquidLane tetap bisa membuka [kursus](/features/online-courses).
 
 ## Yang sudah diurus untuk Anda
 
@@ -58,7 +64,7 @@ Bisa, di *Sales*, lalu *Payments*. Pesanan baru masuk ke akun yang Anda pilih, d
 
 ### Bisa pakai payment gateway lain?
 
-Belum. Kodenya menjelaskan dalam satu file apa yang harus dilakukan sebuah payment gateway, dengan Stripe dan Whop sebagai contoh, jadi developer bisa menambahkan yang lain.
+SquidLane, untuk pembayaran sekali bayar. Kodenya menjelaskan dalam satu file apa yang harus dilakukan sebuah payment gateway, jadi developer bisa menambahkan yang lain.
 
 ### Apakah uang saya sempat lewat OpenFunnel?
 

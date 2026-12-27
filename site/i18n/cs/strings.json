@@ -393,5 +393,9 @@
   "OpenSkool is now OpenFunnel": "OpenSkool je teď OpenFunnel",
   "OpenSkool was this same software, starting with courses and community alone. You now choose that start when you set up OpenFunnel.": "OpenSkool byl tentýž software, který začínal jen s kurzy a komunitou. Takový začátek si teď zvolíte při nastavení OpenFunnelu.",
   "A site launched as OpenSkool updates from [the launch page](https://openfunnel.org/launch) like any other, and keeps its content, its members and its settings.": "Web spuštěný jako OpenSkool aktualizujete [na této stránce](https://openfunnel.org/launch) jako každý jiný. Obsah, členové i nastavení zůstanou.",
-  "The members area becomes open source": "Členská sekce je nově open source"
+  "The members area becomes open source": "Členská sekce je nově open source",
+  "One-time payments with SquidLane": "Jednorázové platby přes SquidLane",
+  "Your funnels can now take one-time payments through SquidLane, order bumps and one-click offers included. Set it up in *Sales*, then *Payments*.": "Vaše trychtýře teď mohou přijímat jednorázové platby přes SquidLane, včetně order bumpů a nabídek na jedno kliknutí. Nastavíte to v *Sales*, pak *Payments*.",
+  "A purchase made on SquidLane, subscriptions included, can open a course.": "Nákup na SquidLane, i předplatné, může otevřít kurz.",
+  "Subscriptions, free trials and payment plans in a funnel still need Stripe or Whop.": "Předplatné, zkušební období zdarma a splátky v trychtýři dál potřebují Stripe nebo Whop."
 }

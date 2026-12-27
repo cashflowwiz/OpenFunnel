@@ -1,5 +1,5 @@
 ---
-source: 165049c2ca
+source: 514c49fc1e
 slug: securite
 title: Sécurité : ce qui protège votre site et vos clients | OpenFunnel
 h1: Six niveaux de sécurité, de la carte au serveur.
@@ -9,17 +9,17 @@ alt: La page de connexion d'un site OpenFunnel, qui demande le code à six chiff
 
 Votre site contient les coordonnées de vos clients, vos formations et les clés de votre compte de paiement. Voici ce qui les protège, niveau par niveau, et ce qui reste entre vos mains.
 
-> - **Les numéros de carte n'arrivent jamais sur votre site.** C'est Stripe ou Whop qui les prend.
+> - **Les numéros de carte n'arrivent jamais sur votre site.** C'est Stripe, Whop ou SquidLane qui les prend.
 > - **Il n'y a aucun mot de passe à voler.** On se connecte avec un code reçu par e-mail.
 > - **Chacun ne voit que ce qui est à lui**, et votre serveur le vérifie à chaque fois.
 > - **Vos clés sont chiffrées**, et votre base de données n'appartient qu'à vous.
 
 ## Niveau 1 : les paiements
 
-L'acheteur tape sa carte sur la page de Stripe ou dans le formulaire de Whop. Votre site ne voit jamais le numéro. Pour les renouvellements et les offres en un clic, il garde une référence qui ne marche qu'avec votre propre compte.
+L'acheteur tape sa carte sur la page de Stripe ou de SquidLane, ou dans le formulaire de Whop. Votre site ne voit jamais le numéro. Pour les renouvellements et les offres en un clic, il garde une référence qui ne marche qu'avec votre propre compte.
 
 - **Personne ne peut changer un prix.** À chaque commande, votre serveur recalcule l'offre, la remise et le total.
-- **Personne ne peut simuler un paiement.** Les messages de Stripe et de Whop sont signés, et votre site les interroge directement avant d'ouvrir une formation.
+- **Personne ne peut simuler un paiement.** Les messages de Stripe, de Whop et de SquidLane sont signés, et votre site les interroge directement avant d'ouvrir une formation.
 - **Personne ne paie deux fois par erreur.** Un double clic, ou le même message reçu deux fois, ne compte qu'une fois.
 
 ## Niveau 2 : la connexion
@@ -42,7 +42,7 @@ Pour chaque page et chaque action, votre serveur vérifie qui demande.
 
 ## Niveau 4 : vos clés
 
-Les clés que vous collez, de Stripe, Whop, Twilio ou systeme.io, sont chiffrées avant d'être enregistrées.
+Les clés que vous collez, de Stripe, Whop, SquidLane, Twilio ou systeme.io, sont chiffrées avant d'être enregistrées.
 
 - **Ce qui les ouvre n'est pas dans la base de données.** C'est rangé dans les réglages de votre serveur : une copie volée de la base ne permet pas de lire vos clés.
 - **Elles ne s'affichent plus jamais**, même pour vous. L'écran dit seulement qu'une clé est en place.

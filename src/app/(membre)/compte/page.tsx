@@ -37,6 +37,7 @@ function etat(c: Commande): { label: string; couleur: string; detail?: string } 
 // abonnements Whop) ; chez Stripe, le portail client, ouvert au clic (/compte/abonnement).
 const WHOP_ABONNEMENTS = 'https://whop.com/@me/settings/memberships/';
 function gestion(c: Commande): string | null {
+  if (c.provider === 'squidlane') return c.manage_url;
   if (c.provider === 'whop') return c.manage_url ?? WHOP_ABONNEMENTS;
   if (c.provider === 'stripe') return `/compte/abonnement?commande=${encodeURIComponent(c.uuid)}`;
   return c.manage_url;

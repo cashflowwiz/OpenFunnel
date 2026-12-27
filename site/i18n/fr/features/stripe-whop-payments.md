@@ -1,5 +1,5 @@
 ---
-source: 6b6ae720a4
+source: 7c0d0f5ae1
 slug: paiements-stripe-whop
 title: Vendre avec votre propre compte Stripe ou Whop | OpenFunnel
 h1: Votre compte Stripe ou Whop, sans commission en plus.
@@ -25,6 +25,12 @@ OpenFunnel ne garde jamais votre argent. Vous branchez votre propre compte Strip
 | Nouvelles tentatives sur une carte refusée | Selon le calendrier réglé dans Stripe | Après 1, 3, 5 et 7 jours |
 
 Frais lus sur les pages de prix de [Stripe](https://stripe.com/pricing) et de [Whop](https://docs.whop.com/fees) le 19 décembre 2026.
+
+## SquidLane, pour les paiements uniques
+
+Vous pouvez aussi brancher SquidLane. L'acheteur paie sur sa page, en euros, en dollars ou en livres, à partir de 3, order bumps compris. Une offre en un clic rouvre cette page avec la carte qui vient de servir, et la banque peut demander une confirmation.
+
+Les abonnements, les essais gratuits et les paiements en plusieurs fois de vos tunnels demandent Stripe ou Whop. Un abonnement vendu directement sur SquidLane peut quand même ouvrir une [formation](/features/online-courses).
 
 ## Ce qui est géré pour vous
 
@@ -58,7 +64,7 @@ Oui, dans *Sales*, puis *Payments*. Les nouvelles commandes vont au compte que v
 
 ### Y a-t-il d'autres prestataires de paiement ?
 
-Pas encore. Le code décrit dans un seul fichier ce qu'un prestataire doit savoir faire, avec Stripe et Whop comme exemples : un développeur peut en ajouter un autre.
+SquidLane, pour les paiements uniques. Le code décrit dans un seul fichier ce qu'un prestataire doit savoir faire : un développeur peut en ajouter un autre.
 
 ### Mon argent passe-t-il par vous à un moment ?
 

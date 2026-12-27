@@ -1,5 +1,5 @@
 ---
-source: 7c152a7451
+source: d8f144809e
 slug: abonelik-taksitli-odeme
 title: Abonelik ve taksitli ödeme alma, ücretsiz | OpenFunnel
 h1: Abonelik, taksitli ödeme ve ücretsiz deneme.
@@ -46,6 +46,7 @@ Taksit sayısını siz belirlersiniz. Son taksit tahsil edilince ödemeler durur
 
 - **Müşterinin kendi başına abonelik değiştirmesi.** Siz birini bitirirsiniz, müşteri diğerini satın alır.
 - **Satış vergisi ve KDV hesaplamak** ya da şirketiniz adına fatura kesmek.
+- **SquidLane ile abonelik ücreti almak.** Bunun için Stripe ya da Whop gerekir.
 - **PayPal.**
 
 ## Sık sorulan sorular

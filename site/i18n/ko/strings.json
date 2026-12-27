@@ -393,5 +393,9 @@
   "OpenSkool is now OpenFunnel": "OpenSkool이 OpenFunnel이 되었습니다",
   "OpenSkool was this same software, starting with courses and community alone. You now choose that start when you set up OpenFunnel.": "OpenSkool은 강의와 커뮤니티만으로 시작하는 같은 소프트웨어였습니다. 이제 이 시작 방식은 OpenFunnel을 처음 설정할 때 고릅니다.",
   "A site launched as OpenSkool updates from [the launch page](https://openfunnel.org/launch) like any other, and keeps its content, its members and its settings.": "OpenSkool로 시작한 사이트도 다른 사이트와 똑같이 [시작하기 페이지](https://openfunnel.org/launch)에서 업데이트합니다. 콘텐츠, 회원, 설정은 그대로 남습니다.",
-  "The members area becomes open source": "회원 전용 공간이 오픈소스가 되었습니다"
+  "The members area becomes open source": "회원 전용 공간이 오픈소스가 되었습니다",
+  "One-time payments with SquidLane": "SquidLane 일회성 결제",
+  "Your funnels can now take one-time payments through SquidLane, order bumps and one-click offers included. Set it up in *Sales*, then *Payments*.": "이제 퍼널에서 SquidLane으로 일회성 결제를 받을 수 있습니다. 오더 범프와 원클릭 업셀도 포함됩니다. *Sales*, *Payments*에서 설정하세요.",
+  "A purchase made on SquidLane, subscriptions included, can open a course.": "SquidLane에서 이루어진 구매로, 구독까지 포함해 강의를 열 수 있습니다.",
+  "Subscriptions, free trials and payment plans in a funnel still need Stripe or Whop.": "퍼널의 구독, 무료 체험, 할부 결제에는 여전히 Stripe나 Whop이 필요합니다."
 }

@@ -1,5 +1,5 @@
 ---
-source: 7c152a7451
+source: d8f144809e
 slug: abonnementen-termijnbetalingen
 title: Abonnementen en termijnbetalingen, gratis | OpenFunnel
 h1: Abonnementen, termijnbetalingen en gratis proefperiodes.
@@ -46,6 +46,7 @@ Jij bepaalt het aantal termijnen. Zodra de laatste is betaald, stopt het afschri
 
 - **Klanten zelf laten overstappen** op een ander abonnement. Je stopt het ene, en ze kopen het andere.
 - **Btw en andere omzetbelasting berekenen**, of facturen maken op naam van je bedrijf.
+- **Abonnementen innen via SquidLane.** Daarvoor heb je Stripe of Whop nodig.
 - **PayPal.**
 
 ## Veelgestelde vragen

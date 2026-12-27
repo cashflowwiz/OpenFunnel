@@ -1,5 +1,5 @@
 ---
-source: 165049c2ca
+source: 514c49fc1e
 slug: website-sicherheit
 title: Website-Sicherheit: was dich und deine Käufer schützt | OpenFunnel
 h1: Sicherheit auf sechs Ebenen, von der Karte bis zum Server.
@@ -9,17 +9,17 @@ alt: Die Login-Seite einer OpenFunnel-Website mit dem Feld für den sechsstellig
 
 In deiner Website stecken die Daten deiner Kunden, deine Kurse und die Schlüssel zu deinem Stripe- oder Whop-Konto. Hier liest du, was sie schützt, Ebene für Ebene, und worum du dich selbst kümmerst.
 
-> - **Kartennummern landen nie auf deiner Website.** Stripe oder Whop nimmt sie entgegen.
+> - **Kartennummern landen nie auf deiner Website.** Stripe, Whop oder SquidLane nimmt sie entgegen.
 > - **Es gibt kein Passwort, das jemand stehlen könnte.** Eingeloggt wird mit einem Code, der per E-Mail kommt.
 > - **Jeder sieht nur, was für ihn bestimmt ist**, und dein Server prüft das jedes Mal.
 > - **Deine API-Schlüssel sind verschlüsselt**, und deine Datenbank gehört nur dir.
 
 ## Ebene 1: Zahlungen
 
-Käufer geben ihre Kartendaten auf der Seite von Stripe oder im Formular von Whop ein. Deine Website bekommt die Nummer nie zu sehen. Für Verlängerungen und One-Click-Angebote speichert sie eine Kennung, die nur mit deinem eigenen Stripe- oder Whop-Konto funktioniert.
+Käufer geben ihre Kartendaten auf der Seite von Stripe oder SquidLane oder im Formular von Whop ein. Deine Website bekommt die Nummer nie zu sehen. Für Verlängerungen und One-Click-Angebote speichert sie eine Kennung, die nur mit deinem eigenen Stripe- oder Whop-Konto funktioniert.
 
 - **Niemand kann einen Preis manipulieren.** Bei jeder Bestellung prüft dein Server Angebot und Rabatt und rechnet die Summe noch einmal nach.
-- **Niemand kann eine Zahlung vortäuschen.** Meldungen von Stripe und Whop sind signiert, und deine Website fragt dort direkt nach, bevor sie einen Kurs freischaltet.
+- **Niemand kann eine Zahlung vortäuschen.** Meldungen von Stripe, Whop und SquidLane sind signiert, und deine Website fragt dort direkt nach, bevor sie einen Kurs freischaltet.
 - **Niemand zahlt aus Versehen doppelt.** Ein Doppelklick zählt nur einmal, und eine Meldung, die zweimal ankommt, auch.
 
 ## Ebene 2: Login
@@ -42,7 +42,7 @@ Auf jeder Seite und bei jeder Aktion prüft dein Server, wer da anfragt.
 
 ## Ebene 4: deine API-Schlüssel
 
-Die API-Schlüssel, die du einfügst, ob von Stripe, Whop, Twilio oder systeme.io, werden verschlüsselt, bevor sie gespeichert werden.
+Die API-Schlüssel, die du einfügst, ob von Stripe, Whop, SquidLane, Twilio oder systeme.io, werden verschlüsselt, bevor sie gespeichert werden.
 
 - **Womit man sie entschlüsselt, steht nicht in der Datenbank**, sondern in den Einstellungen deines Servers. Wer eine Kopie der Datenbank stiehlt, kann deine API-Schlüssel also nicht lesen.
 - **Sie werden nie wieder angezeigt**, auch dir nicht. Du siehst nur, dass ein Schlüssel hinterlegt ist.

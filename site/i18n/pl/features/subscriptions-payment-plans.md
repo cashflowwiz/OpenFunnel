@@ -1,5 +1,5 @@
 ---
-source: 7c152a7451
+source: d8f144809e
 slug: subskrypcje-i-raty
 title: Subskrypcje i płatności ratalne, za darmo | OpenFunnel
 h1: Subskrypcje, raty i darmowe okresy próbne.
@@ -46,6 +46,7 @@ Ustawiasz liczbę rat. Po ostatniej nic więcej nie jest pobierane, a klient zac
 
 - **Samodzielna zmiana planu przez klienta.** Kończysz jedną subskrypcję, a klient kupuje drugą.
 - **Naliczanie podatku od sprzedaży i VAT** oraz wystawianie faktur w imieniu twojej firmy.
+- **Pobierać opłat za subskrypcje przez SquidLane.** Do tego potrzebny jest Stripe lub Whop.
 - **PayPal.**
 
 ## Pytania i odpowiedzi

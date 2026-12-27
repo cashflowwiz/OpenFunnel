@@ -1,5 +1,5 @@
 ---
-source: 7c152a7451
+source: d8f144809e
 slug: predplatne-a-splatky
 title: Předplatné a prodej na splátky, software zdarma | OpenFunnel
 h1: Předplatné, splátky a zkušební doba zdarma.
@@ -46,6 +46,7 @@ Počet splátek určíte vy. Po té poslední se platby zastaví a zákazníkovi
 
 - **Přechod na jiné předplatné**, který by si zákazník udělal sám. Jedno ukončíte a on si koupí druhé.
 - **Výpočet daně z prodeje a DPH** a vystavování faktur s údaji vaší firmy.
+- **Vybírat předplatné přes SquidLane.** K tomu je potřeba Stripe nebo Whop.
 - **PayPal.**
 
 ## Časté dotazy

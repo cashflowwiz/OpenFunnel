@@ -1,5 +1,5 @@
 ---
-source: 6b6ae720a4
+source: 7c0d0f5ae1
 slug: stripe-whop-odeme
 title: Kendi Stripe ya da Whop hesabınızla satış | OpenFunnel
 h1: Kendi Stripe ya da Whop hesabınız, ek kesinti yok.
@@ -25,6 +25,12 @@ OpenFunnel paranızı hiçbir zaman elinde tutmaz. Kendi Stripe ya da Whop hesab
 | Reddedilen kartı yeniden deneme | Stripe'ta belirlenen takvime göre | 1, 3, 5 ve 7 gün sonra |
 
 Komisyon oranları [Stripe](https://stripe.com/pricing) ve [Whop](https://docs.whop.com/fees) fiyat sayfalarından 19 Aralık 2026'da alındı.
+
+## Tek seferlik ödemeler için SquidLane
+
+SquidLane'i de bağlayabilirsiniz. Alıcılar SquidLane'in sayfasında euro, dolar ya da sterlinle öder; tutar en az 3 olmalıdır, order bump'lar da dahildir. Tek tıkla kabul edilen teklif, az önce kullanılan kartla bu sayfayı yeniden açar ve banka onay isteyebilir.
+
+Hunilerinizdeki abonelikler, ücretsiz denemeler ve taksitler için Stripe ya da Whop gerekir. Doğrudan SquidLane'de satılan bir abonelik yine de bir [kurs](/features/online-courses) açabilir.
 
 ## Sizin için halledilenler
 
@@ -58,7 +64,7 @@ Evet, *Sales*, ardından *Payments* bölümünden. Yeni siparişler seçtiğiniz
 
 ### Başka ödeme sağlayıcılarını destekliyor musunuz?
 
-Henüz hayır. Bir sağlayıcının ne yapması gerektiği kodda tek bir dosyada anlatılıyor, Stripe ve Whop da örnek olarak duruyor. Yani bir yazılımcı başkasını ekleyebilir.
+SquidLane, tek seferlik ödemeler için. Bir sağlayıcının ne yapması gerektiği kodda tek bir dosyada anlatılıyor, yani bir yazılımcı başkasını ekleyebilir.
 
 ### Param hiç sizin elinizden geçiyor mu?
 

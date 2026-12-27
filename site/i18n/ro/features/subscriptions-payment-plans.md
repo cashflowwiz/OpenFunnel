@@ -1,5 +1,5 @@
 ---
-source: 7c152a7451
+source: d8f144809e
 slug: abonamente-plata-in-rate
 title: Abonamente și plăți în rate, program gratuit | OpenFunnel
 h1: Abonamente, plăți în rate și perioade de probă.
@@ -46,6 +46,7 @@ Tu stabilești numărul de rate. După ce se încasează ultima, plățile se op
 
 - **Trecerea clientului la alt abonament**, fără ajutorul tău. Tu îl oprești pe cel vechi, iar clientul îl cumpără pe cel nou.
 - **Calculul TVA-ului și al taxei pe vânzări** sau facturi emise de firma ta.
+- **Să încaseze abonamente prin SquidLane.** Pentru ele ai nevoie de Stripe sau Whop.
 - **PayPal.**
 
 ## Întrebări frecvente

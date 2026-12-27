@@ -1,5 +1,5 @@
 ---
-source: 6b6ae720a4
+source: 7c0d0f5ae1
 slug: plati-stripe-whop
 title: Vinde online cu contul tău Stripe sau Whop | OpenFunnel
 h1: Contul tău Stripe sau Whop, fără comision în plus.
@@ -25,6 +25,12 @@ Banii tăi nu trec niciodată pe la OpenFunnel. Conectezi propriul cont Stripe s
 | Reîncercări după un card refuzat | După programul setat în Stripe | După 1, 3, 5 și 7 zile |
 
 Comisioanele sunt cele de pe paginile de prețuri [Stripe](https://stripe.com/pricing) și [Whop](https://docs.whop.com/fees), consultate pe 19 decembrie 2026.
+
+## SquidLane, pentru plăți unice
+
+Poți conecta și SquidLane. Cumpărătorii plătesc pe pagina lui, în euro, dolari sau lire, de la 3 în sus, inclusiv order bump-urile. O ofertă cu un clic redeschide pagina cu cardul tocmai folosit, iar banca poate cere o confirmare.
+
+Abonamentele, perioadele de probă gratuite și plățile în rate din funnel-urile tale au nevoie de Stripe sau Whop. Un abonament vândut direct pe SquidLane poate totuși să deschidă un [curs](/features/online-courses).
 
 ## Ce se rezolvă fără tine
 
@@ -58,7 +64,7 @@ Da, în *Sales*, apoi *Payments*. Comenzile noi merg în contul ales de tine, ia
 
 ### Merge și cu alți procesatori de plăți?
 
-Încă nu. Codul descrie într-un singur fișier ce trebuie să facă un procesator, cu Stripe și Whop ca exemple, așa că un programator poate adăuga altul.
+SquidLane, pentru plăți unice. Codul descrie într-un singur fișier ce trebuie să facă un procesator, așa că un programator poate adăuga altul.
 
 ### Ajung vreodată banii mei la voi?
 

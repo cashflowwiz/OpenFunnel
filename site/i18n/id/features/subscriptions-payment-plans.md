@@ -1,5 +1,5 @@
 ---
-source: 7c152a7451
+source: d8f144809e
 slug: pembayaran-langganan-cicilan
 title: Terima pembayaran langganan dan cicilan, gratis | OpenFunnel
 h1: Langganan, cicilan, dan uji coba gratis.
@@ -46,6 +46,7 @@ Anda menentukan jumlah pembayarannya. Setelah yang terakhir diterima, cicilan be
 
 - **Ganti paket oleh pelanggan sendiri.** Anda mengakhiri yang satu, lalu mereka membeli yang lain.
 - **Penghitungan pajak penjualan dan PPN (VAT)**, atau penerbitan invoice atas nama perusahaan Anda.
+- **Menagih langganan lewat SquidLane.** Untuk itu perlu Stripe atau Whop.
 - **PayPal.**
 
 ## Tanya jawab

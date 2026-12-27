@@ -1,5 +1,5 @@
 ---
-source: 165049c2ca
+source: 514c49fc1e
 slug: website-beveiliging
 title: Beveiliging: wat je site en je klanten beschermt | OpenFunnel
 h1: Zes lagen beveiliging, van de kaart tot de server.
@@ -9,17 +9,17 @@ alt: De inlogpagina van een OpenFunnel-site, die vraagt om de code van zes cijfe
 
 Je site bewaart de gegevens van je klanten, je cursussen en de sleutels van je betaalaccount. Hier lees je laag voor laag wat ze beschermt, en waar je zelf voor zorgt.
 
-> - **Kaartnummers komen nooit bij je site terecht.** Die gaan naar Stripe of Whop.
+> - **Kaartnummers komen nooit bij je site terecht.** Die gaan naar Stripe, Whop of SquidLane.
 > - **Er valt geen wachtwoord te stelen.** Inloggen gaat met een code per e-mail.
 > - **Iedereen ziet alleen wat bij het eigen account hoort**, en je server controleert dat elke keer.
 > - **Je API-sleutels zijn versleuteld**, en je database is alleen van jou.
 
 ## Laag 1: betalen
 
-Kopers vullen hun kaartgegevens in op de pagina van Stripe of in het formulier van Whop. Je site ziet het nummer nooit. Voor verlengingen en aanbiedingen met één klik bewaart hij een verwijzing die alleen met je eigen account werkt.
+Kopers vullen hun kaartgegevens in op de pagina van Stripe of SquidLane, of in het formulier van Whop. Je site ziet het nummer nooit. Voor verlengingen en aanbiedingen met één klik bewaart hij een verwijzing die alleen met je eigen account werkt.
 
 - **Niemand kan met een prijs knoeien.** Bij elke bestelling rekent je server de prijs, de korting en het totaal opnieuw uit.
-- **Niemand kan een betaling vervalsen.** De berichten van Stripe en Whop zijn ondertekend, en je site vraagt het rechtstreeks bij hen na voordat er een cursus opengaat.
+- **Niemand kan een betaling vervalsen.** De berichten van Stripe, Whop en SquidLane zijn ondertekend, en je site vraagt het rechtstreeks bij hen na voordat er een cursus opengaat.
 - **Niemand betaalt per ongeluk dubbel.** Een dubbele klik, of een bericht dat twee keer binnenkomt, telt maar één keer.
 
 ## Laag 2: inloggen
@@ -42,7 +42,7 @@ Bij elke pagina en elke actie controleert je server wie erom vraagt.
 
 ## Laag 4: je API-sleutels
 
-De sleutels die je plakt, van Stripe, Whop, Twilio of systeme.io, worden versleuteld voordat ze worden opgeslagen.
+De sleutels die je plakt, van Stripe, Whop, SquidLane, Twilio of systeme.io, worden versleuteld voordat ze worden opgeslagen.
 
 - **Wat ze weer leesbaar maakt, staat niet in de database.** Dat blijft in de instellingen van je server. Wie een kopie van de database steelt, kan je sleutels dus niet lezen.
 - **Ze worden nooit meer getoond**, ook niet aan jou. Op het scherm staat alleen dat er een sleutel is ingevuld.

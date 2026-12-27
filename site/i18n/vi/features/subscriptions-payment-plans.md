@@ -1,5 +1,5 @@
 ---
-source: 7c152a7451
+source: d8f144809e
 slug: thue-bao-tra-gop
 title: Thuê bao định kỳ và trả góp, phần mềm miễn phí | OpenFunnel
 h1: Thuê bao, trả góp và dùng thử miễn phí.
@@ -46,6 +46,7 @@ Bạn đặt số lần trả. Thu xong lần cuối, lịch trả góp dừng l
 
 - **Để khách tự đổi gói.** Bạn kết thúc gói này, rồi họ mua gói kia.
 - **Tính thuế bán hàng và VAT**, hay xuất hóa đơn mang tên công ty bạn.
+- **Thu tiền gói đăng ký qua SquidLane.** Việc này cần Stripe hoặc Whop.
 - **PayPal.**
 
 ## Câu hỏi thường gặp

@@ -1,5 +1,6 @@
 // Ce qu'un moyen d'encaisser doit savoir faire pour les bons de commande et les offres en un clic. Les modules de vente
-// ne connaissent que cette interface ; ./essai.ts simule les cartes, ./stripe.ts passe par Stripe, ./whop.ts par Whop.
+// ne connaissent que cette interface ; ./essai.ts simule les cartes, ./stripe.ts passe par Stripe, ./whop.ts par Whop,
+// ./squidlane.ts par SquidLane.
 //
 // La règle commune : chaque demande porte un identifiant stable (passage ou ligne) et un numéro d'essai. Rejouer la
 // même demande rend le même résultat, sans débiter deux fois.
@@ -117,11 +118,13 @@ export interface AbonnementAOuvrir {
   paiementsRestants: number | null;
 }
 
-export type IdFournisseur = 'test' | 'stripe' | 'whop';
-export const NOMS: Record<IdFournisseur, string> = { test: 'The test card', stripe: 'Stripe', whop: 'Whop' };
+export type IdFournisseur = 'test' | 'stripe' | 'whop' | 'squidlane';
+export const NOMS: Record<IdFournisseur, string> = { test: 'The test card', stripe: 'Stripe', whop: 'Whop', squidlane: 'SquidLane' };
 
 export interface FournisseurVentes {
   id: IdFournisseur;
+  /** N'encaisse que ce qui se paie en une fois : ni abonnement, ni essai, ni paiement en plusieurs fois. */
+  uneFois?: true;
   payer(d: DemandePaiement): Promise<ResultatPaiement>;
   debiter(d: DemandeDebit): Promise<ResultatDebit>;
   /** La page où le client confirme un achat en un clic que sa banque a refusé de passer sans lui. */
@@ -142,6 +145,9 @@ export interface FournisseurVentes {
   remboursements?(debit: string): Promise<RemboursementLu[]>;
   litige?(id: string): Promise<LitigeLu>;
 }
+
+/** Ce que lit l'acheteur d'un abonnement quand le prestataire ne prend que des paiements uniques. */
+export const PAS_D_ABONNEMENT = 'This offer can’t be bought here right now. You haven’t been charged. Contact the seller.';
 
 /** Une erreur à montrer telle quelle à l'acheteur ou à l'administrateur. */
 export class ErreurVente extends Error {

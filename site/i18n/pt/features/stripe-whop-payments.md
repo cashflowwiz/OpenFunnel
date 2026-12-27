@@ -1,5 +1,5 @@
 ---
-source: 6b6ae720a4
+source: 7c0d0f5ae1
 slug: pagamentos-stripe-whop
 title: Venda com a sua conta da Stripe ou da Whop | OpenFunnel
 h1: Sua própria conta da Stripe ou da Whop, sem taxa extra.
@@ -25,6 +25,12 @@ O OpenFunnel nunca fica com o seu dinheiro. Você conecta a sua própria conta d
 | Novas tentativas de um cartão recusado | Nas datas definidas na Stripe | Depois de 1, 3, 5 e 7 dias |
 
 Taxas consultadas nas páginas de preços da [Stripe](https://stripe.com/pricing) e da [Whop](https://docs.whop.com/fees) em 19 de dezembro de 2026.
+
+## SquidLane, para pagamentos únicos
+
+Você também pode conectar a SquidLane. O comprador paga na página dela, em euros, dólares ou libras, a partir de 3, com order bumps. Uma oferta com um clique abre essa página de novo com o cartão que ele acabou de usar, e o banco pode pedir uma confirmação.
+
+Assinaturas, testes grátis e parcelamentos nos seus funis precisam da Stripe ou da Whop. Uma assinatura vendida direto na SquidLane ainda pode liberar um [curso](/features/online-courses).
 
 ## O que já vem resolvido
 
@@ -58,7 +64,7 @@ Sim, em *Sales*, depois *Payments*. Os novos pedidos vão para a conta que você
 
 ### Dá para usar outro gateway de pagamento?
 
-Ainda não. O código descreve em um só arquivo o que um gateway precisa fazer, com a Stripe e a Whop como exemplos, então um desenvolvedor pode adicionar outro.
+A SquidLane, para pagamentos únicos. O código descreve em um só arquivo o que um gateway precisa fazer, então um desenvolvedor pode adicionar outro.
 
 ### O meu dinheiro passa por vocês em algum momento?
 

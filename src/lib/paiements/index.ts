@@ -11,6 +11,7 @@ import { siteUrl } from '../config';
 import type { NomReglage } from '../reglages';
 import { recevoirWhop, EVENEMENTS_WHOP, EVENEMENTS_WHOP_VENTES } from './whop';
 import { recevoirStripe, EVENEMENTS_STRIPE, EVENEMENTS_VENTES, compteDeLaCle } from './stripe';
+import { recevoirSquidlane, verifierCleSquidlane, EVENEMENTS_SQUIDLANE } from './squidlane';
 import { PERMISSIONS_WHOP, verifierCleWhop } from '../studio/ventes/fournisseurs/whop-api';
 
 export interface ChampReglage {
@@ -25,7 +26,7 @@ export interface ChampReglage {
 }
 
 export interface Fournisseur {
-  id: 'whop' | 'stripe';
+  id: 'whop' | 'stripe' | 'squidlane';
   nom: string;
   /** Où, chez le fournisseur, se règle l'adresse des événements. */
   ou: string;
@@ -60,6 +61,16 @@ export const FOURNISSEURS: Fournisseur[] = [
       { nom: 'WHOP_WEBHOOK_SECRET', label: 'Webhook secret', motif: /^(ws_|whsec_)[\x21-\x7e]{10,300}$/, exemple: 'ws_…' },
     ],
     recevoir: recevoirWhop,
+  },
+  {
+    id: 'squidlane', nom: 'SquidLane', ou: 'SquidLane: Account Settings, Webhooks', evenements: EVENEMENTS_SQUIDLANE, evenementsVentes: [],
+    refs: 'prod_… (product) or offr_… (offer)', lienAchat: 'https://www.squidlane.com/buy/offr_…',
+    reglages: [
+      { nom: 'SQUIDLANE_API_KEY', label: 'API token with Full access, to take payments in your funnels', motif: /^[\x21-\x7e]{20,500}$/, exemple: 'the token from Settings, API Tokens', verifier: verifierCleSquidlane, ventes: true },
+      { nom: 'SQUIDLANE_OFFER', label: 'ID of a flexible offer, used for every funnel payment', motif: /^offr_[A-Za-z0-9_-]{3,80}$/, exemple: 'offr_…', ventes: true },
+      { nom: 'SQUIDLANE_WEBHOOK_SECRET', label: 'Webhook secret', motif: /^[\x21-\x7e]{8,300}$/, exemple: 'the secret from Account Settings, Webhooks' },
+    ],
+    recevoir: recevoirSquidlane,
   },
 ];
 

@@ -41,5 +41,6 @@ export default async function Retour({ searchParams }: { searchParams: Promise<{
       </CadrePaiement>
     );
   }
+  if (r.etat === 'remboursee') return <CadrePaiement titre="This payment is being refunded" sous="Your order had already been paid, or had changed since you opened that payment page. The money goes back to your card within a few days." />;
   return <CadrePaiement titre="This payment page has expired" sous="You haven’t been charged. Go back to the order form to start again." />;
 }

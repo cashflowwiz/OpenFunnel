@@ -1,5 +1,5 @@
 ---
-source: 6b6ae720a4
+source: 7c0d0f5ae1
 slug: pagos-stripe-whop
 title: Vende con tu propia cuenta de Stripe o Whop | OpenFunnel
 h1: Tu propia cuenta de Stripe o Whop, y sin comisión añadida.
@@ -25,6 +25,12 @@ Tu dinero nunca está en manos de OpenFunnel. Conectas tu propia cuenta de Strip
 | Nuevos intentos con una tarjeta rechazada | Según el calendario definido en Stripe | A los 1, 3, 5 y 7 días |
 
 Comisiones consultadas en las páginas de precios de [Stripe](https://stripe.com/pricing) y [Whop](https://docs.whop.com/fees) el 19 de diciembre de 2026.
+
+## SquidLane, para pagos únicos
+
+También puedes conectar SquidLane. El comprador paga en su página, en euros, dólares o libras, a partir de 3, order bumps incluidos. Una oferta en un clic vuelve a abrir esa página con la tarjeta que acaba de usar, y su banco puede pedirle que confirme.
+
+Las suscripciones, las pruebas gratis y los pagos a plazos de tus embudos necesitan Stripe o Whop. Una suscripción vendida directamente en SquidLane sí puede abrir un [curso](/features/online-courses).
 
 ## De qué se encarga por ti
 
@@ -58,7 +64,7 @@ Sí, en *Sales*, luego *Payments*. Los pedidos nuevos van a la cuenta que elijas
 
 ### ¿Se pueden usar otras pasarelas de pago?
 
-Aún no. El código describe en un solo archivo lo que tiene que hacer una pasarela, con Stripe y Whop como ejemplos, así que un desarrollador puede añadir otra.
+SquidLane, para pagos únicos. El código describe en un solo archivo lo que tiene que hacer una pasarela, así que un desarrollador puede añadir otra.
 
 ### ¿Mi dinero pasa en algún momento por OpenFunnel?
 

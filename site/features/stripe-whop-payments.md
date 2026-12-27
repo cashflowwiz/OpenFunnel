@@ -28,6 +28,12 @@ OpenFunnel never holds your money. You plug in your own Stripe or Whop account, 
 
 Fees read on the price pages of [Stripe](https://stripe.com/pricing) and [Whop](https://docs.whop.com/fees) on December 19, 2026.
 
+## SquidLane, for one-time payments
+
+You can also plug in SquidLane. Buyers pay on its page, in euros, dollars or pounds, from 3 up, order bumps included. A one-click offer opens that page again with the card they just used, and their bank may ask them to confirm.
+
+Subscriptions, free trials and installments in your funnels need Stripe or Whop. A subscription sold on SquidLane itself can still open a [course](/features/online-courses).
+
 ## What is handled for you
 
 - **Refunds.** Refund all or part of an order from OpenFunnel, or from Stripe or Whop. The order, the access and the [affiliate commission](/features/affiliate-program) follow either way.
@@ -60,7 +66,7 @@ Yes, in *Sales*, then *Payments*. New orders go to the account you choose, and a
 
 ### Do you support other payment providers?
 
-Not yet. The code describes what a provider has to do in one file, with Stripe and Whop as examples, so a developer can add another.
+SquidLane, for one-time payments. The code describes what a provider has to do in one file, so a developer can add another.
 
 ### Is my money ever on your side?
 

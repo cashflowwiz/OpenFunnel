@@ -1,5 +1,5 @@
 ---
-source: 7c152a7451
+source: d8f144809e
 slug: abos-ratenzahlung
 title: Abos und Ratenzahlung anbieten, kostenlos | OpenFunnel
 h1: Abos, Ratenzahlung und kostenlose Testphasen.
@@ -46,6 +46,7 @@ Du legst die Zahl der Raten fest. Ist die letzte eingezogen, endet die Ratenzahl
 
 - **Kunden das Abo selbst wechseln lassen.** Du beendest das eine, und sie kaufen das andere.
 - **Umsatzsteuer und Sales Tax berechnen**, oder Rechnungen im Namen deiner Firma ausstellen.
+- **Abos über SquidLane abrechnen.** Dafür brauchst du Stripe oder Whop.
 - **PayPal.**
 
 ## Häufige Fragen

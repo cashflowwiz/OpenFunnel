@@ -48,6 +48,7 @@ You set the number of payments. Once the last one is collected, the plan stops a
 
 - **Let customers switch plans** on their own. You end one and they buy the other.
 - **Work out sales tax and VAT**, or issue invoices in your company's name.
+- **Take subscriptions through SquidLane.** They need Stripe or Whop.
 - **PayPal.**
 
 ## Questions

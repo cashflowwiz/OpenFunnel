@@ -1,5 +1,5 @@
 ---
-source: 165049c2ca
+source: 514c49fc1e
 slug: seguridad-de-tu-sitio
 title: Seguridad: lo que protege a tu sitio y a tus clientes | OpenFunnel
 h1: Seis niveles de seguridad, de la tarjeta al servidor.
@@ -9,17 +9,17 @@ alt: La página de inicio de sesión de un sitio de OpenFunnel, que pide el cód
 
 Tu sitio guarda los datos de tus clientes, tus cursos y las claves de tu cuenta de pagos. Esto es lo que los protege, nivel por nivel, y lo que depende de ti.
 
-> - **Los números de tarjeta nunca llegan a tu sitio.** Los recibe Stripe o Whop.
+> - **Los números de tarjeta nunca llegan a tu sitio.** Los recibe Stripe, Whop o SquidLane.
 > - **No hay contraseñas que robar.** Se entra con un código que llega por email.
 > - **Cada persona ve solo lo suyo**, y tu servidor lo comprueba cada vez.
 > - **Tus claves están cifradas**, y tu base de datos es solo tuya.
 
 ## Nivel 1: los pagos
 
-El comprador escribe los datos de su tarjeta en la página de Stripe o en el formulario de Whop. Tu sitio nunca ve el número. Para las renovaciones y las ofertas en un clic, guarda una referencia que solo sirve con tu propia cuenta de pagos.
+El comprador escribe los datos de su tarjeta en la página de Stripe o de SquidLane, o en el formulario de Whop. Tu sitio nunca ve el número. Para las renovaciones y las ofertas en un clic, guarda una referencia que solo sirve con tu propia cuenta de pagos.
 
 - **Nadie puede cambiar un precio.** En cada pedido, tu servidor vuelve a calcular la oferta, el descuento y el total.
-- **Nadie puede falsificar un pago.** Los avisos de Stripe y Whop van firmados, y antes de abrir un curso, tu sitio lo confirma directamente con ellos.
+- **Nadie puede falsificar un pago.** Los avisos de Stripe, Whop y SquidLane van firmados, y antes de abrir un curso, tu sitio lo confirma directamente con ellos.
 - **Nadie paga dos veces por error.** Un doble clic, o el mismo aviso enviado dos veces, cuenta una sola vez.
 
 ## Nivel 2: el inicio de sesión
@@ -42,7 +42,7 @@ En cada página y en cada acción, tu servidor comprueba quién lo pide.
 
 ## Nivel 4: tus claves
 
-Las claves que pegas, sean de Stripe, Whop, Twilio o systeme.io, se cifran antes de guardarse.
+Las claves que pegas, sean de Stripe, Whop, SquidLane, Twilio o systeme.io, se cifran antes de guardarse.
 
 - **Lo que hace falta para leerlas no está en la base de datos.** Se queda en la configuración de tu servidor, así que con una copia robada de la base de datos nadie puede leer tus claves.
 - **Nunca se vuelven a mostrar**, ni siquiera a ti. La pantalla solo indica que ya hay una clave guardada.

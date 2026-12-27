@@ -199,6 +199,23 @@ Nothing to create in Whop: prices live here. Renewals and payment plans are char
 scheduled tasks of step 5 must run. A key from [sandbox.whop.com](https://sandbox.whop.com) is a test key: only a logged-in
 administrator can order with it. The sandbox does not offer Apple Pay or Google Pay.
 
+#### SquidLane (one-time payments)
+
+SquidLane can take the one-time payments of your funnels: order form with bumps, discount codes, one-click offers and
+refunds. Buyers pay on SquidLane's page. Subscriptions, free trials and payment plans need Stripe or Whop: with SquidLane,
+the checkout refuses them.
+
+1. In SquidLane, Settings › API Tokens: create a token with **Full access**. Paste it in *Sales › Payments › SquidLane*.
+2. Create one **flexible** offer in SquidLane and paste its ID (`offr_…`) in the same place. Every funnel payment goes through
+   it, at the price set here.
+3. Account Settings › Webhooks: the address `https://your-site/api/paiements/squidlane`, with the event `order.updated`.
+   Paste its secret.
+4. *Sales › Payments › Settings*: choose SquidLane.
+
+Prices are in EUR, USD or GBP, from 3.00 to 50,000. A one-click offer goes through SquidLane's page with the card just used, in
+the same browser and within two hours; the bank may ask for a confirmation, and otherwise the buyer types their card again.
+SquidLane has no test mode: every order is a real payment. A new SquidLane account may need its support to open card payments.
+
 #### Email
 
 | Service | Variables |
@@ -228,7 +245,9 @@ To open a course when someone pays outside your funnels, with Whop or a Stripe P
    `membership.updated`, `membership.deactivated`, `payment.succeeded`, `refund.created`, `refund.updated`. Paste its
    secret in *Courses › Integrations › Payments*. If Whop already takes your funnel payments, it is the same webhook.
 2. In each course, enter the product or plan reference of your payment provider.
-3. To try Whop's checkout on the members' sales page without real money: use an account on sandbox.whop.com and set
+3. SquidLane: the webhook described above, and the product (`prod_…`) or offer (`offr_…`) ID in the course. Subscriptions sold on
+   SquidLane open and close the course too. The API token is optional here.
+4. To try Whop's checkout on the members' sales page without real money: use an account on sandbox.whop.com and set
    `WHOP_SANDBOX=1`.
 
 These payments show in *Courses › Outside sales*; funnel orders are in *Sales*.
@@ -281,7 +300,7 @@ affiliates, bookings, sales pipelines, helpdesk messages, statistics and connect
 ### 7. Before you take real money
 
 The purchase path, renewals, refunds, disputes, SMS, emails and the import from systeme.io are covered by automated tests, but
-against **simulated** services (Stripe, Whop, Twilio, email, systeme.io). Before opening to the public, do one full run on
+against **simulated** services (Stripe, Whop, SquidLane, Twilio, email, systeme.io). Before opening to the public, do one full run on
 your own accounts: a purchase with a Stripe test key or a Whop sandbox key, an upsell, a refund, a subscription and a payment
 plan (a Stripe test clock shows its last payment), one broadcast to yourself, one text and its reply.
 
@@ -348,7 +367,7 @@ What is there, and what is not yet: **done**, **partly** or **to do**.
 
 **Selling**
 - Order bumps, one-click upsells and downsells, coupons, trials, subscriptions, payment plans: *Done.*
-- Stripe and Whop: *Done.* PayPal: *To do.*
+- Stripe and Whop: *Done.* SquidLane: *Partly; one-time payments, no subscriptions.* PayPal: *To do.*
 - Refunds, disputes, failed payments, a page where buyers change their card: *Done.*
 - Sales tax and VAT, invoices in your company's name: *To do.*
 - A box to accept your terms at checkout: *To do.*
@@ -627,6 +646,24 @@ application sur la carte gardée : les tâches programmées de l'étape 5 doiven
 [sandbox.whop.com](https://sandbox.whop.com) est une clé de test : seul un administrateur connecté peut commander avec elle.
 Cet environnement de test ne propose ni Apple Pay ni Google Pay.
 
+#### SquidLane (paiements uniques)
+
+SquidLane peut encaisser les paiements uniques de vos tunnels : bon de commande et ses bumps, codes de réduction, offres en un
+clic et remboursements. L'acheteur paie sur la page de SquidLane. Les abonnements, les essais gratuits et les paiements en
+plusieurs fois demandent Stripe ou Whop : avec SquidLane, le bon de commande les refuse.
+
+1. Dans SquidLane, Settings › API Tokens : créez un jeton **Full access**. Collez-le dans *Sales › Payments › SquidLane*.
+2. Créez une offre **flexible** dans SquidLane et collez son identifiant (`offr_…`) au même endroit. Chaque paiement de vos
+   tunnels passe par elle, au prix fixé ici.
+3. Account Settings › Webhooks : l'adresse `https://votre-site/api/paiements/squidlane`, avec l'événement `order.updated`.
+   Collez son secret.
+4. *Sales › Payments › Settings* : choisissez SquidLane.
+
+Les prix sont en EUR, USD ou GBP, de 3,00 à 50 000. Une offre en un clic passe par la page de SquidLane avec la carte qui vient
+de servir, dans le même navigateur et dans les deux heures ; la banque peut demander une confirmation, et sinon l'acheteur
+retape sa carte. SquidLane n'a pas de mode de test : chaque commande est un vrai paiement. Sur un compte SquidLane neuf, il
+faut parfois demander à son support d'ouvrir les paiements par carte.
+
 #### E-mail
 
 | Service | Variables |
@@ -657,7 +694,9 @@ Pour ouvrir une formation quand quelqu'un paie hors de vos tunnels, avec Whop ou
    `refund.updated`. Collez son secret dans *Courses › Integrations › Payments*. Si Whop encaisse déjà vos tunnels, c'est le
    même webhook.
 2. Dans chaque formation, notez la référence du produit ou du plan chez votre moyen de paiement.
-3. Pour essayer la caisse Whop de la page de vente de l'espace sans argent réel : prenez un compte sur sandbox.whop.com et
+3. SquidLane : le webhook décrit plus haut, et l'identifiant du produit (`prod_…`) ou de l'offre (`offr_…`) dans la formation.
+   Les abonnements vendus sur SquidLane ouvrent et ferment aussi la formation. Le jeton est facultatif ici.
+4. Pour essayer la caisse Whop de la page de vente de l'espace sans argent réel : prenez un compte sur sandbox.whop.com et
    posez `WHOP_SANDBOX=1`.
 
 Ces paiements se lisent dans *Courses › Outside sales* ; les commandes des tunnels sont dans *Sales*.
@@ -712,7 +751,7 @@ messages du helpdesk, les statistiques et les connexions avec d'autres outils.
 ### 7. Avant d'encaisser pour de vrai
 
 Le parcours d'achat, les renouvellements, les remboursements, les litiges, les SMS, les e-mails et la reprise d'un compte
-systeme.io sont couverts par des tests automatiques, mais face à des services **simulés** (Stripe, Whop, Twilio, e-mail,
+systeme.io sont couverts par des tests automatiques, mais face à des services **simulés** (Stripe, Whop, SquidLane, Twilio, e-mail,
 systeme.io). Avant d'ouvrir au public, faites un tour complet sur vos comptes : un achat avec une clé de test de Stripe ou de
 Whop, un upsell, un remboursement, un abonnement et un paiement en plusieurs fois (une « test clock » de Stripe montre sa
 dernière échéance), un envoi à vous-même, un SMS et sa réponse.
@@ -781,7 +820,7 @@ Ce qui est là, et ce qui n'y est pas encore : **fait**, **en partie** ou **à f
 
 **Vente**
 - Order bumps, upsells et downsells en un clic, codes de réduction, essais, abonnements, paiements en plusieurs fois : *Fait.*
-- Stripe et Whop : *Fait.* PayPal : *À faire.*
+- Stripe et Whop : *Fait.* SquidLane : *En partie ; les paiements uniques, sans les abonnements.* PayPal : *À faire.*
 - Remboursements, litiges, paiements refusés, une page où l'acheteur change sa carte : *Fait.*
 - TVA, factures au nom de votre société : *À faire.*
 - Une case pour accepter vos conditions au bon de commande : *À faire.*

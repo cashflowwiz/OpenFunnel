@@ -1,5 +1,5 @@
 ---
-source: 165049c2ca
+source: 514c49fc1e
 slug: seguranca-do-site
 title: Segurança: o que protege seu site e seus compradores | OpenFunnel
 h1: Seis níveis de segurança, do cartão ao servidor.
@@ -9,17 +9,17 @@ alt: A página de login de um site com o OpenFunnel, pedindo o código de seis d
 
 O seu site guarda os dados dos seus clientes, os seus cursos e as chaves da sua conta de pagamento. Veja o que protege tudo isso, nível por nível, e o que depende de você.
 
-> - **Os números dos cartões nunca passam pelo seu site.** Eles vão direto para a Stripe ou para a Whop.
+> - **Os números dos cartões nunca passam pelo seu site.** Eles vão direto para a Stripe, a Whop ou a SquidLane.
 > - **Não há senha para roubar.** As pessoas entram com um código enviado por e-mail.
 > - **Cada pessoa só vê o que é dela**, e o seu servidor confere isso toda vez.
 > - **As suas chaves são criptografadas**, e o banco de dados é só seu.
 
 ## Nível 1: pagamentos
 
-O comprador digita os dados do cartão na página da Stripe ou no formulário da Whop. O seu site nunca vê o número. Para as renovações e as ofertas com um clique, ele guarda uma referência que só funciona com a sua própria conta.
+O comprador digita os dados do cartão na página da Stripe ou da SquidLane, ou no formulário da Whop. O seu site nunca vê o número. Para as renovações e as ofertas com um clique, ele guarda uma referência que só funciona com a sua própria conta.
 
 - **Ninguém consegue mudar um preço.** A cada pedido, o seu servidor calcula de novo a oferta, o desconto e o total.
-- **Ninguém consegue forjar um pagamento.** As mensagens da Stripe e da Whop são assinadas, e o seu site confirma direto com elas antes de liberar um curso.
+- **Ninguém consegue forjar um pagamento.** As mensagens da Stripe, da Whop e da SquidLane são assinadas, e o seu site confirma direto com elas antes de liberar um curso.
 - **Ninguém paga duas vezes por engano.** Um clique duplo, ou a mesma mensagem enviada duas vezes, conta uma vez só.
 
 ## Nível 2: login
@@ -42,7 +42,7 @@ Em cada página e em cada ação, o seu servidor confere quem está pedindo.
 
 ## Nível 4: as suas chaves
 
-As chaves que você cola, da Stripe, da Whop, da Twilio ou da systeme.io, são criptografadas antes de serem salvas.
+As chaves que você cola, da Stripe, da Whop, da SquidLane, da Twilio ou da systeme.io, são criptografadas antes de serem salvas.
 
 - **O que decifra essas chaves não está no banco de dados.** Fica nas configurações do seu servidor, então quem roubar uma cópia do banco de dados não consegue ler as suas chaves.
 - **Elas nunca mais são mostradas**, nem para você. A tela só diz que existe uma chave salva.

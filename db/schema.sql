@@ -56,7 +56,7 @@ create table if not exists rate_limits (
 
 -- Le contenu : formation > sections > leçons.
 -- payment_ref : l'identifiant, chez le moyen de paiement, du produit ou du prix qui ouvre la formation
--- (Whop : prod_… ou plan_… ; Stripe : prod_… ou price_…).
+-- (Whop : prod_… ou plan_… ; Stripe : prod_… ou price_… ; SquidLane : prod_… ou offr_…).
 create table if not exists products (
   id uuid primary key default gen_random_uuid(),
   slug text not null unique check (slug ~ '^[a-z0-9-]{1,60}$'),
@@ -105,7 +105,7 @@ create table if not exists acces_global (
 
 -- Les achats, tels que les moyens de paiement les décrivent (src/lib/paiements). Une commande par abonnement
 -- ou par achat unique. L'accès se lit dans order_items.is_fulfillable, jamais dans les métadonnées du paiement.
--- provider : whop, stripe, ou manuel (accès offert depuis l'admin).
+-- provider : whop, stripe, squidlane, ou manuel (accès offert depuis l'admin).
 create table if not exists orders (
   uuid text primary key,
   provider text not null default 'manuel',

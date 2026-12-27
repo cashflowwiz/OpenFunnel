@@ -7,7 +7,7 @@ import { resilierAbonnement } from '@/lib/studio/ventes/abonnements';
 import { ouvrirAbonnements } from '@/lib/studio/ventes/confirmation';
 import { ErreurVente } from '@/lib/studio/ventes/fournisseurs/types';
 import { estUuid } from '@/lib/studio/ventes/lecture';
-import { cleStripe, cleWhop, DEVISES, ecrireReglagesVentes, UN_CLIC } from '@/lib/studio/ventes/reglages';
+import { cleSquidlane, cleStripe, cleWhop, DEVISES, ecrireReglagesVentes, UN_CLIC } from '@/lib/studio/ventes/reglages';
 import { rembourser } from '@/lib/studio/ventes/remboursements';
 
 export interface Etat { ok?: string; erreur?: string }
@@ -64,12 +64,13 @@ export async function reessayerAbonnement(_: Etat, f: FormData): Promise<Etat> {
 export async function enregistrerReglages(_: Etat, f: FormData): Promise<Etat> {
   await exigerAdmin();
   return tenter(async () => {
-    const choix = f.get('fournisseur'), fournisseur = choix === 'stripe' || choix === 'whop' ? choix : 'test';
+    const choix = f.get('fournisseur'), fournisseur = choix === 'stripe' || choix === 'whop' || choix === 'squidlane' ? choix : 'test';
     const devise = String(f.get('devise') ?? ''), un_clic_minutes = Number(f.get('un_clic'));
     if (!DEVISES.includes(devise)) return { erreur: 'Choose a currency.' };
     if (!UN_CLIC.some(([m]) => m === un_clic_minutes)) return { erreur: 'Choose how long one-click offers stay open.' };
     if (fournisseur === 'stripe' && !(await cleStripe())) return { erreur: 'Add your Stripe keys first, in the Stripe tab.' };
     if (fournisseur === 'whop' && !(await cleWhop())) return { erreur: 'Add your Whop API key first, in the Whop tab.' };
+    if (fournisseur === 'squidlane' && !(await cleSquidlane())) return { erreur: 'Add your SquidLane token and offer first, in the SquidLane tab.' };
     await ecrireReglagesVentes({ fournisseur, devise, un_clic_minutes });
     revalidatePath('/studio/ventes');
     return { ok: 'Saved.' };

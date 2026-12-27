@@ -1,5 +1,5 @@
 ---
-source: 7c152a7451
+source: d8f144809e
 slug: suscripciones-y-pagos-a-plazos
 title: Cobra suscripciones y pagos a plazos, gratis | OpenFunnel
 h1: Suscripciones, pagos a plazos y pruebas gratis.
@@ -46,6 +46,7 @@ Tú fijas el número de cuotas. Cuando se cobra la última, los cobros se detien
 
 - **Dejar que el cliente cambie de plan** por su cuenta. Tú cancelas uno, y el cliente compra el otro.
 - **Calcular el impuesto sobre las ventas y el IVA**, ni emitir facturas a nombre de tu empresa.
+- **Cobrar suscripciones con SquidLane.** Necesitan Stripe o Whop.
 - **PayPal.**
 
 ## Preguntas frecuentes

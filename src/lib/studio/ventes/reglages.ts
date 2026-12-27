@@ -43,6 +43,12 @@ export async function cleWhop(): Promise<ModeWhop | null> {
   try { return (await compteWhop())?.mode ?? null; } catch (e) { console.error('[ventes whop]', (e as Error).message); return null; }
 }
 
+// SquidLane n'a pas de mode d'essai : tout ce qui y passe est réel. Il lui faut la clé, et l'offre qui porte les montants.
+export async function cleSquidlane(): Promise<'live' | null> {
+  const [cle, offre] = await Promise.all([lireReglage('SQUIDLANE_API_KEY').catch(() => null), lireReglage('SQUIDLANE_OFFER').catch(() => null)]);
+  return cle && offre ? 'live' : null;
+}
+
 // L'essai ne doit jamais ouvrir un accès gratuit à un inconnu : hors développement, seul un administrateur connecté
 // peut passer une commande d'essai.
 export async function essaiPermis(): Promise<boolean> {

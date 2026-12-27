@@ -1,5 +1,5 @@
 ---
-source: 165049c2ca
+source: 514c49fc1e
 slug: zabezpeceni-webu
 title: Zabezpečení webu: co chrání vás a vaše zákazníky | OpenFunnel
 h1: Šest úrovní zabezpečení, od platební karty po server.
@@ -9,17 +9,17 @@ alt: Přihlašovací stránka webu na OpenFunnelu, která čeká na šestimístn
 
 Na svém webu máte údaje zákazníků, kurzy i klíče k platebnímu účtu. Tady se dočtete, co je na jednotlivých úrovních chrání a co zůstává na vás.
 
-> - **Čísla karet se na váš web nikdy nedostanou.** Přebírá je Stripe nebo Whop.
+> - **Čísla karet se na váš web nikdy nedostanou.** Přebírá je Stripe, Whop nebo SquidLane.
 > - **Žádné heslo, které by šlo ukrást.** Lidé se přihlašují kódem, který jim přijde e-mailem.
 > - **Každý vidí jen to, co mu patří**, a váš server to pokaždé kontroluje.
 > - **Klíče jsou šifrované** a databáze patří jen vám.
 
 ## Úroveň 1: platby
 
-Zákazník zadává kartu na stránce Stripe nebo ve formuláři Whopu. Její číslo váš web nikdy neuvidí. Pro opakované platby a nabídky na jedno kliknutí si uchovává referenční kód, který funguje jen s vaším vlastním účtem.
+Zákazník zadává kartu na stránce Stripe či SquidLane nebo ve formuláři Whopu. Její číslo váš web nikdy neuvidí. Pro opakované platby a nabídky na jedno kliknutí si uchovává referenční kód, který funguje jen s vaším vlastním účtem.
 
 - **Cenu nikdo nezmění.** U každé objednávky váš server znovu určí nabídku, slevu i celkovou částku.
-- **Platbu nikdo nezfalšuje.** Zprávy od Stripe a Whopu jsou podepsané, a než váš web otevře kurz, zeptá se jich ještě přímo.
+- **Platbu nikdo nezfalšuje.** Zprávy od Stripe, Whopu a SquidLane jsou podepsané, a než váš web otevře kurz, zeptá se jich ještě přímo.
 - **Nikdo omylem nezaplatí dvakrát.** Dvojklik nebo stejná zpráva poslaná dvakrát se počítá jednou.
 
 ## Úroveň 2: přihlášení
@@ -42,7 +42,7 @@ Na každé stránce a při každé akci váš server ověří, kdo o ni žádá.
 
 ## Úroveň 4: vaše klíče
 
-Klíče, které vložíte ze Stripe, Whopu, Twilia nebo systeme.io, se před uložením zašifrují.
+Klíče, které vložíte ze Stripe, Whopu, SquidLane, Twilia nebo systeme.io, se před uložením zašifrují.
 
 - **To, co je odemyká, v databázi není.** Zůstává to v nastavení vašeho serveru, takže z ukradené kopie databáze vaše klíče nikdo nepřečte.
 - **Znovu se nikdy neukážou**, ani vám. Na obrazovce uvidíte jen to, že je klíč uložený.

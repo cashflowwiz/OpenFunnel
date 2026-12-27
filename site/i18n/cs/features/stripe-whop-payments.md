@@ -1,5 +1,5 @@
 ---
-source: 6b6ae720a4
+source: 7c0d0f5ae1
 slug: platby-stripe-whop
 title: Prodávejte přes vlastní účet Stripe nebo Whop | OpenFunnel
 h1: Váš vlastní účet Stripe nebo Whop, bez poplatku navíc.
@@ -25,6 +25,12 @@ OpenFunnel vaše peníze nikdy nedrží. Připojíte vlastní účet Stripe nebo
 | Opakované pokusy u zamítnuté karty | Podle rozvrhu nastaveného ve Stripe | Po 1, 3, 5 a 7 dnech |
 
 Poplatky podle ceníků [Stripe](https://stripe.com/pricing) a [Whopu](https://docs.whop.com/fees) k 19. prosinci 2026.
+
+## SquidLane pro jednorázové platby
+
+Můžete připojit i SquidLane. Zákazník platí na jeho stránce, v eurech, dolarech nebo librách, od 3 výš, včetně order bumpů. Nabídka na jedno kliknutí tuto stránku znovu otevře s právě použitou kartou a banka může chtít potvrzení.
+
+Předplatné, zkušební období zdarma a splátky ve vašich trychtýřích potřebují Stripe nebo Whop. Předplatné prodané přímo na SquidLane ale může otevřít [kurz](/features/online-courses).
 
 ## Co vyřídí za vás
 
@@ -58,7 +64,7 @@ Ano, v *Sales*, pak *Payments*. Nové objednávky půjdou na účet, který vybe
 
 ### Podporujete i jiné platební brány?
 
-Zatím ne. Co musí platební brána umět, popisuje v kódu jediný soubor a Stripe s Whopem v něm slouží jako příklady. Vývojář tak může přidat další.
+SquidLane, pro jednorázové platby. Co musí platební brána umět, popisuje v kódu jediný soubor, takže vývojář může přidat další.
 
 ### Jsou moje peníze někdy u vás?
 

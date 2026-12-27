@@ -9,7 +9,7 @@ import { montant } from '../argent';
 import { calculer, phraseAccord, type Calcul, type Suite } from './calcul';
 import { confirmerLigne, noterRefus, planifierDans } from './confirmation';
 import { fournisseurVentes } from './fournisseurs';
-import { ErreurVente, type DemandeDebit, type ResultatDebit } from './fournisseurs/types';
+import { ErreurVente, PAS_D_ABONNEMENT, type DemandeDebit, type ResultatDebit } from './fournisseurs/types';
 import { unClicOuvert, caisseParId, type Caisse } from './jeton';
 import { lireEtapeVente, offresApres, placesPrises, type PrixEtape, type Requete } from './lecture';
 import { allerApres } from './parcours';
@@ -52,6 +52,7 @@ export async function accepterOffre(etapeId: string, caisse: Caisse | null, d: {
   if (!prix || prix.currency !== caisse.currency) return { ok: false, erreur: 'This offer is no longer available.', recharger: true };
   // Son bon de commande ne menait pas à cette offre (lecture.ts, offresApres) : il n'a pas demandé où l'envoyer.
   if (prix.physique && !caisse.livraison) return { ok: false, erreur: FINI };
+  if (fournisseurVentes(caisse.provider).uneFois && prix.type !== 'one_time') return { ok: false, erreur: PAS_D_ABONNEMENT };
   const calcul = calculSeul(prix);
   if (calcul.total_cents !== d.montantVu) return { ok: false, erreur: `The price is now ${montant(calcul.total_cents, calcul.devise)}. Check it and try again.`, recharger: true };
 
@@ -196,7 +197,7 @@ export async function verifierLigne(ligneId: string, tentative: number): Promise
     if (l.session_ref) {
       let r = await finaliserSession(l.session_ref);
       if (r.etat === 'ouverte' && !l.reserve) { await pages.fermer(l.session_ref); r = await finaliserSession(l.session_ref); }
-      if (r.etat === 'payee' || r.etat === 'expiree') return;
+      if (r.etat === 'payee' || r.etat === 'expiree' || r.etat === 'remboursee') return;
       throw new Error(`Checkout session still ${r.etat}.`);
     }
     const client = (await caisseParId(l.checkout))?.customer_ref;

@@ -1,5 +1,5 @@
 ---
-source: 6b6ae720a4
+source: 7c0d0f5ae1
 slug: betalingen-stripe-whop
 title: Verkopen met je eigen Stripe- of Whop-account | OpenFunnel
 h1: Je eigen Stripe- of Whop-account, zonder extra kosten.
@@ -25,6 +25,12 @@ Je geld loopt nooit via OpenFunnel. Je koppelt je eigen Stripe- of Whop-account,
 | Nieuwe pogingen na een geweigerde kaart | Volgens het schema dat in Stripe staat | Na 1, 3, 5 en 7 dagen |
 
 Kosten volgens de prijspagina's van [Stripe](https://stripe.com/pricing) en [Whop](https://docs.whop.com/fees), bekeken op 19 december 2026.
+
+## SquidLane, voor eenmalige betalingen
+
+Je kunt ook SquidLane koppelen. Kopers betalen op de pagina van SquidLane, in euro's, dollars of ponden, vanaf 3, order bumps inbegrepen. Een aanbieding met één klik opent die pagina opnieuw met de kaart die net is gebruikt, en de bank kan om een bevestiging vragen.
+
+Abonnementen, gratis proefperiodes en betalingen in termijnen in je funnels hebben Stripe of Whop nodig. Een abonnement dat je op SquidLane zelf verkoopt, kan wel een [cursus](/features/online-courses) openen.
 
 ## Wat er voor je wordt geregeld
 
@@ -58,7 +64,7 @@ Ja, in *Sales*, dan *Payments*. Nieuwe bestellingen gaan naar het account dat je
 
 ### Werkt het ook met andere betaalproviders?
 
-Nog niet. In de code staat in één bestand wat een betaalprovider moet doen, met Stripe en Whop als voorbeeld. Een ontwikkelaar kan er dus een toevoegen.
+SquidLane, voor eenmalige betalingen. In de code staat in één bestand wat een betaalprovider moet doen, dus een ontwikkelaar kan er een toevoegen.
 
 ### Komt mijn geld ooit bij jullie terecht?
 

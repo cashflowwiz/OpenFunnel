@@ -2,6 +2,13 @@
 
 Everything published on GitHub, the latest first.
 
+## 2026-12-27
+
+### One-time payments with SquidLane
+- Your funnels can now take one-time payments through SquidLane, order bumps and one-click offers included. Set it up in *Sales*, then *Payments*.
+- A purchase made on SquidLane, subscriptions included, can open a course.
+- Subscriptions, free trials and payment plans in a funnel still need Stripe or Whop.
+
 ## 2026-12-26
 
 ### Contact files, addresses and amounts from every country

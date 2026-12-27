@@ -393,5 +393,9 @@
   "OpenSkool is now OpenFunnel": "OpenSkool أصبح OpenFunnel",
   "OpenSkool was this same software, starting with courses and community alone. You now choose that start when you set up OpenFunnel.": "كان OpenSkool هذا البرنامج نفسه، ويبدأ بالدورات والمجتمع وحدهما. والآن تختار هذه البداية عند إعداد OpenFunnel.",
   "A site launched as OpenSkool updates from [the launch page](https://openfunnel.org/launch) like any other, and keeps its content, its members and its settings.": "الموقع الذي أُطلق باسم OpenSkool يُحدَّث من [صفحة الإطلاق](https://openfunnel.org/launch) مثل أي موقع آخر، ويبقى محتواه وأعضاؤه وإعداداته كما هي.",
-  "The members area becomes open source": "منطقة الأعضاء أصبحت مفتوحة المصدر"
+  "The members area becomes open source": "منطقة الأعضاء أصبحت مفتوحة المصدر",
+  "One-time payments with SquidLane": "الدفع لمرة واحدة عبر SquidLane",
+  "Your funnels can now take one-time payments through SquidLane, order bumps and one-click offers included. Set it up in *Sales*, then *Payments*.": "يمكن لمسارات البيع لديك الآن أن تستقبل دفعات لمرة واحدة عبر SquidLane، بما في ذلك عروض order bump والعروض بنقرة واحدة. تجد الإعداد في *Sales* ثم *Payments*.",
+  "A purchase made on SquidLane, subscriptions included, can open a course.": "يمكن لعملية شراء على SquidLane، بما فيها الاشتراك، أن تفتح دورة.",
+  "Subscriptions, free trials and payment plans in a funnel still need Stripe or Whop.": "الاشتراكات والتجارب المجانية والتقسيط داخل مسار البيع ما زالت تحتاج إلى Stripe أو Whop."
 }

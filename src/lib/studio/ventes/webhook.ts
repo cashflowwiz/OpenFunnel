@@ -1,5 +1,5 @@
-// Les événements de Stripe et de Whop qui concernent les ventes du studio. Leurs adresses (/api/paiements/stripe et
-// /api/paiements/whop) sont aussi celles de l'espace membre : ce module ne prend que ce qu'il reconnaît, et rend null
+// Les événements de Stripe, de Whop et de SquidLane qui concernent les ventes du studio. Leurs adresses (/api/paiements/stripe,
+// /api/paiements/whop et /api/paiements/squidlane) sont aussi celles de l'espace membre : ce module ne prend que ce qu'il reconnaît, et rend null
 // pour tout le reste, qui suit le chemin d'avant, inchangé.
 //
 // Un événement n'est qu'un signal : chaque état est relu chez le prestataire, donc un doublon ou un ordre inversé ne
@@ -9,11 +9,13 @@ import { createHash } from 'node:crypto';
 import { q, one } from '../../db';
 import { lireReglage } from '../../reglages';
 import { verifierStripe } from '../../paiements/stripe';
+import { lireEvenementSquidlane } from '../../paiements/squidlane';
 import { verifierWhop } from '../../paiements/whop';
 import { libererEvenement, noterEvenement, reserverEvenement } from '../../paiements/commandes';
 import { renouveler, synchroniserAbonnement } from './abonnements';
 import { finaliserSession } from './caisse';
 import { estObj, idDe, txt, type Obj } from './fournisseurs/stripe-api';
+import { pageDeCommande } from './fournisseurs/squidlane';
 import type { IdFournisseur } from './fournisseurs/types';
 import { estPageWhop, rattacherPaiement } from './fournisseurs/whop';
 import { lireWhop } from './fournisseurs/whop-api';
@@ -136,4 +138,32 @@ export async function recevoirWhopVentes(corps: string, entetes: Headers): Promi
   if (!type || !idEv) return null;
   const affaire = await trouverWhop(type, j.data);
   return affaire ? traiter('whop', idEv, type, affaire) : null;
+}
+
+// ── SquidLane ───────────────────────────────────────────────────────────────────────────────────────────────
+
+/** Un seul événement dit tout changement d'une commande : le paiement, puis ses remboursements et sa contestation, sont relus. */
+export async function recevoirSquidlaneVentes(corps: string, entetes: Headers): Promise<{ statut: number; corps: Obj } | null> {
+  const secret = await lireReglage('SQUIDLANE_WEBHOOK_SECRET');
+  const ev = secret ? lireEvenementSquidlane(corps, entetes, secret) : null;
+  if (!ev || 'erreur' in ev) return null;
+  const page = await pageDeCommande(ev.commande);
+  if (!page) return null;
+  const trace = createHash('sha256').update(`ventes:squidlane:${ev.trace}`).digest('hex');
+  if (!(await reserverEvenement(trace, `ventes:${ev.type}`, null))) return { statut: 200, corps: { recu: true, doublon: true } };
+  try {
+    const r = await finaliserSession(page.id);
+    const debit = r.etat === 'payee' ? await one<{ ref: string; litige: string | null }>(
+      `select c.provider_ref as ref, c.dispute_status as litige from charges c join squidlane_pages p on p.payment_ref = c.provider_ref where p.id = $1`, [page.id]) : null;
+    if (debit) {
+      const conteste = (Array.isArray(ev.commande.payments) ? ev.commande.payments : []).some((p) => estObj(p) && p.status === 'chargeback');
+      if (conteste || debit.litige === 'open') await synchroniserLitige(debit.ref, 'squidlane');
+      await synchroniserRemboursements(debit.ref);
+    }
+    await noterEvenement(trace, `ventes:${ev.type}`, null, true);
+    return { statut: 200, corps: { recu: true } };
+  } catch (e) {
+    await libererEvenement(trace);
+    throw e;
+  }
 }

@@ -1,5 +1,5 @@
 ---
-source: 7c152a7451
+source: d8f144809e
 slug: abonnement-paiement-en-plusieurs-fois
 title: Abonnements et paiement en plusieurs fois, gratuit | OpenFunnel
 h1: Abonnements, paiement en plusieurs fois et essais gratuits.
@@ -46,6 +46,7 @@ Vous fixez le nombre de paiements. Une fois le dernier encaissé, les prélèvem
 
 - **Laisser un client changer de formule** tout seul. Vous arrêtez la première, et il achète l'autre.
 - **Calculer la TVA et les taxes de vente**, ni émettre des factures au nom de votre entreprise.
+- **Prendre des abonnements avec SquidLane.** Il faut Stripe ou Whop.
 - **PayPal.**
 
 ## Questions

@@ -62,7 +62,7 @@ export default async function Admin({ searchParams }: { searchParams: Promise<{ 
     `select count(*)::int as n from comments c join users u on u.id = c.user_id where c.parent_id is null and c.deleted_at is null and c.hidden_at is null
      and not exists (select 1 from comments r join users ru on ru.id = r.user_id where r.parent_id = c.id and r.deleted_at is null and ru.email = any($1::text[]))
      and not (u.email = any($1::text[]))`, [[...adminEmails()]]);
-  // Les ventes des tunnels se lisent dans Sales ; cet onglet ne sert qu'aux paiements arrivés d'ailleurs (Whop, liens Stripe).
+  // Les ventes des tunnels se lisent dans Sales ; cet onglet ne sert qu'aux paiements arrivés d'ailleurs (Whop, SquidLane, liens Stripe).
   const [{ horsTunnels }] = await q<{ horsTunnels: boolean }>(`select exists(select 1 from payments) as "horsTunnels"`);
 
   return (

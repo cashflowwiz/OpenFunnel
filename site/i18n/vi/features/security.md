@@ -1,5 +1,5 @@
 ---
-source: 165049c2ca
+source: 514c49fc1e
 slug: bao-mat-website
 title: Bảo mật website bán hàng và bảo vệ người mua | OpenFunnel
 h1: Sáu lớp bảo mật, từ thẻ thanh toán đến máy chủ.
@@ -9,17 +9,17 @@ alt: Trang đăng nhập của một website OpenFunnel, yêu cầu nhập mã s
 
 Website của bạn giữ thông tin khách hàng, các khóa học và cả khóa API của tài khoản thanh toán. Dưới đây là những gì bảo vệ các dữ liệu đó, theo từng lớp, và những phần bạn phải tự lo.
 
-> - **Số thẻ không bao giờ đi qua website của bạn.** Việc nhận thẻ do Stripe hoặc Whop lo.
+> - **Số thẻ không bao giờ đi qua website của bạn.** Việc nhận thẻ do Stripe, Whop hoặc SquidLane lo.
 > - **Không có mật khẩu nào để đánh cắp.** Mọi người đăng nhập bằng mã gửi qua email.
 > - **Mỗi người chỉ thấy những gì thuộc về mình**, và lần nào máy chủ của bạn cũng kiểm tra.
 > - **Khóa API của bạn được mã hóa**, và cơ sở dữ liệu chỉ thuộc về bạn.
 
 ## Lớp bảo mật 1: thanh toán
 
-Người mua nhập thẻ trên trang của Stripe hoặc trong form của Whop. Website của bạn không bao giờ thấy số thẻ. Để thu tiền gia hạn và bán upsell 1 click, website giữ một mã tham chiếu chỉ dùng được với tài khoản thanh toán của chính bạn.
+Người mua nhập thẻ trên trang của Stripe hoặc SquidLane, hoặc trong form của Whop. Website của bạn không bao giờ thấy số thẻ. Để thu tiền gia hạn và bán upsell 1 click, website giữ một mã tham chiếu chỉ dùng được với tài khoản thanh toán của chính bạn.
 
 - **Không ai lén sửa được giá.** Với mỗi đơn hàng, máy chủ của bạn tự tính lại giá offer, phần giảm giá và tổng tiền.
-- **Không ai làm giả được khoản thanh toán.** Thông báo từ Stripe và Whop đều có chữ ký, và website của bạn còn hỏi thẳng họ trước khi mở khóa học.
+- **Không ai làm giả được khoản thanh toán.** Thông báo từ Stripe, Whop và SquidLane đều có chữ ký, và website của bạn còn hỏi thẳng họ trước khi mở khóa học.
 - **Không ai phải trả tiền hai lần vì nhầm lẫn.** Bấm đúp, hay cùng một thông báo gửi đến hai lần, cũng chỉ tính một lần.
 
 ## Lớp bảo mật 2: đăng nhập
@@ -42,7 +42,7 @@ Không có mật khẩu nào để bị đoán ra, bị dùng lại hay bị m�
 
 ## Lớp bảo mật 4: khóa API của bạn
 
-Khóa API bạn dán vào, từ Stripe, Whop, Twilio hay systeme.io, đều được mã hóa trước khi lưu.
+Khóa API bạn dán vào, từ Stripe, Whop, SquidLane, Twilio hay systeme.io, đều được mã hóa trước khi lưu.
 
 - **Chìa khóa giải mã không nằm trong cơ sở dữ liệu.** Chìa khóa này được giữ trong phần cài đặt của máy chủ, nên dù ai đó lấy trộm được một bản sao cơ sở dữ liệu, họ cũng không đọc được khóa API của bạn.
 - **Khóa API không bao giờ hiện lại**, kể cả với bạn. Màn hình chỉ cho biết là đã có khóa.

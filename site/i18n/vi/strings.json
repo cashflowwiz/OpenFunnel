@@ -393,5 +393,9 @@
   "OpenSkool is now OpenFunnel": "OpenSkool nay là OpenFunnel",
   "OpenSkool was this same software, starting with courses and community alone. You now choose that start when you set up OpenFunnel.": "OpenSkool chính là phần mềm này, bắt đầu chỉ với khóa học và cộng đồng. Giờ đây, bạn chọn cách bắt đầu đó khi thiết lập OpenFunnel.",
   "A site launched as OpenSkool updates from [the launch page](https://openfunnel.org/launch) like any other, and keeps its content, its members and its settings.": "Website khởi tạo dưới tên OpenSkool được cập nhật từ [trang khởi tạo](https://openfunnel.org/launch) như mọi website khác. Nội dung, thành viên và thiết lập vẫn giữ nguyên.",
-  "The members area becomes open source": "Khu vực thành viên trở thành mã nguồn mở"
+  "The members area becomes open source": "Khu vực thành viên trở thành mã nguồn mở",
+  "One-time payments with SquidLane": "Thanh toán một lần qua SquidLane",
+  "Your funnels can now take one-time payments through SquidLane, order bumps and one-click offers included. Set it up in *Sales*, then *Payments*.": "Phễu của bạn giờ có thể nhận thanh toán một lần qua SquidLane, gồm cả order bump và upsell 1 click. Cài đặt trong *Sales*, rồi *Payments*.",
+  "A purchase made on SquidLane, subscriptions included, can open a course.": "Một đơn mua trên SquidLane, kể cả gói đăng ký, có thể mở khóa học.",
+  "Subscriptions, free trials and payment plans in a funnel still need Stripe or Whop.": "Gói đăng ký, dùng thử miễn phí và trả góp trong phễu vẫn cần Stripe hoặc Whop."
 }

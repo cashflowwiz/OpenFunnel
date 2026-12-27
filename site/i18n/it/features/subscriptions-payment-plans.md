@@ -1,5 +1,5 @@
 ---
-source: 7c152a7451
+source: d8f144809e
 slug: abbonamenti-pagamenti-a-rate
 title: Software gratis per abbonamenti e pagamenti a rate | OpenFunnel
 h1: Abbonamenti, pagamenti a rate e prove gratuite.
@@ -46,6 +46,7 @@ Il numero di rate lo fissi tu. Incassata l'ultima, gli addebiti si fermano e il 
 
 - **Far cambiare abbonamento ai clienti** in autonomia. Tu chiudi il primo, e loro comprano l'altro.
 - **Calcolare IVA e imposte sulle vendite**, o emettere fatture a nome della tua azienda.
+- **Incassare abbonamenti con SquidLane.** Servono Stripe o Whop.
 - **PayPal.**
 
 ## Domande frequenti
