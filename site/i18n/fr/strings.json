@@ -398,5 +398,7 @@
   "Try it before you decide.": "Essayez avant de vous décider.",
   "Buy something in the <1>demo funnel</1> with a test card, then put your own online.": "Achetez quelque chose dans le <1>tunnel de démonstration</1> avec une carte de test, puis mettez le vôtre en ligne.",
   "Free": "Gratuit",
-  "Open source. You pay your own host, email service and card fees.": "Open source. Vous payez votre hébergeur, votre service d'e-mail et les frais de carte."
+  "Open source. You pay your own host, email service and card fees.": "Open source. Vous payez votre hébergeur, votre service d'e-mail et les frais de carte.",
+  "Videos inside the text of a lesson": "Des vidéos dans le texte d'une leçon",
+  "The text under a lesson can now show a video wherever you want, even inside a question that unfolds: write “@video” and the link of the video, alone on a line. It works with the same video hosts as lessons.": "Le texte sous une leçon peut maintenant montrer une vidéo où vous voulez, même dans une question à dérouler : écrivez \"@video\" et le lien de la vidéo, seuls sur une ligne. Cela marche avec les mêmes hébergeurs de vidéos que les leçons."
 }

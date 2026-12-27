@@ -398,5 +398,7 @@
   "Try it before you decide.": "決める前に、試してみてください。",
   "Buy something in the <1>demo funnel</1> with a test card, then put your own online.": "テスト用カードで<1>デモファネル</1>の商品を購入してみてください。次は、自分のファネルを公開する番です。",
   "Free": "無料",
-  "Open source. You pay your own host, email service and card fees.": "オープンソース。サーバー、メール配信サービス、カード決済の手数料は自己負担です。"
+  "Open source. You pay your own host, email service and card fees.": "オープンソース。サーバー、メール配信サービス、カード決済の手数料は自己負担です。",
+  "Videos inside the text of a lesson": "レッスンの本文に動画を入れる",
+  "The text under a lesson can now show a video wherever you want, even inside a question that unfolds: write “@video” and the link of the video, alone on a line. It works with the same video hosts as lessons.": "レッスンの下の本文で、好きな場所に動画を表示できるようになりました。開閉できる質問の中でも使えます。1行に\"@video\"と動画のリンクだけを書いてください。レッスンと同じ動画サービスに対応しています。"
 }

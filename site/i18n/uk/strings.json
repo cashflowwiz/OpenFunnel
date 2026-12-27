@@ -398,5 +398,7 @@
   "Try it before you decide.": "Спробуйте, перш ніж вирішувати.",
   "Buy something in the <1>demo funnel</1> with a test card, then put your own online.": "Купіть щось у <1>демоворонці</1> тестовою карткою, а потім запустіть власну воронку.",
   "Free": "Безкоштовно",
-  "Open source. You pay your own host, email service and card fees.": "Відкритий код. Ви платите за свій хостинг, поштовий сервіс і комісію за оплату карткою."
+  "Open source. You pay your own host, email service and card fees.": "Відкритий код. Ви платите за свій хостинг, поштовий сервіс і комісію за оплату карткою.",
+  "Videos inside the text of a lesson": "Відео в тексті уроку",
+  "The text under a lesson can now show a video wherever you want, even inside a question that unfolds: write “@video” and the link of the video, alone on a line. It works with the same video hosts as lessons.": "Текст під уроком тепер може показати відео будь-де, навіть усередині запитання, що розгортається: напишіть \"@video\" і посилання на відео окремим рядком. Працює з тими самими відеохостингами, що й уроки."
 }

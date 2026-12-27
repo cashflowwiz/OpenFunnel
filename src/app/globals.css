@@ -293,6 +293,7 @@ a.lecon-ligne:hover { background: var(--fill-3); }
 .prose .derouler[open] summary::after { transform: translateY(4px) rotate(225deg); }
 .prose .derouler > div { padding: 0 16px 15px; }
 .prose .derouler > div > * + * { margin-top: 10px; }
+.prose .video.clip { max-width: 640px; border-radius: 12px; }
 
 .verrou { position: relative; border-radius: var(--r); overflow: hidden; }
 .verrou .decor { aspect-ratio: 16 / 9; background: var(--cover); filter: blur(14px); transform: scale(1.1); }

@@ -398,5 +398,7 @@
   "Try it before you decide.": "Karar vermeden önce deneyin.",
   "Buy something in the <1>demo funnel</1> with a test card, then put your own online.": "Test kartıyla <1>demo huniden</1> bir şey satın alın, sonra kendi huninizi yayına alın.",
   "Free": "Ücretsiz",
-  "Open source. You pay your own host, email service and card fees.": "Açık kaynak. Hosting, e-posta servisi ve kart komisyonu size ait."
+  "Open source. You pay your own host, email service and card fees.": "Açık kaynak. Hosting, e-posta servisi ve kart komisyonu size ait.",
+  "Videos inside the text of a lesson": "Ders metninin içinde videolar",
+  "The text under a lesson can now show a video wherever you want, even inside a question that unfolds: write “@video” and the link of the video, alone on a line. It works with the same video hosts as lessons.": "Bir dersin altındaki metin artık istediğin yerde video gösterebilir, açılır bir sorunun içinde bile: tek bir satıra yalnızca \"@video\" ve videonun bağlantısını yaz. Derslerle aynı video servisleriyle çalışır."
 }

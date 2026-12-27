@@ -3,6 +3,7 @@
 // ne viennent que d'adresses https ou de celles déposées sur le site : rien ne peut glisser un script dans la page.
 import { Marked, type Tokens } from 'marked';
 import { enLettresSimples } from './lettres';
+import { lireVideo } from './video';
 import { IMAGE_SITE } from './studio/tunnels/pages';
 
 const esc = (s: string) => s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
@@ -22,6 +23,21 @@ const md = new Marked({ gfm: true, breaks: true, async: false });
 md.use({
   // Une question à dérouler : « +++ La question » sur une ligne, la réponse dessous, « +++ » seul pour finir.
   extensions: [{
+    // Une vidéo dans le texte : « @video https://vimeo.com/123 » seul sur sa ligne. Seule l'adresse d'intégration rebâtie est mise dans la page.
+    name: 'video',
+    level: 'block',
+    start(src: string) { return src.match(/^@video /m)?.index; },
+    tokenizer(src: string) {
+      const m = /^@video +(\S+)[ \t]*(?:\n+|$)/.exec(src);
+      if (!m) return undefined;
+      return { type: 'video', raw: m[0], href: m[1] };
+    },
+    renderer(t) {
+      const v = lireVideo(t.href as string);
+      if (!v || v.fournisseur === 'fichier') return '';
+      return `<div class="video clip"><iframe src="${esc(v.embed)}" title="Video" loading="lazy" allow="fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe></div>\n`;
+    },
+  }, {
     name: 'derouler',
     level: 'block',
     start(src: string) { return src.match(/^\+\+\+ /m)?.index; },

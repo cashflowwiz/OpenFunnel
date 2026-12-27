@@ -398,5 +398,7 @@
   "Try it before you decide.": "Probeer het voordat je kiest.",
   "Buy something in the <1>demo funnel</1> with a test card, then put your own online.": "Koop iets in de <1>demofunnel</1> met een testkaart en zet daarna je eigen funnel online.",
   "Free": "Gratis",
-  "Open source. You pay your own host, email service and card fees.": "Open source. Je betaalt zelf je hosting, je e-maildienst en de transactiekosten."
+  "Open source. You pay your own host, email service and card fees.": "Open source. Je betaalt zelf je hosting, je e-maildienst en de transactiekosten.",
+  "Videos inside the text of a lesson": "Video's in de tekst van een les",
+  "The text under a lesson can now show a video wherever you want, even inside a question that unfolds: write “@video” and the link of the video, alone on a line. It works with the same video hosts as lessons.": "De tekst onder een les kan nu een video tonen waar je maar wilt, ook in een uitklapbare vraag: schrijf \"@video\" en de link van de video, alleen op een regel. Het werkt met dezelfde videoplatforms als de lessen."
 }

@@ -9,6 +9,9 @@ Everything published on GitHub, the latest first.
 - A purchase made on SquidLane, subscriptions included, can open a course.
 - Subscriptions, free trials and payment plans in a funnel still need Stripe or Whop.
 
+### Videos inside the text of a lesson
+- The text under a lesson can now show a video wherever you want, even inside a question that unfolds: write “@video” and the link of the video, alone on a line. It works with the same video hosts as lessons.
+
 ### openfunnel.org
 - On openfunnel.org, the screens of the software can be read on a phone, and the feature pages show them too.
 

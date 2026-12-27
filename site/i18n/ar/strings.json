@@ -398,5 +398,7 @@
   "Try it before you decide.": "جرّب قبل أن تقرّر.",
   "Buy something in the <1>demo funnel</1> with a test card, then put your own online.": "اشترِ شيئًا من <1>قمع المبيعات التجريبي</1> ببطاقة اختبار، ثم انشر قمعك أنت.",
   "Free": "مجاني",
-  "Open source. You pay your own host, email service and card fees.": "مفتوح المصدر. تدفع أنت ثمن الاستضافة وخدمة البريد ورسوم البطاقات."
+  "Open source. You pay your own host, email service and card fees.": "مفتوح المصدر. تدفع أنت ثمن الاستضافة وخدمة البريد ورسوم البطاقات.",
+  "Videos inside the text of a lesson": "فيديوهات داخل نص الدرس",
+  "The text under a lesson can now show a video wherever you want, even inside a question that unfolds: write “@video” and the link of the video, alone on a line. It works with the same video hosts as lessons.": "يستطيع النص أسفل الدرس الآن أن يعرض فيديو في أي موضع تريده، حتى داخل سؤال قابل للطي: اكتب \"@video\" ورابط الفيديو وحدهما في سطر. يعمل ذلك مع منصات الفيديو نفسها المستخدمة في الدروس."
 }

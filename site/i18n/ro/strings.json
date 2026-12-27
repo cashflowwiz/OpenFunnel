@@ -398,5 +398,7 @@
   "Try it before you decide.": "Încearcă-l înainte să te hotărăști.",
   "Buy something in the <1>demo funnel</1> with a test card, then put your own online.": "Cumpără ceva în <1>funnelul demo</1> cu un card de test, apoi pune-l online pe al tău.",
   "Free": "Gratuit",
-  "Open source. You pay your own host, email service and card fees.": "Open source. Plătești tu găzduirea, serviciul de email și comisioanele de card."
+  "Open source. You pay your own host, email service and card fees.": "Open source. Plătești tu găzduirea, serviciul de email și comisioanele de card.",
+  "Videos inside the text of a lesson": "Videoclipuri în textul unei lecții",
+  "The text under a lesson can now show a video wherever you want, even inside a question that unfolds: write “@video” and the link of the video, alone on a line. It works with the same video hosts as lessons.": "Textul de sub o lecție poate acum să arate un videoclip oriunde vrei, chiar și într-o întrebare care se desfășoară: scrie \"@video\" și linkul videoclipului, singure pe un rând. Merge cu aceleași platforme video ca lecțiile."
 }

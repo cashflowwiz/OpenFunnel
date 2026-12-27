@@ -398,5 +398,7 @@
   "Try it before you decide.": "Vyzkoušejte si ho, než se rozhodnete.",
   "Buy something in the <1>demo funnel</1> with a test card, then put your own online.": "Kupte si něco v <1>ukázkovém trychtýři</1> testovací kartou a pak spusťte svůj vlastní.",
   "Free": "Zdarma",
-  "Open source. You pay your own host, email service and card fees.": "Open source. Platíte si hosting, e-mailovou službu a poplatky za platby kartou."
+  "Open source. You pay your own host, email service and card fees.": "Open source. Platíte si hosting, e-mailovou službu a poplatky za platby kartou.",
+  "Videos inside the text of a lesson": "Videa v textu lekce",
+  "The text under a lesson can now show a video wherever you want, even inside a question that unfolds: write “@video” and the link of the video, alone on a line. It works with the same video hosts as lessons.": "Text pod lekcí teď může ukázat video, kdekoli chcete, i uvnitř rozbalovací otázky: napište \"@video\" a odkaz na video, samotné na jednom řádku. Funguje se stejnými video službami jako lekce."
 }

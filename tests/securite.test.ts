@@ -229,3 +229,12 @@ test('un texte se découpe en onglets à partir de deux titres', () => {
   assert.deepEqual(parties('avant\n# a\n# b'), []);
   assert.equal(parties('# Commentaires\n# a')[0].cle, 'partie-1');
 });
+
+test('une vidéo dans le texte : seule une adresse de lecteur rebâtie entre dans la page', () => {
+  const v = markdownVersHtml('+++ Question\n@video https://vimeo.com/123456789\n\nRéponse.\n+++');
+  assert.match(v, /<details class="derouler">[\s\S]*<div class="video clip"><iframe src="https:\/\/player\.vimeo\.com\/video\/123456789[^"]*"/);
+  assert.doesNotMatch(v, /@video/);
+  for (const p of ['@video https://evil.example/x', '@video javascript:alert(1)', '@video "><script>alert(1)</script>']) {
+    assert.doesNotMatch(markdownVersHtml(p), /<iframe|<script/);
+  }
+});

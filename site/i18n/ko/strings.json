@@ -398,5 +398,7 @@
   "Try it before you decide.": "결정하기 전에 먼저 써 보세요",
   "Buy something in the <1>demo funnel</1> with a test card, then put your own online.": "<1>데모 퍼널</1>에서 테스트 카드로 구매해 본 다음, 내 퍼널을 온라인에 올리세요.",
   "Free": "무료",
-  "Open source. You pay your own host, email service and card fees.": "오픈소스입니다. 호스팅비, 이메일 서비스 요금, 카드 수수료만 직접 냅니다."
+  "Open source. You pay your own host, email service and card fees.": "오픈소스입니다. 호스팅비, 이메일 서비스 요금, 카드 수수료만 직접 냅니다.",
+  "Videos inside the text of a lesson": "수업 글 안에 넣는 영상",
+  "The text under a lesson can now show a video wherever you want, even inside a question that unfolds: write “@video” and the link of the video, alone on a line. It works with the same video hosts as lessons.": "수업 아래의 글에서 이제 원하는 곳 어디에나 영상을 보여 줄 수 있습니다. 펼쳐지는 질문 안에서도 됩니다. 한 줄에 \"@video\"와 영상 링크만 적으세요. 수업과 같은 영상 서비스에서 작동합니다."
 }
