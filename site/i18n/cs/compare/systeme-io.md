@@ -1,5 +1,5 @@
 ---
-source: 890aec1cf5
+source: 71224be583
 title: Alternativa k systeme.io, open source a zdarma | OpenFunnel
 h1: OpenFunnel vs. systeme.io
 description: Srovnání OpenFunnelu a systeme.io: kde končí bezplatný tarif, kolik co opravdu stojí podle počtu kontaktů a jak si přenést svůj účet.
@@ -69,14 +69,14 @@ Jakmile dosáhnete 10 000 USD, přestanou platební stránky přijímat nové ob
 
 | Kontakty | OpenFunnel | systeme.io |
 | --- | --- | --- |
-| 2 000 | Asi 41 USD měsíčně | Zdarma |
-| 5 000 | Asi 42 USD měsíčně | 17 USD měsíčně |
-| 10 000 | Asi 44 USD měsíčně | 47 USD měsíčně |
-| 25 000 | Asi 50 USD měsíčně | 97 USD měsíčně |
+| 2 000 | Od 13 USD měsíčně | Zdarma |
+| 5 000 | Od 14 USD měsíčně | 17 USD měsíčně |
+| 10 000 | Od 16 USD měsíčně | 47 USD měsíčně |
+| 25 000 | Od 22 USD měsíčně | 97 USD měsíčně |
 
-U OpenFunnelu počítáme všechno, co je k provozu potřeba: 20 USD za účet [ExtraOrbital](https://extraorbital.dev/pricing), asi 20 USD za databázi, která běží ve dne v noci, a 0,10 USD za 1 000 e-mailů přes Amazon SES, při čtyřech e-mailech měsíčně na kontakt. Na [vlastním serveru](https://www.digitalocean.com/pricing/droplets) první dvě položky nahradí 12 až 24 USD měsíčně. Poplatky za platby kartou se v obou případech platí zvlášť.
+OpenFunnel je zdarma a hostujete ho, kde chcete. V jeho sloupci počítáme [vlastní server](https://www.digitalocean.com/pricing/droplets) od 12 USD měsíčně a e-maily přes Amazon SES, 0,10 USD za 1 000 a čtyři měsíčně na kontakt. [ExtraOrbital](https://extraorbital.dev/pricing) je volitelný, jen je s ním spuštění rychlejší: 20 USD měsíčně plus spotřeba, u databáze až asi 20 USD. Poplatky za platby kartou se v obou případech platí zvlášť.
 
-Do 5 000 kontaktů tedy vyjde levněji systeme.io. U 10 000 jsou na tom oba podobně a u 25 000 stojí OpenFunnel zhruba polovinu. Na vlastním serveru za 12 USD je OpenFunnel levnější než kterýkoli placený tarif systeme.io.
+Do 2 000 kontaktů tedy vyjde levněji systeme.io, protože je zdarma. Nad tuto hranici je OpenFunnel na serveru za 12 USD levnější než kterýkoli jeho placený tarif. S ExtraOrbitalem je levnější od 10 000 kontaktů.
 
 ## Co získáte
 

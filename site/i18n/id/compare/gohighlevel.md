@@ -1,5 +1,5 @@
 ---
-source: ff194dfa87
+source: 0a0a1c4c21
 title: Alternatif GoHighLevel gratis dan open source | OpenFunnel
 h1: OpenFunnel vs GoHighLevel
 description: Perbandingan OpenFunnel dan GoHighLevel: satu bisnis atau banyak klien, biaya sebenarnya dengan email dan SMS, siapa unggul di bagian mana, dan cara pindah.
@@ -53,11 +53,11 @@ Lalu ada biaya pemakaian. Setiap email, SMS, menit telepon, dan jawaban AI memot
 
 | Kontak | OpenFunnel | GoHighLevel |
 | --- | --- | --- |
-| 2.500 | Sekitar $41 per bulan | Sekitar $104 per bulan |
-| 10.000 | Sekitar $44 per bulan | Sekitar $124 per bulan |
-| 25.000 | Sekitar $50 per bulan | Sekitar $165 per bulan |
+| 2.500 | Mulai $13 per bulan | Sekitar $104 per bulan |
+| 10.000 | Mulai $16 per bulan | Sekitar $124 per bulan |
+| 25.000 | Mulai $22 per bulan | Sekitar $165 per bulan |
 
-Angka OpenFunnel mencakup $20 untuk akun [ExtraOrbital](https://extraorbital.dev/pricing), sekitar $20 untuk database yang aktif siang malam, dan email dengan harga Amazon. Di [server Anda sendiri](https://www.digitalocean.com/pricing/droplets), dua biaya pertama itu diganti $12 sampai $24 per bulan. SMS, telepon, dan AI tidak ikut dihitung.
+OpenFunnel gratis, dan Anda bebas memilih hosting-nya. Kolomnya menghitung [server Anda sendiri](https://www.digitalocean.com/pricing/droplets), mulai $12 per bulan, dan email dengan Amazon SES, $0,10 per 1.000 dengan empat email per bulan untuk setiap kontak. [ExtraOrbital](https://extraorbital.dev/pricing) tidak wajib, hanya lebih cepat disiapkan: $20 per bulan, ditambah pemakaian, sampai sekitar $20 untuk database. SMS, telepon, dan AI tidak ikut dihitung.
 
 ## Yang Anda dapatkan
 

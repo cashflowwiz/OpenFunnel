@@ -1,5 +1,5 @@
 ---
-source: 890aec1cf5
+source: 71224be583
 title: systeme.io 대안, 무료 오픈소스 | OpenFunnel
 h1: OpenFunnel vs systeme.io 비교
 description: OpenFunnel과 systeme.io를 나란히 비교합니다. 무료 요금제의 한계, 연락처 수에 따른 실제 비용, 계정을 옮겨 오는 방법까지 정리했습니다.
@@ -69,14 +69,14 @@ systeme.io의 무료 요금제는 기한이 없고 카드도 요구하지 않습
 
 | 연락처 | OpenFunnel | systeme.io |
 | --- | --- | --- |
-| 2,000개 | 월 약 41달러 | 무료 |
-| 5,000개 | 월 약 42달러 | 월 17달러 |
-| 10,000개 | 월 약 44달러 | 월 47달러 |
-| 25,000개 | 월 약 50달러 | 월 97달러 |
+| 2,000개 | 월 13달러부터 | 무료 |
+| 5,000개 | 월 14달러부터 | 월 17달러 |
+| 10,000개 | 월 16달러부터 | 월 47달러 |
+| 25,000개 | 월 22달러부터 | 월 97달러 |
 
-OpenFunnel 금액에는 운영에 필요한 것을 모두 넣었습니다. [ExtraOrbital](https://extraorbital.dev/pricing) 계정 20달러, 항상 켜져 있는 데이터베이스 약 20달러, 그리고 Amazon SES로 보내는 이메일이 1,000통당 0.10달러입니다. 연락처마다 한 달에 네 통을 보낸다고 계산했습니다. [내 서버](https://www.digitalocean.com/pricing/droplets)에 설치하면 앞의 두 항목 대신 월 12~24달러가 듭니다. 카드 수수료는 양쪽 모두 따로 나갑니다.
+OpenFunnel은 무료이고, 원하는 곳에 호스팅하면 됩니다. OpenFunnel 금액은 월 12달러부터인 [내 서버](https://www.digitalocean.com/pricing/droplets)와 Amazon SES 이메일 비용으로 계산했습니다. 이메일은 1,000통당 0.10달러이고, 연락처마다 한 달에 네 통입니다. [ExtraOrbital](https://extraorbital.dev/pricing)은 선택 사항이며, 더 빨리 시작할 수 있을 뿐입니다. 월 20달러에 사용량 요금이 더해지고, 데이터베이스는 최대 약 20달러입니다. 카드 수수료는 양쪽 모두 따로 나갑니다.
 
-그래서 연락처 5,000개까지는 systeme.io가 더 저렴합니다. 10,000개에서는 둘이 비슷하고, 25,000개에서는 OpenFunnel이 절반 정도입니다. 12달러짜리 내 서버에 설치하면 OpenFunnel이 systeme.io의 어떤 유료 요금제보다도 저렴합니다.
+그래서 연락처 2,000개까지는 무료인 systeme.io가 더 저렴합니다. 그보다 많으면 12달러짜리 서버에 설치한 OpenFunnel이 systeme.io의 어떤 유료 요금제보다도 저렴합니다. ExtraOrbital을 쓰면 연락처 10,000개부터 더 저렴합니다.
 
 ## 바꾸면 얻는 것
 

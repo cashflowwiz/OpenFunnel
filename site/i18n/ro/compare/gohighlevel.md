@@ -1,5 +1,5 @@
 ---
-source: ff194dfa87
+source: 0a0a1c4c21
 title: Alternativă la GoHighLevel, gratuită și open source | OpenFunnel
 h1: OpenFunnel vs GoHighLevel
 description: OpenFunnel și GoHighLevel, față în față: o afacere sau mai mulți clienți, costul real cu tot cu emailuri și SMS-uri, unde câștigă fiecare și cum te muți.
@@ -53,11 +53,11 @@ Apoi vine consumul. Fiecare email, SMS, minut de apel și răspuns AI se scade d
 
 | Contacte | OpenFunnel | GoHighLevel |
 | --- | --- | --- |
-| 2.500 | Circa 41 $ pe lună | Circa 104 $ pe lună |
-| 10.000 | Circa 44 $ pe lună | Circa 124 $ pe lună |
-| 25.000 | Circa 50 $ pe lună | Circa 165 $ pe lună |
+| 2.500 | De la 13 $ pe lună | Circa 104 $ pe lună |
+| 10.000 | De la 16 $ pe lună | Circa 124 $ pe lună |
+| 25.000 | De la 22 $ pe lună | Circa 165 $ pe lună |
 
-La OpenFunnel am luat în calcul 20 $ pentru un cont [ExtraOrbital](https://extraorbital.dev/pricing), circa 20 $ pentru o bază de date care merge zi și noapte și emailurile la prețul Amazon. Pe [un server al tău](https://www.digitalocean.com/pricing/droplets), în locul primelor două plătești 12-24 $ pe lună. SMS-urile, apelurile și AI-ul nu sunt incluse.
+OpenFunnel este gratuit și îl găzduiești unde vrei. În coloana lui am calculat [un server al tău](https://www.digitalocean.com/pricing/droplets), de la 12 $ pe lună, și emailurile cu Amazon SES, la 0,10 $ pentru 1.000 și patru pe lună pentru fiecare contact. [ExtraOrbital](https://extraorbital.dev/pricing) este opțional, doar că pornești mai repede: 20 $ pe lună, plus consumul, până la circa 20 $ pentru baza de date. SMS-urile, apelurile și AI-ul nu sunt incluse.
 
 ## Ce ai câștiga
 

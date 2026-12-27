@@ -1,5 +1,5 @@
 ---
-source: 94cfb465e5
+source: fa9e27ae11
 title: Alternatief voor Teachable, gratis en open source | OpenFunnel
 h1: OpenFunnel vs Teachable
 description: OpenFunnel en Teachable naast elkaar: de 7,5% per verkoop, de productlimiet, wie je omzetbelasting afdraagt, wie waar beter in is en hoe je overstapt.
@@ -51,11 +51,11 @@ Starter kost $ 39 per maand, Builder $ 89 en Growth $ 189. Betaal je per jaar, d
 
 | Wat je nodig hebt | OpenFunnel | Teachable |
 | --- | --- | --- |
-| $ 500 omzet per maand, hoogstens 5 producten | Ongeveer $ 41 per maand | $ 77 per maand, met de 7,5% erbij |
-| Tot 10 producten | Ongeveer $ 41 per maand | $ 89 per maand |
-| 11 tot 50 producten | Ongeveer $ 41 per maand | $ 189 per maand |
+| $ 500 omzet per maand, hoogstens 5 producten | Vanaf $ 13 per maand | $ 77 per maand, met de 7,5% erbij |
+| Tot 10 producten | Vanaf $ 13 per maand | $ 89 per maand |
+| 11 tot 50 producten | Vanaf $ 13 per maand | $ 189 per maand |
 
-Bij OpenFunnel staat wat het kost om het te laten draaien: $ 20 voor een account bij [ExtraOrbital](https://extraorbital.dev/pricing), ongeveer $ 20 voor een database die dag en nacht werkt, en $ 1 voor 10.000 e-mails met Amazon SES. Op [een eigen server](https://www.digitalocean.com/pricing/droplets) betaal je in plaats van de eerste twee $ 12 tot $ 24 per maand.
+OpenFunnel is gratis, en je host het waar je wilt. In de kolom tellen we [een eigen server](https://www.digitalocean.com/pricing/droplets) vanaf $ 12 per maand en $ 1 voor 10.000 e-mails met Amazon SES. [ExtraOrbital](https://extraorbital.dev/pricing) is optioneel, het is alleen sneller geregeld: $ 20 per maand, plus verbruik, tot ongeveer $ 20 voor de database.
 
 Let op je gratis cursisten. Scholen die sinds 3 september 2026 zijn geopend, betalen $ 0,50 per maand voor elke cursist boven de 100 die niet via Teachable heeft betaald. Daar horen ook de cursisten bij die je importeert, en iedereen die een kortingscode van 100% gebruikte.
 

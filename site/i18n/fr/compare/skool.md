@@ -1,5 +1,5 @@
 ---
-source: 7466d41d14
+source: 957098239f
 title: Alternative à Skool, gratuite et open source | OpenFunnel
 h1: OpenFunnel vs Skool
 description: OpenFunnel et Skool côte à côte : les commissions de 10 % et 2,9 %, qui vous amène des membres, ce que fait chaque communauté, et comment déplacer la vôtre.
@@ -51,12 +51,12 @@ Voici le total pour des membres qui paient 49 $ par mois, frais de carte compris
 
 | Membres | OpenFunnel avec Stripe | Skool, formule la moins chère |
 | --- | --- | --- |
-| 5 | Environ 50 $ par mois | 35 $ par mois |
-| 20 | Environ 81 $ par mois | 113 $ par mois |
-| 100 | Environ 246 $ par mois | 271 $ par mois |
-| 500 | Environ 1 072 $ par mois | 960 $ par mois |
+| 5 | À partir de 22 $ par mois | 35 $ par mois |
+| 20 | À partir de 53 $ par mois | 113 $ par mois |
+| 100 | À partir de 218 $ par mois | 271 $ par mois |
+| 500 | À partir de 1 044 $ par mois | 960 $ par mois |
 
-Côté OpenFunnel, le calcul compte 40 $ pour l'héberger sur [ExtraOrbital](https://extraorbital.dev/pricing), puis les 2,9 % + 0,30 $ de Stripe et ses 0,7 % sur les abonnements. Skool coûte donc moins cher au début, en dessous d'environ 500 $ de ventes par mois, et de nouveau au-dessus de 8 400 $. Entre les deux, c'est OpenFunnel. L'écart reste petit, alors ne choisissez pas sur le prix seul : regardez qui amène les membres, et où ils seront chez eux.
+La colonne d'OpenFunnel compte [votre propre serveur](https://www.digitalocean.com/pricing/droplets) à 12 $ par mois, puis les 2,9 % + 0,30 $ de Stripe et ses 0,7 % sur les abonnements. Skool coûte donc moins cher pour vos tout premiers membres, en dessous d'environ 50 $ de ventes par mois, et de nouveau au-dessus de 12 400 $. Entre les deux, c'est OpenFunnel. [ExtraOrbital](https://extraorbital.dev/pricing) est facultatif, c'est juste plus rapide à installer : 20 $ par mois, plus la consommation. L'écart reste petit, alors ne choisissez pas sur le prix seul : regardez qui amène les membres, et où ils seront chez eux.
 
 Une autre commission passe facilement inaperçue. Skool garde 30 % de ce que paient les membres qu'il trouve pour vous, à chaque renouvellement. L'option est activée au départ, et vous pouvez l'éteindre.
 

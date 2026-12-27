@@ -13,7 +13,7 @@ from: From $47 a month, or $495 once
 ThriveCart is a checkout with funnels and courses that you can rent for $47 a month, or still buy once for $495. OpenFunnel does the same job and adds what ThriveCart leaves to other tools: the contacts, the emails and the texts. Prices and limits were read on December 19, 2026.
 
 > - **Take OpenFunnel** if you want the checkout, the list, the emails and the affiliates in one place.
-> - **Stay on ThriveCart** if you only need a checkout and already have an email tool you like. Its $495 version, paid once, costs about as much as one year of hosting OpenFunnel.
+> - **Stay on ThriveCart** if you only need a checkout and already have an email tool you like. Its $495 version, paid once, costs about as much as two years of a $20 server for OpenFunnel.
 
 ## OpenFunnel and ThriveCart side by side
 
@@ -51,11 +51,11 @@ There are two ways in. The lifetime version costs $495 once. It has the checkout
 
 | What you need, over one year | OpenFunnel | ThriveCart |
 | --- | --- | --- |
-| A checkout with one order bump | About $480 | $495, then nothing |
-| The same, with affiliates | About $480 | $804 a year |
-| The same, with emails to 10,000 contacts | About $530 | $804 a year, plus an email tool |
+| A checkout with one order bump | From $144 | $495, then nothing |
+| The same, with affiliates | From $144 | $804 a year |
+| The same, with emails to 10,000 contacts | From $192 | $804 a year, plus an email tool |
 
-OpenFunnel's side is the cost of running it for twelve months: $20 a month for an [ExtraOrbital](https://extraorbital.dev/pricing) account, about $20 for a database that works day and night, and $0.10 per 1,000 emails with Amazon SES. On [a server of your own](https://www.digitalocean.com/pricing/droplets), $12 to $24 a month replaces the first two, so $150 to $290 for the year.
+OpenFunnel is free, and you host it where you want. Its column counts [a server of your own](https://www.digitalocean.com/pricing/droplets), from $12 a month, and emails with Amazon SES, at $0.10 per 1,000 and four a month per contact. [ExtraOrbital](https://extraorbital.dev/pricing) is optional, just faster to set up: $20 a month, plus usage, up to about $20 for the database.
 
 ThriveCart takes no share of your sales, but a few options have a price: 0.35% to 0.5% for sales tax, up to 0.25% on a subscription sold as an order bump, and up to 8% on the first payment of a customer kept by a retention offer.
 

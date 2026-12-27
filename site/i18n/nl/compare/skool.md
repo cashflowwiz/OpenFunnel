@@ -1,5 +1,5 @@
 ---
-source: 7466d41d14
+source: 957098239f
 title: Alternatief voor Skool, gratis en open source | OpenFunnel
 h1: OpenFunnel vs Skool
 description: OpenFunnel en Skool naast elkaar: de 10% en 2,9% per verkoop, wie de leden aanbrengt, wat elke community kan en hoe je de jouwe overzet.
@@ -51,12 +51,12 @@ Dit is het totaal met leden die $ 49 per maand betalen, inclusief transactiekost
 
 | Leden | OpenFunnel met Stripe | Skool, goedkoopste pakket |
 | --- | --- | --- |
-| 5 | Ongeveer $ 50 per maand | $ 35 per maand |
-| 20 | Ongeveer $ 81 per maand | $ 113 per maand |
-| 100 | Ongeveer $ 246 per maand | $ 271 per maand |
-| 500 | Ongeveer $ 1.072 per maand | $ 960 per maand |
+| 5 | Vanaf $ 22 per maand | $ 35 per maand |
+| 20 | Vanaf $ 53 per maand | $ 113 per maand |
+| 100 | Vanaf $ 218 per maand | $ 271 per maand |
+| 500 | Vanaf $ 1.044 per maand | $ 960 per maand |
 
-Bij OpenFunnel is $ 40 meegeteld om het te hosten bij [ExtraOrbital](https://extraorbital.dev/pricing), en dan de 2,9% + $ 0,30 van Stripe en de 0,7% bij abonnementen. Skool is dus goedkoper als je begint, onder ongeveer $ 500 omzet per maand, en opnieuw boven $ 8.400. Daartussen is OpenFunnel goedkoper. Het verschil blijft klein, dus kies niet alleen op prijs: kijk wie de leden aanbrengt, en waar ze hun plek krijgen.
+Bij OpenFunnel is [een eigen server](https://www.digitalocean.com/pricing/droplets) van $ 12 per maand meegeteld, en dan de 2,9% + $ 0,30 van Stripe en de 0,7% bij abonnementen. Skool is dus alleen goedkoper bij je allereerste leden, onder ongeveer $ 50 omzet per maand, en opnieuw boven $ 12.400. Daartussen is OpenFunnel goedkoper. [ExtraOrbital](https://extraorbital.dev/pricing) is optioneel, het is alleen sneller geregeld: $ 20 per maand, plus verbruik. Het verschil blijft klein, dus kies niet alleen op prijs: kijk wie de leden aanbrengt, en waar ze hun plek krijgen.
 
 Eén kostenpost zie je makkelijk over het hoofd. Vindt Skool leden voor je, dan houdt het 30% in van wat ze betalen, bij elke verlenging. Die optie staat standaard aan, maar je kunt hem uitzetten.
 

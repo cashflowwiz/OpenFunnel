@@ -1,5 +1,5 @@
 ---
-source: 0959cc61ec
+source: 0f8a2f6508
 title: Thinkific alternatifi: ücretsiz, açık kaynak | OpenFunnel
 h1: OpenFunnel ve Thinkific karşılaştırması
 description: OpenFunnel ve Thinkific yan yana: ayda 109 $'dan başlayan paketler, kendi Stripe hesabınızdaki kesinti, hangisi neyi daha iyi yapıyor, nasıl geçersiniz.
@@ -54,11 +54,11 @@ Start ayda 109 $, Grow 219 $, Expand 499 $. Yıllık ödenince ayda 82, 164 ve 3
 
 | İhtiyacınız | OpenFunnel | Thinkific |
 | --- | --- | --- |
-| Kurslar ve bir topluluk | Ayda yaklaşık 41 $ | Ayda 109 $ |
-| Bütün öğrencilerinize, platformun adı görünmeden e-posta | Ayda yaklaşık 41 $ | Ayda 219 $ |
+| Kurslar ve bir topluluk | Ayda 13 $'dan başlıyor | Ayda 109 $ |
+| Bütün öğrencilerinize, platformun adı görünmeden e-posta | Ayda 13 $'dan başlıyor | Ayda 219 $ |
 | Üçten fazla topluluk | Kurulum başına bir | Ayda 499 $ |
 
-OpenFunnel sütunu, yazılımı çalıştırmanın maliyetini gösteriyor: [ExtraOrbital](https://extraorbital.dev/pricing) hesabı için 20 $, gece gündüz çalışan bir veritabanı için yaklaşık 20 $ ve Amazon SES'te 10.000 e-posta için 1 $. [Kendi sunucunuzda](https://www.digitalocean.com/pricing/droplets) ilk ikisinin yerine ayda 12-24 $ ödersiniz.
+OpenFunnel ücretsiz ve onu istediğiniz yerde barındırırsınız. Sütununda, ayda 12 $'dan başlayan [kendi sunucunuz](https://www.digitalocean.com/pricing/droplets) ve Amazon SES'te 10.000 e-posta için 1 $ var. [ExtraOrbital](https://extraorbital.dev/pricing) isteğe bağlı, yalnızca kurulumu daha hızlı: ayda 20 $ artı kullanım ücreti, veritabanı için en fazla yaklaşık 20 $.
 
 Thinkific, kendi ödeme servisiyle yapılan satışlardan bir şey almıyor. Kendi Stripe ya da PayPal hesabınızı kullanırsanız, listelediği ülkelerde Start'ta %2, Grow'da %1, Expand'de %0,5 ekliyor. Order bump dahil satış araçlarının çoğu da onun ödeme servisini gerektiriyor.
 

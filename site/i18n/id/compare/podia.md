@@ -1,5 +1,5 @@
 ---
-source: 057e6f2346
+source: f698f13a01
 title: Alternatif Podia gratis dan open source | OpenFunnel
 h1: OpenFunnel vs Podia
 description: Perbandingan OpenFunnel dan Podia: biaya transaksi 5%, biaya saat daftar email bertambah, siapa yang punya kuis, acara, atau upsell sekali klik, dan cara pindah.
@@ -54,15 +54,15 @@ Paketnya adalah Mover seharga $49 per bulan, Shaker $99, dan Earthquaker $179. K
 
 | Subscriber email | OpenFunnel | Podia |
 | --- | --- | --- |
-| 100 | Sekitar $40 per bulan | $49 per bulan, ditambah 5% dari penjualan |
-| 500 | Sekitar $40 per bulan | $99 per bulan |
-| 5.000 | Sekitar $42 per bulan | $144 per bulan |
-| 10.000 | Sekitar $44 per bulan | $169 per bulan |
-| 25.000 | Sekitar $50 per bulan | $234 per bulan |
+| 100 | Mulai $12 per bulan | $49 per bulan, ditambah 5% dari penjualan |
+| 500 | Mulai $12 per bulan | $99 per bulan |
+| 5.000 | Mulai $14 per bulan | $144 per bulan |
+| 10.000 | Mulai $16 per bulan | $169 per bulan |
+| 25.000 | Mulai $22 per bulan | $234 per bulan |
 
 Mulai baris kedua, yang dihitung adalah paket Shaker, yang tidak mengenakan biaya transaksi. Mover lebih murah $50, tapi biaya 5%-nya menyamai selisih itu begitu penjualan mencapai $1.000 per bulan.
 
-Angka OpenFunnel adalah biaya untuk menjalankannya: $20 untuk akun [ExtraOrbital](https://extraorbital.dev/pricing), sekitar $20 untuk database yang aktif siang malam, dan $0,10 per 1.000 email dengan Amazon SES, dengan hitungan empat email per bulan untuk setiap kontak. Di [server Anda sendiri](https://www.digitalocean.com/pricing/droplets), dua biaya pertama itu diganti $12 sampai $24 per bulan.
+OpenFunnel gratis, dan Anda bebas memilih hosting-nya. Kolomnya menghitung [server Anda sendiri](https://www.digitalocean.com/pricing/droplets), mulai $12 per bulan, dan email dengan Amazon SES, $0,10 per 1.000 dengan empat email per bulan untuk setiap kontak. [ExtraOrbital](https://extraorbital.dev/pricing) tidak wajib, hanya lebih cepat disiapkan: $20 per bulan, ditambah pemakaian, sampai sekitar $20 untuk database.
 
 ## Yang Anda dapatkan
 

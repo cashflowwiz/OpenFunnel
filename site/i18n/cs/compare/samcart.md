@@ -1,5 +1,5 @@
 ---
-source: 4fc7e6f4cd
+source: bbbf116683
 title: Alternativa k SamCartu, zdarma a open source | OpenFunnel
 h1: OpenFunnel vs. SamCart
 description: Srovnání OpenFunnelu a SamCartu: order bumpy, upselly a affiliate program s tarifem za 199 USD i bez něj, kdo posílá e-maily a jak přejít.
@@ -50,11 +50,11 @@ Core stojí 79 USD měsíčně, nebo 710 USD ročně. Vaše produkty prodá, ale
 
 | Co potřebujete | OpenFunnel | SamCart |
 | --- | --- | --- |
-| Pokladnu a kurzy | Asi 40 USD měsíčně | 79 USD měsíčně |
-| Order bumpy, upselly a affiliate program | Asi 40 USD měsíčně | 199 USD měsíčně |
-| Totéž a k tomu e-maily pro 10 000 kontaktů | Asi 44 USD měsíčně | 199 USD měsíčně a navíc e-mailový nástroj |
+| Pokladnu a kurzy | Od 12 USD měsíčně | 79 USD měsíčně |
+| Order bumpy, upselly a affiliate program | Od 12 USD měsíčně | 199 USD měsíčně |
+| Totéž a k tomu e-maily pro 10 000 kontaktů | Od 16 USD měsíčně | 199 USD měsíčně a navíc e-mailový nástroj |
 
-U OpenFunnelu je to cena provozu: 20 USD za účet [ExtraOrbital](https://extraorbital.dev/pricing), asi 20 USD za databázi, která běží ve dne v noci, a 0,10 USD za 1 000 e-mailů přes Amazon SES, při čtyřech e-mailech měsíčně na kontakt. Na [vlastním serveru](https://www.digitalocean.com/pricing/droplets) první dvě položky nahradí 12 až 24 USD měsíčně. Poplatky za platby kartou jsou v obou případech stejné: 2,9 % + 0,30 USD se Stripe v USA.
+OpenFunnel je zdarma a hostujete ho, kde chcete. V jeho sloupci počítáme [vlastní server](https://www.digitalocean.com/pricing/droplets) od 12 USD měsíčně a e-maily přes Amazon SES, 0,10 USD za 1 000 a čtyři měsíčně na kontakt. [ExtraOrbital](https://extraorbital.dev/pricing) je volitelný, jen je s ním spuštění rychlejší: 20 USD měsíčně plus spotřeba, u databáze až asi 20 USD. Poplatky za platby kartou jsou v obou případech stejné: 2,9 % + 0,30 USD se Stripe v USA.
 
 Podíl z prodejů si SamCart dnes nebere. Podle svých podmínek ale může kdykoli zavést poplatek u jakékoli platební služby kromě té vlastní.
 

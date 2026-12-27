@@ -1,5 +1,5 @@
 ---
-source: 471bb9b0ca
+source: 059da25d58
 slug: e-mail-marketing
 title: E-Mail-Marketing, Open Source und selbst gehostet | OpenFunnel
 h1: E-Mail-Marketing ohne Preis pro Kontakt.
@@ -66,4 +66,4 @@ Ja, mit einer CSV-Datei. Wer abgemeldet war, bleibt abgemeldet, wenn es in der D
 
 ### Ist das günstiger als eine All-in-One-Plattform?
 
-Das hängt von deiner Liste ab. Mit 1.000 Kontakten ist der kostenlose Tarif von [systeme.io](/compare/systeme-io) schwer zu schlagen. Mit 25.000 kostet [ClickFunnels](/compare/clickfunnels) 197 $ im Monat, [Kajabi](/compare/kajabi) 249 $ und [Kartra](/compare/kartra) 549 $. OpenFunnel kostet etwa 50 $, Hosting und E-Mails inklusive.
+Das hängt von deiner Liste ab. Mit 1.000 Kontakten ist der kostenlose Tarif von [systeme.io](/compare/systeme-io) schwer zu schlagen. Mit 25.000 kostet [ClickFunnels](/compare/clickfunnels) 197 $ im Monat, [Kajabi](/compare/kajabi) 249 $ und [Kartra](/compare/kartra) 549 $. OpenFunnel kostet ab 22 $, Hosting und E-Mails inklusive.

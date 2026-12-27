@@ -1,5 +1,5 @@
 ---
-source: 4fc7e6f4cd
+source: bbbf116683
 title: SamCart 替代品：免费、开源 | OpenFunnel
 h1: OpenFunnel 与 SamCart 对比
 description: OpenFunnel 与 SamCart 逐项对比：加价购、追加销售和联盟计划要不要买 199 美元的套餐、邮件由谁来发，以及怎么搬家。
@@ -50,11 +50,11 @@ Core 每月 79 美元，或每年 710 美元。它能卖你的产品，但没有
 
 | 你需要什么 | OpenFunnel | SamCart |
 | --- | --- | --- |
-| 结账页和课程 | 每月约 40 美元 | 每月 79 美元 |
-| 加价购、追加销售和联盟计划 | 每月约 40 美元 | 每月 199 美元 |
-| 同上，再给 10,000 个联系人发邮件 | 每月约 44 美元 | 每月 199 美元，另加一个邮件工具 |
+| 结账页和课程 | 每月12 美元起 | 每月 79 美元 |
+| 加价购、追加销售和联盟计划 | 每月12 美元起 | 每月 199 美元 |
+| 同上，再给 10,000 个联系人发邮件 | 每月16 美元起 | 每月 199 美元，另加一个邮件工具 |
 
-OpenFunnel 这一列是运行它的成本：[ExtraOrbital](https://extraorbital.dev/pricing) 账户 20 美元，全天候运行的数据库约 20 美元，用 Amazon SES 发邮件每 1,000 封 0.10 美元，按每个联系人每月四封计算。换成[自己的服务器](https://www.digitalocean.com/pricing/droplets)，前两项就变成每月 12 到 24 美元。两边的支付手续费一样：在美国用 Stripe，都是 2.9% + 0.30 美元。
+OpenFunnel 是免费的，想放在哪里就放在哪里。这一列算的是[自己的服务器](https://www.digitalocean.com/pricing/droplets)，每月 12 美元起，加上用 Amazon SES 发邮件，每 1,000 封 0.10 美元，按每个联系人每月四封计算。[ExtraOrbital](https://extraorbital.dev/pricing) 不是必须的，只是上线更快：每月 20 美元，另按用量计费，数据库最多约 20 美元。两边的支付手续费一样：在美国用 Stripe，都是 2.9% + 0.30 美元。
 
 SamCart 现在不从销售里抽成。但它的条款允许它随时加收费用，只要你用的不是它自己的支付服务。
 

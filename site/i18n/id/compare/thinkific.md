@@ -1,5 +1,5 @@
 ---
-source: 0959cc61ec
+source: 0f8a2f6508
 title: Alternatif Thinkific gratis dan open source | OpenFunnel
 h1: OpenFunnel vs Thinkific
 description: Perbandingan OpenFunnel dan Thinkific: paket mulai $109 per bulan, biaya tambahan untuk akun Stripe sendiri, kelebihan masing-masing, dan cara pindah.
@@ -54,11 +54,11 @@ Start seharga $109 per bulan, Grow $219, dan Expand $499. Kalau dibayar tahunan,
 
 | Yang Anda butuhkan | OpenFunnel | Thinkific |
 | --- | --- | --- |
-| Kursus dan satu komunitas | Sekitar $41 per bulan | $109 per bulan |
-| Email ke semua peserta, tanpa nama platform | Sekitar $41 per bulan | $219 per bulan |
+| Kursus dan satu komunitas | Mulai $13 per bulan | $109 per bulan |
+| Email ke semua peserta, tanpa nama platform | Mulai $13 per bulan | $219 per bulan |
 | Lebih dari tiga komunitas | Satu per instalasi | $499 per bulan |
 
-Angka OpenFunnel adalah biaya untuk menjalankannya: $20 untuk akun [ExtraOrbital](https://extraorbital.dev/pricing), sekitar $20 untuk database yang aktif siang malam, dan $1 untuk 10.000 email dengan Amazon SES. Di [server Anda sendiri](https://www.digitalocean.com/pricing/droplets), dua biaya pertama itu diganti $12 sampai $24 per bulan.
+OpenFunnel gratis, dan Anda bebas memilih hosting-nya. Kolomnya menghitung [server Anda sendiri](https://www.digitalocean.com/pricing/droplets), mulai $12 per bulan, dan $1 untuk 10.000 email dengan Amazon SES. [ExtraOrbital](https://extraorbital.dev/pricing) tidak wajib, hanya lebih cepat disiapkan: $20 per bulan, ditambah pemakaian, sampai sekitar $20 untuk database.
 
 Thinkific tidak mengambil apa pun dari penjualan lewat layanan pembayarannya sendiri. Dengan akun Stripe atau PayPal Anda, ada tambahan 2% di Start, 1% di Grow, dan 0,5% di Expand, di negara yang ada dalam daftarnya. Sebagian besar fitur penjualannya, termasuk order bump, juga hanya berjalan dengan layanan itu.
 

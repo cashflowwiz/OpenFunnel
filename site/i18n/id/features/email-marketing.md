@@ -1,5 +1,5 @@
 ---
-source: 471bb9b0ca
+source: 059da25d58
 slug: email-marketing-open-source
 title: Software email marketing open source, self-hosted | OpenFunnel
 h1: Email marketing tanpa bayar per kontak.
@@ -66,4 +66,4 @@ Bisa, dengan file CSV. Orang yang sudah unsubscribe tetap unsubscribe kalau itu 
 
 ### Apakah lebih murah dari platform all-in-one?
 
-Tergantung daftar Anda. Dengan 1.000 kontak, paket gratis [systeme.io](/compare/systeme-io) sulit dikalahkan. Dengan 25.000 kontak, [ClickFunnels](/compare/clickfunnels) seharga $197 per bulan, [Kajabi](/compare/kajabi) $249, dan [Kartra](/compare/kartra) $549. OpenFunnel sekitar $50, sudah termasuk hosting dan email.
+Tergantung daftar Anda. Dengan 1.000 kontak, paket gratis [systeme.io](/compare/systeme-io) sulit dikalahkan. Dengan 25.000 kontak, [ClickFunnels](/compare/clickfunnels) seharga $197 per bulan, [Kajabi](/compare/kajabi) $249, dan [Kartra](/compare/kartra) $549. OpenFunnel mulai $22, sudah termasuk hosting dan email.

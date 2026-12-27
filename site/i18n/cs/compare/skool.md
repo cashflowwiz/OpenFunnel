@@ -1,5 +1,5 @@
 ---
-source: 7466d41d14
+source: 957098239f
 title: Alternativa ke Skoolu, zdarma a open source | OpenFunnel
 h1: OpenFunnel vs. Skool
 description: Srovnání OpenFunnelu a Skoolu: poplatky 10 % a 2,9 %, kdo vám přivede členy, co která komunita umí a jak tu svou přestěhovat.
@@ -51,12 +51,12 @@ Takhle vychází celková částka, když členové platí 49 USD měsíčně, v
 
 | Členové | OpenFunnel se Stripe | Skool, nejlevnější tarif |
 | --- | --- | --- |
-| 5 | Asi 50 USD měsíčně | 35 USD měsíčně |
-| 20 | Asi 81 USD měsíčně | 113 USD měsíčně |
-| 100 | Asi 246 USD měsíčně | 271 USD měsíčně |
-| 500 | Asi 1 072 USD měsíčně | 960 USD měsíčně |
+| 5 | Od 22 USD měsíčně | 35 USD měsíčně |
+| 20 | Od 53 USD měsíčně | 113 USD měsíčně |
+| 100 | Od 218 USD měsíčně | 271 USD měsíčně |
+| 500 | Od 1 044 USD měsíčně | 960 USD měsíčně |
 
-U OpenFunnelu počítáme 40 USD za hosting na [ExtraOrbitalu](https://extraorbital.dev/pricing), k tomu 2,9 % + 0,30 USD pro Stripe a jeho 0,7 % u předplatného. Skool tedy vyjde levněji na začátku, při prodejích zhruba do 500 USD měsíčně, a pak znovu nad 8 400 USD. Mezi tím je levnější OpenFunnel. Rozdíl zůstává malý, takže se nerozhodujte jen podle ceny: zvažte, kdo členy přivede a kde budou doma.
+U OpenFunnelu počítáme [vlastní server](https://www.digitalocean.com/pricing/droplets) za 12 USD měsíčně, k tomu 2,9 % + 0,30 USD pro Stripe a jeho 0,7 % u předplatného. Skool tedy vyjde levněji jen u úplně prvních členů, při prodejích zhruba do 50 USD měsíčně, a pak znovu nad 12 400 USD. Mezi tím je levnější OpenFunnel. [ExtraOrbital](https://extraorbital.dev/pricing) je volitelný, jen je s ním spuštění rychlejší: 20 USD měsíčně plus spotřeba. Rozdíl zůstává malý, takže se nerozhodujte jen podle ceny: zvažte, kdo členy přivede a kde budou doma.
 
 Jeden poplatek se dá snadno přehlédnout. Když vám členy najde Skool sám, nechá si 30 % z toho, co platí, při každém obnovení. Ve výchozím nastavení je to zapnuté a můžete to vypnout.
 

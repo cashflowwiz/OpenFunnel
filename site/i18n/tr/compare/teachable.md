@@ -1,5 +1,5 @@
 ---
-source: 94cfb465e5
+source: fa9e27ae11
 title: Teachable alternatifi: ücretsiz, açık kaynak | OpenFunnel
 h1: OpenFunnel ve Teachable karşılaştırması
 description: OpenFunnel ve Teachable yan yana: %7,5'lik kesinti, ürün sınırları, satış verginizi kim ödüyor, hangisi neyi daha iyi yapıyor, nasıl geçiş yaparsınız.
@@ -51,11 +51,11 @@ Starter ayda 39 $, Builder 89 $, Growth 189 $. Yıllık ödenince ayda 29, 69 ve
 
 | İhtiyacınız | OpenFunnel | Teachable |
 | --- | --- | --- |
-| Ayda 500 $ satış, en fazla 5 ürün | Ayda yaklaşık 41 $ | Ayda 77 $, %7,5 dahil |
-| En fazla 10 ürün | Ayda yaklaşık 41 $ | Ayda 89 $ |
-| 11-50 ürün | Ayda yaklaşık 41 $ | Ayda 189 $ |
+| Ayda 500 $ satış, en fazla 5 ürün | Ayda 13 $'dan başlıyor | Ayda 77 $, %7,5 dahil |
+| En fazla 10 ürün | Ayda 13 $'dan başlıyor | Ayda 89 $ |
+| 11-50 ürün | Ayda 13 $'dan başlıyor | Ayda 189 $ |
 
-OpenFunnel sütunu, yazılımı çalıştırmanın maliyetini gösteriyor: [ExtraOrbital](https://extraorbital.dev/pricing) hesabı için 20 $, gece gündüz çalışan bir veritabanı için yaklaşık 20 $ ve Amazon SES'te 10.000 e-posta için 1 $. [Kendi sunucunuzda](https://www.digitalocean.com/pricing/droplets) ilk ikisinin yerine ayda 12-24 $ ödersiniz.
+OpenFunnel ücretsiz ve onu istediğiniz yerde barındırırsınız. Sütununda, ayda 12 $'dan başlayan [kendi sunucunuz](https://www.digitalocean.com/pricing/droplets) ve Amazon SES'te 10.000 e-posta için 1 $ var. [ExtraOrbital](https://extraorbital.dev/pricing) isteğe bağlı, yalnızca kurulumu daha hızlı: ayda 20 $ artı kullanım ücreti, veritabanı için en fazla yaklaşık 20 $.
 
 Ücretsiz öğrencilere dikkat edin. 3 Eylül 2026'dan itibaren açılan okullar, Teachable'da ödeme yapmamış öğrencilerin sayısı 100'ü aşınca fazladan her öğrenci için ayda 0,50 $ ödüyor. İçe aktardıklarınız ve %100 indirim kuponu kullananlar da buna dahil.
 

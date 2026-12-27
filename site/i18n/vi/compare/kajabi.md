@@ -1,5 +1,5 @@
 ---
-source: 12e3b165db
+source: 8dc2731e7e
 title: Phần mềm thay thế Kajabi miễn phí, mã nguồn mở | OpenFunnel
 h1: So sánh OpenFunnel và Kajabi
 description: OpenFunnel và Kajabi đặt cạnh nhau: giá theo số liên hệ, phí trên doanh thu, mỗi bên mạnh ở đâu, và cách chuyển khóa học của bạn sang.
@@ -50,11 +50,11 @@ Các gói gồm Basic giá 179 USD mỗi tháng, Growth giá 249 USD và Pro gi�
 
 | Liên hệ | OpenFunnel | Kajabi |
 | --- | --- | --- |
-| 2.500 | Khoảng 41 USD/tháng | 179 USD/tháng |
-| 12.500 | Khoảng 45 USD/tháng | 229 USD/tháng |
-| 25.000 | Khoảng 50 USD/tháng | 249 USD/tháng |
+| 2.500 | Từ 13 USD/tháng | 179 USD/tháng |
+| 12.500 | Từ 17 USD/tháng | 229 USD/tháng |
+| 25.000 | Từ 22 USD/tháng | 249 USD/tháng |
 
-Cột OpenFunnel là chi phí để vận hành: 20 USD cho tài khoản [ExtraOrbital](https://extraorbital.dev/pricing), khoảng 20 USD cho cơ sở dữ liệu chạy suốt ngày đêm, và 0,10 USD cho mỗi 1.000 email qua Amazon SES, tính bốn email mỗi tháng cho mỗi liên hệ. Nếu dùng [máy chủ riêng (VPS)](https://www.digitalocean.com/pricing/droplets), 12 đến 24 USD mỗi tháng thay cho hai khoản đầu.
+OpenFunnel miễn phí, và bạn đặt nó ở đâu tùy ý. Cột này tính [máy chủ riêng (VPS)](https://www.digitalocean.com/pricing/droplets), từ 12 USD mỗi tháng, và email qua Amazon SES, 0,10 USD cho mỗi 1.000 email, bốn email mỗi tháng cho mỗi liên hệ. [ExtraOrbital](https://extraorbital.dev/pricing) là tùy chọn, chỉ nhanh hơn khi bắt đầu: 20 USD mỗi tháng, cộng phí theo mức sử dụng, tối đa khoảng 20 USD cho cơ sở dữ liệu.
 
 Kajabi không lấy phần trăm doanh thu của bạn. Với Kajabi Payments, dịch vụ thanh toán của chính họ, phí thẻ tại Mỹ từ 2,7% đến 2,9% + 0,30 USD, cộng 0,7% cho thuê bao. Ở nơi đã có dịch vụ này mà bạn vẫn muốn dùng tài khoản Stripe của mình, Kajabi thu thêm 2% với gói Basic, 1% với gói Growth và 0,5% với gói Pro.
 

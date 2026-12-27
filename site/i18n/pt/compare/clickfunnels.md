@@ -1,5 +1,5 @@
 ---
-source: a541a5d413
+source: 361ff46522
 title: Alternativa ao ClickFunnels, grátis e open source | OpenFunnel
 h1: OpenFunnel vs ClickFunnels
 description: OpenFunnel e ClickFunnels lado a lado: planos e limites, o que só começa em US$ 197 ou US$ 297, o que cada um faz melhor e como migrar seus contatos.
@@ -52,11 +52,11 @@ Os planos se chamam Launch, Scale e Optimize. Quem paga o ano inteiro ganha dois
 
 | Do que você precisa | OpenFunnel | ClickFunnels |
 | --- | --- | --- |
-| 10.000 contatos e 3 cursos | Cerca de US$ 44 por mês | US$ 97 por mês |
-| 25.000 contatos, ou webhooks | Cerca de US$ 50 por mês | US$ 197 por mês |
-| Um programa de afiliados | Cerca de US$ 44 por mês | US$ 297 por mês |
+| 10.000 contatos e 3 cursos | A partir de US$ 16 por mês | US$ 97 por mês |
+| 25.000 contatos, ou webhooks | A partir de US$ 22 por mês | US$ 197 por mês |
+| Um programa de afiliados | A partir de US$ 16 por mês | US$ 297 por mês |
 
-O valor do OpenFunnel é o custo para manter tudo no ar: US$ 20 por uma conta na [ExtraOrbital](https://extraorbital.dev/pricing), cerca de US$ 20 por um banco de dados que funciona dia e noite e US$ 0,10 a cada 1.000 e-mails com o Amazon SES, com quatro e-mails por mês para cada contato. Em [um servidor próprio](https://www.digitalocean.com/pricing/droplets), os dois primeiros custos viram um só, de US$ 12 a US$ 24 por mês.
+O OpenFunnel é grátis, e você hospeda onde quiser. A coluna dele conta [um servidor próprio](https://www.digitalocean.com/pricing/droplets), a partir de US$ 12 por mês, e os e-mails com o Amazon SES, a US$ 0,10 a cada 1.000, com quatro por mês para cada contato. A [ExtraOrbital](https://extraorbital.dev/pricing) é opcional, só é mais rápida de configurar: US$ 20 por mês, mais o consumo, até cerca de US$ 20 pelo banco de dados.
 
 Nenhum dos dois fica com uma parte das suas vendas. O serviço de pagamento do próprio ClickFunnels, o Payments AI, cobra 2,9% + US$ 0,30 por pagamento, e mais 0,5% com cobrança recorrente, impostos e faturas.
 

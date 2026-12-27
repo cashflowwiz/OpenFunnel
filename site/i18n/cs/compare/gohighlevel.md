@@ -1,5 +1,5 @@
 ---
-source: ff194dfa87
+source: 0a0a1c4c21
 title: Alternativa ke GoHighLevelu, zdarma a open source | OpenFunnel
 h1: OpenFunnel vs. GoHighLevel
 description: Srovnání OpenFunnelu a GoHighLevelu: jedna firma, nebo spousta klientů, skutečná cena s e-maily a SMS, kdo v čem vyhrává a jak přejít.
@@ -53,11 +53,11 @@ Pak přijde spotřeba. Každý e-mail, SMS, minuta hovoru i odpověď AI se strh
 
 | Kontakty | OpenFunnel | GoHighLevel |
 | --- | --- | --- |
-| 2 500 | Asi 41 USD měsíčně | Asi 104 USD měsíčně |
-| 10 000 | Asi 44 USD měsíčně | Asi 124 USD měsíčně |
-| 25 000 | Asi 50 USD měsíčně | Asi 165 USD měsíčně |
+| 2 500 | Od 13 USD měsíčně | Asi 104 USD měsíčně |
+| 10 000 | Od 16 USD měsíčně | Asi 124 USD měsíčně |
+| 25 000 | Od 22 USD měsíčně | Asi 165 USD měsíčně |
 
-U OpenFunnelu počítáme 20 USD za účet [ExtraOrbital](https://extraorbital.dev/pricing), asi 20 USD za databázi, která běží ve dne v noci, a e-maily za cenu Amazonu. Na [vlastním serveru](https://www.digitalocean.com/pricing/droplets) první dvě položky nahradí 12 až 24 USD měsíčně. SMS, hovory a AI v tom nejsou.
+OpenFunnel je zdarma a hostujete ho, kde chcete. V jeho sloupci počítáme [vlastní server](https://www.digitalocean.com/pricing/droplets) od 12 USD měsíčně a e-maily přes Amazon SES, 0,10 USD za 1 000 a čtyři měsíčně na kontakt. [ExtraOrbital](https://extraorbital.dev/pricing) je volitelný, jen je s ním spuštění rychlejší: 20 USD měsíčně plus spotřeba, u databáze až asi 20 USD. SMS, hovory a AI v tom nejsou.
 
 ## Co získáte
 

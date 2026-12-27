@@ -1,5 +1,5 @@
 ---
-source: ff194dfa87
+source: 0a0a1c4c21
 title: Phần mềm thay thế GoHighLevel miễn phí, mã nguồn mở | OpenFunnel
 h1: So sánh OpenFunnel và GoHighLevel
 description: OpenFunnel và GoHighLevel đặt cạnh nhau: một doanh nghiệp hay nhiều khách hàng, chi phí thật khi tính cả email và SMS, bên nào hơn ở điểm nào, và cách chuyển sang.
@@ -53,11 +53,11 @@ Sau đó mới đến phí sử dụng. Mỗi email, tin SMS, phút gọi và c�
 
 | Liên hệ | OpenFunnel | GoHighLevel |
 | --- | --- | --- |
-| 2.500 | Khoảng 41 USD/tháng | Khoảng 104 USD/tháng |
-| 10.000 | Khoảng 44 USD/tháng | Khoảng 124 USD/tháng |
-| 25.000 | Khoảng 50 USD/tháng | Khoảng 165 USD/tháng |
+| 2.500 | Từ 13 USD/tháng | Khoảng 104 USD/tháng |
+| 10.000 | Từ 16 USD/tháng | Khoảng 124 USD/tháng |
+| 25.000 | Từ 22 USD/tháng | Khoảng 165 USD/tháng |
 
-Cột OpenFunnel gồm 20 USD cho tài khoản [ExtraOrbital](https://extraorbital.dev/pricing), khoảng 20 USD cho cơ sở dữ liệu chạy suốt ngày đêm, và tiền email theo giá của Amazon. Nếu dùng [máy chủ riêng (VPS)](https://www.digitalocean.com/pricing/droplets), 12 đến 24 USD mỗi tháng thay cho hai khoản đầu. Bảng này không tính SMS, cuộc gọi và AI.
+OpenFunnel miễn phí, và bạn đặt nó ở đâu tùy ý. Cột này tính [máy chủ riêng (VPS)](https://www.digitalocean.com/pricing/droplets), từ 12 USD mỗi tháng, và email qua Amazon SES, 0,10 USD cho mỗi 1.000 email, bốn email mỗi tháng cho mỗi liên hệ. [ExtraOrbital](https://extraorbital.dev/pricing) là tùy chọn, chỉ nhanh hơn khi bắt đầu: 20 USD mỗi tháng, cộng phí theo mức sử dụng, tối đa khoảng 20 USD cho cơ sở dữ liệu. Bảng này không tính SMS, cuộc gọi và AI.
 
 ## Bạn được gì
 

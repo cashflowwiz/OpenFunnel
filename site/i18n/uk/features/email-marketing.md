@@ -1,5 +1,5 @@
 ---
-source: 471bb9b0ca
+source: 059da25d58
 slug: email-marketynh
 title: Email-маркетинг з відкритим кодом на своєму сервері | OpenFunnel
 h1: Email-маркетинг без плати за кожен контакт.
@@ -66,4 +66,4 @@ Amazon бере 0,10 $ за 1 000 листів. Тариф [Resend](https://rese
 
 ### Чи це дешевше за платформу "все в одному"?
 
-Залежить від вашої бази. На 1 000 контактів важко знайти щось вигідніше за безкоштовний тариф [systeme.io](/compare/systeme-io). На 25 000 контактів [ClickFunnels](/compare/clickfunnels) коштує 197 $ на місяць, [Kajabi](/compare/kajabi) — 249 $, а [Kartra](/compare/kartra) — 549 $. OpenFunnel обходиться приблизно у 50 $ разом із хостингом і листами.
+Залежить від вашої бази. На 1 000 контактів важко знайти щось вигідніше за безкоштовний тариф [systeme.io](/compare/systeme-io). На 25 000 контактів [ClickFunnels](/compare/clickfunnels) коштує 197 $ на місяць, [Kajabi](/compare/kajabi) — 249 $, а [Kartra](/compare/kartra) — 549 $. OpenFunnel обходиться від 22 $ разом із хостингом і листами.

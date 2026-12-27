@@ -1,5 +1,5 @@
 ---
-source: 94cfb465e5
+source: fa9e27ae11
 title: Teachable 대안, 무료 오픈소스 | OpenFunnel
 h1: OpenFunnel vs Teachable 비교
 description: OpenFunnel과 Teachable을 나란히 비교합니다. 7.5% 수수료, 상품 수 제한, 판매세를 누가 내는지, 각각의 강점, 옮기는 방법까지 정리했습니다.
@@ -51,11 +51,11 @@ Starter는 월 39달러, Builder는 89달러, Growth는 189달러입니다. 연�
 
 | 필요한 것 | OpenFunnel | Teachable |
 | --- | --- | --- |
-| 한 달 매출 500달러, 상품 5개까지 | 월 약 41달러 | 월 77달러, 7.5% 포함 |
-| 상품 10개까지 | 월 약 41달러 | 월 89달러 |
-| 상품 11개에서 50개 | 월 약 41달러 | 월 189달러 |
+| 한 달 매출 500달러, 상품 5개까지 | 월 13달러부터 | 월 77달러, 7.5% 포함 |
+| 상품 10개까지 | 월 13달러부터 | 월 89달러 |
+| 상품 11개에서 50개 | 월 13달러부터 | 월 189달러 |
 
-OpenFunnel 금액은 운영하는 데 드는 비용입니다. [ExtraOrbital](https://extraorbital.dev/pricing) 계정 20달러, 항상 켜져 있는 데이터베이스 약 20달러, 그리고 Amazon SES로 보내는 이메일 10,000통에 1달러입니다. [내 서버](https://www.digitalocean.com/pricing/droplets)에 설치하면 앞의 두 항목 대신 월 12~24달러가 듭니다.
+OpenFunnel은 무료이고, 원하는 곳에 호스팅하면 됩니다. OpenFunnel 금액은 월 12달러부터인 [내 서버](https://www.digitalocean.com/pricing/droplets)와 Amazon SES로 보내는 이메일 10,000통의 1달러로 계산했습니다. [ExtraOrbital](https://extraorbital.dev/pricing)은 선택 사항이며, 더 빨리 시작할 수 있을 뿐입니다. 월 20달러에 사용량 요금이 더해지고, 데이터베이스는 최대 약 20달러입니다.
 
 무료 수강생 수를 잘 살펴보세요. 2026년 9월 3일 이후에 연 스쿨은, Teachable에서 결제하지 않은 수강생이 100명을 넘으면 한 명당 월 0.50달러를 냅니다. 직접 가져온 수강생과 100% 쿠폰을 쓴 수강생도 여기에 들어갑니다.
 

@@ -1,5 +1,5 @@
 ---
-source: 471bb9b0ca
+source: 059da25d58
 slug: email-marketing
 title: Email marketing open source, pe serverul tău | OpenFunnel
 h1: Email marketing fără preț per contact.
@@ -66,4 +66,4 @@ Da, cu un fișier CSV. Cei care se dezabonaseră rămân dezabonați, dacă scri
 
 ### Este mai ieftin decât o platformă all-in-one?
 
-Depinde de lista ta. La 1.000 de contacte, planul gratuit de la [systeme.io](/compare/systeme-io) este greu de bătut. La 25.000, [ClickFunnels](/compare/clickfunnels) costă 197 $ pe lună, [Kajabi](/compare/kajabi) 249 $, iar [Kartra](/compare/kartra) 549 $. OpenFunnel costă circa 50 $, cu tot cu găzduire și emailuri.
+Depinde de lista ta. La 1.000 de contacte, planul gratuit de la [systeme.io](/compare/systeme-io) este greu de bătut. La 25.000, [ClickFunnels](/compare/clickfunnels) costă 197 $ pe lună, [Kajabi](/compare/kajabi) 249 $, iar [Kartra](/compare/kartra) 549 $. OpenFunnel costă de la 22 $, cu tot cu găzduire și emailuri.

@@ -1,5 +1,5 @@
 ---
-source: 12e3b165db
+source: 8dc2731e7e
 title: Alternatif Kajabi gratis dan open source | OpenFunnel
 h1: OpenFunnel vs Kajabi
 description: Perbandingan OpenFunnel dan Kajabi: harga menurut jumlah kontak, biaya transaksi, kelebihan masing-masing, dan cara memindahkan kursus Anda.
@@ -50,11 +50,11 @@ Paketnya adalah Basic seharga $179 per bulan, Growth $249, dan Pro $499. Kalau d
 
 | Kontak | OpenFunnel | Kajabi |
 | --- | --- | --- |
-| 2.500 | Sekitar $41 per bulan | $179 per bulan |
-| 12.500 | Sekitar $45 per bulan | $229 per bulan |
-| 25.000 | Sekitar $50 per bulan | $249 per bulan |
+| 2.500 | Mulai $13 per bulan | $179 per bulan |
+| 12.500 | Mulai $17 per bulan | $229 per bulan |
+| 25.000 | Mulai $22 per bulan | $249 per bulan |
 
-Angka OpenFunnel adalah biaya untuk menjalankannya: $20 untuk akun [ExtraOrbital](https://extraorbital.dev/pricing), sekitar $20 untuk database yang aktif siang malam, dan $0,10 per 1.000 email dengan Amazon SES, dengan hitungan empat email per bulan untuk setiap kontak. Di [server Anda sendiri](https://www.digitalocean.com/pricing/droplets), dua biaya pertama itu diganti $12 sampai $24 per bulan.
+OpenFunnel gratis, dan Anda bebas memilih hosting-nya. Kolomnya menghitung [server Anda sendiri](https://www.digitalocean.com/pricing/droplets), mulai $12 per bulan, dan email dengan Amazon SES, $0,10 per 1.000 dengan empat email per bulan untuk setiap kontak. [ExtraOrbital](https://extraorbital.dev/pricing) tidak wajib, hanya lebih cepat disiapkan: $20 per bulan, ditambah pemakaian, sampai sekitar $20 untuk database.
 
 Kajabi tidak mengambil bagian dari penjualan Anda. Dengan layanannya sendiri, Kajabi Payments, biaya kartu di Amerika Serikat berkisar dari 2,7% sampai 2,9% + $0,30, ditambah 0,7% untuk langganan. Kalau Anda lebih suka memakai akun Stripe sendiri di negara yang sudah punya layanan itu, Kajabi menambahkan 2% di Basic, 1% di Growth, dan 0,5% di Pro.
 

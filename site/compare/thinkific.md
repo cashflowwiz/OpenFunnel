@@ -56,11 +56,11 @@ Start costs $109 a month, Grow $219 and Expand $499. Paid by the year, they come
 
 | What you need | OpenFunnel | Thinkific |
 | --- | --- | --- |
-| Courses and one community | About $41 a month | $109 a month |
-| Emails to all your students, without the platform's name | About $41 a month | $219 a month |
+| Courses and one community | From $13 a month | $109 a month |
+| Emails to all your students, without the platform's name | From $13 a month | $219 a month |
 | More than three communities | One per installation | $499 a month |
 
-OpenFunnel's side is the cost of running it: $20 for an [ExtraOrbital](https://extraorbital.dev/pricing) account, about $20 for a database that works day and night, and $1 for 10,000 emails with Amazon SES. On [a server of your own](https://www.digitalocean.com/pricing/droplets), $12 to $24 a month replaces the first two.
+OpenFunnel is free, and you host it where you want. Its column counts [a server of your own](https://www.digitalocean.com/pricing/droplets), from $12 a month, and $1 for 10,000 emails with Amazon SES. [ExtraOrbital](https://extraorbital.dev/pricing) is optional, just faster to set up: $20 a month, plus usage, up to about $20 for the database.
 
 Thinkific takes nothing on sales made through its own payment service. With your own Stripe or PayPal account, it adds 2% on Start, 1% on Grow and 0.5% on Expand, in the countries it lists. Most of its selling tools, order bumps included, need its own service too.
 

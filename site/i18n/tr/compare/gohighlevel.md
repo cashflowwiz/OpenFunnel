@@ -1,5 +1,5 @@
 ---
-source: ff194dfa87
+source: 0a0a1c4c21
 title: GoHighLevel alternatifi: ücretsiz, açık kaynak | OpenFunnel
 h1: OpenFunnel ve GoHighLevel karşılaştırması
 description: OpenFunnel ve GoHighLevel yan yana: tek işletme mi, çok sayıda müşteri mi, e-posta ve SMS ile gerçek maliyet ne, kim nerede önde, nasıl geçiş yaparsınız.
@@ -53,11 +53,11 @@ Bir de kullanım ücreti var. Her e-posta, SMS, arama dakikası ve yapay zekâ y
 
 | Kişi | OpenFunnel | GoHighLevel |
 | --- | --- | --- |
-| 2.500 | Ayda yaklaşık 41 $ | Ayda yaklaşık 104 $ |
-| 10.000 | Ayda yaklaşık 44 $ | Ayda yaklaşık 124 $ |
-| 25.000 | Ayda yaklaşık 50 $ | Ayda yaklaşık 165 $ |
+| 2.500 | Ayda 13 $'dan başlıyor | Ayda yaklaşık 104 $ |
+| 10.000 | Ayda 16 $'dan başlıyor | Ayda yaklaşık 124 $ |
+| 25.000 | Ayda 22 $'dan başlıyor | Ayda yaklaşık 165 $ |
 
-OpenFunnel sütununda [ExtraOrbital](https://extraorbital.dev/pricing) hesabı için 20 $, gece gündüz çalışan bir veritabanı için yaklaşık 20 $ ve Amazon'un fiyatıyla e-postalar var. [Kendi sunucunuzda](https://www.digitalocean.com/pricing/droplets) ilk ikisinin yerine ayda 12-24 $ ödersiniz. SMS, arama ve yapay zekâ hesaba katılmadı.
+OpenFunnel ücretsiz ve onu istediğiniz yerde barındırırsınız. Sütununda, ayda 12 $'dan başlayan [kendi sunucunuz](https://www.digitalocean.com/pricing/droplets) ve Amazon SES ile e-postalar var: 1.000 e-posta için 0,10 $, kişi başına ayda dört e-posta. [ExtraOrbital](https://extraorbital.dev/pricing) isteğe bağlı, yalnızca kurulumu daha hızlı: ayda 20 $ artı kullanım ücreti, veritabanı için en fazla yaklaşık 20 $. SMS, arama ve yapay zekâ hesaba katılmadı.
 
 ## Kazanacaklarınız
 

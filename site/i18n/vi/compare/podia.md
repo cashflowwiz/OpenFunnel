@@ -1,5 +1,5 @@
 ---
-source: 057e6f2346
+source: f698f13a01
 title: Phần mềm thay thế Podia miễn phí, mã nguồn mở | OpenFunnel
 h1: So sánh OpenFunnel và Podia
 description: OpenFunnel và Podia đặt cạnh nhau: mức phí 5%, chi phí khi danh sách email lớn dần, bên nào có trắc nghiệm, sự kiện hay upsell 1 click, và cách chuyển sang.
@@ -54,15 +54,15 @@ Các gói gồm Mover giá 49 USD mỗi tháng, Shaker giá 99 USD và Earthquak
 
 | Người nhận email | OpenFunnel | Podia |
 | --- | --- | --- |
-| 100 | Khoảng 40 USD/tháng | 49 USD/tháng, cộng 5% doanh thu |
-| 500 | Khoảng 40 USD/tháng | 99 USD/tháng |
-| 5.000 | Khoảng 42 USD/tháng | 144 USD/tháng |
-| 10.000 | Khoảng 44 USD/tháng | 169 USD/tháng |
-| 25.000 | Khoảng 50 USD/tháng | 234 USD/tháng |
+| 100 | Từ 12 USD/tháng | 49 USD/tháng, cộng 5% doanh thu |
+| 500 | Từ 12 USD/tháng | 99 USD/tháng |
+| 5.000 | Từ 14 USD/tháng | 144 USD/tháng |
+| 10.000 | Từ 16 USD/tháng | 169 USD/tháng |
+| 25.000 | Từ 22 USD/tháng | 234 USD/tháng |
 
 Từ dòng thứ hai trở đi là gói Shaker, gói không thu phí trên doanh thu. Gói Mover rẻ hơn 50 USD, nhưng khi doanh thu đạt 1.000 USD mỗi tháng thì mức phí 5% đã bù hết phần chênh lệch đó.
 
-Cột OpenFunnel là chi phí để vận hành: 20 USD cho tài khoản [ExtraOrbital](https://extraorbital.dev/pricing), khoảng 20 USD cho cơ sở dữ liệu chạy suốt ngày đêm, và 0,10 USD cho mỗi 1.000 email qua Amazon SES, tính bốn email mỗi tháng cho mỗi liên hệ. Nếu dùng [máy chủ riêng (VPS)](https://www.digitalocean.com/pricing/droplets), 12 đến 24 USD mỗi tháng thay cho hai khoản đầu.
+OpenFunnel miễn phí, và bạn đặt nó ở đâu tùy ý. Cột này tính [máy chủ riêng (VPS)](https://www.digitalocean.com/pricing/droplets), từ 12 USD mỗi tháng, và email qua Amazon SES, 0,10 USD cho mỗi 1.000 email, bốn email mỗi tháng cho mỗi liên hệ. [ExtraOrbital](https://extraorbital.dev/pricing) là tùy chọn, chỉ nhanh hơn khi bắt đầu: 20 USD mỗi tháng, cộng phí theo mức sử dụng, tối đa khoảng 20 USD cho cơ sở dữ liệu.
 
 ## Bạn được gì
 

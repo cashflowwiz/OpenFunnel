@@ -1,5 +1,5 @@
 ---
-source: 057e6f2346
+source: f698f13a01
 title: Alternatief voor Podia, gratis en open source | OpenFunnel
 h1: OpenFunnel vs Podia
 description: OpenFunnel en Podia naast elkaar: de 5% per verkoop, wat een groeiende e-maillijst kost, wie quizzen, evenementen of upsells met één klik heeft, en hoe je overstapt.
@@ -54,15 +54,15 @@ De pakketten zijn Mover voor $ 49 per maand, Shaker voor $ 99 en Earthquaker voo
 
 | E-mailabonnees | OpenFunnel | Podia |
 | --- | --- | --- |
-| 100 | Ongeveer $ 40 per maand | $ 49 per maand, plus 5% van je verkopen |
-| 500 | Ongeveer $ 40 per maand | $ 99 per maand |
-| 5.000 | Ongeveer $ 42 per maand | $ 144 per maand |
-| 10.000 | Ongeveer $ 44 per maand | $ 169 per maand |
-| 25.000 | Ongeveer $ 50 per maand | $ 234 per maand |
+| 100 | Vanaf $ 12 per maand | $ 49 per maand, plus 5% van je verkopen |
+| 500 | Vanaf $ 12 per maand | $ 99 per maand |
+| 5.000 | Vanaf $ 14 per maand | $ 144 per maand |
+| 10.000 | Vanaf $ 16 per maand | $ 169 per maand |
+| 25.000 | Vanaf $ 22 per maand | $ 234 per maand |
 
 Vanaf de tweede regel gaat het om Shaker, het pakket zonder kosten per verkoop. Mover is $ 50 goedkoper, maar door de 5% is dat voordeel weg bij $ 1.000 omzet per maand.
 
-Bij OpenFunnel staat wat nodig is om het te laten draaien: $ 20 voor een account bij [ExtraOrbital](https://extraorbital.dev/pricing), ongeveer $ 20 voor een database die dag en nacht werkt, en $ 0,10 per 1.000 e-mails met Amazon SES, bij vier e-mails per contact per maand. Op [een eigen server](https://www.digitalocean.com/pricing/droplets) betaal je in plaats van de eerste twee $ 12 tot $ 24 per maand.
+OpenFunnel is gratis, en je host het waar je wilt. In de kolom tellen we [een eigen server](https://www.digitalocean.com/pricing/droplets) vanaf $ 12 per maand en de e-mails met Amazon SES, voor $ 0,10 per 1.000 en vier per contact per maand. [ExtraOrbital](https://extraorbital.dev/pricing) is optioneel, het is alleen sneller geregeld: $ 20 per maand, plus verbruik, tot ongeveer $ 20 voor de database.
 
 ## Wat je wint
 

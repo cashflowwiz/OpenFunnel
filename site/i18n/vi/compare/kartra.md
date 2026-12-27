@@ -1,5 +1,5 @@
 ---
-source: 9c85bddbc7
+source: 8acf7411fb
 title: Phần mềm thay thế Kartra miễn phí, mã nguồn mở | OpenFunnel
 h1: So sánh OpenFunnel và Kartra
 description: OpenFunnel và Kartra đặt cạnh nhau: điều gì xảy ra khi vượt giới hạn liên hệ, những gì chỉ có từ 229 USD mỗi tháng, bên nào hơn ở điểm nào, và cách chuyển sang.
@@ -49,12 +49,12 @@ Nhìn qua thì Kartra và OpenFunnel giống nhau: trang, phễu, trang thanh to
 
 | Liên hệ | OpenFunnel | Kartra |
 | --- | --- | --- |
-| 500 | Khoảng 40 USD/tháng | 59 USD/tháng, cộng 5% doanh thu |
-| 2.500 | Khoảng 41 USD/tháng | 119 USD/tháng |
-| 12.500 | Khoảng 45 USD/tháng | 229 USD/tháng |
-| 25.000 | Khoảng 50 USD/tháng | 549 USD/tháng |
+| 500 | Từ 12 USD/tháng | 59 USD/tháng, cộng 5% doanh thu |
+| 2.500 | Từ 13 USD/tháng | 119 USD/tháng |
+| 12.500 | Từ 17 USD/tháng | 229 USD/tháng |
+| 25.000 | Từ 22 USD/tháng | 549 USD/tháng |
 
-Cột OpenFunnel là chi phí để vận hành: 20 USD cho tài khoản [ExtraOrbital](https://extraorbital.dev/pricing), khoảng 20 USD cho cơ sở dữ liệu chạy suốt ngày đêm, và 0,10 USD cho mỗi 1.000 email qua Amazon SES, tính bốn email mỗi tháng cho mỗi liên hệ. Nếu dùng [máy chủ riêng (VPS)](https://www.digitalocean.com/pricing/droplets), 12 đến 24 USD mỗi tháng thay cho hai khoản đầu.
+OpenFunnel miễn phí, và bạn đặt nó ở đâu tùy ý. Cột này tính [máy chủ riêng (VPS)](https://www.digitalocean.com/pricing/droplets), từ 12 USD mỗi tháng, và email qua Amazon SES, 0,10 USD cho mỗi 1.000 email, bốn email mỗi tháng cho mỗi liên hệ. [ExtraOrbital](https://extraorbital.dev/pricing) là tùy chọn, chỉ nhanh hơn khi bắt đầu: 20 USD mỗi tháng, cộng phí theo mức sử dụng, tối đa khoảng 20 USD cho cơ sở dữ liệu.
 
 Trả theo năm thì giá của Kartra còn 52, 99, 189 và 429 USD mỗi tháng. Không có gói mua thêm liên hệ: vượt giới hạn là tài khoản tự chuyển lên gói kế tiếp, và bạn trả ngay phần chênh lệch. Chỉ cần vượt mức 12.500 một liên hệ, bạn đi từ 229 lên 549 USD mỗi tháng.
 

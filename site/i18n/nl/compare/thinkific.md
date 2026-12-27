@@ -1,5 +1,5 @@
 ---
-source: 0959cc61ec
+source: 0f8a2f6508
 title: Alternatief voor Thinkific, gratis en open source | OpenFunnel
 h1: OpenFunnel vs Thinkific
 description: OpenFunnel en Thinkific naast elkaar: pakketten vanaf $ 109 per maand, de kosten met je eigen Stripe-account, wie waar beter in is en hoe je overstapt.
@@ -54,11 +54,11 @@ Start kost $ 109 per maand, Grow $ 219 en Expand $ 499. Betaal je per jaar, dan 
 
 | Wat je nodig hebt | OpenFunnel | Thinkific |
 | --- | --- | --- |
-| Cursussen en één community | Ongeveer $ 41 per maand | $ 109 per maand |
-| E-mails naar al je cursisten, zonder de naam van het platform | Ongeveer $ 41 per maand | $ 219 per maand |
+| Cursussen en één community | Vanaf $ 13 per maand | $ 109 per maand |
+| E-mails naar al je cursisten, zonder de naam van het platform | Vanaf $ 13 per maand | $ 219 per maand |
 | Meer dan drie community's | Eén per installatie | $ 499 per maand |
 
-Bij OpenFunnel staat wat het kost om het te laten draaien: $ 20 voor een account bij [ExtraOrbital](https://extraorbital.dev/pricing), ongeveer $ 20 voor een database die dag en nacht werkt, en $ 1 voor 10.000 e-mails met Amazon SES. Op [een eigen server](https://www.digitalocean.com/pricing/droplets) betaal je in plaats van de eerste twee $ 12 tot $ 24 per maand.
+OpenFunnel is gratis, en je host het waar je wilt. In de kolom tellen we [een eigen server](https://www.digitalocean.com/pricing/droplets) vanaf $ 12 per maand en $ 1 voor 10.000 e-mails met Amazon SES. [ExtraOrbital](https://extraorbital.dev/pricing) is optioneel, het is alleen sneller geregeld: $ 20 per maand, plus verbruik, tot ongeveer $ 20 voor de database.
 
 Op verkopen via de eigen betaaldienst houdt Thinkific niets in. Gebruik je je eigen Stripe- of PayPal-account, dan komt er met Start 2% bij, met Grow 1% en met Expand 0,5%, in de landen die Thinkific noemt. Ook voor de meeste verkooptools, order bumps inbegrepen, heb je hun eigen betaaldienst nodig.
 

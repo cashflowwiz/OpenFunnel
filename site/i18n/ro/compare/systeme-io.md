@@ -1,5 +1,5 @@
 ---
-source: 890aec1cf5
+source: 71224be583
 title: Alternativă la systeme.io, open source și gratuită | OpenFunnel
 h1: OpenFunnel vs systeme.io
 description: OpenFunnel și systeme.io, față în față: unde se oprește planul gratuit, cât costă de fapt în funcție de contacte și cum îți muți contul.
@@ -69,14 +69,14 @@ La 10.000 $, paginile de plată nu mai acceptă vânzări noi până când alegi
 
 | Contacte | OpenFunnel | systeme.io |
 | --- | --- | --- |
-| 2.000 | Circa 41 $ pe lună | Gratuit |
-| 5.000 | Circa 42 $ pe lună | 17 $ pe lună |
-| 10.000 | Circa 44 $ pe lună | 47 $ pe lună |
-| 25.000 | Circa 50 $ pe lună | 97 $ pe lună |
+| 2.000 | De la 13 $ pe lună | Gratuit |
+| 5.000 | De la 14 $ pe lună | 17 $ pe lună |
+| 10.000 | De la 16 $ pe lună | 47 $ pe lună |
+| 25.000 | De la 22 $ pe lună | 97 $ pe lună |
 
-La OpenFunnel am luat în calcul tot ce trebuie ca să funcționeze: 20 $ pentru un cont [ExtraOrbital](https://extraorbital.dev/pricing), circa 20 $ pentru o bază de date care merge zi și noapte și 0,10 $ la 1.000 de emailuri cu Amazon SES, la patru emailuri pe lună pentru fiecare contact. Pe [un server al tău](https://www.digitalocean.com/pricing/droplets), în locul primelor două plătești 12-24 $ pe lună. Comisioanele de card se adaugă în ambele cazuri.
+OpenFunnel este gratuit și îl găzduiești unde vrei. În coloana lui am calculat [un server al tău](https://www.digitalocean.com/pricing/droplets), de la 12 $ pe lună, și emailurile cu Amazon SES, la 0,10 $ pentru 1.000 și patru pe lună pentru fiecare contact. [ExtraOrbital](https://extraorbital.dev/pricing) este opțional, doar că pornești mai repede: 20 $ pe lună, plus consumul, până la circa 20 $ pentru baza de date. Comisioanele de card se adaugă în ambele cazuri.
 
-Deci systeme.io costă mai puțin până la 5.000 de contacte. La 10.000 prețurile sunt apropiate, iar la 25.000 OpenFunnel costă cam jumătate. Pe un server al tău de 12 $, OpenFunnel costă mai puțin decât oricare dintre planurile plătite systeme.io.
+Deci systeme.io costă mai puțin până la 2.000 de contacte, pentru că e gratuit. Peste acest prag, OpenFunnel pe un server de 12 $ costă mai puțin decât oricare dintre planurile lui plătite. Cu ExtraOrbital, costă mai puțin de la 10.000 de contacte.
 
 ## Ce ai câștiga
 

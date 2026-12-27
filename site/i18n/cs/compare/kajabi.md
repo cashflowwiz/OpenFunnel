@@ -1,5 +1,5 @@
 ---
-source: 12e3b165db
+source: 8dc2731e7e
 title: Alternativa ke Kajabi, zdarma a open source | OpenFunnel
 h1: OpenFunnel vs. Kajabi
 description: Srovnání OpenFunnelu a Kajabi: ceny podle počtu kontaktů, poplatky z prodejů, v čem je kdo lepší a jak si přenést kurzy.
@@ -50,11 +50,11 @@ Tarify jsou Basic za 179 USD měsíčně, Growth za 249 USD a Pro za 499 USD. P�
 
 | Kontakty | OpenFunnel | Kajabi |
 | --- | --- | --- |
-| 2 500 | Asi 41 USD měsíčně | 179 USD měsíčně |
-| 12 500 | Asi 45 USD měsíčně | 229 USD měsíčně |
-| 25 000 | Asi 50 USD měsíčně | 249 USD měsíčně |
+| 2 500 | Od 13 USD měsíčně | 179 USD měsíčně |
+| 12 500 | Od 17 USD měsíčně | 229 USD měsíčně |
+| 25 000 | Od 22 USD měsíčně | 249 USD měsíčně |
 
-U OpenFunnelu je to cena provozu: 20 USD za účet [ExtraOrbital](https://extraorbital.dev/pricing), asi 20 USD za databázi, která běží ve dne v noci, a 0,10 USD za 1 000 e-mailů přes Amazon SES, při čtyřech e-mailech měsíčně na kontakt. Na [vlastním serveru](https://www.digitalocean.com/pricing/droplets) první dvě položky nahradí 12 až 24 USD měsíčně.
+OpenFunnel je zdarma a hostujete ho, kde chcete. V jeho sloupci počítáme [vlastní server](https://www.digitalocean.com/pricing/droplets) od 12 USD měsíčně a e-maily přes Amazon SES, 0,10 USD za 1 000 a čtyři měsíčně na kontakt. [ExtraOrbital](https://extraorbital.dev/pricing) je volitelný, jen je s ním spuštění rychlejší: 20 USD měsíčně plus spotřeba, u databáze až asi 20 USD.
 
 Podíl z prodejů si Kajabi nebere. U jeho vlastní služby Kajabi Payments se poplatky za platby kartou v USA pohybují od 2,7 % do 2,9 % + 0,30 USD a za předplatné se platí dalších 0,7 %. Pokud v zemi, kde tahle služba funguje, dáte přednost vlastnímu účtu Stripe, přidá si Kajabi 2 % v tarifu Basic, 1 % v Growth a 0,5 % v Pro.
 

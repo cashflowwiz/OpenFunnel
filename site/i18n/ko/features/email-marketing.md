@@ -1,5 +1,5 @@
 ---
-source: 471bb9b0ca
+source: 059da25d58
 title: 오픈소스 이메일 마케팅, 셀프 호스팅 | OpenFunnel
 h1: 연락처 수로 돈을 받지 않는 이메일 마케팅
 description: 단체 메일과 시퀀스를 내 서버에서 운영하고 Amazon SES, Resend, ExtraOrbital로 보냅니다. 연락처는 무제한, 비용은 1,000통당 0.10달러부터입니다.
@@ -65,4 +65,4 @@ ExtraOrbital에서 호스팅하고 도메인을 연결하면 발송 설정은 �
 
 ### 올인원 플랫폼보다 저렴한가요?
 
-목록의 크기에 따라 다릅니다. 연락처가 1,000개라면 [systeme.io](/compare/systeme-io)의 무료 요금제를 이기기 어렵습니다. 25,000개라면 [ClickFunnels](/compare/clickfunnels)는 월 197달러, [Kajabi](/compare/kajabi)는 249달러, [Kartra](/compare/kartra)는 549달러입니다. OpenFunnel은 호스팅과 이메일을 합쳐 약 50달러입니다.
+목록의 크기에 따라 다릅니다. 연락처가 1,000개라면 [systeme.io](/compare/systeme-io)의 무료 요금제를 이기기 어렵습니다. 25,000개라면 [ClickFunnels](/compare/clickfunnels)는 월 197달러, [Kajabi](/compare/kajabi)는 249달러, [Kartra](/compare/kartra)는 549달러입니다. OpenFunnel은 호스팅과 이메일을 합쳐 22달러부터입니다.

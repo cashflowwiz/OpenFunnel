@@ -1,5 +1,5 @@
 ---
-source: 057e6f2346
+source: f698f13a01
 title: Alternative à Podia, gratuite et open source | OpenFunnel
 h1: OpenFunnel vs Podia
 description: OpenFunnel et Podia côte à côte : la commission de 5 %, ce que coûte une liste qui grandit, qui a les quiz, les événements ou l'upsell en un clic, et comment changer.
@@ -54,15 +54,15 @@ Les formules sont Mover à 49 $ par mois, Shaker à 99 $ et Earthquaker à 179 $
 
 | Abonnés e-mail | OpenFunnel | Podia |
 | --- | --- | --- |
-| 100 | Environ 40 $ par mois | 49 $ par mois, plus 5 % de vos ventes |
-| 500 | Environ 40 $ par mois | 99 $ par mois |
-| 5 000 | Environ 42 $ par mois | 144 $ par mois |
-| 10 000 | Environ 44 $ par mois | 169 $ par mois |
-| 25 000 | Environ 50 $ par mois | 234 $ par mois |
+| 100 | À partir de 12 $ par mois | 49 $ par mois, plus 5 % de vos ventes |
+| 500 | À partir de 12 $ par mois | 99 $ par mois |
+| 5 000 | À partir de 14 $ par mois | 144 $ par mois |
+| 10 000 | À partir de 16 $ par mois | 169 $ par mois |
+| 25 000 | À partir de 22 $ par mois | 234 $ par mois |
 
 À partir de la deuxième ligne, c'est la formule Shaker, qui ne prend pas de commission. Mover coûte 50 $ de moins, mais ses 5 % la rattrapent à 1 000 $ de ventes par mois.
 
-Côté OpenFunnel, c'est ce qu'il faut pour le faire tourner : 20 $ pour un compte [ExtraOrbital](https://extraorbital.dev/pricing), environ 20 $ pour une base de données qui travaille jour et nuit, et 0,10 $ les 1 000 e-mails avec Amazon SES, à raison de quatre e-mails par mois et par contact. Sur [votre propre serveur](https://www.digitalocean.com/pricing/droplets), 12 à 24 $ par mois remplacent les deux premiers.
+OpenFunnel est gratuit, et vous l'hébergez où vous voulez. Sa colonne compte [votre propre serveur](https://www.digitalocean.com/pricing/droplets), à partir de 12 $ par mois, et les e-mails avec Amazon SES, à 0,10 $ les 1 000 et quatre par mois et par contact. [ExtraOrbital](https://extraorbital.dev/pricing) est facultatif, c'est juste plus rapide à installer : 20 $ par mois, plus la consommation, jusqu'à environ 20 $ pour la base de données.
 
 ## Ce que vous y gagnez
 

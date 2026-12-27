@@ -1,5 +1,5 @@
 ---
-source: 4fc7e6f4cd
+source: bbbf116683
 title: Darmowa alternatywa dla SamCarta, open source | OpenFunnel
 h1: OpenFunnel vs SamCart
 description: OpenFunnel i SamCart obok siebie: order bumpy, upselle i program partnerski z planem za 199 USD lub bez niego, kto wysyła e-maile i jak się przenieść.
@@ -50,11 +50,11 @@ Core kosztuje 79 USD miesięcznie albo 710 USD rocznie. Sprzedasz w nim swoje pr
 
 | Czego potrzebujesz | OpenFunnel | SamCart |
 | --- | --- | --- |
-| Strona zamówienia i kursy | Około 40 USD miesięcznie | 79 USD miesięcznie |
-| Order bumpy, upselle i program partnerski | Około 40 USD miesięcznie | 199 USD miesięcznie |
-| To samo plus e-maile do 10 000 kontaktów | Około 44 USD miesięcznie | 199 USD miesięcznie plus narzędzie do e-maili |
+| Strona zamówienia i kursy | Od 12 USD miesięcznie | 79 USD miesięcznie |
+| Order bumpy, upselle i program partnerski | Od 12 USD miesięcznie | 199 USD miesięcznie |
+| To samo plus e-maile do 10 000 kontaktów | Od 16 USD miesięcznie | 199 USD miesięcznie plus narzędzie do e-maili |
 
-Na koszt OpenFunnela składają się: 20 USD za konto [ExtraOrbital](https://extraorbital.dev/pricing), około 20 USD za bazę danych, która działa całą dobę, oraz 0,10 USD za 1000 e-maili w Amazon SES, przy czterech e-mailach miesięcznie na kontakt. Na [własnym serwerze](https://www.digitalocean.com/pricing/droplets) zamiast dwóch pierwszych pozycji płacisz od 12 do 24 USD miesięcznie. Opłaty za karty są po obu stronach takie same: w Stanach Zjednoczonych 2,9% + 0,30 USD w Stripe.
+OpenFunnel jest darmowy i hostujesz go, gdzie chcesz. W jego kolumnie liczymy [własny serwer](https://www.digitalocean.com/pricing/droplets) od 12 USD miesięcznie oraz e-maile w Amazon SES, po 0,10 USD za 1000, cztery miesięcznie na kontakt. [ExtraOrbital](https://extraorbital.dev/pricing) jest opcjonalny, po prostu szybciej się z nim zaczyna: 20 USD miesięcznie plus zużycie, do około 20 USD za bazę danych. Opłaty za karty są po obu stronach takie same: w Stanach Zjednoczonych 2,9% + 0,30 USD w Stripe.
 
 SamCart nie bierze dziś części twojej sprzedaży. Regulamin pozwala mu jednak w każdej chwili doliczyć prowizję przy usługach płatniczych innych niż jego własna.
 

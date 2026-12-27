@@ -1,5 +1,5 @@
 ---
-source: 890aec1cf5
+source: 71224be583
 title: Alternatief voor systeme.io, gratis en open source | OpenFunnel
 h1: OpenFunnel vs systeme.io
 description: OpenFunnel en systeme.io naast elkaar: waar het gratis pakket ophoudt, wat het echt kost per aantal contacten en hoe je je account meeneemt.
@@ -69,14 +69,14 @@ Bij $ 10.000 nemen de betaalpagina's geen nieuwe verkopen meer aan, tot je een b
 
 | Contacten | OpenFunnel | systeme.io |
 | --- | --- | --- |
-| 2.000 | Ongeveer $ 41 per maand | Gratis |
-| 5.000 | Ongeveer $ 42 per maand | $ 17 per maand |
-| 10.000 | Ongeveer $ 44 per maand | $ 47 per maand |
-| 25.000 | Ongeveer $ 50 per maand | $ 97 per maand |
+| 2.000 | Vanaf $ 13 per maand | Gratis |
+| 5.000 | Vanaf $ 14 per maand | $ 17 per maand |
+| 10.000 | Vanaf $ 16 per maand | $ 47 per maand |
+| 25.000 | Vanaf $ 22 per maand | $ 97 per maand |
 
-Bij OpenFunnel is alles meegeteld wat nodig is om het te laten draaien: $ 20 voor een account bij [ExtraOrbital](https://extraorbital.dev/pricing), ongeveer $ 20 voor een database die dag en nacht werkt, en $ 0,10 per 1.000 e-mails met Amazon SES, bij vier e-mails per contact per maand. Op [een eigen server](https://www.digitalocean.com/pricing/droplets) betaal je in plaats van de eerste twee $ 12 tot $ 24 per maand. De transactiekosten komen er bij allebei nog bovenop.
+OpenFunnel is gratis, en je host het waar je wilt. In de kolom tellen we [een eigen server](https://www.digitalocean.com/pricing/droplets) vanaf $ 12 per maand en de e-mails met Amazon SES, voor $ 0,10 per 1.000 en vier per contact per maand. [ExtraOrbital](https://extraorbital.dev/pricing) is optioneel, het is alleen sneller geregeld: $ 20 per maand, plus verbruik, tot ongeveer $ 20 voor de database. De transactiekosten komen er bij allebei nog bovenop.
 
-Tot 5.000 contacten is systeme.io dus goedkoper. Bij 10.000 liggen ze dicht bij elkaar, en bij 25.000 kost OpenFunnel ongeveer de helft. Op een eigen server van $ 12 kost OpenFunnel minder dan elk betaald pakket van systeme.io.
+Tot 2.000 contacten is systeme.io dus goedkoper, want dan is het gratis. Daarboven kost OpenFunnel op een server van $ 12 minder dan elk betaald pakket van systeme.io. Met ExtraOrbital is het vanaf 10.000 contacten goedkoper.
 
 ## Wat je wint
 

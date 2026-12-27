@@ -53,11 +53,11 @@ Starter costs $39 a month, Builder $89 and Growth $189. Paid by the year, they c
 
 | What you need | OpenFunnel | Teachable |
 | --- | --- | --- |
-| $500 of sales a month, 5 products at most | About $41 a month | $77 a month, with the 7.5% |
-| Up to 10 products | About $41 a month | $89 a month |
-| 11 to 50 products | About $41 a month | $189 a month |
+| $500 of sales a month, 5 products at most | From $13 a month | $77 a month, with the 7.5% |
+| Up to 10 products | From $13 a month | $89 a month |
+| 11 to 50 products | From $13 a month | $189 a month |
 
-OpenFunnel's side is the cost of running it: $20 for an [ExtraOrbital](https://extraorbital.dev/pricing) account, about $20 for a database that works day and night, and $1 for 10,000 emails with Amazon SES. On [a server of your own](https://www.digitalocean.com/pricing/droplets), $12 to $24 a month replaces the first two.
+OpenFunnel is free, and you host it where you want. Its column counts [a server of your own](https://www.digitalocean.com/pricing/droplets), from $12 a month, and $1 for 10,000 emails with Amazon SES. [ExtraOrbital](https://extraorbital.dev/pricing) is optional, just faster to set up: $20 a month, plus usage, up to about $20 for the database.
 
 Watch the free students. Schools opened since September 3, 2026 pay $0.50 a month for each student past 100 who didn't pay on Teachable. That includes the ones you import, and the ones who used a 100% coupon.
 

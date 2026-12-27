@@ -1,5 +1,5 @@
 ---
-source: 9c85bddbc7
+source: 8acf7411fb
 title: Alternativa k platformě Kartra, zdarma a open source | OpenFunnel
 h1: OpenFunnel vs. Kartra
 description: Srovnání OpenFunnelu a Kartry: co se stane po překročení limitu kontaktů, co začíná až na 229 USD měsíčně, kdo v čem vyhrává a jak přejít.
@@ -49,12 +49,12 @@ Na papíře jsou si Kartra a OpenFunnel podobné: stránky, trychtýře, pokladn
 
 | Kontakty | OpenFunnel | Kartra |
 | --- | --- | --- |
-| 500 | Asi 40 USD měsíčně | 59 USD měsíčně a k tomu 5 % z prodejů |
-| 2 500 | Asi 41 USD měsíčně | 119 USD měsíčně |
-| 12 500 | Asi 45 USD měsíčně | 229 USD měsíčně |
-| 25 000 | Asi 50 USD měsíčně | 549 USD měsíčně |
+| 500 | Od 12 USD měsíčně | 59 USD měsíčně a k tomu 5 % z prodejů |
+| 2 500 | Od 13 USD měsíčně | 119 USD měsíčně |
+| 12 500 | Od 17 USD měsíčně | 229 USD měsíčně |
+| 25 000 | Od 22 USD měsíčně | 549 USD měsíčně |
 
-U OpenFunnelu je to cena provozu: 20 USD za účet [ExtraOrbital](https://extraorbital.dev/pricing), asi 20 USD za databázi, která běží ve dne v noci, a 0,10 USD za 1 000 e-mailů přes Amazon SES, při čtyřech e-mailech měsíčně na kontakt. Na [vlastním serveru](https://www.digitalocean.com/pricing/droplets) první dvě položky nahradí 12 až 24 USD měsíčně.
+OpenFunnel je zdarma a hostujete ho, kde chcete. V jeho sloupci počítáme [vlastní server](https://www.digitalocean.com/pricing/droplets) od 12 USD měsíčně a e-maily přes Amazon SES, 0,10 USD za 1 000 a čtyři měsíčně na kontakt. [ExtraOrbital](https://extraorbital.dev/pricing) je volitelný, jen je s ním spuštění rychlejší: 20 USD měsíčně plus spotřeba, u databáze až asi 20 USD.
 
 Při roční platbě vyjde Kartra na 52, 99, 189 a 429 USD měsíčně. Kontakty navíc se dokoupit nedají: když limit překročíte, účet se sám přesune do vyššího tarifu a rozdíl zaplatíte hned. Jediný kontakt nad 12 500 znamená skok z 229 na 549 USD měsíčně.
 

@@ -1,5 +1,5 @@
 ---
-source: 471bb9b0ca
+source: 059da25d58
 slug: phan-mem-email-marketing
 title: Phần mềm email marketing mã nguồn mở, tự host | OpenFunnel
 h1: Email marketing không tính tiền theo số liên hệ.
@@ -66,4 +66,4 @@ Không ai hứa chắc được điều đó. Email gửi đi từ tên miền c
 
 ### Có rẻ hơn nền tảng all-in-one không?
 
-Tùy danh sách của bạn. Với 1.000 liên hệ, khó có gì qua được gói miễn phí của [systeme.io](/compare/systeme-io). Với 25.000, [ClickFunnels](/compare/clickfunnels) tốn 197 USD mỗi tháng, [Kajabi](/compare/kajabi) 249 USD và [Kartra](/compare/kartra) 549 USD. OpenFunnel tốn khoảng 50 USD, đã gồm hosting và email.
+Tùy danh sách của bạn. Với 1.000 liên hệ, khó có gì qua được gói miễn phí của [systeme.io](/compare/systeme-io). Với 25.000, [ClickFunnels](/compare/clickfunnels) tốn 197 USD mỗi tháng, [Kajabi](/compare/kajabi) 249 USD và [Kartra](/compare/kartra) 549 USD. OpenFunnel tốn từ 22 USD, đã gồm hosting và email.

@@ -1,5 +1,5 @@
 ---
-source: 4fc7e6f4cd
+source: bbbf116683
 title: Alternativa ao SamCart, grátis e open source | OpenFunnel
 h1: OpenFunnel vs SamCart
 description: OpenFunnel e SamCart lado a lado: order bump, upsell e afiliados com ou sem o plano de US$ 199, quem envia os e-mails e como migrar.
@@ -50,11 +50,11 @@ O Core custa US$ 79 por mês, ou US$ 710 por ano. Ele vende os seus produtos, ma
 
 | Do que você precisa | OpenFunnel | SamCart |
 | --- | --- | --- |
-| Um checkout e cursos | Cerca de US$ 40 por mês | US$ 79 por mês |
-| Order bumps, upsells e afiliados | Cerca de US$ 40 por mês | US$ 199 por mês |
-| O mesmo, com e-mails para 10.000 contatos | Cerca de US$ 44 por mês | US$ 199 por mês, mais uma ferramenta de e-mail |
+| Um checkout e cursos | A partir de US$ 12 por mês | US$ 79 por mês |
+| Order bumps, upsells e afiliados | A partir de US$ 12 por mês | US$ 199 por mês |
+| O mesmo, com e-mails para 10.000 contatos | A partir de US$ 16 por mês | US$ 199 por mês, mais uma ferramenta de e-mail |
 
-O valor do OpenFunnel é o custo para manter tudo no ar: US$ 20 por uma conta na [ExtraOrbital](https://extraorbital.dev/pricing), cerca de US$ 20 por um banco de dados que funciona dia e noite e US$ 0,10 a cada 1.000 e-mails com o Amazon SES, com quatro e-mails por mês para cada contato. Em [um servidor próprio](https://www.digitalocean.com/pricing/droplets), os dois primeiros custos viram um só, de US$ 12 a US$ 24 por mês. As taxas do cartão são as mesmas dos dois lados: 2,9% + US$ 0,30 com a Stripe nos Estados Unidos.
+O OpenFunnel é grátis, e você hospeda onde quiser. A coluna dele conta [um servidor próprio](https://www.digitalocean.com/pricing/droplets), a partir de US$ 12 por mês, e os e-mails com o Amazon SES, a US$ 0,10 a cada 1.000, com quatro por mês para cada contato. A [ExtraOrbital](https://extraorbital.dev/pricing) é opcional, só é mais rápida de configurar: US$ 20 por mês, mais o consumo, até cerca de US$ 20 pelo banco de dados. As taxas do cartão são as mesmas dos dois lados: 2,9% + US$ 0,30 com a Stripe nos Estados Unidos.
 
 Hoje o SamCart não fica com nenhuma parte das suas vendas. Os termos permitem que ele crie uma taxa, a qualquer momento, sobre qualquer serviço de pagamento que não seja o dele.
 

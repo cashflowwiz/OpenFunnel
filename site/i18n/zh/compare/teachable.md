@@ -1,5 +1,5 @@
 ---
-source: 94cfb465e5
+source: fa9e27ae11
 title: Teachable 替代品：免费、开源 | OpenFunnel
 h1: OpenFunnel 与 Teachable 对比
 description: OpenFunnel 与 Teachable 逐项对比：7.5% 的抽成、产品数量的限制、销售税由谁来缴、各自的强项，以及怎么搬家。
@@ -51,11 +51,11 @@ Starter 每月 39 美元，Builder 89 美元，Growth 189 美元。按年付，�
 
 | 你需要什么 | OpenFunnel | Teachable |
 | --- | --- | --- |
-| 每月销售额 500 美元，最多 5 个产品 | 每月约 41 美元 | 每月 77 美元，含 7.5% 的抽成 |
-| 最多 10 个产品 | 每月约 41 美元 | 每月 89 美元 |
-| 11 到 50 个产品 | 每月约 41 美元 | 每月 189 美元 |
+| 每月销售额 500 美元，最多 5 个产品 | 每月13 美元起 | 每月 77 美元，含 7.5% 的抽成 |
+| 最多 10 个产品 | 每月13 美元起 | 每月 89 美元 |
+| 11 到 50 个产品 | 每月13 美元起 | 每月 189 美元 |
 
-OpenFunnel 这一列是运行它的成本：[ExtraOrbital](https://extraorbital.dev/pricing) 账户 20 美元，全天候运行的数据库约 20 美元，用 Amazon SES 发 10,000 封邮件 1 美元。换成[自己的服务器](https://www.digitalocean.com/pricing/droplets)，前两项就变成每月 12 到 24 美元。
+OpenFunnel 是免费的，想放在哪里就放在哪里。这一列算的是[自己的服务器](https://www.digitalocean.com/pricing/droplets)，每月 12 美元起，加上用 Amazon SES 发 10,000 封邮件的 1 美元。[ExtraOrbital](https://extraorbital.dev/pricing) 不是必须的，只是上线更快：每月 20 美元，另按用量计费，数据库最多约 20 美元。
 
 要留意免费学员。2026 年 9 月 3 日起开设的学校，没在 Teachable 上付费的学员超过 100 人后，多出来的每人每月收 0.50 美元。你导入的学员，还有用 100% 优惠码的学员，都算在内。
 

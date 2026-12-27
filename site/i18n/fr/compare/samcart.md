@@ -1,5 +1,5 @@
 ---
-source: 4fc7e6f4cd
+source: bbbf116683
 title: Alternative à SamCart, gratuite et open source | OpenFunnel
 h1: OpenFunnel vs SamCart
 description: OpenFunnel et SamCart côte à côte : order bumps, upsells et affiliés avec ou sans la formule à 199 $, qui envoie les e-mails, et comment changer.
@@ -50,11 +50,11 @@ Core coûte 79 $ par mois, ou 710 $ par an. Elle vend vos produits, mais sans or
 
 | Ce qu'il vous faut | OpenFunnel | SamCart |
 | --- | --- | --- |
-| Une page de paiement et des formations | Environ 40 $ par mois | 79 $ par mois |
-| Order bumps, upsells et affiliés | Environ 40 $ par mois | 199 $ par mois |
-| La même chose, avec des e-mails à 10 000 contacts | Environ 44 $ par mois | 199 $ par mois, plus un outil d'e-mail |
+| Une page de paiement et des formations | À partir de 12 $ par mois | 79 $ par mois |
+| Order bumps, upsells et affiliés | À partir de 12 $ par mois | 199 $ par mois |
+| La même chose, avec des e-mails à 10 000 contacts | À partir de 16 $ par mois | 199 $ par mois, plus un outil d'e-mail |
 
-Côté OpenFunnel, c'est ce qu'il coûte à faire tourner : 20 $ pour un compte [ExtraOrbital](https://extraorbital.dev/pricing), environ 20 $ pour une base de données qui travaille jour et nuit, et 0,10 $ les 1 000 e-mails avec Amazon SES, à raison de quatre e-mails par mois et par contact. Sur [votre propre serveur](https://www.digitalocean.com/pricing/droplets), 12 à 24 $ par mois remplacent les deux premiers. Les frais de carte sont les mêmes des deux côtés : 2,9 % + 0,30 $ avec Stripe aux États-Unis.
+OpenFunnel est gratuit, et vous l'hébergez où vous voulez. Sa colonne compte [votre propre serveur](https://www.digitalocean.com/pricing/droplets), à partir de 12 $ par mois, et les e-mails avec Amazon SES, à 0,10 $ les 1 000 et quatre par mois et par contact. [ExtraOrbital](https://extraorbital.dev/pricing) est facultatif, c'est juste plus rapide à installer : 20 $ par mois, plus la consommation, jusqu'à environ 20 $ pour la base de données. Les frais de carte sont les mêmes des deux côtés : 2,9 % + 0,30 $ avec Stripe aux États-Unis.
 
 SamCart ne prend aucune part sur vos ventes aujourd'hui. Ses conditions lui permettent d'ajouter des frais, à tout moment, sur n'importe quel service de paiement autre que le sien.
 

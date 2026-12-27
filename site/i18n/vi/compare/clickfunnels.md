@@ -1,5 +1,5 @@
 ---
-source: a541a5d413
+source: 361ff46522
 title: Phần mềm thay thế ClickFunnels miễn phí, mã nguồn mở | OpenFunnel
 h1: So sánh OpenFunnel và ClickFunnels
 description: OpenFunnel và ClickFunnels đặt cạnh nhau: các gói và giới hạn, những gì chỉ có từ 197 hoặc 297 USD, mỗi bên mạnh ở đâu, và cách chuyển danh sách liên hệ.
@@ -52,11 +52,11 @@ Các gói có tên là Launch, Scale và Optimize. Trả theo năm thì được
 
 | Bạn cần | OpenFunnel | ClickFunnels |
 | --- | --- | --- |
-| 10.000 liên hệ và 3 khóa học | Khoảng 44 USD/tháng | 97 USD/tháng |
-| 25.000 liên hệ, hoặc webhook | Khoảng 50 USD/tháng | 197 USD/tháng |
-| Chương trình affiliate | Khoảng 44 USD/tháng | 297 USD/tháng |
+| 10.000 liên hệ và 3 khóa học | Từ 16 USD/tháng | 97 USD/tháng |
+| 25.000 liên hệ, hoặc webhook | Từ 22 USD/tháng | 197 USD/tháng |
+| Chương trình affiliate | Từ 16 USD/tháng | 297 USD/tháng |
 
-Cột OpenFunnel là chi phí để vận hành: 20 USD cho tài khoản [ExtraOrbital](https://extraorbital.dev/pricing), khoảng 20 USD cho cơ sở dữ liệu chạy suốt ngày đêm, và 0,10 USD cho mỗi 1.000 email qua Amazon SES, tính bốn email mỗi tháng cho mỗi liên hệ. Nếu dùng [máy chủ riêng (VPS)](https://www.digitalocean.com/pricing/droplets), 12 đến 24 USD mỗi tháng thay cho hai khoản đầu.
+OpenFunnel miễn phí, và bạn đặt nó ở đâu tùy ý. Cột này tính [máy chủ riêng (VPS)](https://www.digitalocean.com/pricing/droplets), từ 12 USD mỗi tháng, và email qua Amazon SES, 0,10 USD cho mỗi 1.000 email, bốn email mỗi tháng cho mỗi liên hệ. [ExtraOrbital](https://extraorbital.dev/pricing) là tùy chọn, chỉ nhanh hơn khi bắt đầu: 20 USD mỗi tháng, cộng phí theo mức sử dụng, tối đa khoảng 20 USD cho cơ sở dữ liệu.
 
 Không bên nào lấy phần trăm doanh thu của bạn. Payments AI, dịch vụ thanh toán của chính ClickFunnels, thu 2,9% + 0,30 USD mỗi lần thanh toán, và thêm 0,5% khi dùng phần thu phí định kỳ, thuế và hóa đơn.
 

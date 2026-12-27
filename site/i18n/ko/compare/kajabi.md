@@ -1,5 +1,5 @@
 ---
-source: 12e3b165db
+source: 8dc2731e7e
 title: Kajabi 대안, 무료 오픈소스 | OpenFunnel
 h1: OpenFunnel vs Kajabi 비교
 description: OpenFunnel과 Kajabi를 나란히 비교합니다. 연락처 수에 따른 가격, 판매 수수료, 각각의 강점, 강의를 옮기는 방법까지 정리했습니다.
@@ -50,11 +50,11 @@ Kajabi는 강의, 코칭, 이메일, 페이지, 커뮤니티를 구독 하나에
 
 | 연락처 | OpenFunnel | Kajabi |
 | --- | --- | --- |
-| 2,500개 | 월 약 41달러 | 월 179달러 |
-| 12,500개 | 월 약 45달러 | 월 229달러 |
-| 25,000개 | 월 약 50달러 | 월 249달러 |
+| 2,500개 | 월 13달러부터 | 월 179달러 |
+| 12,500개 | 월 17달러부터 | 월 229달러 |
+| 25,000개 | 월 22달러부터 | 월 249달러 |
 
-OpenFunnel 금액은 운영하는 데 드는 비용입니다. [ExtraOrbital](https://extraorbital.dev/pricing) 계정 20달러, 항상 켜져 있는 데이터베이스 약 20달러, 그리고 Amazon SES로 보내는 이메일이 1,000통당 0.10달러입니다. 연락처마다 한 달에 네 통을 보낸다고 계산했습니다. [내 서버](https://www.digitalocean.com/pricing/droplets)에 설치하면 앞의 두 항목 대신 월 12~24달러가 듭니다.
+OpenFunnel은 무료이고, 원하는 곳에 호스팅하면 됩니다. OpenFunnel 금액은 월 12달러부터인 [내 서버](https://www.digitalocean.com/pricing/droplets)와 Amazon SES 이메일 비용으로 계산했습니다. 이메일은 1,000통당 0.10달러이고, 연락처마다 한 달에 네 통입니다. [ExtraOrbital](https://extraorbital.dev/pricing)은 선택 사항이며, 더 빨리 시작할 수 있을 뿐입니다. 월 20달러에 사용량 요금이 더해지고, 데이터베이스는 최대 약 20달러입니다.
 
 Kajabi는 판매액에서 몫을 떼지 않습니다. 자체 서비스인 Kajabi Payments를 쓰면 미국 카드 수수료는 2.7~2.9% + 0.30달러이고, 구독에는 0.7%가 더 붙습니다. 이 서비스가 되는 지역에서 내 Stripe 계정을 쓰고 싶다면, Kajabi가 Basic에서는 2%, Growth에서는 1%, Pro에서는 0.5%를 추가로 받습니다.
 

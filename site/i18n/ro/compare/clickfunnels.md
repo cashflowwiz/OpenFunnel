@@ -1,5 +1,5 @@
 ---
-source: a541a5d413
+source: 361ff46522
 title: Alternativă la ClickFunnels, gratuită și open source | OpenFunnel
 h1: OpenFunnel vs ClickFunnels
 description: OpenFunnel și ClickFunnels, față în față: planuri și limite, ce începe abia de la 197 sau 297 $, ce face mai bine fiecare și cum îți muți contactele.
@@ -52,11 +52,11 @@ Planurile se numesc Launch, Scale și Optimize. Dacă plătești pe un an, ai do
 
 | Ce îți trebuie | OpenFunnel | ClickFunnels |
 | --- | --- | --- |
-| 10.000 de contacte și 3 cursuri | Circa 44 $ pe lună | 97 $ pe lună |
-| 25.000 de contacte sau webhookuri | Circa 50 $ pe lună | 197 $ pe lună |
-| Un program de afiliere | Circa 44 $ pe lună | 297 $ pe lună |
+| 10.000 de contacte și 3 cursuri | De la 16 $ pe lună | 97 $ pe lună |
+| 25.000 de contacte sau webhookuri | De la 22 $ pe lună | 197 $ pe lună |
+| Un program de afiliere | De la 16 $ pe lună | 297 $ pe lună |
 
-La OpenFunnel am calculat cât costă să-l ții pornit: 20 $ pentru un cont [ExtraOrbital](https://extraorbital.dev/pricing), circa 20 $ pentru o bază de date care merge zi și noapte și 0,10 $ la 1.000 de emailuri cu Amazon SES, la patru emailuri pe lună pentru fiecare contact. Pe [un server al tău](https://www.digitalocean.com/pricing/droplets), în locul primelor două plătești 12-24 $ pe lună.
+OpenFunnel este gratuit și îl găzduiești unde vrei. În coloana lui am calculat [un server al tău](https://www.digitalocean.com/pricing/droplets), de la 12 $ pe lună, și emailurile cu Amazon SES, la 0,10 $ pentru 1.000 și patru pe lună pentru fiecare contact. [ExtraOrbital](https://extraorbital.dev/pricing) este opțional, doar că pornești mai repede: 20 $ pe lună, plus consumul, până la circa 20 $ pentru baza de date.
 
 Niciunul nu oprește o parte din vânzările tale. Serviciul de plăți ClickFunnels, numit Payments AI, ia 2,9% + 0,30 $ la fiecare plată și încă 0,5% dacă se ocupă și de taxe și de facturare.
 

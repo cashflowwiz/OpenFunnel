@@ -1,5 +1,5 @@
 ---
-source: 471bb9b0ca
+source: 059da25d58
 slug: email-marketing
 title: E-mail marketing, open source na vlastním serveru | OpenFunnel
 h1: E-mail marketing, kde se neplatí za kontakty.
@@ -66,4 +66,4 @@ Ano, v souboru CSV. Kdo se odhlásil, zůstane odhlášený, pokud to v souboru 
 
 ### Je to levnější než platforma typu vše v jednom?
 
-Záleží na velikosti seznamu. S 1 000 kontakty se bezplatný tarif [systeme.io](/compare/systeme-io) těžko překonává. S 25 000 stojí [ClickFunnels](/compare/clickfunnels) 197 USD měsíčně, [Kajabi](/compare/kajabi) 249 USD a [Kartra](/compare/kartra) 549 USD. OpenFunnel vyjde asi na 50 USD, včetně hostingu a e-mailů.
+Záleží na velikosti seznamu. S 1 000 kontakty se bezplatný tarif [systeme.io](/compare/systeme-io) těžko překonává. S 25 000 stojí [ClickFunnels](/compare/clickfunnels) 197 USD měsíčně, [Kajabi](/compare/kajabi) 249 USD a [Kartra](/compare/kartra) 549 USD. OpenFunnel vyjde od 22 USD, včetně hostingu a e-mailů.

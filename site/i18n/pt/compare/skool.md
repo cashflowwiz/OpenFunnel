@@ -1,5 +1,5 @@
 ---
-source: 7466d41d14
+source: 957098239f
 title: Alternativa à Skool, grátis e open source | OpenFunnel
 h1: OpenFunnel vs Skool
 description: OpenFunnel e Skool lado a lado: as taxas de 10% e 2,9%, quem traz os membros, o que cada comunidade permite fazer e como migrar a sua.
@@ -51,12 +51,12 @@ Este é o total para membros que pagam US$ 49 por mês, taxas do cartão incluí
 
 | Membros | OpenFunnel com a Stripe | Skool, plano mais barato |
 | --- | --- | --- |
-| 5 | Cerca de US$ 50 por mês | US$ 35 por mês |
-| 20 | Cerca de US$ 81 por mês | US$ 113 por mês |
-| 100 | Cerca de US$ 246 por mês | US$ 271 por mês |
-| 500 | Cerca de US$ 1.072 por mês | US$ 960 por mês |
+| 5 | A partir de US$ 22 por mês | US$ 35 por mês |
+| 20 | A partir de US$ 53 por mês | US$ 113 por mês |
+| 100 | A partir de US$ 218 por mês | US$ 271 por mês |
+| 500 | A partir de US$ 1.044 por mês | US$ 960 por mês |
 
-No valor do OpenFunnel entram US$ 40 para hospedar na [ExtraOrbital](https://extraorbital.dev/pricing), mais os 2,9% + US$ 0,30 da Stripe e os 0,7% dela nas assinaturas. Ou seja, a Skool sai mais barata no começo, abaixo de cerca de US$ 500 de vendas por mês, e de novo acima de US$ 8.400. Entre esses dois valores, quem sai mais barato é o OpenFunnel. A diferença é pequena, então não escolha só pelo preço: pense em quem traz os membros e em onde eles vão ficar.
+No valor do OpenFunnel entra [um servidor próprio](https://www.digitalocean.com/pricing/droplets) de US$ 12 por mês, mais os 2,9% + US$ 0,30 da Stripe e os 0,7% dela nas assinaturas. Ou seja, a Skool só sai mais barata com os seus primeiros membros, abaixo de cerca de US$ 50 de vendas por mês, e de novo acima de US$ 12.400. Entre esses dois valores, quem sai mais barato é o OpenFunnel. A [ExtraOrbital](https://extraorbital.dev/pricing) é opcional, só é mais rápida de configurar: US$ 20 por mês, mais o consumo. A diferença é pequena, então não escolha só pelo preço: pense em quem traz os membros e em onde eles vão ficar.
 
 Há mais uma taxa, fácil de passar despercebida. Quando é a Skool que encontra os membros para você, ela fica com 30% do que eles pagam, a cada renovação. A opção já vem ligada, e você pode desligar.
 

@@ -1,5 +1,5 @@
 ---
-source: 7466d41d14
+source: 957098239f
 title: Alternativa a Skool, gratis e open source | OpenFunnel
 h1: OpenFunnel vs Skool
 description: OpenFunnel e Skool a confronto: le commissioni del 10% e del 2,9%, chi ti porta i membri, cosa sa fare ogni community e come spostare la tua.
@@ -51,12 +51,12 @@ Ecco il totale con membri che pagano 49 $ al mese, commissioni sulle carte compr
 
 | Membri | OpenFunnel con Stripe | Skool, il piano più conveniente |
 | --- | --- | --- |
-| 5 | Circa 50 $ al mese | 35 $ al mese |
-| 20 | Circa 81 $ al mese | 113 $ al mese |
-| 100 | Circa 246 $ al mese | 271 $ al mese |
-| 500 | Circa 1.072 $ al mese | 960 $ al mese |
+| 5 | Da 22 $ al mese | 35 $ al mese |
+| 20 | Da 53 $ al mese | 113 $ al mese |
+| 100 | Da 218 $ al mese | 271 $ al mese |
+| 500 | Da 1.044 $ al mese | 960 $ al mese |
 
-La colonna di OpenFunnel comprende 40 $ per ospitarlo su [ExtraOrbital](https://extraorbital.dev/pricing), poi il 2,9% + 0,30 $ di Stripe e il suo 0,7% sugli abbonamenti. Quindi Skool costa meno quando inizi, sotto i 500 $ circa di vendite al mese, e di nuovo sopra gli 8.400 $. Nel mezzo costa meno OpenFunnel. La differenza resta piccola, quindi non scegliere solo in base al prezzo: guarda chi porta i membri, e dove si ritroveranno.
+La colonna di OpenFunnel conta [un server tuo](https://www.digitalocean.com/pricing/droplets) da 12 $ al mese, poi il 2,9% + 0,30 $ di Stripe e il suo 0,7% sugli abbonamenti. Quindi Skool costa meno solo con i tuoi primissimi membri, sotto i 50 $ circa di vendite al mese, e di nuovo sopra i 12.400 $. Nel mezzo costa meno OpenFunnel. [ExtraOrbital](https://extraorbital.dev/pricing) è facoltativo, è solo più veloce da avviare: 20 $ al mese, più i consumi. La differenza resta piccola, quindi non scegliere solo in base al prezzo: guarda chi porta i membri, e dove si ritroveranno.
 
 C'è un'altra commissione che sfugge facilmente. Quando è Skool a trovarti un membro, si tiene il 30% di quello che paga, a ogni rinnovo. L'opzione è attiva in partenza, ma puoi disattivarla.
 

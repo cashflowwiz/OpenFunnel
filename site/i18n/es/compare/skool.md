@@ -1,5 +1,5 @@
 ---
-source: 7466d41d14
+source: 957098239f
 title: Alternativa a Skool gratis y de código abierto | OpenFunnel
 h1: OpenFunnel vs Skool
 description: OpenFunnel y Skool frente a frente: las comisiones del 10 % y del 2,9 %, quién te trae miembros, qué hace cada comunidad y cómo migrar la tuya.
@@ -51,12 +51,12 @@ Este es el total con miembros que pagan 49 USD al mes, comisiones de tarjeta inc
 
 | Miembros | OpenFunnel con Stripe | Skool, con el plan más barato |
 | --- | --- | --- |
-| 5 | Unos 50 USD al mes | 35 USD al mes |
-| 20 | Unos 81 USD al mes | 113 USD al mes |
-| 100 | Unos 246 USD al mes | 271 USD al mes |
-| 500 | Unos 1072 USD al mes | 960 USD al mes |
+| 5 | Desde 22 USD al mes | 35 USD al mes |
+| 20 | Desde 53 USD al mes | 113 USD al mes |
+| 100 | Desde 218 USD al mes | 271 USD al mes |
+| 500 | Desde 1044 USD al mes | 960 USD al mes |
 
-La columna de OpenFunnel suma 40 USD por alojarlo en [ExtraOrbital](https://extraorbital.dev/pricing), más el 2,9 % + 0,30 USD de Stripe y su 0,7 % en las suscripciones. Así que Skool cuesta menos cuando empiezas, por debajo de unos 500 USD de ventas al mes, y otra vez por encima de 8400 USD. Entre esas dos cifras, cuesta menos OpenFunnel. La diferencia es pequeña, así que no elijas solo por el precio: mira quién trae a los miembros y dónde van a estar.
+La columna de OpenFunnel cuenta [un servidor propio](https://www.digitalocean.com/pricing/droplets) de 12 USD al mes, más el 2,9 % + 0,30 USD de Stripe y su 0,7 % en las suscripciones. Así que Skool cuesta menos solo con tus primeros miembros, por debajo de unos 50 USD de ventas al mes, y otra vez por encima de 12 400 USD. Entre esas dos cifras, cuesta menos OpenFunnel. [ExtraOrbital](https://extraorbital.dev/pricing) es opcional, solo es más rápido de poner en marcha: 20 USD al mes, más el consumo. La diferencia es pequeña, así que no elijas solo por el precio: mira quién trae a los miembros y dónde van a estar.
 
 Hay otra comisión que es fácil pasar por alto. Skool se queda con el 30 % de lo que pagan los miembros que te consigue, en cada renovación. La opción viene activada, y puedes desactivarla.
 

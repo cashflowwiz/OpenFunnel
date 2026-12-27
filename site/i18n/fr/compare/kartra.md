@@ -1,5 +1,5 @@
 ---
-source: 9c85bddbc7
+source: 8acf7411fb
 title: Alternative à Kartra, gratuite et open source | OpenFunnel
 h1: OpenFunnel vs Kartra
 description: OpenFunnel et Kartra côte à côte : ce qui se passe au-delà de votre limite de contacts, ce qui commence à 229 $ par mois, qui gagne où, et comment changer.
@@ -49,12 +49,12 @@ Sur le papier, Kartra et OpenFunnel se ressemblent : pages, tunnels, paiement, e
 
 | Contacts | OpenFunnel | Kartra |
 | --- | --- | --- |
-| 500 | Environ 40 $ par mois | 59 $ par mois, plus 5 % de vos ventes |
-| 2 500 | Environ 41 $ par mois | 119 $ par mois |
-| 12 500 | Environ 45 $ par mois | 229 $ par mois |
-| 25 000 | Environ 50 $ par mois | 549 $ par mois |
+| 500 | À partir de 12 $ par mois | 59 $ par mois, plus 5 % de vos ventes |
+| 2 500 | À partir de 13 $ par mois | 119 $ par mois |
+| 12 500 | À partir de 17 $ par mois | 229 $ par mois |
+| 25 000 | À partir de 22 $ par mois | 549 $ par mois |
 
-Côté OpenFunnel, c'est ce qu'il faut pour le faire tourner : 20 $ pour un compte [ExtraOrbital](https://extraorbital.dev/pricing), environ 20 $ pour une base de données qui travaille jour et nuit, et 0,10 $ les 1 000 e-mails avec Amazon SES, à raison de quatre e-mails par mois et par contact. Sur [votre propre serveur](https://www.digitalocean.com/pricing/droplets), 12 à 24 $ par mois remplacent les deux premiers.
+OpenFunnel est gratuit, et vous l'hébergez où vous voulez. Sa colonne compte [votre propre serveur](https://www.digitalocean.com/pricing/droplets), à partir de 12 $ par mois, et les e-mails avec Amazon SES, à 0,10 $ les 1 000 et quatre par mois et par contact. [ExtraOrbital](https://extraorbital.dev/pricing) est facultatif, c'est juste plus rapide à installer : 20 $ par mois, plus la consommation, jusqu'à environ 20 $ pour la base de données.
 
 À l'année, les prix de Kartra reviennent à 52, 99, 189 et 429 $ par mois. Il n'y a pas de lot de contacts en plus : au-delà de votre limite, votre compte passe tout seul à la formule suivante, et vous payez la différence tout de suite. Un seul contact au-dessus de 12 500 vous fait passer de 229 à 549 $ par mois.
 

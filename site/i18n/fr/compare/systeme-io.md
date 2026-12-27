@@ -1,5 +1,5 @@
 ---
-source: 890aec1cf5
+source: 71224be583
 title: Alternative à systeme.io, open source et gratuite | OpenFunnel
 h1: OpenFunnel vs systeme.io
 description: OpenFunnel et systeme.io côte à côte : où s'arrête l'offre gratuite, le vrai coût selon vos contacts, et comment reprendre votre compte.
@@ -69,14 +69,14 @@ L'offre gratuite de systeme.io n'a pas de date de fin et ne demande pas de carte
 
 | Contacts | OpenFunnel | systeme.io |
 | --- | --- | --- |
-| 2 000 | Environ 41 $ par mois | Gratuit |
-| 5 000 | Environ 42 $ par mois | 17 $ par mois |
-| 10 000 | Environ 44 $ par mois | 47 $ par mois |
-| 25 000 | Environ 50 $ par mois | 97 $ par mois |
+| 2 000 | À partir de 13 $ par mois | Gratuit |
+| 5 000 | À partir de 14 $ par mois | 17 $ par mois |
+| 10 000 | À partir de 16 $ par mois | 47 $ par mois |
+| 25 000 | À partir de 22 $ par mois | 97 $ par mois |
 
-Côté OpenFunnel, tout ce qu'il faut pour tourner est compté : 20 $ pour un compte [ExtraOrbital](https://extraorbital.dev/pricing), environ 20 $ pour une base de données qui travaille jour et nuit, et 0,10 $ les 1 000 e-mails avec Amazon SES, à raison de quatre e-mails par mois et par contact. Sur [votre propre serveur](https://www.digitalocean.com/pricing/droplets), 12 à 24 $ par mois remplacent les deux premiers. Les frais de carte s'ajoutent des deux côtés.
+OpenFunnel est gratuit, et vous l'hébergez où vous voulez. Sa colonne compte [votre propre serveur](https://www.digitalocean.com/pricing/droplets), à partir de 12 $ par mois, et les e-mails avec Amazon SES, à 0,10 $ les 1 000 et quatre par mois et par contact. [ExtraOrbital](https://extraorbital.dev/pricing) est facultatif, c'est juste plus rapide à installer : 20 $ par mois, plus la consommation, jusqu'à environ 20 $ pour la base de données. Les frais de carte s'ajoutent des deux côtés.
 
-systeme.io coûte donc moins cher jusqu'à 5 000 contacts. À 10 000, les deux se valent, et à 25 000, OpenFunnel coûte environ deux fois moins. Sur votre propre serveur à 12 $, OpenFunnel revient moins cher que n'importe quelle formule payante de systeme.io.
+systeme.io coûte donc moins cher jusqu'à 2 000 contacts, puisqu'il est gratuit. Au-delà, OpenFunnel sur un serveur à 12 $ revient moins cher que n'importe laquelle de ses formules payantes. Avec ExtraOrbital, c'est le cas à partir de 10 000 contacts.
 
 ## Ce que vous y gagnez
 

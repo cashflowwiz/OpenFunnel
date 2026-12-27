@@ -1,5 +1,5 @@
 ---
-source: 471bb9b0ca
+source: 059da25d58
 slug: e-mailmarketing-open-source
 title: E-mailmarketing, open source en zelf gehost | OpenFunnel
 h1: E-mailmarketing zonder prijs per contact.
@@ -66,4 +66,4 @@ Ja, met een CSV-bestand. Wie zich had afgemeld, blijft afgemeld als dat in het b
 
 ### Is het goedkoper dan een alles-in-één-platform?
 
-Dat hangt van je lijst af. Met 1.000 contacten is het gratis pakket van [systeme.io](/compare/systeme-io) moeilijk te verslaan. Met 25.000 contacten kost [ClickFunnels](/compare/clickfunnels) $ 197 per maand, [Kajabi](/compare/kajabi) $ 249 en [Kartra](/compare/kartra) $ 549. OpenFunnel kost dan ongeveer $ 50, inclusief hosting en e-mails.
+Dat hangt van je lijst af. Met 1.000 contacten is het gratis pakket van [systeme.io](/compare/systeme-io) moeilijk te verslaan. Met 25.000 contacten kost [ClickFunnels](/compare/clickfunnels) $ 197 per maand, [Kajabi](/compare/kajabi) $ 249 en [Kartra](/compare/kartra) $ 549. OpenFunnel kost dan vanaf $ 22, inclusief hosting en e-mails.

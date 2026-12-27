@@ -54,11 +54,11 @@ The plans are called Launch, Scale and Optimize. Paying for a year gives two mon
 
 | What you need | OpenFunnel | ClickFunnels |
 | --- | --- | --- |
-| 10,000 contacts and 3 courses | About $44 a month | $97 a month |
-| 25,000 contacts, or webhooks | About $50 a month | $197 a month |
-| An affiliate program | About $44 a month | $297 a month |
+| 10,000 contacts and 3 courses | From $16 a month | $97 a month |
+| 25,000 contacts, or webhooks | From $22 a month | $197 a month |
+| An affiliate program | From $16 a month | $297 a month |
 
-OpenFunnel's side is the cost of running it: $20 for an [ExtraOrbital](https://extraorbital.dev/pricing) account, about $20 for a database that works day and night, and $0.10 per 1,000 emails with Amazon SES, at four emails a month per contact. On [a server of your own](https://www.digitalocean.com/pricing/droplets), $12 to $24 a month replaces the first two.
+OpenFunnel is free, and you host it where you want. Its column counts [a server of your own](https://www.digitalocean.com/pricing/droplets), from $12 a month, and emails with Amazon SES, at $0.10 per 1,000 and four a month per contact. [ExtraOrbital](https://extraorbital.dev/pricing) is optional, just faster to set up: $20 a month, plus usage, up to about $20 for the database.
 
 Neither takes a share of your sales. ClickFunnels' own payment service, Payments AI, charges 2.9% + $0.30 per payment, and 0.5% more with billing, tax and invoices.
 

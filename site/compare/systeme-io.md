@@ -71,14 +71,14 @@ At $10,000, the payment pages stop taking new sales until you choose a paid plan
 
 | Contacts | OpenFunnel | systeme.io |
 | --- | --- | --- |
-| 2,000 | About $41 a month | Free |
-| 5,000 | About $42 a month | $17 a month |
-| 10,000 | About $44 a month | $47 a month |
-| 25,000 | About $50 a month | $97 a month |
+| 2,000 | From $13 a month | Free |
+| 5,000 | From $14 a month | $17 a month |
+| 10,000 | From $16 a month | $47 a month |
+| 25,000 | From $22 a month | $97 a month |
 
-OpenFunnel's side counts everything it takes to run: $20 for an [ExtraOrbital](https://extraorbital.dev/pricing) account, about $20 for a database that works day and night, and $0.10 per 1,000 emails with Amazon SES, at four emails a month per contact. On [a server of your own](https://www.digitalocean.com/pricing/droplets), $12 to $24 a month replaces the first two. Card fees come on top on both sides.
+OpenFunnel is free, and you host it where you want. Its column counts [a server of your own](https://www.digitalocean.com/pricing/droplets), from $12 a month, and emails with Amazon SES, at $0.10 per 1,000 and four a month per contact. [ExtraOrbital](https://extraorbital.dev/pricing) is optional, just faster to set up: $20 a month, plus usage, up to about $20 for the database. Card fees come on top on both sides.
 
-So systeme.io costs less up to 5,000 contacts. At 10,000 the two are close, and at 25,000 OpenFunnel costs about half. On a $12 server of your own, OpenFunnel costs less than any of systeme.io's paid plans.
+So systeme.io costs less up to 2,000 contacts, because it's free. Above that, OpenFunnel on a $12 server costs less than any of its paid plans. With ExtraOrbital, it does from 10,000 contacts on.
 
 ## What you'd gain
 

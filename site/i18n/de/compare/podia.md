@@ -1,5 +1,5 @@
 ---
-source: 057e6f2346
+source: f698f13a01
 title: Podia-Alternative: kostenlos und Open Source | OpenFunnel
 h1: OpenFunnel vs. Podia
 description: OpenFunnel und Podia im Vergleich: die Gebühr von 5 %, die Kosten einer wachsenden E-Mail-Liste, wer Quizze, Events oder One-Click-Upsells hat und wie du umziehst.
@@ -54,15 +54,15 @@ Die Tarife heißen Mover für 49 $ im Monat, Shaker für 99 $ und Earthquaker f�
 
 | E-Mail-Abonnenten | OpenFunnel | Podia |
 | --- | --- | --- |
-| 100 | Etwa 40 $ im Monat | 49 $ im Monat, plus 5 % vom Umsatz |
-| 500 | Etwa 40 $ im Monat | 99 $ im Monat |
-| 5.000 | Etwa 42 $ im Monat | 144 $ im Monat |
-| 10.000 | Etwa 44 $ im Monat | 169 $ im Monat |
-| 25.000 | Etwa 50 $ im Monat | 234 $ im Monat |
+| 100 | Ab 12 $ im Monat | 49 $ im Monat, plus 5 % vom Umsatz |
+| 500 | Ab 12 $ im Monat | 99 $ im Monat |
+| 5.000 | Ab 14 $ im Monat | 144 $ im Monat |
+| 10.000 | Ab 16 $ im Monat | 169 $ im Monat |
+| 25.000 | Ab 22 $ im Monat | 234 $ im Monat |
 
 Ab der zweiten Zeile ist das der Tarif Shaker, der keine Gebühr nimmt. Mover kostet 50 $ weniger, aber bei 1.000 $ Umsatz im Monat haben die 5 % diesen Vorteil aufgefressen.
 
-In der Spalte OpenFunnel stehen die Kosten für den Betrieb: 20 $ für ein Konto bei [ExtraOrbital](https://extraorbital.dev/pricing), etwa 20 $ für eine Datenbank, die rund um die Uhr läuft, und 0,10 $ pro 1.000 E-Mails mit Amazon SES, bei vier E-Mails pro Kontakt im Monat. Auf [einem eigenen Server](https://www.digitalocean.com/pricing/droplets) ersetzen 12 bis 24 $ im Monat die ersten beiden Posten.
+OpenFunnel ist kostenlos, und du hostest es, wo du willst. In der Spalte stecken [ein eigener Server](https://www.digitalocean.com/pricing/droplets) ab 12 $ im Monat und die E-Mails mit Amazon SES, zu 0,10 $ pro 1.000 und bei vier E-Mails pro Kontakt im Monat. [ExtraOrbital](https://extraorbital.dev/pricing) ist optional, damit geht es nur schneller: 20 $ im Monat plus Verbrauch, bei der Datenbank bis etwa 20 $.
 
 ## Was du gewinnst
 

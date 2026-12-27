@@ -1,5 +1,5 @@
 ---
-source: 94cfb465e5
+source: fa9e27ae11
 title: Alternatif Teachable gratis dan open source | OpenFunnel
 h1: OpenFunnel vs Teachable
 description: Perbandingan OpenFunnel dan Teachable: biaya transaksi 7,5%, batas jumlah produk, siapa yang menyetor pajak penjualan, kelebihan masing-masing, dan cara pindah.
@@ -51,11 +51,11 @@ Starter seharga $39 per bulan, Builder $89, dan Growth $189. Kalau dibayar tahun
 
 | Yang Anda butuhkan | OpenFunnel | Teachable |
 | --- | --- | --- |
-| Penjualan $500 per bulan, maksimal 5 produk | Sekitar $41 per bulan | $77 per bulan, sudah termasuk 7,5% |
-| Sampai 10 produk | Sekitar $41 per bulan | $89 per bulan |
-| 11 sampai 50 produk | Sekitar $41 per bulan | $189 per bulan |
+| Penjualan $500 per bulan, maksimal 5 produk | Mulai $13 per bulan | $77 per bulan, sudah termasuk 7,5% |
+| Sampai 10 produk | Mulai $13 per bulan | $89 per bulan |
+| 11 sampai 50 produk | Mulai $13 per bulan | $189 per bulan |
 
-Angka OpenFunnel adalah biaya untuk menjalankannya: $20 untuk akun [ExtraOrbital](https://extraorbital.dev/pricing), sekitar $20 untuk database yang aktif siang malam, dan $1 untuk 10.000 email dengan Amazon SES. Di [server Anda sendiri](https://www.digitalocean.com/pricing/droplets), dua biaya pertama itu diganti $12 sampai $24 per bulan.
+OpenFunnel gratis, dan Anda bebas memilih hosting-nya. Kolomnya menghitung [server Anda sendiri](https://www.digitalocean.com/pricing/droplets), mulai $12 per bulan, dan $1 untuk 10.000 email dengan Amazon SES. [ExtraOrbital](https://extraorbital.dev/pricing) tidak wajib, hanya lebih cepat disiapkan: $20 per bulan, ditambah pemakaian, sampai sekitar $20 untuk database.
 
 Hati-hati dengan peserta gratis. Akun yang dibuka sejak 3 September 2026 dikenai $0,50 per bulan untuk setiap peserta di atas 100 yang tidak membayar di Teachable. Ini termasuk peserta yang Anda impor, dan yang memakai kupon 100%.
 

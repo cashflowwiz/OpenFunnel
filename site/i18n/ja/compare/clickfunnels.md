@@ -1,5 +1,5 @@
 ---
-source: a541a5d413
+source: 361ff46522
 title: ClickFunnelsの代替、無料オープンソース | OpenFunnel
 h1: OpenFunnelとClickFunnelsの比較
 description: OpenFunnelとClickFunnelsを並べて比較。プランと上限、197ドルや297ドルから使える機能、それぞれの得意なこと、コンタクトの移し方をまとめました。
@@ -52,11 +52,11 @@ ClickFunnelsは、ファネル、決済、メール、講座を月額97ドルか
 
 | 必要なもの | OpenFunnel | ClickFunnels |
 | --- | --- | --- |
-| コンタクト10,000人と講座3個 | 月約44ドル | 月額97ドル |
-| コンタクト25,000人、またはWebhook | 月約50ドル | 月額197ドル |
-| アフィリエイトプログラム | 月約44ドル | 月額297ドル |
+| コンタクト10,000人と講座3個 | 月16ドルから | 月額97ドル |
+| コンタクト25,000人、またはWebhook | 月22ドルから | 月額197ドル |
+| アフィリエイトプログラム | 月16ドルから | 月額297ドル |
 
-OpenFunnelの金額は、動かすのにかかる費用です。[ExtraOrbital](https://extraorbital.dev/pricing)のアカウントが20ドル、常時稼働のデータベースが約20ドル、Amazon SESのメールが1,000通あたり0.10ドルで、1人に月4通送る計算です。[自分で借りたサーバー](https://www.digitalocean.com/pricing/droplets)で動かす場合は、最初の2つの代わりに月12〜24ドルかかります。
+OpenFunnelは無料で、好きな場所で動かせます。金額は、月12ドルからの[自分で借りたサーバー](https://www.digitalocean.com/pricing/droplets)と、Amazon SESのメール(1,000通あたり0.10ドル、1人に月4通)で計算しています。[ExtraOrbital](https://extraorbital.dev/pricing)は必須ではなく、早く始められるだけです。月20ドルと使った分の料金で、データベースは最大で約20ドルです。
 
 どちらも、売上から手数料を取りません。ClickFunnels独自の決済サービスPayments AIの手数料は、支払い1回につき2.9% + 0.30ドルです。継続請求、税金、請求書の機能を使うと、さらに0.5%かかります。
 

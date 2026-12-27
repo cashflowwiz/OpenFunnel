@@ -1,5 +1,5 @@
 ---
-source: a541a5d413
+source: 361ff46522
 title: ClickFunnels alternatifi: ücretsiz, açık kaynak | OpenFunnel
 h1: OpenFunnel ve ClickFunnels karşılaştırması
 description: OpenFunnel ve ClickFunnels yan yana: paketler ve sınırlar, 197 $ ya da 297 $'dan başlayan özellikler, hangisi neyi daha iyi yapıyor, kişilerinizi nasıl taşırsınız.
@@ -52,11 +52,11 @@ Paketlerin adı Launch, Scale ve Optimize. Yıllık öderseniz iki ay bedava: 97
 
 | İhtiyacınız | OpenFunnel | ClickFunnels |
 | --- | --- | --- |
-| 10.000 kişi ve 3 kurs | Ayda yaklaşık 44 $ | Ayda 97 $ |
-| 25.000 kişi ya da webhook | Ayda yaklaşık 50 $ | Ayda 197 $ |
-| Affiliate programı | Ayda yaklaşık 44 $ | Ayda 297 $ |
+| 10.000 kişi ve 3 kurs | Ayda 16 $'dan başlıyor | Ayda 97 $ |
+| 25.000 kişi ya da webhook | Ayda 22 $'dan başlıyor | Ayda 197 $ |
+| Affiliate programı | Ayda 16 $'dan başlıyor | Ayda 297 $ |
 
-OpenFunnel sütunu, yazılımı çalıştırmanın maliyetini gösteriyor: [ExtraOrbital](https://extraorbital.dev/pricing) hesabı için 20 $, gece gündüz çalışan bir veritabanı için yaklaşık 20 $ ve kişi başına ayda dört e-posta üzerinden, Amazon SES'te 1.000 e-posta için 0,10 $. [Kendi sunucunuzda](https://www.digitalocean.com/pricing/droplets) ilk ikisinin yerine ayda 12-24 $ ödersiniz.
+OpenFunnel ücretsiz ve onu istediğiniz yerde barındırırsınız. Sütununda, ayda 12 $'dan başlayan [kendi sunucunuz](https://www.digitalocean.com/pricing/droplets) ve Amazon SES ile e-postalar var: 1.000 e-posta için 0,10 $, kişi başına ayda dört e-posta. [ExtraOrbital](https://extraorbital.dev/pricing) isteğe bağlı, yalnızca kurulumu daha hızlı: ayda 20 $ artı kullanım ücreti, veritabanı için en fazla yaklaşık 20 $.
 
 İkisi de satışlarınızdan pay almıyor. ClickFunnels'ın kendi ödeme servisi Payments AI, ödeme başına %2,9 + 0,30 $ kesiyor. Tahsilat, vergi ve fatura hizmetleriyle buna %0,5 daha ekleniyor.
 

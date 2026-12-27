@@ -1,5 +1,5 @@
 ---
-source: 12e3b165db
+source: 8dc2731e7e
 title: Kajabi alternatifi: ücretsiz, açık kaynak | OpenFunnel
 h1: OpenFunnel ve Kajabi karşılaştırması
 description: OpenFunnel ve Kajabi yan yana: kişi sayısına göre fiyatlar, satışlarınızdan yapılan kesintiler, hangisi neyi daha iyi yapıyor ve kurslarınızı nasıl taşırsınız.
@@ -50,11 +50,11 @@ Kajabi kursları, koçluğu, e-postaları, sayfaları ve topluluğu tek bir abon
 
 | Kişi | OpenFunnel | Kajabi |
 | --- | --- | --- |
-| 2.500 | Ayda yaklaşık 41 $ | Ayda 179 $ |
-| 12.500 | Ayda yaklaşık 45 $ | Ayda 229 $ |
-| 25.000 | Ayda yaklaşık 50 $ | Ayda 249 $ |
+| 2.500 | Ayda 13 $'dan başlıyor | Ayda 179 $ |
+| 12.500 | Ayda 17 $'dan başlıyor | Ayda 229 $ |
+| 25.000 | Ayda 22 $'dan başlıyor | Ayda 249 $ |
 
-OpenFunnel sütunu, yazılımı çalıştırmanın maliyetini gösteriyor: [ExtraOrbital](https://extraorbital.dev/pricing) hesabı için 20 $, gece gündüz çalışan bir veritabanı için yaklaşık 20 $ ve kişi başına ayda dört e-posta üzerinden, Amazon SES'te 1.000 e-posta için 0,10 $. [Kendi sunucunuzda](https://www.digitalocean.com/pricing/droplets) ilk ikisinin yerine ayda 12-24 $ ödersiniz.
+OpenFunnel ücretsiz ve onu istediğiniz yerde barındırırsınız. Sütununda, ayda 12 $'dan başlayan [kendi sunucunuz](https://www.digitalocean.com/pricing/droplets) ve Amazon SES ile e-postalar var: 1.000 e-posta için 0,10 $, kişi başına ayda dört e-posta. [ExtraOrbital](https://extraorbital.dev/pricing) isteğe bağlı, yalnızca kurulumu daha hızlı: ayda 20 $ artı kullanım ücreti, veritabanı için en fazla yaklaşık 20 $.
 
 Kajabi satışlarınızdan pay almıyor. Kendi servisi Kajabi Payments ile ABD'de kart komisyonu %2,7 ile %2,9 arasında, artı 0,30 $. Aboneliklerde buna %0,7 ekleniyor. Bu servisin olduğu bir ülkede kendi Stripe hesabınızı kullanmak isterseniz Kajabi, Basic'te %2, Growth'ta %1, Pro'da %0,5 ekliyor.
 

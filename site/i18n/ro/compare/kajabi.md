@@ -1,5 +1,5 @@
 ---
-source: 12e3b165db
+source: 8dc2731e7e
 title: Alternativă la Kajabi, gratuită și open source | OpenFunnel
 h1: OpenFunnel vs Kajabi
 description: OpenFunnel și Kajabi, față în față: prețuri în funcție de contacte, comisioane din vânzări, ce face mai bine fiecare și cum îți muți cursurile.
@@ -50,11 +50,11 @@ Planurile sunt Basic, cu 179 $ pe lună, Growth, cu 249 $, și Pro, cu 499 $. Pl
 
 | Contacte | OpenFunnel | Kajabi |
 | --- | --- | --- |
-| 2.500 | Circa 41 $ pe lună | 179 $ pe lună |
-| 12.500 | Circa 45 $ pe lună | 229 $ pe lună |
-| 25.000 | Circa 50 $ pe lună | 249 $ pe lună |
+| 2.500 | De la 13 $ pe lună | 179 $ pe lună |
+| 12.500 | De la 17 $ pe lună | 229 $ pe lună |
+| 25.000 | De la 22 $ pe lună | 249 $ pe lună |
 
-La OpenFunnel am luat în calcul ce îți trebuie ca să funcționeze: 20 $ pentru un cont [ExtraOrbital](https://extraorbital.dev/pricing), circa 20 $ pentru o bază de date care merge zi și noapte și 0,10 $ la 1.000 de emailuri cu Amazon SES, la patru emailuri pe lună pentru fiecare contact. Pe [un server al tău](https://www.digitalocean.com/pricing/droplets), în locul primelor două plătești 12-24 $ pe lună.
+OpenFunnel este gratuit și îl găzduiești unde vrei. În coloana lui am calculat [un server al tău](https://www.digitalocean.com/pricing/droplets), de la 12 $ pe lună, și emailurile cu Amazon SES, la 0,10 $ pentru 1.000 și patru pe lună pentru fiecare contact. [ExtraOrbital](https://extraorbital.dev/pricing) este opțional, doar că pornești mai repede: 20 $ pe lună, plus consumul, până la circa 20 $ pentru baza de date.
 
 Kajabi nu oprește nimic din vânzările tale. Cu serviciul lor, Kajabi Payments, comisioanele de card din Statele Unite merg de la 2,7% la 2,9% + 0,30 $, plus 0,7% la abonamente. Dacă preferi propriul cont Stripe într-o țară unde există serviciul acesta, Kajabi adaugă 2% la Basic, 1% la Growth și 0,5% la Pro.
 

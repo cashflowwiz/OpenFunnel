@@ -1,5 +1,5 @@
 ---
-source: 057e6f2346
+source: f698f13a01
 title: Darmowa alternatywa dla platformy Podia, open source | OpenFunnel
 h1: OpenFunnel vs Podia
 description: OpenFunnel i Podia obok siebie: prowizja 5%, koszt rosnącej listy mailingowej, gdzie znajdziesz quizy, wydarzenia i upselle jednym kliknięciem oraz jak się przenieść.
@@ -54,15 +54,15 @@ Plany to Mover za 49 USD miesięcznie, Shaker za 99 USD i Earthquaker za 179 USD
 
 | Subskrybenci newslettera | OpenFunnel | Podia |
 | --- | --- | --- |
-| 100 | Około 40 USD miesięcznie | 49 USD miesięcznie plus 5% sprzedaży |
-| 500 | Około 40 USD miesięcznie | 99 USD miesięcznie |
-| 5000 | Około 42 USD miesięcznie | 144 USD miesięcznie |
-| 10 000 | Około 44 USD miesięcznie | 169 USD miesięcznie |
-| 25 000 | Około 50 USD miesięcznie | 234 USD miesięcznie |
+| 100 | Od 12 USD miesięcznie | 49 USD miesięcznie plus 5% sprzedaży |
+| 500 | Od 12 USD miesięcznie | 99 USD miesięcznie |
+| 5000 | Od 14 USD miesięcznie | 144 USD miesięcznie |
+| 10 000 | Od 16 USD miesięcznie | 169 USD miesięcznie |
+| 25 000 | Od 22 USD miesięcznie | 234 USD miesięcznie |
 
 Od drugiego wiersza ceny dotyczą planu Shaker, w którym nie ma prowizji. Mover kosztuje 50 USD mniej, ale przy sprzedaży 1000 USD miesięcznie jego 5% zjada tę różnicę.
 
-Na koszt OpenFunnela składają się: 20 USD za konto [ExtraOrbital](https://extraorbital.dev/pricing), około 20 USD za bazę danych, która działa całą dobę, oraz 0,10 USD za 1000 e-maili w Amazon SES, przy czterech e-mailach miesięcznie na kontakt. Na [własnym serwerze](https://www.digitalocean.com/pricing/droplets) zamiast dwóch pierwszych pozycji płacisz od 12 do 24 USD miesięcznie.
+OpenFunnel jest darmowy i hostujesz go, gdzie chcesz. W jego kolumnie liczymy [własny serwer](https://www.digitalocean.com/pricing/droplets) od 12 USD miesięcznie oraz e-maile w Amazon SES, po 0,10 USD za 1000, cztery miesięcznie na kontakt. [ExtraOrbital](https://extraorbital.dev/pricing) jest opcjonalny, po prostu szybciej się z nim zaczyna: 20 USD miesięcznie plus zużycie, do około 20 USD za bazę danych.
 
 ## Co zyskujesz
 

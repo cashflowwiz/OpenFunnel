@@ -1,5 +1,5 @@
 ---
-source: 057e6f2346
+source: f698f13a01
 title: Alternativa k platformě Podia, zdarma a open source | OpenFunnel
 h1: OpenFunnel vs. Podia
 description: Srovnání platforem OpenFunnel a Podia: poplatek 5 %, cena rostoucího seznamu, kdo má kvízy, akce nebo upselly na jedno kliknutí a jak přejít.
@@ -54,15 +54,15 @@ Tarify jsou Mover za 49 USD měsíčně, Shaker za 99 USD a Earthquaker za 179 U
 
 | Odběratelé e-mailů | OpenFunnel | Podia |
 | --- | --- | --- |
-| 100 | Asi 40 USD měsíčně | 49 USD měsíčně a k tomu 5 % z prodejů |
-| 500 | Asi 40 USD měsíčně | 99 USD měsíčně |
-| 5 000 | Asi 42 USD měsíčně | 144 USD měsíčně |
-| 10 000 | Asi 44 USD měsíčně | 169 USD měsíčně |
-| 25 000 | Asi 50 USD měsíčně | 234 USD měsíčně |
+| 100 | Od 12 USD měsíčně | 49 USD měsíčně a k tomu 5 % z prodejů |
+| 500 | Od 12 USD měsíčně | 99 USD měsíčně |
+| 5 000 | Od 14 USD měsíčně | 144 USD měsíčně |
+| 10 000 | Od 16 USD měsíčně | 169 USD měsíčně |
+| 25 000 | Od 22 USD měsíčně | 234 USD měsíčně |
 
 Od druhého řádku jde o tarif Shaker, který si z prodejů nic nebere. Mover je o 50 USD levnější, ale jeho 5 % tenhle rozdíl smaže při prodejích za 1 000 USD měsíčně.
 
-U OpenFunnelu je to cena provozu: 20 USD za účet [ExtraOrbital](https://extraorbital.dev/pricing), asi 20 USD za databázi, která běží ve dne v noci, a 0,10 USD za 1 000 e-mailů přes Amazon SES, při čtyřech e-mailech měsíčně na kontakt. Na [vlastním serveru](https://www.digitalocean.com/pricing/droplets) první dvě položky nahradí 12 až 24 USD měsíčně.
+OpenFunnel je zdarma a hostujete ho, kde chcete. V jeho sloupci počítáme [vlastní server](https://www.digitalocean.com/pricing/droplets) od 12 USD měsíčně a e-maily přes Amazon SES, 0,10 USD za 1 000 a čtyři měsíčně na kontakt. [ExtraOrbital](https://extraorbital.dev/pricing) je volitelný, jen je s ním spuštění rychlejší: 20 USD měsíčně plus spotřeba, u databáze až asi 20 USD.
 
 ## Co získáte
 

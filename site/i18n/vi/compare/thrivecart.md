@@ -1,5 +1,5 @@
 ---
-source: e8b2d2474c
+source: 7f6d1df460
 title: Phần mềm thay thế ThriveCart miễn phí, mã nguồn mở | OpenFunnel
 h1: So sánh OpenFunnel và ThriveCart
 description: OpenFunnel và ThriveCart đặt cạnh nhau: 495 USD một lần hay 47 USD mỗi tháng, những gì cần gói Pro+, bên nào lo gửi email, và cách chuyển khách hàng của bạn sang.
@@ -11,7 +11,7 @@ from: Từ 47 USD mỗi tháng, hoặc 495 USD một lần
 ThriveCart là trang thanh toán kèm phễu và khóa học, bạn thuê được với giá 47 USD mỗi tháng, hoặc hiện vẫn mua đứt được với giá 495 USD. OpenFunnel làm cùng công việc đó và có thêm những gì ThriveCart để cho công cụ khác lo: danh sách liên hệ, email và SMS. Giá và giới hạn được ghi nhận ngày 19/12/2026.
 
 > - **Chọn OpenFunnel** nếu bạn muốn trang thanh toán, danh sách khách hàng, email và affiliate ở cùng một chỗ.
-> - **Ở lại với ThriveCart** nếu bạn chỉ cần trang thanh toán và đã có một công cụ email ưng ý. Bản 495 USD, trả một lần, tương đương khoảng một năm tiền hosting cho OpenFunnel.
+> - **Ở lại với ThriveCart** nếu bạn chỉ cần trang thanh toán và đã có một công cụ email ưng ý. Bản 495 USD, trả một lần, tương đương khoảng hai năm thuê máy chủ 20 USD cho OpenFunnel.
 
 ## Bảng so sánh OpenFunnel và ThriveCart
 
@@ -49,11 +49,11 @@ Có hai cách mua. Bản trọn đời giá 495 USD, trả một lần. Bản n�
 
 | Bạn cần, tính cho một năm | OpenFunnel | ThriveCart |
 | --- | --- | --- |
-| Trang thanh toán có một order bump | Khoảng 480 USD | 495 USD, sau đó không tốn gì |
-| Như trên, thêm affiliate | Khoảng 480 USD | 804 USD/năm |
-| Như trên, thêm email cho 10.000 liên hệ | Khoảng 530 USD | 804 USD/năm, cộng một công cụ email |
+| Trang thanh toán có một order bump | Từ 144 USD | 495 USD, sau đó không tốn gì |
+| Như trên, thêm affiliate | Từ 144 USD | 804 USD/năm |
+| Như trên, thêm email cho 10.000 liên hệ | Từ 192 USD | 804 USD/năm, cộng một công cụ email |
 
-Cột OpenFunnel là chi phí vận hành trong mười hai tháng: 20 USD mỗi tháng cho tài khoản [ExtraOrbital](https://extraorbital.dev/pricing), khoảng 20 USD cho cơ sở dữ liệu chạy suốt ngày đêm, và 0,10 USD cho mỗi 1.000 email qua Amazon SES. Nếu dùng [máy chủ riêng (VPS)](https://www.digitalocean.com/pricing/droplets), 12 đến 24 USD mỗi tháng thay cho hai khoản đầu, tức là 150 đến 290 USD cho cả năm.
+OpenFunnel miễn phí, và bạn đặt nó ở đâu tùy ý. Cột này tính [máy chủ riêng (VPS)](https://www.digitalocean.com/pricing/droplets), từ 12 USD mỗi tháng, và email qua Amazon SES, 0,10 USD cho mỗi 1.000 email, bốn email mỗi tháng cho mỗi liên hệ. [ExtraOrbital](https://extraorbital.dev/pricing) là tùy chọn, chỉ nhanh hơn khi bắt đầu: 20 USD mỗi tháng, cộng phí theo mức sử dụng, tối đa khoảng 20 USD cho cơ sở dữ liệu.
 
 ThriveCart không lấy phần trăm doanh thu của bạn, nhưng vài tùy chọn có tính phí: 0,35% đến 0,5% cho thuế bán hàng, tối đa 0,25% trên một thuê bao bán dưới dạng order bump, và tối đa 8% trên lần thanh toán đầu tiên của khách hàng ở lại nhờ một ưu đãi giữ chân.
 

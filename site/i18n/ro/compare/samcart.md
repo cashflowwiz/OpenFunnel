@@ -1,5 +1,5 @@
 ---
-source: 4fc7e6f4cd
+source: bbbf116683
 title: Alternativă la SamCart, gratuită și open source | OpenFunnel
 h1: OpenFunnel vs SamCart
 description: OpenFunnel și SamCart, față în față: order bump, upsell și afiliați cu sau fără planul de 199 $, cine trimite emailurile și cum te muți.
@@ -50,11 +50,11 @@ Core costă 79 $ pe lună sau 710 $ pe an. Îți vinde produsele, dar fără ord
 
 | Ce îți trebuie | OpenFunnel | SamCart |
 | --- | --- | --- |
-| Un checkout și cursuri | Circa 40 $ pe lună | 79 $ pe lună |
-| Order bump, upsell și afiliați | Circa 40 $ pe lună | 199 $ pe lună |
-| La fel, cu emailuri către 10.000 de contacte | Circa 44 $ pe lună | 199 $ pe lună, plus un instrument de email |
+| Un checkout și cursuri | De la 12 $ pe lună | 79 $ pe lună |
+| Order bump, upsell și afiliați | De la 12 $ pe lună | 199 $ pe lună |
+| La fel, cu emailuri către 10.000 de contacte | De la 16 $ pe lună | 199 $ pe lună, plus un instrument de email |
 
-La OpenFunnel am calculat cât costă să-l ții pornit: 20 $ pentru un cont [ExtraOrbital](https://extraorbital.dev/pricing), circa 20 $ pentru o bază de date care merge zi și noapte și 0,10 $ la 1.000 de emailuri cu Amazon SES, la patru emailuri pe lună pentru fiecare contact. Pe [un server al tău](https://www.digitalocean.com/pricing/droplets), în locul primelor două plătești 12-24 $ pe lună. Comisioanele de card sunt aceleași în ambele cazuri: 2,9% + 0,30 $ cu Stripe în Statele Unite.
+OpenFunnel este gratuit și îl găzduiești unde vrei. În coloana lui am calculat [un server al tău](https://www.digitalocean.com/pricing/droplets), de la 12 $ pe lună, și emailurile cu Amazon SES, la 0,10 $ pentru 1.000 și patru pe lună pentru fiecare contact. [ExtraOrbital](https://extraorbital.dev/pricing) este opțional, doar că pornești mai repede: 20 $ pe lună, plus consumul, până la circa 20 $ pentru baza de date. Comisioanele de card sunt aceleași în ambele cazuri: 2,9% + 0,30 $ cu Stripe în Statele Unite.
 
 Astăzi, SamCart nu ia nimic din vânzările tale. Termenii lor le permit însă să adauge oricând un comision la orice serviciu de plată în afară de al lor.
 

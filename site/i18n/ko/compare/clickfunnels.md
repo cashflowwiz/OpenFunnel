@@ -1,5 +1,5 @@
 ---
-source: a541a5d413
+source: 361ff46522
 title: ClickFunnels 대안, 무료 오픈소스 | OpenFunnel
 h1: OpenFunnel vs ClickFunnels 비교
 description: OpenFunnel과 ClickFunnels를 나란히 비교합니다. 요금제와 한도, 197달러나 297달러부터 열리는 기능, 각각의 강점, 연락처를 옮기는 방법까지.
@@ -52,11 +52,11 @@ ClickFunnels는 퍼널, 결제 페이지, 이메일, 강의를 월 97달러부�
 
 | 필요한 것 | OpenFunnel | ClickFunnels |
 | --- | --- | --- |
-| 연락처 10,000개와 강의 3개 | 월 약 44달러 | 월 97달러 |
-| 연락처 25,000개, 또는 웹훅 | 월 약 50달러 | 월 197달러 |
-| 제휴 프로그램 | 월 약 44달러 | 월 297달러 |
+| 연락처 10,000개와 강의 3개 | 월 16달러부터 | 월 97달러 |
+| 연락처 25,000개, 또는 웹훅 | 월 22달러부터 | 월 197달러 |
+| 제휴 프로그램 | 월 16달러부터 | 월 297달러 |
 
-OpenFunnel 금액은 운영하는 데 드는 비용입니다. [ExtraOrbital](https://extraorbital.dev/pricing) 계정 20달러, 항상 켜져 있는 데이터베이스 약 20달러, 그리고 Amazon SES로 보내는 이메일이 1,000통당 0.10달러입니다. 연락처마다 한 달에 네 통을 보낸다고 계산했습니다. [내 서버](https://www.digitalocean.com/pricing/droplets)에 설치하면 앞의 두 항목 대신 월 12~24달러가 듭니다.
+OpenFunnel은 무료이고, 원하는 곳에 호스팅하면 됩니다. OpenFunnel 금액은 월 12달러부터인 [내 서버](https://www.digitalocean.com/pricing/droplets)와 Amazon SES 이메일 비용으로 계산했습니다. 이메일은 1,000통당 0.10달러이고, 연락처마다 한 달에 네 통입니다. [ExtraOrbital](https://extraorbital.dev/pricing)은 선택 사항이며, 더 빨리 시작할 수 있을 뿐입니다. 월 20달러에 사용량 요금이 더해지고, 데이터베이스는 최대 약 20달러입니다.
 
 어느 쪽도 판매액에서 몫을 떼지 않습니다. ClickFunnels의 자체 결제 서비스인 Payments AI는 결제 한 건에 2.9% + 0.30달러를 받고, 청구, 세금, 인보이스 기능까지 쓰면 0.5%를 더 받습니다.
 

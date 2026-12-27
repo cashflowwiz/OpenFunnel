@@ -1,5 +1,5 @@
 ---
-source: 890aec1cf5
+source: 71224be583
 title: systeme.io 替代品：开源、免费 | OpenFunnel
 h1: OpenFunnel 与 systeme.io 对比
 description: OpenFunnel 与 systeme.io 逐项对比：免费套餐到哪里为止、按联系人数量算的真实成本，以及怎么把账户搬过来。
@@ -69,14 +69,14 @@ systeme.io 的免费套餐没有期限，也不用绑卡。里面有：
 
 | 联系人 | OpenFunnel | systeme.io |
 | --- | --- | --- |
-| 2,000 | 每月约 41 美元 | 免费 |
-| 5,000 | 每月约 42 美元 | 每月 17 美元 |
-| 10,000 | 每月约 44 美元 | 每月 47 美元 |
-| 25,000 | 每月约 50 美元 | 每月 97 美元 |
+| 2,000 | 每月13 美元起 | 免费 |
+| 5,000 | 每月14 美元起 | 每月 17 美元 |
+| 10,000 | 每月16 美元起 | 每月 47 美元 |
+| 25,000 | 每月22 美元起 | 每月 97 美元 |
 
-OpenFunnel 这一列算上了运行所需的一切：[ExtraOrbital](https://extraorbital.dev/pricing) 账户 20 美元，全天候运行的数据库约 20 美元，用 Amazon SES 发邮件每 1,000 封 0.10 美元，按每个联系人每月四封计算。换成[自己的服务器](https://www.digitalocean.com/pricing/droplets)，前两项就变成每月 12 到 24 美元。支付手续费两边都要另付。
+OpenFunnel 是免费的，想放在哪里就放在哪里。这一列算的是[自己的服务器](https://www.digitalocean.com/pricing/droplets)，每月 12 美元起，加上用 Amazon SES 发邮件，每 1,000 封 0.10 美元，按每个联系人每月四封计算。[ExtraOrbital](https://extraorbital.dev/pricing) 不是必须的，只是上线更快：每月 20 美元，另按用量计费，数据库最多约 20 美元。支付手续费两边都要另付。
 
-所以，联系人在 5,000 个以内，systeme.io 更便宜。到 10,000 个时两边差不多，到 25,000 个时 OpenFunnel 大约只要一半。如果用自己的 12 美元服务器，OpenFunnel 比 systeme.io 的任何付费套餐都便宜。
+所以，联系人在 2,000 个以内，systeme.io 更便宜，因为它免费。超过之后，放在 12 美元服务器上的 OpenFunnel 比它的任何付费套餐都便宜。用 ExtraOrbital 的话，从 10,000 个联系人起更便宜。
 
 ## 换过来能得到什么
 

@@ -1,5 +1,5 @@
 ---
-source: a541a5d413
+source: 361ff46522
 title: Alternativa a ClickFunnels, gratis e open source | OpenFunnel
 h1: OpenFunnel vs ClickFunnels
 description: OpenFunnel e ClickFunnels a confronto: piani e limiti, cosa parte da 197 o 297 $, cosa fa meglio ognuno dei due e come spostare i tuoi contatti.
@@ -52,11 +52,11 @@ I piani si chiamano Launch, Scale e Optimize. Se paghi per un anno, due mesi son
 
 | Cosa ti serve | OpenFunnel | ClickFunnels |
 | --- | --- | --- |
-| 10.000 contatti e 3 corsi | Circa 44 $ al mese | 97 $ al mese |
-| 25.000 contatti, o i webhook | Circa 50 $ al mese | 197 $ al mese |
-| Un programma di affiliazione | Circa 44 $ al mese | 297 $ al mese |
+| 10.000 contatti e 3 corsi | Da 16 $ al mese | 97 $ al mese |
+| 25.000 contatti, o i webhook | Da 22 $ al mese | 197 $ al mese |
+| Un programma di affiliazione | Da 16 $ al mese | 297 $ al mese |
 
-La colonna di OpenFunnel comprende quello che serve per farlo girare: 20 $ per un account [ExtraOrbital](https://extraorbital.dev/pricing), circa 20 $ per un database attivo giorno e notte e 0,10 $ ogni 1.000 email con Amazon SES, con quattro email al mese per contatto. Con [un server tuo](https://www.digitalocean.com/pricing/droplets), al posto delle prime due voci spendi da 12 a 24 $ al mese.
+OpenFunnel è gratis, e lo ospiti dove vuoi. La sua colonna conta [un server tuo](https://www.digitalocean.com/pricing/droplets), da 12 $ al mese, e le email con Amazon SES, a 0,10 $ ogni 1.000 e quattro al mese per contatto. [ExtraOrbital](https://extraorbital.dev/pricing) è facoltativo, è solo più veloce da avviare: 20 $ al mese, più i consumi, fino a circa 20 $ per il database.
 
 Nessuno dei due trattiene una quota sulle tue vendite. Il servizio di pagamento di ClickFunnels, Payments AI, chiede il 2,9% + 0,30 $ per ogni pagamento, e lo 0,5% in più se gestisce anche addebiti ricorrenti, imposte e fatture.
 

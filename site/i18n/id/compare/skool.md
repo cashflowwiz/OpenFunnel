@@ -1,5 +1,5 @@
 ---
-source: 7466d41d14
+source: 957098239f
 title: Alternatif Skool gratis dan open source | OpenFunnel
 h1: OpenFunnel vs Skool
 description: Perbandingan OpenFunnel dan Skool: biaya transaksi 10% dan 2,9%, siapa yang mendatangkan member, kemampuan komunitas masing-masing, dan cara pindah.
@@ -51,12 +51,12 @@ Berikut totalnya untuk member yang membayar $49 per bulan, sudah termasuk biaya 
 
 | Member | OpenFunnel dengan Stripe | Skool, paket yang paling hemat |
 | --- | --- | --- |
-| 5 | Sekitar $50 per bulan | $35 per bulan |
-| 20 | Sekitar $81 per bulan | $113 per bulan |
-| 100 | Sekitar $246 per bulan | $271 per bulan |
-| 500 | Sekitar $1.072 per bulan | $960 per bulan |
+| 5 | Mulai $22 per bulan | $35 per bulan |
+| 20 | Mulai $53 per bulan | $113 per bulan |
+| 100 | Mulai $218 per bulan | $271 per bulan |
+| 500 | Mulai $1.044 per bulan | $960 per bulan |
 
-Angka OpenFunnel mencakup $40 untuk hosting di [ExtraOrbital](https://extraorbital.dev/pricing), lalu biaya Stripe 2,9% + $0,30 dan 0,7% untuk langganan. Jadi Skool lebih murah saat Anda baru mulai, dengan penjualan di bawah sekitar $500 per bulan, dan kembali lebih murah di atas $8.400. Di antaranya, OpenFunnel yang lebih murah. Selisihnya tetap kecil, jadi jangan memilih dari harga saja: lihat siapa yang mendatangkan member, dan di mana mereka akan berkumpul.
+Kolom OpenFunnel menghitung [server Anda sendiri](https://www.digitalocean.com/pricing/droplets) seharga $12 per bulan, lalu biaya Stripe 2,9% + $0,30 dan 0,7% untuk langganan. Jadi Skool lebih murah hanya untuk member-member pertama Anda, dengan penjualan di bawah sekitar $50 per bulan, dan kembali lebih murah di atas $12.400. Di antaranya, OpenFunnel yang lebih murah. [ExtraOrbital](https://extraorbital.dev/pricing) tidak wajib, hanya lebih cepat disiapkan: $20 per bulan, ditambah pemakaian. Selisihnya tetap kecil, jadi jangan memilih dari harga saja: lihat siapa yang mendatangkan member, dan di mana mereka akan berkumpul.
 
 Ada satu biaya lagi yang mudah terlewat. Kalau Skool yang menemukan member untuk Anda, Skool mengambil 30% dari yang dibayar member itu, di setiap perpanjangan. Opsi ini aktif sejak awal, dan bisa Anda matikan.
 

@@ -53,12 +53,12 @@ Here is the total for members who pay $49 a month, card fees included:
 
 | Members | OpenFunnel with Stripe | Skool, cheapest plan |
 | --- | --- | --- |
-| 5 | About $50 a month | $35 a month |
-| 20 | About $81 a month | $113 a month |
-| 100 | About $246 a month | $271 a month |
-| 500 | About $1,072 a month | $960 a month |
+| 5 | From $22 a month | $35 a month |
+| 20 | From $53 a month | $113 a month |
+| 100 | From $218 a month | $271 a month |
+| 500 | From $1,044 a month | $960 a month |
 
-OpenFunnel's side counts $40 to host it on [ExtraOrbital](https://extraorbital.dev/pricing), then Stripe's 2.9% + $0.30 and its 0.7% on subscriptions. So Skool costs less when you start, below about $500 of sales a month, and again above $8,400. In between, OpenFunnel does. The gap stays small, so don't choose on price alone: look at who brings the members, and where they'll live.
+OpenFunnel's column counts [a server of your own](https://www.digitalocean.com/pricing/droplets) at $12 a month, then Stripe's 2.9% + $0.30 and its 0.7% on subscriptions. So Skool costs less for your very first members, below about $50 of sales a month, and again above $12,400. In between, OpenFunnel does. [ExtraOrbital](https://extraorbital.dev/pricing) is optional, just faster to set up: $20 a month, plus usage. The gap stays small, so don't choose on price alone: look at who brings the members, and where they'll live.
 
 One more fee is easy to miss. Skool keeps 30% of what members pay when it finds them for you, at every renewal. The option is on by default, and you can turn it off.
 

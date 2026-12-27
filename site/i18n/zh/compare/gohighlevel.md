@@ -1,5 +1,5 @@
 ---
-source: ff194dfa87
+source: 0a0a1c4c21
 title: GoHighLevel 替代品：免费、开源 | OpenFunnel
 h1: OpenFunnel 与 GoHighLevel 对比
 description: OpenFunnel 与 GoHighLevel 逐项对比：管自己一家还是管很多客户、算上邮件和短信的真实成本、各自强在哪里，以及怎么搬家。
@@ -53,11 +53,11 @@ Starter 每月 97 美元，含三个客户账户。Unlimited 每月 297 美元�
 
 | 联系人 | OpenFunnel | GoHighLevel |
 | --- | --- | --- |
-| 2,500 | 每月约 41 美元 | 每月约 104 美元 |
-| 10,000 | 每月约 44 美元 | 每月约 124 美元 |
-| 25,000 | 每月约 50 美元 | 每月约 165 美元 |
+| 2,500 | 每月13 美元起 | 每月约 104 美元 |
+| 10,000 | 每月16 美元起 | 每月约 124 美元 |
+| 25,000 | 每月22 美元起 | 每月约 165 美元 |
 
-OpenFunnel 这一列包括 [ExtraOrbital](https://extraorbital.dev/pricing) 账户 20 美元，全天候运行的数据库约 20 美元，以及按 Amazon 价格计算的邮件费。换成[自己的服务器](https://www.digitalocean.com/pricing/droplets)，前两项就变成每月 12 到 24 美元。短信、电话和 AI 没有算进去。
+OpenFunnel 是免费的，想放在哪里就放在哪里。这一列算的是[自己的服务器](https://www.digitalocean.com/pricing/droplets)，每月 12 美元起，加上用 Amazon SES 发邮件，每 1,000 封 0.10 美元，按每个联系人每月四封计算。[ExtraOrbital](https://extraorbital.dev/pricing) 不是必须的，只是上线更快：每月 20 美元，另按用量计费，数据库最多约 20 美元。短信、电话和 AI 没有算进去。
 
 ## 换过来能得到什么
 

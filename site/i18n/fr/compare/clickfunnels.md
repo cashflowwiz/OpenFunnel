@@ -1,5 +1,5 @@
 ---
-source: a541a5d413
+source: 361ff46522
 title: Alternative à ClickFunnels, gratuite et open source | OpenFunnel
 h1: OpenFunnel vs ClickFunnels
 description: OpenFunnel et ClickFunnels côte à côte : formules et limites, ce qui commence à 197 ou 297 $, ce que chacun fait de mieux, et comment déplacer vos contacts.
@@ -52,11 +52,11 @@ Les formules s'appellent Launch, Scale et Optimize. Payer à l'année offre deux
 
 | Ce qu'il vous faut | OpenFunnel | ClickFunnels |
 | --- | --- | --- |
-| 10 000 contacts et 3 formations | Environ 44 $ par mois | 97 $ par mois |
-| 25 000 contacts, ou des webhooks | Environ 50 $ par mois | 197 $ par mois |
-| Un programme d'affiliation | Environ 44 $ par mois | 297 $ par mois |
+| 10 000 contacts et 3 formations | À partir de 16 $ par mois | 97 $ par mois |
+| 25 000 contacts, ou des webhooks | À partir de 22 $ par mois | 197 $ par mois |
+| Un programme d'affiliation | À partir de 16 $ par mois | 297 $ par mois |
 
-Côté OpenFunnel, c'est ce qu'il coûte à faire tourner : 20 $ pour un compte [ExtraOrbital](https://extraorbital.dev/pricing), environ 20 $ pour une base de données qui travaille jour et nuit, et 0,10 $ les 1 000 e-mails avec Amazon SES, à raison de quatre e-mails par mois et par contact. Sur [votre propre serveur](https://www.digitalocean.com/pricing/droplets), 12 à 24 $ par mois remplacent les deux premiers.
+OpenFunnel est gratuit, et vous l'hébergez où vous voulez. Sa colonne compte [votre propre serveur](https://www.digitalocean.com/pricing/droplets), à partir de 12 $ par mois, et les e-mails avec Amazon SES, à 0,10 $ les 1 000 et quatre par mois et par contact. [ExtraOrbital](https://extraorbital.dev/pricing) est facultatif, c'est juste plus rapide à installer : 20 $ par mois, plus la consommation, jusqu'à environ 20 $ pour la base de données.
 
 Aucun des deux ne prend de part sur vos ventes. Le service de paiement de ClickFunnels, Payments AI, prend 2,9 % + 0,30 $ par paiement, et 0,5 % de plus avec la facturation, les taxes et les factures.
 

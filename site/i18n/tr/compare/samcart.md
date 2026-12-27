@@ -1,5 +1,5 @@
 ---
-source: 4fc7e6f4cd
+source: bbbf116683
 title: SamCart alternatifi: ücretsiz, açık kaynak | OpenFunnel
 h1: OpenFunnel ve SamCart karşılaştırması
 description: OpenFunnel ve SamCart yan yana: 199 $'lık paketle ya da paketsiz order bump, upsell ve satış ortakları, e-postaları kim gönderiyor, nasıl geçiş yaparsınız.
@@ -50,11 +50,11 @@ Core ayda 79 $ ya da yılda 710 $. Ürünlerinizi satmaya yetiyor, ama order bum
 
 | İhtiyacınız | OpenFunnel | SamCart |
 | --- | --- | --- |
-| Ödeme sayfası ve kurslar | Ayda yaklaşık 40 $ | Ayda 79 $ |
-| Order bump, upsell ve satış ortakları | Ayda yaklaşık 40 $ | Ayda 199 $ |
-| Aynısı, 10.000 kişiye e-postayla birlikte | Ayda yaklaşık 44 $ | Ayda 199 $, artı bir e-posta aracı |
+| Ödeme sayfası ve kurslar | Ayda 12 $'dan başlıyor | Ayda 79 $ |
+| Order bump, upsell ve satış ortakları | Ayda 12 $'dan başlıyor | Ayda 199 $ |
+| Aynısı, 10.000 kişiye e-postayla birlikte | Ayda 16 $'dan başlıyor | Ayda 199 $, artı bir e-posta aracı |
 
-OpenFunnel sütunu, yazılımı çalıştırmanın maliyetini gösteriyor: [ExtraOrbital](https://extraorbital.dev/pricing) hesabı için 20 $, gece gündüz çalışan bir veritabanı için yaklaşık 20 $ ve kişi başına ayda dört e-posta üzerinden, Amazon SES'te 1.000 e-posta için 0,10 $. [Kendi sunucunuzda](https://www.digitalocean.com/pricing/droplets) ilk ikisinin yerine ayda 12-24 $ ödersiniz. Kart komisyonu iki tarafta da aynı: ABD'de Stripe ile %2,9 + 0,30 $.
+OpenFunnel ücretsiz ve onu istediğiniz yerde barındırırsınız. Sütununda, ayda 12 $'dan başlayan [kendi sunucunuz](https://www.digitalocean.com/pricing/droplets) ve Amazon SES ile e-postalar var: 1.000 e-posta için 0,10 $, kişi başına ayda dört e-posta. [ExtraOrbital](https://extraorbital.dev/pricing) isteğe bağlı, yalnızca kurulumu daha hızlı: ayda 20 $ artı kullanım ücreti, veritabanı için en fazla yaklaşık 20 $. Kart komisyonu iki tarafta da aynı: ABD'de Stripe ile %2,9 + 0,30 $.
 
 SamCart bugün satışlarınızdan pay almıyor. Koşulları ise kendi ödeme servisi dışındaki her servise istediği zaman bir kesinti eklemesine izin veriyor.
 

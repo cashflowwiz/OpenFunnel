@@ -1,5 +1,5 @@
 ---
-source: 7466d41d14
+source: 957098239f
 title: Skool-Alternative: kostenlos und Open Source | OpenFunnel
 h1: OpenFunnel vs. Skool
 description: OpenFunnel und Skool im Vergleich: die Gebühren von 10 % und 2,9 %, wer dir Mitglieder bringt, was jede Community kann und wie du mit deiner umziehst.
@@ -51,12 +51,12 @@ So viel kostet es insgesamt, wenn deine Mitglieder 49 $ im Monat zahlen, Karteng
 
 | Mitglieder | OpenFunnel mit Stripe | Skool, günstigster Tarif |
 | --- | --- | --- |
-| 5 | Etwa 50 $ im Monat | 35 $ im Monat |
-| 20 | Etwa 81 $ im Monat | 113 $ im Monat |
-| 100 | Etwa 246 $ im Monat | 271 $ im Monat |
-| 500 | Etwa 1.072 $ im Monat | 960 $ im Monat |
+| 5 | Ab 22 $ im Monat | 35 $ im Monat |
+| 20 | Ab 53 $ im Monat | 113 $ im Monat |
+| 100 | Ab 218 $ im Monat | 271 $ im Monat |
+| 500 | Ab 1.044 $ im Monat | 960 $ im Monat |
 
-In der Spalte OpenFunnel stecken 40 $ für das Hosting bei [ExtraOrbital](https://extraorbital.dev/pricing), dazu die 2,9 % + 0,30 $ von Stripe und die 0,7 % auf Abos. Am Anfang ist Skool also günstiger, unter etwa 500 $ Umsatz im Monat, und dann wieder über 8.400 $. Dazwischen ist es OpenFunnel. Der Abstand bleibt klein, entscheide also nicht nur nach dem Preis: Schau, wer die Mitglieder bringt und wo sie zu Hause sein sollen.
+In der Spalte OpenFunnel stecken [ein eigener Server](https://www.digitalocean.com/pricing/droplets) für 12 $ im Monat, dazu die 2,9 % + 0,30 $ von Stripe und die 0,7 % auf Abos. Skool ist also nur bei deinen allerersten Mitgliedern günstiger, unter etwa 50 $ Umsatz im Monat, und dann wieder über 12.400 $. Dazwischen ist es OpenFunnel. [ExtraOrbital](https://extraorbital.dev/pricing) ist optional, damit geht es nur schneller: 20 $ im Monat plus Verbrauch. Der Abstand bleibt klein, entscheide also nicht nur nach dem Preis: Schau, wer die Mitglieder bringt und wo sie zu Hause sein sollen.
 
 Eine weitere Gebühr übersieht man leicht. Findet Skool ein Mitglied für dich, behält es 30 % von dem, was dieses Mitglied zahlt, und das bei jeder Verlängerung. Die Option ist standardmäßig an, und du kannst sie ausschalten.
 

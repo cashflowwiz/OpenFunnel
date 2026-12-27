@@ -1,5 +1,5 @@
 ---
-source: 9c85bddbc7
+source: 8acf7411fb
 title: Kartra alternatifi: ücretsiz, açık kaynak | OpenFunnel
 h1: OpenFunnel ve Kartra karşılaştırması
 description: OpenFunnel ve Kartra yan yana: kişi sınırını aşınca ne oluyor, ayda 229 $'lık paketle neler başlıyor, kim nerede önde, nasıl geçiş yaparsınız.
@@ -49,12 +49,12 @@ Kartra ve OpenFunnel kâğıt üzerinde birbirine benziyor: sayfalar, satış hu
 
 | Kişi | OpenFunnel | Kartra |
 | --- | --- | --- |
-| 500 | Ayda yaklaşık 40 $ | Ayda 59 $, artı satışlarınızın %5'i |
-| 2.500 | Ayda yaklaşık 41 $ | Ayda 119 $ |
-| 12.500 | Ayda yaklaşık 45 $ | Ayda 229 $ |
-| 25.000 | Ayda yaklaşık 50 $ | Ayda 549 $ |
+| 500 | Ayda 12 $'dan başlıyor | Ayda 59 $, artı satışlarınızın %5'i |
+| 2.500 | Ayda 13 $'dan başlıyor | Ayda 119 $ |
+| 12.500 | Ayda 17 $'dan başlıyor | Ayda 229 $ |
+| 25.000 | Ayda 22 $'dan başlıyor | Ayda 549 $ |
 
-OpenFunnel sütunu, yazılımı çalıştırmanın maliyetini gösteriyor: [ExtraOrbital](https://extraorbital.dev/pricing) hesabı için 20 $, gece gündüz çalışan bir veritabanı için yaklaşık 20 $ ve kişi başına ayda dört e-posta üzerinden, Amazon SES'te 1.000 e-posta için 0,10 $. [Kendi sunucunuzda](https://www.digitalocean.com/pricing/droplets) ilk ikisinin yerine ayda 12-24 $ ödersiniz.
+OpenFunnel ücretsiz ve onu istediğiniz yerde barındırırsınız. Sütununda, ayda 12 $'dan başlayan [kendi sunucunuz](https://www.digitalocean.com/pricing/droplets) ve Amazon SES ile e-postalar var: 1.000 e-posta için 0,10 $, kişi başına ayda dört e-posta. [ExtraOrbital](https://extraorbital.dev/pricing) isteğe bağlı, yalnızca kurulumu daha hızlı: ayda 20 $ artı kullanım ücreti, veritabanı için en fazla yaklaşık 20 $.
 
 Kartra'nın fiyatları yıllık ödenince ayda 52, 99, 189 ve 429 $'a geliyor. Ek kişi paketi yok: sınırı aşınca hesabınız kendiliğinden bir üst pakete geçiyor, aradaki farkı da hemen ödüyorsunuz. 12.500'ün üzerindeki tek bir kişi sizi ayda 229 $'dan 549 $'a çıkarıyor.
 

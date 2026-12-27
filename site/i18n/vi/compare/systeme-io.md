@@ -1,5 +1,5 @@
 ---
-source: 890aec1cf5
+source: 71224be583
 title: Phần mềm thay thế systeme.io miễn phí, mã nguồn mở | OpenFunnel
 h1: So sánh OpenFunnel và systeme.io
 description: OpenFunnel và systeme.io đặt cạnh nhau: gói miễn phí dừng ở đâu, chi phí thật theo số liên hệ, và cách chuyển cả tài khoản của bạn sang.
@@ -69,14 +69,14 @@ Chạm mốc 10.000 USD, các trang thanh toán ngừng nhận đơn mới cho �
 
 | Liên hệ | OpenFunnel | systeme.io |
 | --- | --- | --- |
-| 2.000 | Khoảng 41 USD/tháng | Miễn phí |
-| 5.000 | Khoảng 42 USD/tháng | 17 USD/tháng |
-| 10.000 | Khoảng 44 USD/tháng | 47 USD/tháng |
-| 25.000 | Khoảng 50 USD/tháng | 97 USD/tháng |
+| 2.000 | Từ 13 USD/tháng | Miễn phí |
+| 5.000 | Từ 14 USD/tháng | 17 USD/tháng |
+| 10.000 | Từ 16 USD/tháng | 47 USD/tháng |
+| 25.000 | Từ 22 USD/tháng | 97 USD/tháng |
 
-Cột OpenFunnel tính mọi thứ cần để vận hành: 20 USD cho tài khoản [ExtraOrbital](https://extraorbital.dev/pricing), khoảng 20 USD cho cơ sở dữ liệu chạy suốt ngày đêm, và 0,10 USD cho mỗi 1.000 email qua Amazon SES, tính bốn email mỗi tháng cho mỗi liên hệ. Nếu dùng [máy chủ riêng (VPS)](https://www.digitalocean.com/pricing/droplets), 12 đến 24 USD mỗi tháng thay cho hai khoản đầu. Phí thẻ tính thêm ở cả hai bên.
+OpenFunnel miễn phí, và bạn đặt nó ở đâu tùy ý. Cột này tính [máy chủ riêng (VPS)](https://www.digitalocean.com/pricing/droplets), từ 12 USD mỗi tháng, và email qua Amazon SES, 0,10 USD cho mỗi 1.000 email, bốn email mỗi tháng cho mỗi liên hệ. [ExtraOrbital](https://extraorbital.dev/pricing) là tùy chọn, chỉ nhanh hơn khi bắt đầu: 20 USD mỗi tháng, cộng phí theo mức sử dụng, tối đa khoảng 20 USD cho cơ sở dữ liệu. Phí thẻ tính thêm ở cả hai bên.
 
-Vậy là systeme.io rẻ hơn cho đến mức 5.000 liên hệ. Ở mức 10.000, hai bên gần bằng nhau, và ở mức 25.000, OpenFunnel tốn khoảng một nửa. Trên máy chủ riêng giá 12 USD, OpenFunnel rẻ hơn mọi gói trả phí của systeme.io.
+Vậy là systeme.io rẻ hơn cho đến mức 2.000 liên hệ, vì miễn phí. Trên mức đó, OpenFunnel trên máy chủ giá 12 USD rẻ hơn mọi gói trả phí của họ. Với ExtraOrbital, OpenFunnel rẻ hơn từ mức 10.000 liên hệ.
 
 ## Bạn được gì
 

@@ -1,5 +1,5 @@
 ---
-source: 7466d41d14
+source: 957098239f
 title: Skool alternatifi: ücretsiz, açık kaynak | OpenFunnel
 h1: OpenFunnel ve Skool karşılaştırması
 description: OpenFunnel ve Skool yan yana: %10'luk ve %2,9'luk kesintiler, üyeleri kim getiriyor, toplulukta neler yapılabiliyor, kendi topluluğunuzu nasıl taşırsınız.
@@ -51,12 +51,12 @@ Ayda 49 $ ödeyen üyelerle toplam maliyet, kart komisyonu dahil şöyle:
 
 | Üye | Stripe ile OpenFunnel | Skool, en ucuz paket |
 | --- | --- | --- |
-| 5 | Ayda yaklaşık 50 $ | Ayda 35 $ |
-| 20 | Ayda yaklaşık 81 $ | Ayda 113 $ |
-| 100 | Ayda yaklaşık 246 $ | Ayda 271 $ |
-| 500 | Ayda yaklaşık 1.072 $ | Ayda 960 $ |
+| 5 | Ayda 22 $'dan başlıyor | Ayda 35 $ |
+| 20 | Ayda 53 $'dan başlıyor | Ayda 113 $ |
+| 100 | Ayda 218 $'dan başlıyor | Ayda 271 $ |
+| 500 | Ayda 1.044 $'dan başlıyor | Ayda 960 $ |
 
-OpenFunnel sütununda [ExtraOrbital](https://extraorbital.dev/pricing) üzerinde barındırmak için 40 $, ardından Stripe'ın %2,9 + 0,30 $'lık komisyonu ve aboneliklerdeki %0,7'si var. Yani başlarken, aylık satışınız yaklaşık 500 $'ın altındayken Skool daha ucuz; 8.400 $'ın üzerinde de öyle. Arada ise OpenFunnel daha ucuz. Fark küçük kalıyor, o yüzden yalnızca fiyata bakarak seçmeyin: üyeleri kimin getirdiğine ve nerede bir araya geleceklerine bakın.
+OpenFunnel sütununda ayda 12 $'lık [kendi sunucunuz](https://www.digitalocean.com/pricing/droplets), ardından Stripe'ın %2,9 + 0,30 $'lık komisyonu ve aboneliklerdeki %0,7'si var. Yani Skool yalnızca ilk üyelerinizde, aylık satışınız yaklaşık 50 $'ın altındayken daha ucuz; 12.400 $'ın üzerinde de öyle. Arada ise OpenFunnel daha ucuz. [ExtraOrbital](https://extraorbital.dev/pricing) isteğe bağlı, yalnızca kurulumu daha hızlı: ayda 20 $ artı kullanım ücreti. Fark küçük kalıyor, o yüzden yalnızca fiyata bakarak seçmeyin: üyeleri kimin getirdiğine ve nerede bir araya geleceklerine bakın.
 
 Kolayca gözden kaçan bir kesinti daha var. Skool, sizin için bulduğu üyelerin ödediğinden her yenilemede %30 alıyor. Bu seçenek varsayılan olarak açık, kapatabilirsiniz.
 

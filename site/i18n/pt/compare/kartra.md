@@ -1,5 +1,5 @@
 ---
-source: 9c85bddbc7
+source: 8acf7411fb
 title: Alternativa ao Kartra, grátis e open source | OpenFunnel
 h1: OpenFunnel vs Kartra
 description: OpenFunnel e Kartra lado a lado: o que acontece acima do limite de contatos, o que só começa em US$ 229 por mês, em que cada um leva a melhor e como migrar.
@@ -49,12 +49,12 @@ No papel, o Kartra e o OpenFunnel se parecem: páginas, funis, checkout, e-mails
 
 | Contatos | OpenFunnel | Kartra |
 | --- | --- | --- |
-| 500 | Cerca de US$ 40 por mês | US$ 59 por mês, mais 5% das suas vendas |
-| 2.500 | Cerca de US$ 41 por mês | US$ 119 por mês |
-| 12.500 | Cerca de US$ 45 por mês | US$ 229 por mês |
-| 25.000 | Cerca de US$ 50 por mês | US$ 549 por mês |
+| 500 | A partir de US$ 12 por mês | US$ 59 por mês, mais 5% das suas vendas |
+| 2.500 | A partir de US$ 13 por mês | US$ 119 por mês |
+| 12.500 | A partir de US$ 17 por mês | US$ 229 por mês |
+| 25.000 | A partir de US$ 22 por mês | US$ 549 por mês |
 
-O valor do OpenFunnel é o que ele precisa para rodar: US$ 20 por uma conta na [ExtraOrbital](https://extraorbital.dev/pricing), cerca de US$ 20 por um banco de dados que funciona dia e noite e US$ 0,10 a cada 1.000 e-mails com o Amazon SES, com quatro e-mails por mês para cada contato. Em [um servidor próprio](https://www.digitalocean.com/pricing/droplets), os dois primeiros custos viram um só, de US$ 12 a US$ 24 por mês.
+O OpenFunnel é grátis, e você hospeda onde quiser. A coluna dele conta [um servidor próprio](https://www.digitalocean.com/pricing/droplets), a partir de US$ 12 por mês, e os e-mails com o Amazon SES, a US$ 0,10 a cada 1.000, com quatro por mês para cada contato. A [ExtraOrbital](https://extraorbital.dev/pricing) é opcional, só é mais rápida de configurar: US$ 20 por mês, mais o consumo, até cerca de US$ 20 pelo banco de dados.
 
 No pagamento anual, o Kartra sai a US$ 52, US$ 99, US$ 189 e US$ 429 por mês. Não existe pacote de contatos extras: quando você passa do limite, a conta sobe sozinha para o plano seguinte, e a diferença é cobrada na hora. Basta um contato acima de 12.500 para você passar de US$ 229 para US$ 549 por mês.
 

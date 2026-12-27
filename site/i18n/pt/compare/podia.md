@@ -1,5 +1,5 @@
 ---
-source: 057e6f2346
+source: f698f13a01
 title: Alternativa ao Podia, grátis e open source | OpenFunnel
 h1: OpenFunnel vs Podia
 description: OpenFunnel e Podia lado a lado: a taxa de 5%, quanto custa uma lista que cresce, quem tem quizzes, eventos ou upsell de 1 clique, e como migrar.
@@ -54,15 +54,15 @@ Os planos são o Mover, a US$ 49 por mês, o Shaker, a US$ 99, e o Earthquaker, 
 
 | Inscritos na lista | OpenFunnel | Podia |
 | --- | --- | --- |
-| 100 | Cerca de US$ 40 por mês | US$ 49 por mês, mais 5% das suas vendas |
-| 500 | Cerca de US$ 40 por mês | US$ 99 por mês |
-| 5.000 | Cerca de US$ 42 por mês | US$ 144 por mês |
-| 10.000 | Cerca de US$ 44 por mês | US$ 169 por mês |
-| 25.000 | Cerca de US$ 50 por mês | US$ 234 por mês |
+| 100 | A partir de US$ 12 por mês | US$ 49 por mês, mais 5% das suas vendas |
+| 500 | A partir de US$ 12 por mês | US$ 99 por mês |
+| 5.000 | A partir de US$ 14 por mês | US$ 144 por mês |
+| 10.000 | A partir de US$ 16 por mês | US$ 169 por mês |
+| 25.000 | A partir de US$ 22 por mês | US$ 234 por mês |
 
 Da segunda linha em diante, é o plano Shaker, que não cobra taxa. O Mover custa US$ 50 a menos, mas os 5% dele acabam com essa vantagem a partir de US$ 1.000 de vendas por mês.
 
-O valor do OpenFunnel é o que ele precisa para rodar: US$ 20 por uma conta na [ExtraOrbital](https://extraorbital.dev/pricing), cerca de US$ 20 por um banco de dados que funciona dia e noite e US$ 0,10 a cada 1.000 e-mails com o Amazon SES, com quatro e-mails por mês para cada contato. Em [um servidor próprio](https://www.digitalocean.com/pricing/droplets), os dois primeiros custos viram um só, de US$ 12 a US$ 24 por mês.
+O OpenFunnel é grátis, e você hospeda onde quiser. A coluna dele conta [um servidor próprio](https://www.digitalocean.com/pricing/droplets), a partir de US$ 12 por mês, e os e-mails com o Amazon SES, a US$ 0,10 a cada 1.000, com quatro por mês para cada contato. A [ExtraOrbital](https://extraorbital.dev/pricing) é opcional, só é mais rápida de configurar: US$ 20 por mês, mais o consumo, até cerca de US$ 20 pelo banco de dados.
 
 ## O que você ganha
 

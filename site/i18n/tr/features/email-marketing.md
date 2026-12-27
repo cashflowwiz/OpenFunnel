@@ -1,5 +1,5 @@
 ---
-source: 471bb9b0ca
+source: 059da25d58
 slug: e-posta-pazarlama
 title: Açık kaynak e-posta pazarlama, kendi sunucunuzda | OpenFunnel
 h1: Kişi sayısına göre ücret ödemeden e-posta pazarlaması.
@@ -66,4 +66,4 @@ Evet, CSV dosyasıyla. Dosyada yazıyorsa listeden çıkmış olanlar burada da 
 
 ### Hepsi bir arada platformlardan daha mı ucuz?
 
-Listenize bağlı. 1.000 kişiyle [systeme.io'nun](/compare/systeme-io) ücretsiz paketini geçmek zor. 25.000 kişiyle [ClickFunnels](/compare/clickfunnels) ayda 197 $, [Kajabi](/compare/kajabi) 249 $, [Kartra](/compare/kartra) 549 $. OpenFunnel ise hosting ve e-postalar dahil yaklaşık 50 $ tutuyor.
+Listenize bağlı. 1.000 kişiyle [systeme.io'nun](/compare/systeme-io) ücretsiz paketini geçmek zor. 25.000 kişiyle [ClickFunnels](/compare/clickfunnels) ayda 197 $, [Kajabi](/compare/kajabi) 249 $, [Kartra](/compare/kartra) 549 $. OpenFunnel ise hosting ve e-postalar dahil 22 $'dan başlıyor.

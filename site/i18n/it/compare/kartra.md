@@ -1,5 +1,5 @@
 ---
-source: 9c85bddbc7
+source: 8acf7411fb
 title: Alternativa a Kartra, gratis e open source | OpenFunnel
 h1: OpenFunnel vs Kartra
 description: OpenFunnel e Kartra a confronto: cosa succede oltre il limite di contatti, cosa parte da 229 $ al mese, chi vince su cosa e come passare dall'uno all'altro.
@@ -49,12 +49,12 @@ Sulla carta Kartra e OpenFunnel si somigliano: pagine, funnel, un checkout, emai
 
 | Contatti | OpenFunnel | Kartra |
 | --- | --- | --- |
-| 500 | Circa 40 $ al mese | 59 $ al mese, più il 5% delle vendite |
-| 2.500 | Circa 41 $ al mese | 119 $ al mese |
-| 12.500 | Circa 45 $ al mese | 229 $ al mese |
-| 25.000 | Circa 50 $ al mese | 549 $ al mese |
+| 500 | Da 12 $ al mese | 59 $ al mese, più il 5% delle vendite |
+| 2.500 | Da 13 $ al mese | 119 $ al mese |
+| 12.500 | Da 17 $ al mese | 229 $ al mese |
+| 25.000 | Da 22 $ al mese | 549 $ al mese |
 
-La colonna di OpenFunnel comprende quello che serve per farlo girare: 20 $ per un account [ExtraOrbital](https://extraorbital.dev/pricing), circa 20 $ per un database attivo giorno e notte e 0,10 $ ogni 1.000 email con Amazon SES, con quattro email al mese per contatto. Con [un server tuo](https://www.digitalocean.com/pricing/droplets), al posto delle prime due voci spendi da 12 a 24 $ al mese.
+OpenFunnel è gratis, e lo ospiti dove vuoi. La sua colonna conta [un server tuo](https://www.digitalocean.com/pricing/droplets), da 12 $ al mese, e le email con Amazon SES, a 0,10 $ ogni 1.000 e quattro al mese per contatto. [ExtraOrbital](https://extraorbital.dev/pricing) è facoltativo, è solo più veloce da avviare: 20 $ al mese, più i consumi, fino a circa 20 $ per il database.
 
 Se paghi per un anno, i piani di Kartra scendono a 52, 99, 189 e 429 $ al mese. Non esiste un pacchetto di contatti in più: oltre il limite, il tuo account passa da solo al piano successivo, e paghi subito la differenza. Un solo contatto oltre i 12.500 ti porta da 229 a 549 $ al mese.
 

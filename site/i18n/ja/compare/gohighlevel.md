@@ -1,5 +1,5 @@
 ---
-source: ff194dfa87
+source: 0a0a1c4c21
 title: GoHighLevelの代替、無料のオープンソース | OpenFunnel
 h1: OpenFunnelとGoHighLevelの比較
 description: OpenFunnelとGoHighLevelを並べて比較。1つの事業向けか代理店向けか、メールとSMSを含めた実際の費用、それぞれの得意なこと、乗り換えの手順をまとめました。
@@ -53,11 +53,11 @@ Starterは月額97ドルで、クライアントのアカウントを3つまで�
 
 | コンタクト | OpenFunnel | GoHighLevel |
 | --- | --- | --- |
-| 2,500人 | 月約41ドル | 月約104ドル |
-| 10,000人 | 月約44ドル | 月約124ドル |
-| 25,000人 | 月約50ドル | 月約165ドル |
+| 2,500人 | 月13ドルから | 月約104ドル |
+| 10,000人 | 月16ドルから | 月約124ドル |
+| 25,000人 | 月22ドルから | 月約165ドル |
 
-OpenFunnelの金額は、[ExtraOrbital](https://extraorbital.dev/pricing)のアカウントの20ドル、常時稼働のデータベースの約20ドル、Amazonの料金で計算したメール代の合計です。[自分で借りたサーバー](https://www.digitalocean.com/pricing/droplets)で動かす場合は、最初の2つの代わりに月12〜24ドルかかります。SMS、通話、AIの料金は含めていません。
+OpenFunnelは無料で、好きな場所で動かせます。金額は、月12ドルからの[自分で借りたサーバー](https://www.digitalocean.com/pricing/droplets)と、Amazon SESのメール(1,000通あたり0.10ドル、1人に月4通)で計算しています。[ExtraOrbital](https://extraorbital.dev/pricing)は必須ではなく、早く始められるだけです。月20ドルと使った分の料金で、データベースは最大で約20ドルです。
 
 ## 乗り換えて得られるもの
 

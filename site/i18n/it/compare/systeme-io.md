@@ -1,5 +1,5 @@
 ---
-source: 890aec1cf5
+source: 71224be583
 title: Alternativa a systeme.io, gratis e open source | OpenFunnel
 h1: OpenFunnel vs systeme.io
 description: OpenFunnel e systeme.io a confronto: dove si ferma il piano gratuito, quanto costa davvero in base ai contatti e come portare qui il tuo account.
@@ -69,14 +69,14 @@ Quando arrivi a 10.000 $, le pagine di pagamento smettono di accettare vendite f
 
 | Contatti | OpenFunnel | systeme.io |
 | --- | --- | --- |
-| 2.000 | Circa 41 $ al mese | Gratis |
-| 5.000 | Circa 42 $ al mese | 17 $ al mese |
-| 10.000 | Circa 44 $ al mese | 47 $ al mese |
-| 25.000 | Circa 50 $ al mese | 97 $ al mese |
+| 2.000 | Da 13 $ al mese | Gratis |
+| 5.000 | Da 14 $ al mese | 17 $ al mese |
+| 10.000 | Da 16 $ al mese | 47 $ al mese |
+| 25.000 | Da 22 $ al mese | 97 $ al mese |
 
-La colonna di OpenFunnel comprende tutto quello che serve per farlo girare: 20 $ per un account [ExtraOrbital](https://extraorbital.dev/pricing), circa 20 $ per un database attivo giorno e notte e 0,10 $ ogni 1.000 email con Amazon SES, con quattro email al mese per contatto. Con [un server tuo](https://www.digitalocean.com/pricing/droplets), al posto delle prime due voci spendi da 12 a 24 $ al mese. Le commissioni sulle carte si pagano in entrambi i casi.
+OpenFunnel è gratis, e lo ospiti dove vuoi. La sua colonna conta [un server tuo](https://www.digitalocean.com/pricing/droplets), da 12 $ al mese, e le email con Amazon SES, a 0,10 $ ogni 1.000 e quattro al mese per contatto. [ExtraOrbital](https://extraorbital.dev/pricing) è facoltativo, è solo più veloce da avviare: 20 $ al mese, più i consumi, fino a circa 20 $ per il database. Le commissioni sulle carte si pagano in entrambi i casi.
 
-Quindi systeme.io costa meno fino a 5.000 contatti. A 10.000 la differenza è minima, e a 25.000 OpenFunnel costa circa la metà. Con un server tuo da 12 $, OpenFunnel costa meno di qualsiasi piano a pagamento di systeme.io.
+Quindi systeme.io costa meno fino a 2.000 contatti, perché è gratis. Oltre, OpenFunnel su un server da 12 $ costa meno di qualsiasi suo piano a pagamento. Con ExtraOrbital, costa meno a partire da 10.000 contatti.
 
 ## Cosa ci guadagni
 

@@ -1,5 +1,5 @@
 ---
-source: a541a5d413
+source: 361ff46522
 title: ClickFunnels 替代品：免费、开源 | OpenFunnel
 h1: OpenFunnel 与 ClickFunnels 对比
 description: OpenFunnel 与 ClickFunnels 逐项对比：套餐与限制、哪些功能要 197 或 297 美元起、各自的强项，以及怎么把联系人搬过来。
@@ -52,11 +52,11 @@ ClickFunnels 把漏斗、结账页、邮件和课程租给你，每月 97 美元
 
 | 你需要什么 | OpenFunnel | ClickFunnels |
 | --- | --- | --- |
-| 10,000 个联系人和 3 门课程 | 每月约 44 美元 | 每月 97 美元 |
-| 25,000 个联系人，或 Webhook | 每月约 50 美元 | 每月 197 美元 |
-| 联盟计划 | 每月约 44 美元 | 每月 297 美元 |
+| 10,000 个联系人和 3 门课程 | 每月16 美元起 | 每月 97 美元 |
+| 25,000 个联系人，或 Webhook | 每月22 美元起 | 每月 197 美元 |
+| 联盟计划 | 每月16 美元起 | 每月 297 美元 |
 
-OpenFunnel 这一列是运行它的成本：[ExtraOrbital](https://extraorbital.dev/pricing) 账户 20 美元，全天候运行的数据库约 20 美元，用 Amazon SES 发邮件每 1,000 封 0.10 美元，按每个联系人每月四封计算。换成[自己的服务器](https://www.digitalocean.com/pricing/droplets)，前两项就变成每月 12 到 24 美元。
+OpenFunnel 是免费的，想放在哪里就放在哪里。这一列算的是[自己的服务器](https://www.digitalocean.com/pricing/droplets)，每月 12 美元起，加上用 Amazon SES 发邮件，每 1,000 封 0.10 美元，按每个联系人每月四封计算。[ExtraOrbital](https://extraorbital.dev/pricing) 不是必须的，只是上线更快：每月 20 美元，另按用量计费，数据库最多约 20 美元。
 
 两边都不从销售里抽成。ClickFunnels 自己的支付服务 Payments AI 每笔收 2.9% + 0.30 美元，加上账单、税务和发票，再多收 0.5%。
 

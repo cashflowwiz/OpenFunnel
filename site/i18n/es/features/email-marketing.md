@@ -1,5 +1,5 @@
 ---
-source: 471bb9b0ca
+source: 059da25d58
 slug: email-marketing-codigo-abierto
 title: Email marketing de código abierto en tu servidor | OpenFunnel
 h1: Email marketing sin pagar por contacto.
@@ -66,4 +66,4 @@ Sí, con un archivo CSV. Quienes se habían dado de baja siguen de baja si el ar
 
 ### ¿Es más barato que una plataforma todo en uno?
 
-Depende de tu lista. Con 1000 contactos, es difícil ganarle al plan gratis de [systeme.io](/compare/systeme-io). Con 25 000, [ClickFunnels](/compare/clickfunnels) cuesta 197 USD al mes, [Kajabi](/compare/kajabi) 249 y [Kartra](/compare/kartra) 549. OpenFunnel cuesta unos 50 USD, con el hosting y los emails incluidos.
+Depende de tu lista. Con 1000 contactos, es difícil ganarle al plan gratis de [systeme.io](/compare/systeme-io). Con 25 000, [ClickFunnels](/compare/clickfunnels) cuesta 197 USD al mes, [Kajabi](/compare/kajabi) 249 y [Kartra](/compare/kartra) 549. OpenFunnel cuesta desde 22 USD, con el hosting y los emails incluidos.

@@ -1,5 +1,5 @@
 ---
-source: 7466d41d14
+source: 957098239f
 title: Phần mềm thay thế Skool miễn phí, mã nguồn mở | OpenFunnel
 h1: So sánh OpenFunnel và Skool
 description: OpenFunnel và Skool đặt cạnh nhau: mức phí 10% và 2,9%, ai mang thành viên đến cho bạn, mỗi bên làm được gì cho cộng đồng, và cách chuyển cộng đồng của bạn sang.
@@ -51,12 +51,12 @@ Gói 9 USD thu 10% và 30 cent trên mỗi lần thanh toán. Gói 99 USD thu 2,
 
 | Thành viên | OpenFunnel với Stripe | Skool, tính theo gói rẻ hơn |
 | --- | --- | --- |
-| 5 | Khoảng 50 USD/tháng | 35 USD/tháng |
-| 20 | Khoảng 81 USD/tháng | 113 USD/tháng |
-| 100 | Khoảng 246 USD/tháng | 271 USD/tháng |
-| 500 | Khoảng 1.072 USD/tháng | 960 USD/tháng |
+| 5 | Từ 22 USD/tháng | 35 USD/tháng |
+| 20 | Từ 53 USD/tháng | 113 USD/tháng |
+| 100 | Từ 218 USD/tháng | 271 USD/tháng |
+| 500 | Từ 1.044 USD/tháng | 960 USD/tháng |
 
-Cột OpenFunnel gồm 40 USD để chạy trên [ExtraOrbital](https://extraorbital.dev/pricing), rồi 2,9% + 0,30 USD của Stripe và 0,7% cho thuê bao. Vậy là Skool rẻ hơn lúc bạn mới bắt đầu, khi doanh thu dưới khoảng 500 USD mỗi tháng, và lại rẻ hơn khi vượt 8.400 USD. Ở giữa hai mức đó, OpenFunnel rẻ hơn. Chênh lệch không lớn, nên đừng chỉ chọn theo giá: hãy xem ai mang thành viên đến, và họ sẽ sinh hoạt ở đâu.
+Cột OpenFunnel tính [máy chủ riêng (VPS)](https://www.digitalocean.com/pricing/droplets) giá 12 USD mỗi tháng, rồi 2,9% + 0,30 USD của Stripe và 0,7% cho thuê bao. Vậy là Skool chỉ rẻ hơn với những thành viên đầu tiên, khi doanh thu dưới khoảng 50 USD mỗi tháng, và lại rẻ hơn khi vượt 12.400 USD. Ở giữa hai mức đó, OpenFunnel rẻ hơn. [ExtraOrbital](https://extraorbital.dev/pricing) là tùy chọn, chỉ nhanh hơn khi bắt đầu: 20 USD mỗi tháng, cộng phí theo mức sử dụng. Chênh lệch không lớn, nên đừng chỉ chọn theo giá: hãy xem ai mang thành viên đến, và họ sẽ sinh hoạt ở đâu.
 
 Còn một khoản phí dễ bỏ sót. Với những thành viên do Skool tìm về cho bạn, Skool giữ 30% số tiền họ trả, ở mỗi lần gia hạn. Tùy chọn này được bật sẵn, và bạn tắt được.
 

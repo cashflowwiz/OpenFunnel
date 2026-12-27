@@ -52,11 +52,11 @@ The plans are Basic at $179 a month, Growth at $249 and Pro at $499. Paid by the
 
 | Contacts | OpenFunnel | Kajabi |
 | --- | --- | --- |
-| 2,500 | About $41 a month | $179 a month |
-| 12,500 | About $45 a month | $229 a month |
-| 25,000 | About $50 a month | $249 a month |
+| 2,500 | From $13 a month | $179 a month |
+| 12,500 | From $17 a month | $229 a month |
+| 25,000 | From $22 a month | $249 a month |
 
-OpenFunnel's side is what it takes to run it: $20 for an [ExtraOrbital](https://extraorbital.dev/pricing) account, about $20 for a database that works day and night, and $0.10 per 1,000 emails with Amazon SES, at four emails a month per contact. On [a server of your own](https://www.digitalocean.com/pricing/droplets), $12 to $24 a month replaces the first two.
+OpenFunnel is free, and you host it where you want. Its column counts [a server of your own](https://www.digitalocean.com/pricing/droplets), from $12 a month, and emails with Amazon SES, at $0.10 per 1,000 and four a month per contact. [ExtraOrbital](https://extraorbital.dev/pricing) is optional, just faster to set up: $20 a month, plus usage, up to about $20 for the database.
 
 Kajabi takes no share of your sales. With its own service, Kajabi Payments, card fees in the United States run from 2.7% to 2.9% + $0.30, plus 0.7% on subscriptions. If you'd rather use your own Stripe account where that service exists, Kajabi adds 2% on Basic, 1% on Growth and 0.5% on Pro.
 

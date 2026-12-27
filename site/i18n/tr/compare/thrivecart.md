@@ -1,5 +1,5 @@
 ---
-source: e8b2d2474c
+source: 7f6d1df460
 title: ThriveCart alternatifi: ücretsiz, açık kaynak | OpenFunnel
 h1: OpenFunnel ve ThriveCart karşılaştırması
 description: OpenFunnel ve ThriveCart yan yana: bir kez 495 $ ya da ayda 47 $, neler Pro+ gerektiriyor, e-postaları kim gönderiyor, müşterilerinizi nasıl taşırsınız.
@@ -11,7 +11,7 @@ from: Ayda 47 $'dan ya da bir kez 495 $
 ThriveCart, satış hunileri ve kursları olan bir ödeme sayfası aracı. Ayda 47 $'a kiralayabilirsiniz, bir kez 495 $ ödeyip satın almak da hâlâ mümkün. OpenFunnel aynı işi yapıyor, ThriveCart'ın başka araçlara bıraktıklarını da ekliyor: kişiler, e-postalar ve SMS. Fiyatlar ve sınırlar 19 Aralık 2026 tarihlidir.
 
 > - **OpenFunnel'ı seçin**: ödeme sayfasını, listenizi, e-postaları ve satış ortaklarını tek yerde istiyorsanız.
-> - **ThriveCart'ta kalın**: yalnızca ödeme sayfasına ihtiyacınız varsa ve sevdiğiniz bir e-posta aracınız zaten varsa. Bir kez ödenen 495 $'lık sürümü, yaklaşık olarak OpenFunnel'ın bir yıllık hosting'i kadar tutuyor.
+> - **ThriveCart'ta kalın**: yalnızca ödeme sayfasına ihtiyacınız varsa ve sevdiğiniz bir e-posta aracınız zaten varsa. Bir kez ödenen 495 $'lık sürümü, yaklaşık olarak OpenFunnel için 20 $'lık bir sunucunun iki yılı kadar tutuyor.
 
 ## OpenFunnel ve ThriveCart yan yana
 
@@ -49,11 +49,11 @@ ThriveCart, satış hunileri ve kursları olan bir ödeme sayfası aracı. Ayda 
 
 | Bir yıl için ihtiyacınız | OpenFunnel | ThriveCart |
 | --- | --- | --- |
-| Tek order bump'lı ödeme sayfası | Yaklaşık 480 $ | 495 $, sonrasında ücret yok |
-| Aynısı, satış ortaklarıyla | Yaklaşık 480 $ | Yılda 804 $ |
-| Aynısı, 10.000 kişiye e-postayla birlikte | Yaklaşık 530 $ | Yılda 804 $, artı bir e-posta aracı |
+| Tek order bump'lı ödeme sayfası | 144 $'dan başlıyor | 495 $, sonrasında ücret yok |
+| Aynısı, satış ortaklarıyla | 144 $'dan başlıyor | Yılda 804 $ |
+| Aynısı, 10.000 kişiye e-postayla birlikte | 192 $'dan başlıyor | Yılda 804 $, artı bir e-posta aracı |
 
-OpenFunnel sütunu, yazılımı on iki ay çalıştırmanın maliyetini gösteriyor: [ExtraOrbital](https://extraorbital.dev/pricing) hesabı için ayda 20 $, gece gündüz çalışan bir veritabanı için yaklaşık 20 $ ve Amazon SES'te 1.000 e-posta için 0,10 $. [Kendi sunucunuzda](https://www.digitalocean.com/pricing/droplets) ilk ikisinin yerine ayda 12-24 $, yani yılda 150-290 $ ödersiniz.
+OpenFunnel ücretsiz ve onu istediğiniz yerde barındırırsınız. Sütununda, ayda 12 $'dan başlayan [kendi sunucunuz](https://www.digitalocean.com/pricing/droplets) ve Amazon SES ile e-postalar var: 1.000 e-posta için 0,10 $, kişi başına ayda dört e-posta. [ExtraOrbital](https://extraorbital.dev/pricing) isteğe bağlı, yalnızca kurulumu daha hızlı: ayda 20 $ artı kullanım ücreti, veritabanı için en fazla yaklaşık 20 $.
 
 ThriveCart satışlarınızdan pay almıyor, ama birkaç seçeneğin fiyatı var: satış vergisi için %0,35 ile %0,5 arası, order bump olarak satılan abonelikte en fazla %0,25, iptal etmek isterken bir teklifle kalan müşterinin ilk ödemesinde en fazla %8.
 

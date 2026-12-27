@@ -1,5 +1,5 @@
 ---
-source: 057e6f2346
+source: f698f13a01
 title: Alternativă la Podia, gratuită și open source | OpenFunnel
 h1: OpenFunnel vs Podia
 description: OpenFunnel și Podia, față în față: comisionul de 5%, cât costă o listă de email care crește, cine are quizuri, evenimente sau upsell cu un clic și cum te muți.
@@ -54,15 +54,15 @@ Planurile sunt Mover, cu 49 $ pe lună, Shaker, cu 99 $, și Earthquaker, cu 179
 
 | Abonați la newsletter | OpenFunnel | Podia |
 | --- | --- | --- |
-| 100 | Circa 40 $ pe lună | 49 $ pe lună, plus 5% din vânzări |
-| 500 | Circa 40 $ pe lună | 99 $ pe lună |
-| 5.000 | Circa 42 $ pe lună | 144 $ pe lună |
-| 10.000 | Circa 44 $ pe lună | 169 $ pe lună |
-| 25.000 | Circa 50 $ pe lună | 234 $ pe lună |
+| 100 | De la 12 $ pe lună | 49 $ pe lună, plus 5% din vânzări |
+| 500 | De la 12 $ pe lună | 99 $ pe lună |
+| 5.000 | De la 14 $ pe lună | 144 $ pe lună |
+| 10.000 | De la 16 $ pe lună | 169 $ pe lună |
+| 25.000 | De la 22 $ pe lună | 234 $ pe lună |
 
 De la al doilea rând în jos este planul Shaker, care nu ia comision. Mover costă cu 50 $ mai puțin, dar la 1.000 $ din vânzări pe lună cei 5% acoperă deja diferența.
 
-La OpenFunnel am calculat cât costă să-l ții pornit: 20 $ pentru un cont [ExtraOrbital](https://extraorbital.dev/pricing), circa 20 $ pentru o bază de date care merge zi și noapte și 0,10 $ la 1.000 de emailuri cu Amazon SES, la patru emailuri pe lună pentru fiecare contact. Pe [un server al tău](https://www.digitalocean.com/pricing/droplets), în locul primelor două plătești 12-24 $ pe lună.
+OpenFunnel este gratuit și îl găzduiești unde vrei. În coloana lui am calculat [un server al tău](https://www.digitalocean.com/pricing/droplets), de la 12 $ pe lună, și emailurile cu Amazon SES, la 0,10 $ pentru 1.000 și patru pe lună pentru fiecare contact. [ExtraOrbital](https://extraorbital.dev/pricing) este opțional, doar că pornești mai repede: 20 $ pe lună, plus consumul, până la circa 20 $ pentru baza de date.
 
 ## Ce ai câștiga
 

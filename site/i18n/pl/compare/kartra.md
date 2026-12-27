@@ -1,5 +1,5 @@
 ---
-source: 9c85bddbc7
+source: 8acf7411fb
 title: Darmowa alternatywa dla platformy Kartra, open source | OpenFunnel
 h1: OpenFunnel vs Kartra
 description: OpenFunnel i Kartra obok siebie: co się dzieje po przekroczeniu limitu kontaktów, co zaczyna się od 229 USD miesięcznie, kto w czym wygrywa i jak się przenieść.
@@ -49,12 +49,12 @@ Na papierze Kartra i OpenFunnel są podobne: strony, lejki, strona zamówienia, 
 
 | Kontakty | OpenFunnel | Kartra |
 | --- | --- | --- |
-| 500 | Około 40 USD miesięcznie | 59 USD miesięcznie plus 5% sprzedaży |
-| 2500 | Około 41 USD miesięcznie | 119 USD miesięcznie |
-| 12 500 | Około 45 USD miesięcznie | 229 USD miesięcznie |
-| 25 000 | Około 50 USD miesięcznie | 549 USD miesięcznie |
+| 500 | Od 12 USD miesięcznie | 59 USD miesięcznie plus 5% sprzedaży |
+| 2500 | Od 13 USD miesięcznie | 119 USD miesięcznie |
+| 12 500 | Od 17 USD miesięcznie | 229 USD miesięcznie |
+| 25 000 | Od 22 USD miesięcznie | 549 USD miesięcznie |
 
-Na koszt OpenFunnela składają się: 20 USD za konto [ExtraOrbital](https://extraorbital.dev/pricing), około 20 USD za bazę danych, która działa całą dobę, oraz 0,10 USD za 1000 e-maili w Amazon SES, przy czterech e-mailach miesięcznie na kontakt. Na [własnym serwerze](https://www.digitalocean.com/pricing/droplets) zamiast dwóch pierwszych pozycji płacisz od 12 do 24 USD miesięcznie.
+OpenFunnel jest darmowy i hostujesz go, gdzie chcesz. W jego kolumnie liczymy [własny serwer](https://www.digitalocean.com/pricing/droplets) od 12 USD miesięcznie oraz e-maile w Amazon SES, po 0,10 USD za 1000, cztery miesięcznie na kontakt. [ExtraOrbital](https://extraorbital.dev/pricing) jest opcjonalny, po prostu szybciej się z nim zaczyna: 20 USD miesięcznie plus zużycie, do około 20 USD za bazę danych.
 
 Przy płatności za cały rok Kartra kosztuje 52, 99, 189 i 429 USD miesięcznie. Pakietów dodatkowych kontaktów nie ma: po przekroczeniu limitu konto samo przechodzi na wyższy plan, a ty od razu dopłacasz różnicę. Wystarczy jeden kontakt ponad 12 500, żeby zamiast 229 USD płacić 549 USD miesięcznie.
 

@@ -1,5 +1,5 @@
 ---
-source: 0959cc61ec
+source: 0f8a2f6508
 title: Thinkific 대안, 무료 오픈소스 | OpenFunnel
 h1: OpenFunnel vs Thinkific 비교
 description: OpenFunnel과 Thinkific을 나란히 비교합니다. 월 109달러부터 시작하는 요금제, 내 Stripe 계정에 붙는 수수료, 각각의 강점, 옮기는 방법까지.
@@ -54,11 +54,11 @@ Start는 월 109달러, Grow는 219달러, Expand는 499달러입니다. 연간�
 
 | 필요한 것 | OpenFunnel | Thinkific |
 | --- | --- | --- |
-| 강의와 커뮤니티 한 개 | 월 약 41달러 | 월 109달러 |
-| 플랫폼 이름 없이, 모든 수강생에게 보내는 이메일 | 월 약 41달러 | 월 219달러 |
+| 강의와 커뮤니티 한 개 | 월 13달러부터 | 월 109달러 |
+| 플랫폼 이름 없이, 모든 수강생에게 보내는 이메일 | 월 13달러부터 | 월 219달러 |
 | 커뮤니티 세 개 초과 | 설치 하나에 한 개 | 월 499달러 |
 
-OpenFunnel 금액은 운영하는 데 드는 비용입니다. [ExtraOrbital](https://extraorbital.dev/pricing) 계정 20달러, 항상 켜져 있는 데이터베이스 약 20달러, 그리고 Amazon SES로 보내는 이메일 10,000통에 1달러입니다. [내 서버](https://www.digitalocean.com/pricing/droplets)에 설치하면 앞의 두 항목 대신 월 12~24달러가 듭니다.
+OpenFunnel은 무료이고, 원하는 곳에 호스팅하면 됩니다. OpenFunnel 금액은 월 12달러부터인 [내 서버](https://www.digitalocean.com/pricing/droplets)와 Amazon SES로 보내는 이메일 10,000통의 1달러로 계산했습니다. [ExtraOrbital](https://extraorbital.dev/pricing)은 선택 사항이며, 더 빨리 시작할 수 있을 뿐입니다. 월 20달러에 사용량 요금이 더해지고, 데이터베이스는 최대 약 20달러입니다.
 
 Thinkific은 자체 결제 서비스로 받은 판매에서는 아무것도 떼지 않습니다. 내 Stripe나 PayPal 계정을 쓰면, Thinkific이 정한 국가에서 Start는 2%, Grow는 1%, Expand는 0.5%를 더 받습니다. 오더범프를 비롯한 판매 기능도 대부분 자체 결제 서비스를 써야 작동합니다.
 

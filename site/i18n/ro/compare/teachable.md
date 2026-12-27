@@ -1,5 +1,5 @@
 ---
-source: 94cfb465e5
+source: fa9e27ae11
 title: Alternativă la Teachable, gratuită și open source | OpenFunnel
 h1: OpenFunnel vs Teachable
 description: OpenFunnel și Teachable, față în față: comisionul de 7,5%, limita de produse, cine îți plătește taxa pe vânzări, ce face mai bine fiecare și cum te muți.
@@ -51,11 +51,11 @@ Starter costă 39 $ pe lună, Builder 89 $, iar Growth 189 $. Plătite pe un an,
 
 | Ce îți trebuie | OpenFunnel | Teachable |
 | --- | --- | --- |
-| 500 $ din vânzări pe lună, cel mult 5 produse | Circa 41 $ pe lună | 77 $ pe lună, cu tot cu cei 7,5% |
-| Până la 10 produse | Circa 41 $ pe lună | 89 $ pe lună |
-| Între 11 și 50 de produse | Circa 41 $ pe lună | 189 $ pe lună |
+| 500 $ din vânzări pe lună, cel mult 5 produse | De la 13 $ pe lună | 77 $ pe lună, cu tot cu cei 7,5% |
+| Până la 10 produse | De la 13 $ pe lună | 89 $ pe lună |
+| Între 11 și 50 de produse | De la 13 $ pe lună | 189 $ pe lună |
 
-La OpenFunnel am calculat cât costă să-l ții pornit: 20 $ pentru un cont [ExtraOrbital](https://extraorbital.dev/pricing), circa 20 $ pentru o bază de date care merge zi și noapte și 1 $ pentru 10.000 de emailuri cu Amazon SES. Pe [un server al tău](https://www.digitalocean.com/pricing/droplets), în locul primelor două plătești 12-24 $ pe lună.
+OpenFunnel este gratuit și îl găzduiești unde vrei. În coloana lui am calculat [un server al tău](https://www.digitalocean.com/pricing/droplets), de la 12 $ pe lună, și 1 $ pentru 10.000 de emailuri cu Amazon SES. [ExtraOrbital](https://extraorbital.dev/pricing) este opțional, doar că pornești mai repede: 20 $ pe lună, plus consumul, până la circa 20 $ pentru baza de date.
 
 Atenție la cursanții care nu plătesc. Școlile deschise începând cu 3 septembrie 2026 plătesc 0,50 $ pe lună pentru fiecare cursant care nu a plătit pe Teachable, dincolo de primii 100. Intră aici și cei pe care îi imporți, și cei care au folosit un cupon de 100%.
 

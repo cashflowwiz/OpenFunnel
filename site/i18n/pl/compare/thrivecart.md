@@ -1,5 +1,5 @@
 ---
-source: e8b2d2474c
+source: 7f6d1df460
 title: Darmowa alternatywa dla ThriveCarta, open source | OpenFunnel
 h1: OpenFunnel vs ThriveCart
 description: OpenFunnel i ThriveCart obok siebie: 495 USD jednorazowo albo 47 USD miesięcznie, co wymaga planu Pro+, kto wysyła e-maile i jak przenieść klientów.
@@ -11,7 +11,7 @@ from: Od 47 USD miesięcznie albo 495 USD jednorazowo
 ThriveCart to strona zamówienia z lejkami i kursami, którą wynajmujesz za 47 USD miesięcznie albo wciąż możesz kupić raz na zawsze za 495 USD. OpenFunnel robi to samo i dokłada to, co ThriveCart zostawia innym narzędziom: kontakty, e-maile i SMS-y. Ceny i limity zostały sprawdzone 19 grudnia 2026.
 
 > - **Wybierz OpenFunnel**, jeśli chcesz mieć stronę zamówienia, listę, e-maile i program partnerski w jednym miejscu.
-> - **Zostań w ThriveCarcie**, jeśli potrzebujesz tylko strony zamówienia i masz już narzędzie do e-maili, które lubisz. Wersja za 495 USD, płatna jednorazowo, kosztuje mniej więcej tyle co rok hostingu OpenFunnela.
+> - **Zostań w ThriveCarcie**, jeśli potrzebujesz tylko strony zamówienia i masz już narzędzie do e-maili, które lubisz. Wersja za 495 USD, płatna jednorazowo, kosztuje mniej więcej tyle co dwa lata serwera za 20 USD dla OpenFunnela.
 
 ## OpenFunnel i ThriveCart obok siebie
 
@@ -49,11 +49,11 @@ Są dwie możliwości. Wersja dożywotnia kosztuje 495 USD i płacisz za nią ra
 
 | Czego potrzebujesz, w skali roku | OpenFunnel | ThriveCart |
 | --- | --- | --- |
-| Strona zamówienia z jednym order bumpem | Około 480 USD | 495 USD, potem nic |
-| To samo plus program partnerski | Około 480 USD | 804 USD rocznie |
-| To samo plus e-maile do 10 000 kontaktów | Około 530 USD | 804 USD rocznie plus narzędzie do e-maili |
+| Strona zamówienia z jednym order bumpem | Od 144 USD | 495 USD, potem nic |
+| To samo plus program partnerski | Od 144 USD | 804 USD rocznie |
+| To samo plus e-maile do 10 000 kontaktów | Od 192 USD | 804 USD rocznie plus narzędzie do e-maili |
 
-Koszt OpenFunnela to dwanaście miesięcy utrzymania: 20 USD miesięcznie za konto [ExtraOrbital](https://extraorbital.dev/pricing), około 20 USD za bazę danych, która działa całą dobę, oraz 0,10 USD za 1000 e-maili w Amazon SES. Na [własnym serwerze](https://www.digitalocean.com/pricing/droplets) zamiast dwóch pierwszych pozycji płacisz od 12 do 24 USD miesięcznie, czyli od 150 do 290 USD za rok.
+OpenFunnel jest darmowy i hostujesz go, gdzie chcesz. W jego kolumnie liczymy [własny serwer](https://www.digitalocean.com/pricing/droplets) od 12 USD miesięcznie oraz e-maile w Amazon SES, po 0,10 USD za 1000, cztery miesięcznie na kontakt. [ExtraOrbital](https://extraorbital.dev/pricing) jest opcjonalny, po prostu szybciej się z nim zaczyna: 20 USD miesięcznie plus zużycie, do około 20 USD za bazę danych.
 
 ThriveCart nie bierze części twojej sprzedaży, ale kilka opcji ma swoją cenę: od 0,35% do 0,5% za podatek od sprzedaży, do 0,25% od subskrypcji sprzedanej jako order bump i do 8% od pierwszej płatności klienta, którego przed odejściem zatrzymała specjalna oferta.
 

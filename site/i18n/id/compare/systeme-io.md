@@ -1,5 +1,5 @@
 ---
-source: 890aec1cf5
+source: 71224be583
 title: Alternatif systeme.io open source dan gratis | OpenFunnel
 h1: OpenFunnel vs systeme.io
 description: Perbandingan OpenFunnel dan systeme.io: sampai mana paket gratisnya, biaya sebenarnya menurut jumlah kontak, dan cara memindahkan akun Anda ke OpenFunnel.
@@ -69,14 +69,14 @@ Begitu mencapai $10.000, halaman pembayaran tidak menerima penjualan baru sampai
 
 | Kontak | OpenFunnel | systeme.io |
 | --- | --- | --- |
-| 2.000 | Sekitar $41 per bulan | Gratis |
-| 5.000 | Sekitar $42 per bulan | $17 per bulan |
-| 10.000 | Sekitar $44 per bulan | $47 per bulan |
-| 25.000 | Sekitar $50 per bulan | $97 per bulan |
+| 2.000 | Mulai $13 per bulan | Gratis |
+| 5.000 | Mulai $14 per bulan | $17 per bulan |
+| 10.000 | Mulai $16 per bulan | $47 per bulan |
+| 25.000 | Mulai $22 per bulan | $97 per bulan |
 
-Angka OpenFunnel sudah mencakup semua yang dibutuhkan untuk menjalankannya: $20 untuk akun [ExtraOrbital](https://extraorbital.dev/pricing), sekitar $20 untuk database yang aktif siang malam, dan $0,10 per 1.000 email dengan Amazon SES, dengan hitungan empat email per bulan untuk setiap kontak. Di [server Anda sendiri](https://www.digitalocean.com/pricing/droplets), dua biaya pertama itu diganti $12 sampai $24 per bulan. Di keduanya, biaya kartu belum termasuk.
+OpenFunnel gratis, dan Anda bebas memilih hosting-nya. Kolomnya menghitung [server Anda sendiri](https://www.digitalocean.com/pricing/droplets), mulai $12 per bulan, dan email dengan Amazon SES, $0,10 per 1.000 dengan empat email per bulan untuk setiap kontak. [ExtraOrbital](https://extraorbital.dev/pricing) tidak wajib, hanya lebih cepat disiapkan: $20 per bulan, ditambah pemakaian, sampai sekitar $20 untuk database. Di keduanya, biaya kartu belum termasuk.
 
-Jadi, sampai 5.000 kontak, systeme.io lebih murah. Di 10.000 kontak selisihnya tipis, dan di 25.000 kontak biaya OpenFunnel sekitar setengahnya. Di server sendiri seharga $12, OpenFunnel lebih murah daripada semua paket berbayar systeme.io.
+Jadi, sampai 2.000 kontak, systeme.io lebih murah karena gratis. Di atas itu, OpenFunnel di server seharga $12 lebih murah daripada semua paket berbayarnya. Dengan ExtraOrbital, OpenFunnel lebih murah mulai 10.000 kontak.
 
 ## Yang Anda dapatkan
 

@@ -1,5 +1,5 @@
 ---
-source: e8b2d2474c
+source: 7f6d1df460
 title: Alternatif ThriveCart gratis dan open source | OpenFunnel
 h1: OpenFunnel vs ThriveCart
 description: Perbandingan OpenFunnel dan ThriveCart: $495 sekali bayar atau $47 per bulan, apa yang butuh Pro+, siapa yang mengirim emailnya, dan cara memindahkan pelanggan.
@@ -11,7 +11,7 @@ from: Mulai $47 per bulan, atau $495 sekali bayar
 ThriveCart adalah tool checkout dengan funnel dan kursus. Anda bisa menyewanya $47 per bulan, atau masih bisa membelinya sekali bayar seharga $495. OpenFunnel mengerjakan hal yang sama dan menambahkan hal-hal yang di ThriveCart diserahkan ke tool lain: kontak, email, dan SMS. Harga dan batasan dicek pada 19 Desember 2026.
 
 > - **Pilih OpenFunnel** jika Anda ingin checkout, daftar kontak, email, dan afiliasi di satu tempat.
-> - **Tetap di ThriveCart** jika Anda hanya butuh checkout dan sudah punya tool email yang cocok. Versi $495 yang dibayar sekali itu harganya kira-kira sama dengan biaya hosting OpenFunnel selama satu tahun.
+> - **Tetap di ThriveCart** jika Anda hanya butuh checkout dan sudah punya tool email yang cocok. Versi $495 yang dibayar sekali itu harganya kira-kira sama dengan biaya server $20 untuk OpenFunnel selama dua tahun.
 
 ## Perbandingan OpenFunnel dan ThriveCart
 
@@ -49,11 +49,11 @@ Ada dua pilihan. Versi lifetime seharga $495 sekali bayar. Isinya checkout, funn
 
 | Yang Anda butuhkan, selama satu tahun | OpenFunnel | ThriveCart |
 | --- | --- | --- |
-| Checkout dengan satu order bump | Sekitar $480 | $495, setelah itu tidak bayar lagi |
-| Semua itu, ditambah afiliasi | Sekitar $480 | $804 per tahun |
-| Semua itu, ditambah email ke 10.000 kontak | Sekitar $530 | $804 per tahun, belum termasuk tool email |
+| Checkout dengan satu order bump | Mulai $144 | $495, setelah itu tidak bayar lagi |
+| Semua itu, ditambah afiliasi | Mulai $144 | $804 per tahun |
+| Semua itu, ditambah email ke 10.000 kontak | Mulai $192 | $804 per tahun, belum termasuk tool email |
 
-Angka OpenFunnel adalah biaya untuk menjalankannya selama dua belas bulan: $20 per bulan untuk akun [ExtraOrbital](https://extraorbital.dev/pricing), sekitar $20 untuk database yang aktif siang malam, dan $0,10 per 1.000 email dengan Amazon SES. Di [server Anda sendiri](https://www.digitalocean.com/pricing/droplets), dua biaya pertama itu diganti $12 sampai $24 per bulan, jadi $150 sampai $290 setahun.
+OpenFunnel gratis, dan Anda bebas memilih hosting-nya. Kolomnya menghitung [server Anda sendiri](https://www.digitalocean.com/pricing/droplets), mulai $12 per bulan, dan email dengan Amazon SES, $0,10 per 1.000 dengan empat email per bulan untuk setiap kontak. [ExtraOrbital](https://extraorbital.dev/pricing) tidak wajib, hanya lebih cepat disiapkan: $20 per bulan, ditambah pemakaian, sampai sekitar $20 untuk database.
 
 ThriveCart tidak mengambil bagian dari penjualan Anda, tapi beberapa opsi ada biayanya: 0,35% sampai 0,5% untuk pajak penjualan, sampai 0,25% untuk langganan yang dijual sebagai order bump, dan sampai 8% dari pembayaran pertama pelanggan yang batal berhenti berkat penawaran retensi.
 

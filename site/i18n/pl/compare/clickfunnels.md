@@ -1,5 +1,5 @@
 ---
-source: a541a5d413
+source: 361ff46522
 title: Darmowa alternatywa dla ClickFunnels, open source | OpenFunnel
 h1: OpenFunnel vs ClickFunnels
 description: OpenFunnel i ClickFunnels obok siebie: plany i limity, co zaczyna się dopiero od 197 lub 297 USD, co każde z nich robi lepiej i jak przenieść kontakty.
@@ -52,11 +52,11 @@ Plany nazywają się Launch, Scale i Optimize. Przy płatności za cały rok dwa
 
 | Czego potrzebujesz | OpenFunnel | ClickFunnels |
 | --- | --- | --- |
-| 10 000 kontaktów i 3 kursy | Około 44 USD miesięcznie | 97 USD miesięcznie |
-| 25 000 kontaktów albo webhooki | Około 50 USD miesięcznie | 197 USD miesięcznie |
-| Program partnerski | Około 44 USD miesięcznie | 297 USD miesięcznie |
+| 10 000 kontaktów i 3 kursy | Od 16 USD miesięcznie | 97 USD miesięcznie |
+| 25 000 kontaktów albo webhooki | Od 22 USD miesięcznie | 197 USD miesięcznie |
+| Program partnerski | Od 16 USD miesięcznie | 297 USD miesięcznie |
 
-Na koszt OpenFunnela składają się: 20 USD za konto [ExtraOrbital](https://extraorbital.dev/pricing), około 20 USD za bazę danych, która działa całą dobę, oraz 0,10 USD za 1000 e-maili w Amazon SES, przy czterech e-mailach miesięcznie na kontakt. Na [własnym serwerze](https://www.digitalocean.com/pricing/droplets) zamiast dwóch pierwszych pozycji płacisz od 12 do 24 USD miesięcznie.
+OpenFunnel jest darmowy i hostujesz go, gdzie chcesz. W jego kolumnie liczymy [własny serwer](https://www.digitalocean.com/pricing/droplets) od 12 USD miesięcznie oraz e-maile w Amazon SES, po 0,10 USD za 1000, cztery miesięcznie na kontakt. [ExtraOrbital](https://extraorbital.dev/pricing) jest opcjonalny, po prostu szybciej się z nim zaczyna: 20 USD miesięcznie plus zużycie, do około 20 USD za bazę danych.
 
 Żadne z nich nie bierze części twojej sprzedaży. Własna usługa płatnicza ClickFunnels, Payments AI, pobiera 2,9% + 0,30 USD od płatności i dodatkowe 0,5% za subskrypcje, podatki i faktury.
 

@@ -1,5 +1,5 @@
 ---
-source: ff194dfa87
+source: 0a0a1c4c21
 title: GoHighLevel 대안, 무료 오픈소스 | OpenFunnel
 h1: OpenFunnel vs GoHighLevel 비교
 description: OpenFunnel과 GoHighLevel을 나란히 비교합니다. 내 사업 하나와 고객사 여럿 중 어디에 맞는지, 이메일과 문자까지 넣은 실제 비용, 각각의 강점, 옮기는 방법까지.
@@ -53,11 +53,11 @@ Starter는 월 97달러이고 고객사 계정을 세 개까지 담습니다. Un
 
 | 연락처 | OpenFunnel | GoHighLevel |
 | --- | --- | --- |
-| 2,500개 | 월 약 41달러 | 월 약 104달러 |
-| 10,000개 | 월 약 44달러 | 월 약 124달러 |
-| 25,000개 | 월 약 50달러 | 월 약 165달러 |
+| 2,500개 | 월 13달러부터 | 월 약 104달러 |
+| 10,000개 | 월 16달러부터 | 월 약 124달러 |
+| 25,000개 | 월 22달러부터 | 월 약 165달러 |
 
-OpenFunnel 금액은 [ExtraOrbital](https://extraorbital.dev/pricing) 계정 20달러, 항상 켜져 있는 데이터베이스 약 20달러, 그리고 Amazon 요금으로 계산한 이메일 비용입니다. [내 서버](https://www.digitalocean.com/pricing/droplets)에 설치하면 앞의 두 항목 대신 월 12~24달러가 듭니다. 문자, 통화, AI 비용은 넣지 않았습니다.
+OpenFunnel은 무료이고, 원하는 곳에 호스팅하면 됩니다. OpenFunnel 금액은 월 12달러부터인 [내 서버](https://www.digitalocean.com/pricing/droplets)와 Amazon SES 이메일 비용으로 계산했습니다. 이메일은 1,000통당 0.10달러이고, 연락처마다 한 달에 네 통입니다. [ExtraOrbital](https://extraorbital.dev/pricing)은 선택 사항이며, 더 빨리 시작할 수 있을 뿐입니다. 월 20달러에 사용량 요금이 더해지고, 데이터베이스는 최대 약 20달러입니다. 문자, 통화, AI 비용은 넣지 않았습니다.
 
 ## 바꾸면 얻는 것
 

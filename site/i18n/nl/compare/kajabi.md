@@ -1,5 +1,5 @@
 ---
-source: 12e3b165db
+source: 8dc2731e7e
 title: Alternatief voor Kajabi, gratis en open source | OpenFunnel
 h1: OpenFunnel vs Kajabi
 description: OpenFunnel en Kajabi naast elkaar: prijzen per aantal contacten, kosten per verkoop, wie waar beter in is en hoe je je cursussen overzet.
@@ -50,11 +50,11 @@ De pakketten zijn Basic voor $ 179 per maand, Growth voor $ 249 en Pro voor $ 49
 
 | Contacten | OpenFunnel | Kajabi |
 | --- | --- | --- |
-| 2.500 | Ongeveer $ 41 per maand | $ 179 per maand |
-| 12.500 | Ongeveer $ 45 per maand | $ 229 per maand |
-| 25.000 | Ongeveer $ 50 per maand | $ 249 per maand |
+| 2.500 | Vanaf $ 13 per maand | $ 179 per maand |
+| 12.500 | Vanaf $ 17 per maand | $ 229 per maand |
+| 25.000 | Vanaf $ 22 per maand | $ 249 per maand |
 
-Bij OpenFunnel staat wat nodig is om het te laten draaien: $ 20 voor een account bij [ExtraOrbital](https://extraorbital.dev/pricing), ongeveer $ 20 voor een database die dag en nacht werkt, en $ 0,10 per 1.000 e-mails met Amazon SES, bij vier e-mails per contact per maand. Op [een eigen server](https://www.digitalocean.com/pricing/droplets) betaal je in plaats van de eerste twee $ 12 tot $ 24 per maand.
+OpenFunnel is gratis, en je host het waar je wilt. In de kolom tellen we [een eigen server](https://www.digitalocean.com/pricing/droplets) vanaf $ 12 per maand en de e-mails met Amazon SES, voor $ 0,10 per 1.000 en vier per contact per maand. [ExtraOrbital](https://extraorbital.dev/pricing) is optioneel, het is alleen sneller geregeld: $ 20 per maand, plus verbruik, tot ongeveer $ 20 voor de database.
 
 Kajabi houdt niets in op je verkopen. Met de eigen dienst, Kajabi Payments, lopen de transactiekosten in de Verenigde Staten van 2,7% tot 2,9% + $ 0,30, plus 0,7% bij abonnementen. Gebruik je liever je eigen Stripe-account in een land waar die dienst bestaat, dan rekent Kajabi 2% extra bij Basic, 1% bij Growth en 0,5% bij Pro.
 

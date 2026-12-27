@@ -1,5 +1,5 @@
 ---
-source: 471bb9b0ca
+source: 059da25d58
 title: オープンソースのメール配信システム、セルフホスト | OpenFunnel
 h1: コンタクトが増えても値上がりしない、メール配信。
 description: 一斉配信とステップメールを自分のサーバーから。Amazon SES、Resend、ExtraOrbitalで送信し、コンタクト数は無制限、1,000通0.10ドルから使えます。
@@ -65,4 +65,4 @@ ExtraOrbitalで動かしてドメインを接続する場合、送信の設定�
 
 ### オールインワンのプラットフォームより安いですか？
 
-リストの大きさによります。コンタクトが1,000人なら、[systeme.io](/compare/systeme-io)の無料プランにはなかなか勝てません。25,000人の場合、[ClickFunnels](/compare/clickfunnels)は月額197ドル、[Kajabi](/compare/kajabi)は249ドル、[Kartra](/compare/kartra)は549ドルです。OpenFunnelは、サーバー代とメール代を合わせて約50ドルです。
+リストの大きさによります。コンタクトが1,000人なら、[systeme.io](/compare/systeme-io)の無料プランにはなかなか勝てません。25,000人の場合、[ClickFunnels](/compare/clickfunnels)は月額197ドル、[Kajabi](/compare/kajabi)は249ドル、[Kartra](/compare/kartra)は549ドルです。OpenFunnelは、サーバー代とメール代を合わせて22ドルからです。

@@ -52,11 +52,11 @@ Core costs $79 a month, or $710 a year. It sells your products, but without orde
 
 | What you need | OpenFunnel | SamCart |
 | --- | --- | --- |
-| A checkout and courses | About $40 a month | $79 a month |
-| Order bumps, upsells and affiliates | About $40 a month | $199 a month |
-| The same, with emails to 10,000 contacts | About $44 a month | $199 a month, plus an email tool |
+| A checkout and courses | From $12 a month | $79 a month |
+| Order bumps, upsells and affiliates | From $12 a month | $199 a month |
+| The same, with emails to 10,000 contacts | From $16 a month | $199 a month, plus an email tool |
 
-OpenFunnel's side is the cost of running it: $20 for an [ExtraOrbital](https://extraorbital.dev/pricing) account, about $20 for a database that works day and night, and $0.10 per 1,000 emails with Amazon SES, at four emails a month per contact. On [a server of your own](https://www.digitalocean.com/pricing/droplets), $12 to $24 a month replaces the first two. Card fees are the same on both sides: 2.9% + $0.30 with Stripe in the United States.
+OpenFunnel is free, and you host it where you want. Its column counts [a server of your own](https://www.digitalocean.com/pricing/droplets), from $12 a month, and emails with Amazon SES, at $0.10 per 1,000 and four a month per contact. [ExtraOrbital](https://extraorbital.dev/pricing) is optional, just faster to set up: $20 a month, plus usage, up to about $20 for the database. Card fees are the same on both sides: 2.9% + $0.30 with Stripe in the United States.
 
 SamCart takes no share of your sales today. Its terms let it add a fee, at any time, on any payment service other than its own.
 

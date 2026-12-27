@@ -1,5 +1,5 @@
 ---
-source: 7466d41d14
+source: 957098239f
 title: Darmowa alternatywa dla Skoola, open source | OpenFunnel
 h1: OpenFunnel vs Skool
 description: OpenFunnel i Skool obok siebie: opłaty 10% i 2,9%, kto przyprowadza ci członków, co potrafi każda społeczność i jak przenieść swoją.
@@ -51,12 +51,12 @@ Oto łączny koszt, gdy każdy członek płaci 49 USD miesięcznie, razem z opł
 
 | Członkowie | OpenFunnel ze Stripe | Skool, najtańszy plan |
 | --- | --- | --- |
-| 5 | Około 50 USD miesięcznie | 35 USD miesięcznie |
-| 20 | Około 81 USD miesięcznie | 113 USD miesięcznie |
-| 100 | Około 246 USD miesięcznie | 271 USD miesięcznie |
-| 500 | Około 1072 USD miesięcznie | 960 USD miesięcznie |
+| 5 | Od 22 USD miesięcznie | 35 USD miesięcznie |
+| 20 | Od 53 USD miesięcznie | 113 USD miesięcznie |
+| 100 | Od 218 USD miesięcznie | 271 USD miesięcznie |
+| 500 | Od 1044 USD miesięcznie | 960 USD miesięcznie |
 
-Na koszt OpenFunnela składa się 40 USD za hosting na [ExtraOrbital](https://extraorbital.dev/pricing), a do tego opłaty Stripe: 2,9% + 0,30 USD oraz 0,7% od subskrypcji. Skool wychodzi więc taniej na początku, przy sprzedaży poniżej około 500 USD miesięcznie, i znowu powyżej 8400 USD. Pomiędzy tymi kwotami taniej wychodzi OpenFunnel. Różnica jest niewielka, więc nie patrz tylko na cenę: zastanów się, kto przyprowadza członków i pod czyim adresem będą się spotykać.
+Na koszt OpenFunnela składa się [własny serwer](https://www.digitalocean.com/pricing/droplets) za 12 USD miesięcznie, a do tego opłaty Stripe: 2,9% + 0,30 USD oraz 0,7% od subskrypcji. Skool wychodzi więc taniej tylko przy pierwszych członkach, przy sprzedaży poniżej około 50 USD miesięcznie, i znowu powyżej 12 400 USD. Pomiędzy tymi kwotami taniej wychodzi OpenFunnel. [ExtraOrbital](https://extraorbital.dev/pricing) jest opcjonalny, po prostu szybciej się z nim zaczyna: 20 USD miesięcznie plus zużycie. Różnica jest niewielka, więc nie patrz tylko na cenę: zastanów się, kto przyprowadza członków i pod czyim adresem będą się spotykać.
 
 Jedną opłatę łatwo przeoczyć. Gdy to Skool znajdzie dla ciebie członka, zatrzymuje 30% tego, co ta osoba płaci, przy każdym odnowieniu. Ta opcja jest domyślnie włączona, ale możesz ją wyłączyć.
 

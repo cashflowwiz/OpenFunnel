@@ -1,5 +1,5 @@
 ---
-source: 057e6f2346
+source: f698f13a01
 title: Alternativa a Podia gratis y de código abierto | OpenFunnel
 h1: OpenFunnel vs Podia
 description: OpenFunnel y Podia frente a frente: la comisión del 5 %, lo que cuesta una lista que crece, quién tiene cuestionarios, eventos o upsells en un clic y cómo migrar.
@@ -54,15 +54,15 @@ Los planes son Mover, a 49 USD al mes, Shaker, a 99, y Earthquaker, a 179. Si pa
 
 | Suscriptores de email | OpenFunnel | Podia |
 | --- | --- | --- |
-| 100 | Unos 40 USD al mes | 49 USD al mes, más el 5 % de tus ventas |
-| 500 | Unos 40 USD al mes | 99 USD al mes |
-| 5000 | Unos 42 USD al mes | 144 USD al mes |
-| 10 000 | Unos 44 USD al mes | 169 USD al mes |
-| 25 000 | Unos 50 USD al mes | 234 USD al mes |
+| 100 | Desde 12 USD al mes | 49 USD al mes, más el 5 % de tus ventas |
+| 500 | Desde 12 USD al mes | 99 USD al mes |
+| 5000 | Desde 14 USD al mes | 144 USD al mes |
+| 10 000 | Desde 16 USD al mes | 169 USD al mes |
+| 25 000 | Desde 22 USD al mes | 234 USD al mes |
 
 A partir de la segunda fila, es el plan Shaker, que no cobra comisión. Mover cuesta 50 USD menos, pero su 5 % lo iguala en cuanto vendes 1000 USD al mes.
 
-La columna de OpenFunnel es lo que hace falta para tenerlo en marcha: 20 USD por una cuenta de [ExtraOrbital](https://extraorbital.dev/pricing), unos 20 USD por una base de datos activa día y noche, y 0,10 USD por cada 1000 emails con Amazon SES, contando cuatro emails al mes por contacto. Con [un servidor propio](https://www.digitalocean.com/pricing/droplets), en vez de esos dos primeros gastos pagas entre 12 y 24 USD al mes.
+OpenFunnel es gratis y lo alojas donde quieras. Su columna cuenta [un servidor propio](https://www.digitalocean.com/pricing/droplets), desde 12 USD al mes, y los emails con Amazon SES, a 0,10 USD por cada 1000 y cuatro al mes por contacto. [ExtraOrbital](https://extraorbital.dev/pricing) es opcional, solo es más rápido de poner en marcha: 20 USD al mes, más el consumo, hasta unos 20 USD por la base de datos.
 
 ## Lo que ganas
 

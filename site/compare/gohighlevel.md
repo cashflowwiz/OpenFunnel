@@ -55,11 +55,11 @@ Then comes the usage. Each email, text, call minute and AI answer is taken from 
 
 | Contacts | OpenFunnel | GoHighLevel |
 | --- | --- | --- |
-| 2,500 | About $41 a month | About $104 a month |
-| 10,000 | About $44 a month | About $124 a month |
-| 25,000 | About $50 a month | About $165 a month |
+| 2,500 | From $13 a month | About $104 a month |
+| 10,000 | From $16 a month | About $124 a month |
+| 25,000 | From $22 a month | About $165 a month |
 
-OpenFunnel's side counts $20 for an [ExtraOrbital](https://extraorbital.dev/pricing) account, about $20 for a database that works day and night, and the emails at Amazon's price. On [a server of your own](https://www.digitalocean.com/pricing/droplets), $12 to $24 a month replaces the first two. Texts, calls and AI are left out.
+OpenFunnel is free, and you host it where you want. Its column counts [a server of your own](https://www.digitalocean.com/pricing/droplets), from $12 a month, and emails with Amazon SES, at $0.10 per 1,000 and four a month per contact. [ExtraOrbital](https://extraorbital.dev/pricing) is optional, just faster to set up: $20 a month, plus usage, up to about $20 for the database. Texts, calls and AI are left out.
 
 ## What you'd gain
 

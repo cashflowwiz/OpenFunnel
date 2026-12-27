@@ -1,5 +1,5 @@
 ---
-source: ff194dfa87
+source: 0a0a1c4c21
 title: Alternatief voor GoHighLevel, gratis en open source | OpenFunnel
 h1: OpenFunnel vs GoHighLevel
 description: OpenFunnel en GoHighLevel naast elkaar: één bedrijf of veel klanten, de echte kosten met e-mails en sms'jes, wie waar beter in is en hoe je overstapt.
@@ -53,11 +53,11 @@ Daar komt het verbruik bij. Elke e-mail, sms, belminuut en elk AI-antwoord gaat 
 
 | Contacten | OpenFunnel | GoHighLevel |
 | --- | --- | --- |
-| 2.500 | Ongeveer $ 41 per maand | Ongeveer $ 104 per maand |
-| 10.000 | Ongeveer $ 44 per maand | Ongeveer $ 124 per maand |
-| 25.000 | Ongeveer $ 50 per maand | Ongeveer $ 165 per maand |
+| 2.500 | Vanaf $ 13 per maand | Ongeveer $ 104 per maand |
+| 10.000 | Vanaf $ 16 per maand | Ongeveer $ 124 per maand |
+| 25.000 | Vanaf $ 22 per maand | Ongeveer $ 165 per maand |
 
-Bij OpenFunnel zijn meegeteld: $ 20 voor een account bij [ExtraOrbital](https://extraorbital.dev/pricing), ongeveer $ 20 voor een database die dag en nacht werkt, en de e-mails tegen de prijs van Amazon. Op [een eigen server](https://www.digitalocean.com/pricing/droplets) betaal je in plaats van de eerste twee $ 12 tot $ 24 per maand. Sms'jes, telefoongesprekken en AI zijn niet meegerekend.
+OpenFunnel is gratis, en je host het waar je wilt. In de kolom tellen we [een eigen server](https://www.digitalocean.com/pricing/droplets) vanaf $ 12 per maand en de e-mails met Amazon SES, voor $ 0,10 per 1.000 en vier per contact per maand. [ExtraOrbital](https://extraorbital.dev/pricing) is optioneel, het is alleen sneller geregeld: $ 20 per maand, plus verbruik, tot ongeveer $ 20 voor de database. Sms'jes, telefoongesprekken en AI zijn niet meegerekend.
 
 ## Wat je wint
 

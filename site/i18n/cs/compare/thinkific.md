@@ -1,5 +1,5 @@
 ---
-source: 0959cc61ec
+source: 0f8a2f6508
 title: Alternativa k Thinkificu, zdarma a open source | OpenFunnel
 h1: OpenFunnel vs. Thinkific
 description: Srovnání OpenFunnelu a Thinkificu: tarify od 109 USD měsíčně, poplatek za vlastní účet Stripe, v čem je kdo lepší a jak přejít.
@@ -54,11 +54,11 @@ Start stojí 109 USD měsíčně, Grow 219 USD a Expand 499 USD. Při roční pl
 
 | Co potřebujete | OpenFunnel | Thinkific |
 | --- | --- | --- |
-| Kurzy a jednu komunitu | Asi 41 USD měsíčně | 109 USD měsíčně |
-| E-maily všem studentům, bez názvu platformy | Asi 41 USD měsíčně | 219 USD měsíčně |
+| Kurzy a jednu komunitu | Od 13 USD měsíčně | 109 USD měsíčně |
+| E-maily všem studentům, bez názvu platformy | Od 13 USD měsíčně | 219 USD měsíčně |
 | Víc než tři komunity | Jedna na instalaci | 499 USD měsíčně |
 
-U OpenFunnelu je to cena provozu: 20 USD za účet [ExtraOrbital](https://extraorbital.dev/pricing), asi 20 USD za databázi, která běží ve dne v noci, a 1 USD za 10 000 e-mailů přes Amazon SES. Na [vlastním serveru](https://www.digitalocean.com/pricing/droplets) první dvě položky nahradí 12 až 24 USD měsíčně.
+OpenFunnel je zdarma a hostujete ho, kde chcete. V jeho sloupci počítáme [vlastní server](https://www.digitalocean.com/pricing/droplets) od 12 USD měsíčně a 1 USD za 10 000 e-mailů přes Amazon SES. [ExtraOrbital](https://extraorbital.dev/pricing) je volitelný, jen je s ním spuštění rychlejší: 20 USD měsíčně plus spotřeba, u databáze až asi 20 USD.
 
 Z prodejů, které jdou přes jeho vlastní platební službu, si Thinkific nebere nic. Když použijete svůj účet Stripe nebo PayPal, přidá si v zemích, které uvádí, 2 % v tarifu Start, 1 % v Grow a 0,5 % v Expand. Jeho platební službu navíc vyžaduje i většina jeho prodejních nástrojů včetně order bumpů.
 

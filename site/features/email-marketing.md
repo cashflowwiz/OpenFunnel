@@ -68,4 +68,4 @@ Yes, with a CSV file. People who had unsubscribed stay unsubscribed if the file 
 
 ### Is it cheaper than an all-in-one platform?
 
-It depends on your list. With 1,000 contacts, the free plan of [systeme.io](/compare/systeme-io) is hard to beat. With 25,000, [ClickFunnels](/compare/clickfunnels) costs $197 a month, [Kajabi](/compare/kajabi) $249 and [Kartra](/compare/kartra) $549. OpenFunnel costs about $50, hosting and emails included.
+It depends on your list. With 1,000 contacts, the free plan of [systeme.io](/compare/systeme-io) is hard to beat. With 25,000, [ClickFunnels](/compare/clickfunnels) costs $197 a month, [Kajabi](/compare/kajabi) $249 and [Kartra](/compare/kartra) $549. OpenFunnel costs from $22, hosting and emails included.

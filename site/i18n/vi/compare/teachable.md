@@ -1,5 +1,5 @@
 ---
-source: 94cfb465e5
+source: fa9e27ae11
 title: Phần mềm thay thế Teachable miễn phí, mã nguồn mở | OpenFunnel
 h1: So sánh OpenFunnel và Teachable
 description: OpenFunnel và Teachable đặt cạnh nhau: mức phí 7,5%, giới hạn sản phẩm, ai nộp thuế bán hàng cho bạn, mỗi bên mạnh ở đâu, và cách chuyển sang.
@@ -51,11 +51,11 @@ Gói Starter giá 39 USD mỗi tháng, Builder giá 89 USD và Growth giá 189 U
 
 | Bạn cần | OpenFunnel | Teachable |
 | --- | --- | --- |
-| Doanh thu 500 USD mỗi tháng, tối đa 5 sản phẩm | Khoảng 41 USD/tháng | 77 USD/tháng, tính cả 7,5% |
-| Tối đa 10 sản phẩm | Khoảng 41 USD/tháng | 89 USD/tháng |
-| 11 đến 50 sản phẩm | Khoảng 41 USD/tháng | 189 USD/tháng |
+| Doanh thu 500 USD mỗi tháng, tối đa 5 sản phẩm | Từ 13 USD/tháng | 77 USD/tháng, tính cả 7,5% |
+| Tối đa 10 sản phẩm | Từ 13 USD/tháng | 89 USD/tháng |
+| 11 đến 50 sản phẩm | Từ 13 USD/tháng | 189 USD/tháng |
 
-Cột OpenFunnel là chi phí để vận hành: 20 USD cho tài khoản [ExtraOrbital](https://extraorbital.dev/pricing), khoảng 20 USD cho cơ sở dữ liệu chạy suốt ngày đêm, và 1 USD cho 10.000 email qua Amazon SES. Nếu dùng [máy chủ riêng (VPS)](https://www.digitalocean.com/pricing/droplets), 12 đến 24 USD mỗi tháng thay cho hai khoản đầu.
+OpenFunnel miễn phí, và bạn đặt nó ở đâu tùy ý. Cột này tính [máy chủ riêng (VPS)](https://www.digitalocean.com/pricing/droplets), từ 12 USD mỗi tháng, và 1 USD cho 10.000 email qua Amazon SES. [ExtraOrbital](https://extraorbital.dev/pricing) là tùy chọn, chỉ nhanh hơn khi bắt đầu: 20 USD mỗi tháng, cộng phí theo mức sử dụng, tối đa khoảng 20 USD cho cơ sở dữ liệu.
 
 Hãy để ý số học viên miễn phí. Với tài khoản mở từ ngày 3/9/2026, quá 100 học viên không trả tiền qua Teachable thì mỗi người thêm tốn 0,50 USD mỗi tháng. Con số này tính cả học viên bạn nhập vào, và học viên dùng mã giảm giá 100%.
 

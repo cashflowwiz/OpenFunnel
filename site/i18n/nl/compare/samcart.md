@@ -1,5 +1,5 @@
 ---
-source: 4fc7e6f4cd
+source: bbbf116683
 title: Alternatief voor SamCart, gratis en open source | OpenFunnel
 h1: OpenFunnel vs SamCart
 description: OpenFunnel en SamCart naast elkaar: order bumps, upsells en affiliates met of zonder het pakket van $ 199, wie de e-mails verstuurt en hoe je overstapt.
@@ -50,11 +50,11 @@ Core kost $ 79 per maand, of $ 710 per jaar. Je verkoopt er je producten mee, ma
 
 | Wat je nodig hebt | OpenFunnel | SamCart |
 | --- | --- | --- |
-| Een checkout en cursussen | Ongeveer $ 40 per maand | $ 79 per maand |
-| Order bumps, upsells en affiliates | Ongeveer $ 40 per maand | $ 199 per maand |
-| Hetzelfde, met e-mails naar 10.000 contacten | Ongeveer $ 44 per maand | $ 199 per maand, plus een e-mailtool |
+| Een checkout en cursussen | Vanaf $ 12 per maand | $ 79 per maand |
+| Order bumps, upsells en affiliates | Vanaf $ 12 per maand | $ 199 per maand |
+| Hetzelfde, met e-mails naar 10.000 contacten | Vanaf $ 16 per maand | $ 199 per maand, plus een e-mailtool |
 
-Bij OpenFunnel staat wat het kost om het te laten draaien: $ 20 voor een account bij [ExtraOrbital](https://extraorbital.dev/pricing), ongeveer $ 20 voor een database die dag en nacht werkt, en $ 0,10 per 1.000 e-mails met Amazon SES, bij vier e-mails per contact per maand. Op [een eigen server](https://www.digitalocean.com/pricing/droplets) betaal je in plaats van de eerste twee $ 12 tot $ 24 per maand. De transactiekosten zijn bij allebei hetzelfde: 2,9% + $ 0,30 met Stripe in de Verenigde Staten.
+OpenFunnel is gratis, en je host het waar je wilt. In de kolom tellen we [een eigen server](https://www.digitalocean.com/pricing/droplets) vanaf $ 12 per maand en de e-mails met Amazon SES, voor $ 0,10 per 1.000 en vier per contact per maand. [ExtraOrbital](https://extraorbital.dev/pricing) is optioneel, het is alleen sneller geregeld: $ 20 per maand, plus verbruik, tot ongeveer $ 20 voor de database. De transactiekosten zijn bij allebei hetzelfde: 2,9% + $ 0,30 met Stripe in de Verenigde Staten.
 
 SamCart houdt nu niets in op je verkopen. Volgens de voorwaarden mag het op elk moment kosten gaan rekenen voor elke betaaldienst die niet van SamCart zelf is.
 

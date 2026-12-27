@@ -1,5 +1,5 @@
 ---
-source: a541a5d413
+source: 361ff46522
 title: Alternatief voor ClickFunnels, gratis en open source | OpenFunnel
 h1: OpenFunnel vs ClickFunnels
 description: OpenFunnel en ClickFunnels naast elkaar: pakketten en limieten, wat pas bij $ 197 of $ 297 begint, wie waar beter in is en hoe je je contacten overzet.
@@ -52,11 +52,11 @@ De pakketten heten Launch, Scale en Optimize. Betaal je per jaar, dan krijg je t
 
 | Wat je nodig hebt | OpenFunnel | ClickFunnels |
 | --- | --- | --- |
-| 10.000 contacten en 3 cursussen | Ongeveer $ 44 per maand | $ 97 per maand |
-| 25.000 contacten, of webhooks | Ongeveer $ 50 per maand | $ 197 per maand |
-| Een affiliateprogramma | Ongeveer $ 44 per maand | $ 297 per maand |
+| 10.000 contacten en 3 cursussen | Vanaf $ 16 per maand | $ 97 per maand |
+| 25.000 contacten, of webhooks | Vanaf $ 22 per maand | $ 197 per maand |
+| Een affiliateprogramma | Vanaf $ 16 per maand | $ 297 per maand |
 
-Bij OpenFunnel staat wat het kost om het te laten draaien: $ 20 voor een account bij [ExtraOrbital](https://extraorbital.dev/pricing), ongeveer $ 20 voor een database die dag en nacht werkt, en $ 0,10 per 1.000 e-mails met Amazon SES, bij vier e-mails per contact per maand. Op [een eigen server](https://www.digitalocean.com/pricing/droplets) betaal je in plaats van de eerste twee $ 12 tot $ 24 per maand.
+OpenFunnel is gratis, en je host het waar je wilt. In de kolom tellen we [een eigen server](https://www.digitalocean.com/pricing/droplets) vanaf $ 12 per maand en de e-mails met Amazon SES, voor $ 0,10 per 1.000 en vier per contact per maand. [ExtraOrbital](https://extraorbital.dev/pricing) is optioneel, het is alleen sneller geregeld: $ 20 per maand, plus verbruik, tot ongeveer $ 20 voor de database.
 
 Geen van beide houdt iets in op je verkopen. De eigen betaaldienst van ClickFunnels, Payments AI, rekent 2,9% + $ 0,30 per betaling, en 0,5% extra als je er ook de facturatie en de belasting mee regelt.
 

@@ -1,5 +1,5 @@
 ---
-source: 12e3b165db
+source: 8dc2731e7e
 title: Kajabi 替代品：免费、开源 | OpenFunnel
 h1: OpenFunnel 与 Kajabi 对比
 description: OpenFunnel 与 Kajabi 逐项对比：按联系人数量算的价格、销售抽成、各自的强项，以及怎么把课程搬过来。
@@ -50,11 +50,11 @@ Kajabi 把课程、教练服务、邮件、页面和社群放进一份订阅里�
 
 | 联系人 | OpenFunnel | Kajabi |
 | --- | --- | --- |
-| 2,500 | 每月约 41 美元 | 每月 179 美元 |
-| 12,500 | 每月约 45 美元 | 每月 229 美元 |
-| 25,000 | 每月约 50 美元 | 每月 249 美元 |
+| 2,500 | 每月13 美元起 | 每月 179 美元 |
+| 12,500 | 每月17 美元起 | 每月 229 美元 |
+| 25,000 | 每月22 美元起 | 每月 249 美元 |
 
-OpenFunnel 这一列是运行它需要的费用：[ExtraOrbital](https://extraorbital.dev/pricing) 账户 20 美元，全天候运行的数据库约 20 美元，用 Amazon SES 发邮件每 1,000 封 0.10 美元，按每个联系人每月四封计算。换成[自己的服务器](https://www.digitalocean.com/pricing/droplets)，前两项就变成每月 12 到 24 美元。
+OpenFunnel 是免费的，想放在哪里就放在哪里。这一列算的是[自己的服务器](https://www.digitalocean.com/pricing/droplets)，每月 12 美元起，加上用 Amazon SES 发邮件，每 1,000 封 0.10 美元，按每个联系人每月四封计算。[ExtraOrbital](https://extraorbital.dev/pricing) 不是必须的，只是上线更快：每月 20 美元，另按用量计费，数据库最多约 20 美元。
 
 Kajabi 不从销售里抽成。用它自己的支付服务 Kajabi Payments，美国的支付手续费是 2.7% 到 2.9% + 0.30 美元，订阅再加 0.7%。在有这项服务的地方，如果你更想用自己的 Stripe 账户，Kajabi 会加收费用：Basic 2%，Growth 1%，Pro 0.5%。
 

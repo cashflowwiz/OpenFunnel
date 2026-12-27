@@ -1,5 +1,5 @@
 ---
-source: 9c85bddbc7
+source: 8acf7411fb
 title: Alternatif Kartra gratis dan open source | OpenFunnel
 h1: OpenFunnel vs Kartra
 description: Perbandingan OpenFunnel dan Kartra: yang terjadi kalau batas kontak terlewati, fitur yang baru ada mulai $229 per bulan, siapa unggul di bagian mana, dan cara pindah.
@@ -49,12 +49,12 @@ Di atas kertas, Kartra dan OpenFunnel mirip: halaman, funnel, checkout, email, k
 
 | Kontak | OpenFunnel | Kartra |
 | --- | --- | --- |
-| 500 | Sekitar $40 per bulan | $59 per bulan, ditambah 5% dari penjualan |
-| 2.500 | Sekitar $41 per bulan | $119 per bulan |
-| 12.500 | Sekitar $45 per bulan | $229 per bulan |
-| 25.000 | Sekitar $50 per bulan | $549 per bulan |
+| 500 | Mulai $12 per bulan | $59 per bulan, ditambah 5% dari penjualan |
+| 2.500 | Mulai $13 per bulan | $119 per bulan |
+| 12.500 | Mulai $17 per bulan | $229 per bulan |
+| 25.000 | Mulai $22 per bulan | $549 per bulan |
 
-Angka OpenFunnel adalah biaya untuk menjalankannya: $20 untuk akun [ExtraOrbital](https://extraorbital.dev/pricing), sekitar $20 untuk database yang aktif siang malam, dan $0,10 per 1.000 email dengan Amazon SES, dengan hitungan empat email per bulan untuk setiap kontak. Di [server Anda sendiri](https://www.digitalocean.com/pricing/droplets), dua biaya pertama itu diganti $12 sampai $24 per bulan.
+OpenFunnel gratis, dan Anda bebas memilih hosting-nya. Kolomnya menghitung [server Anda sendiri](https://www.digitalocean.com/pricing/droplets), mulai $12 per bulan, dan email dengan Amazon SES, $0,10 per 1.000 dengan empat email per bulan untuk setiap kontak. [ExtraOrbital](https://extraorbital.dev/pricing) tidak wajib, hanya lebih cepat disiapkan: $20 per bulan, ditambah pemakaian, sampai sekitar $20 untuk database.
 
 Kalau dibayar tahunan, harga Kartra menjadi $52, $99, $189, dan $429 per bulan. Jatah kontak tidak bisa ditambah terpisah: begitu batasnya terlewati, akun Anda otomatis naik ke paket berikutnya, dan selisihnya langsung ditagih. Satu kontak saja di atas 12.500 menaikkan tagihan Anda dari $229 ke $549 per bulan.
 

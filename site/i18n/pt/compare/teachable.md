@@ -1,5 +1,5 @@
 ---
-source: 94cfb465e5
+source: fa9e27ae11
 title: Alternativa ao Teachable, grátis e open source | OpenFunnel
 h1: OpenFunnel vs Teachable
 description: OpenFunnel e Teachable lado a lado: a taxa de 7,5%, os limites de produtos, quem paga o imposto sobre vendas, o que cada um faz melhor e como migrar.
@@ -51,11 +51,11 @@ O Starter custa US$ 39 por mês, o Builder, US$ 89, e o Growth, US$ 189. No paga
 
 | Do que você precisa | OpenFunnel | Teachable |
 | --- | --- | --- |
-| US$ 500 de vendas por mês, no máximo 5 produtos | Cerca de US$ 41 por mês | US$ 77 por mês, com os 7,5% |
-| Até 10 produtos | Cerca de US$ 41 por mês | US$ 89 por mês |
-| De 11 a 50 produtos | Cerca de US$ 41 por mês | US$ 189 por mês |
+| US$ 500 de vendas por mês, no máximo 5 produtos | A partir de US$ 13 por mês | US$ 77 por mês, com os 7,5% |
+| Até 10 produtos | A partir de US$ 13 por mês | US$ 89 por mês |
+| De 11 a 50 produtos | A partir de US$ 13 por mês | US$ 189 por mês |
 
-O valor do OpenFunnel é o custo para manter tudo no ar: US$ 20 por uma conta na [ExtraOrbital](https://extraorbital.dev/pricing), cerca de US$ 20 por um banco de dados que funciona dia e noite e US$ 1 por 10.000 e-mails com o Amazon SES. Em [um servidor próprio](https://www.digitalocean.com/pricing/droplets), os dois primeiros custos viram um só, de US$ 12 a US$ 24 por mês.
+O OpenFunnel é grátis, e você hospeda onde quiser. A coluna dele conta [um servidor próprio](https://www.digitalocean.com/pricing/droplets), a partir de US$ 12 por mês, e US$ 1 por 10.000 e-mails com o Amazon SES. A [ExtraOrbital](https://extraorbital.dev/pricing) é opcional, só é mais rápida de configurar: US$ 20 por mês, mais o consumo, até cerca de US$ 20 pelo banco de dados.
 
 Fique de olho nos alunos gratuitos. As escolas abertas desde 3 de setembro de 2026 pagam US$ 0,50 por mês por cada aluno acima de 100 que não pagou pelo Teachable. Isso inclui os que você importa e os que usaram um cupom de 100%.
 

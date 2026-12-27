@@ -1,5 +1,5 @@
 ---
-source: a541a5d413
+source: 361ff46522
 title: Alternatif ClickFunnels gratis dan open source | OpenFunnel
 h1: OpenFunnel vs ClickFunnels
 description: Perbandingan OpenFunnel dan ClickFunnels: paket dan batasannya, fitur yang baru ada mulai $197 atau $297, kelebihan masing-masing, dan cara memindahkan kontak.
@@ -52,11 +52,11 @@ Paketnya bernama Launch, Scale, dan Optimize. Kalau dibayar tahunan, Anda dapat 
 
 | Yang Anda butuhkan | OpenFunnel | ClickFunnels |
 | --- | --- | --- |
-| 10.000 kontak dan 3 kursus | Sekitar $44 per bulan | $97 per bulan |
-| 25.000 kontak, atau webhook | Sekitar $50 per bulan | $197 per bulan |
-| Program afiliasi | Sekitar $44 per bulan | $297 per bulan |
+| 10.000 kontak dan 3 kursus | Mulai $16 per bulan | $97 per bulan |
+| 25.000 kontak, atau webhook | Mulai $22 per bulan | $197 per bulan |
+| Program afiliasi | Mulai $16 per bulan | $297 per bulan |
 
-Angka OpenFunnel adalah biaya untuk menjalankannya: $20 untuk akun [ExtraOrbital](https://extraorbital.dev/pricing), sekitar $20 untuk database yang aktif siang malam, dan $0,10 per 1.000 email dengan Amazon SES, dengan hitungan empat email per bulan untuk setiap kontak. Di [server Anda sendiri](https://www.digitalocean.com/pricing/droplets), dua biaya pertama itu diganti $12 sampai $24 per bulan.
+OpenFunnel gratis, dan Anda bebas memilih hosting-nya. Kolomnya menghitung [server Anda sendiri](https://www.digitalocean.com/pricing/droplets), mulai $12 per bulan, dan email dengan Amazon SES, $0,10 per 1.000 dengan empat email per bulan untuk setiap kontak. [ExtraOrbital](https://extraorbital.dev/pricing) tidak wajib, hanya lebih cepat disiapkan: $20 per bulan, ditambah pemakaian, sampai sekitar $20 untuk database.
 
 Keduanya tidak mengambil bagian dari penjualan Anda. Layanan pembayaran milik ClickFunnels, Payments AI, mengenakan 2,9% + $0,30 per pembayaran, ditambah 0,5% kalau memakai penagihan, pajak, dan invoice.
 

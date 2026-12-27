@@ -1,5 +1,5 @@
 ---
-source: 471bb9b0ca
+source: 059da25d58
 title: ओपन सोर्स ईमेल मार्केटिंग, सेल्फ़ होस्टेड | OpenFunnel
 h1: ईमेल मार्केटिंग, जिसमें हर कॉन्टैक्ट का पैसा नहीं लगता।
 description: अपने सर्वर पर ब्रॉडकास्ट और सीक्वेंस बनाएँ, और Amazon SES, Resend या ExtraOrbital से भेजें। कॉन्टैक्ट की कोई लिमिट नहीं, हर 1,000 ईमेल पर $0.10 से शुरू।
@@ -65,4 +65,4 @@ ExtraOrbital पर होस्ट करें और अपना डोम�
 
 ### क्या यह ऑल इन वन प्लेटफ़ॉर्म से सस्ता है?
 
-यह आपकी लिस्ट पर निर्भर करता है। 1,000 कॉन्टैक्ट हों, तो [systeme.io](/compare/systeme-io) के फ़्री प्लान को मात देना मुश्किल है। 25,000 कॉन्टैक्ट पर हर महीने [ClickFunnels](/compare/clickfunnels) $197 का पड़ता है, [Kajabi](/compare/kajabi) $249 का और [Kartra](/compare/kartra) $549 का। OpenFunnel लगभग $50 का पड़ता है, होस्टिंग और ईमेल मिलाकर।
+यह आपकी लिस्ट पर निर्भर करता है। 1,000 कॉन्टैक्ट हों, तो [systeme.io](/compare/systeme-io) के फ़्री प्लान को मात देना मुश्किल है। 25,000 कॉन्टैक्ट पर हर महीने [ClickFunnels](/compare/clickfunnels) $197 का पड़ता है, [Kajabi](/compare/kajabi) $249 का और [Kartra](/compare/kartra) $549 का। OpenFunnel $22 से शुरू होता है, होस्टिंग और ईमेल मिलाकर।

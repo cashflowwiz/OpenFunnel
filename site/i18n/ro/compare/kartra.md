@@ -1,5 +1,5 @@
 ---
-source: 9c85bddbc7
+source: 8acf7411fb
 title: Alternativă la Kartra, gratuită și open source | OpenFunnel
 h1: OpenFunnel vs Kartra
 description: OpenFunnel și Kartra, față în față: ce se întâmplă peste limita de contacte, ce începe abia de la 229 $ pe lună, unde câștigă fiecare și cum te muți.
@@ -49,12 +49,12 @@ Pe hârtie, Kartra și OpenFunnel seamănă: pagini, funneluri, un checkout, ema
 
 | Contacte | OpenFunnel | Kartra |
 | --- | --- | --- |
-| 500 | Circa 40 $ pe lună | 59 $ pe lună, plus 5% din vânzări |
-| 2.500 | Circa 41 $ pe lună | 119 $ pe lună |
-| 12.500 | Circa 45 $ pe lună | 229 $ pe lună |
-| 25.000 | Circa 50 $ pe lună | 549 $ pe lună |
+| 500 | De la 12 $ pe lună | 59 $ pe lună, plus 5% din vânzări |
+| 2.500 | De la 13 $ pe lună | 119 $ pe lună |
+| 12.500 | De la 17 $ pe lună | 229 $ pe lună |
+| 25.000 | De la 22 $ pe lună | 549 $ pe lună |
 
-La OpenFunnel am calculat cât costă să-l ții pornit: 20 $ pentru un cont [ExtraOrbital](https://extraorbital.dev/pricing), circa 20 $ pentru o bază de date care merge zi și noapte și 0,10 $ la 1.000 de emailuri cu Amazon SES, la patru emailuri pe lună pentru fiecare contact. Pe [un server al tău](https://www.digitalocean.com/pricing/droplets), în locul primelor două plătești 12-24 $ pe lună.
+OpenFunnel este gratuit și îl găzduiești unde vrei. În coloana lui am calculat [un server al tău](https://www.digitalocean.com/pricing/droplets), de la 12 $ pe lună, și emailurile cu Amazon SES, la 0,10 $ pentru 1.000 și patru pe lună pentru fiecare contact. [ExtraOrbital](https://extraorbital.dev/pricing) este opțional, doar că pornești mai repede: 20 $ pe lună, plus consumul, până la circa 20 $ pentru baza de date.
 
 Plătit pe un an, Kartra ajunge la 52, 99, 189 și 429 $ pe lună. Nu există pachete de contacte suplimentare: când treci de limită, contul trece singur la planul următor și plătești diferența pe loc. Un singur contact peste 12.500 te duce de la 229 la 549 $ pe lună.
 

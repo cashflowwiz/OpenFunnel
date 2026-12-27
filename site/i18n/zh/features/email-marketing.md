@@ -1,5 +1,5 @@
 ---
-source: 471bb9b0ca
+source: 059da25d58
 title: 开源、自托管的邮件营销工具 | OpenFunnel
 h1: 邮件营销，不按联系人数量收费。
 description: 在自己的服务器上做群发和邮件序列，通过 Amazon SES、Resend 或 ExtraOrbital 发送。联系人不限，每 1,000 封邮件 0.10 美元起。
@@ -65,4 +65,4 @@ Amazon 每 1,000 封邮件收 0.10 美元。[Resend](https://resend.com/pricing)
 
 ### 比一体化平台便宜吗？
 
-看你的名单有多大。只有 1,000 个联系人时，很难比 [systeme.io](/compare/systeme-io) 的免费套餐更划算。25,000 个时，[ClickFunnels](/compare/clickfunnels) 每月 197 美元，[Kajabi](/compare/kajabi) 249 美元，[Kartra](/compare/kartra) 549 美元。OpenFunnel 大约 50 美元，主机和邮件都算在内。
+看你的名单有多大。只有 1,000 个联系人时，很难比 [systeme.io](/compare/systeme-io) 的免费套餐更划算。25,000 个时，[ClickFunnels](/compare/clickfunnels) 每月 197 美元，[Kajabi](/compare/kajabi) 249 美元，[Kartra](/compare/kartra) 549 美元。OpenFunnel 22 美元起，主机和邮件都算在内。

@@ -1,5 +1,5 @@
 ---
-source: 0959cc61ec
+source: 0f8a2f6508
 title: Alternativa ao Thinkific, grátis e open source | OpenFunnel
 h1: OpenFunnel vs Thinkific
 description: OpenFunnel e Thinkific lado a lado: planos a partir de US$ 109 por mês, a taxa sobre a sua conta da Stripe, o que cada um faz melhor e como migrar.
@@ -54,11 +54,11 @@ O Start custa US$ 109 por mês, o Grow, US$ 219, e o Expand, US$ 499. No pagamen
 
 | Do que você precisa | OpenFunnel | Thinkific |
 | --- | --- | --- |
-| Cursos e uma comunidade | Cerca de US$ 41 por mês | US$ 109 por mês |
-| E-mails para todos os seus alunos, sem o nome da plataforma | Cerca de US$ 41 por mês | US$ 219 por mês |
+| Cursos e uma comunidade | A partir de US$ 13 por mês | US$ 109 por mês |
+| E-mails para todos os seus alunos, sem o nome da plataforma | A partir de US$ 13 por mês | US$ 219 por mês |
 | Mais de três comunidades | Uma por instalação | US$ 499 por mês |
 
-O valor do OpenFunnel é o custo para manter tudo no ar: US$ 20 por uma conta na [ExtraOrbital](https://extraorbital.dev/pricing), cerca de US$ 20 por um banco de dados que funciona dia e noite e US$ 1 por 10.000 e-mails com o Amazon SES. Em [um servidor próprio](https://www.digitalocean.com/pricing/droplets), os dois primeiros custos viram um só, de US$ 12 a US$ 24 por mês.
+O OpenFunnel é grátis, e você hospeda onde quiser. A coluna dele conta [um servidor próprio](https://www.digitalocean.com/pricing/droplets), a partir de US$ 12 por mês, e US$ 1 por 10.000 e-mails com o Amazon SES. A [ExtraOrbital](https://extraorbital.dev/pricing) é opcional, só é mais rápida de configurar: US$ 20 por mês, mais o consumo, até cerca de US$ 20 pelo banco de dados.
 
 O Thinkific não cobra nada sobre as vendas feitas pelo serviço de pagamento dele. Com a sua própria conta da Stripe ou do PayPal, ele soma 2% no Start, 1% no Grow e 0,5% no Expand, nos países que a empresa lista. A maioria das ferramentas de venda, inclusive o order bump, também exige esse serviço.
 

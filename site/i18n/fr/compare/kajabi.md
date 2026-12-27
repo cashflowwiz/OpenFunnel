@@ -1,5 +1,5 @@
 ---
-source: 12e3b165db
+source: 8dc2731e7e
 title: Alternative à Kajabi, gratuite et open source | OpenFunnel
 h1: OpenFunnel vs Kajabi
 description: OpenFunnel et Kajabi côte à côte : prix selon vos contacts, frais sur vos ventes, ce que chacun fait de mieux, et comment déplacer vos formations.
@@ -50,11 +50,11 @@ Les formules sont Basic à 179 $ par mois, Growth à 249 $ et Pro à 499 $. Pay�
 
 | Contacts | OpenFunnel | Kajabi |
 | --- | --- | --- |
-| 2 500 | Environ 41 $ par mois | 179 $ par mois |
-| 12 500 | Environ 45 $ par mois | 229 $ par mois |
-| 25 000 | Environ 50 $ par mois | 249 $ par mois |
+| 2 500 | À partir de 13 $ par mois | 179 $ par mois |
+| 12 500 | À partir de 17 $ par mois | 229 $ par mois |
+| 25 000 | À partir de 22 $ par mois | 249 $ par mois |
 
-Côté OpenFunnel, c'est ce qu'il faut pour le faire tourner : 20 $ pour un compte [ExtraOrbital](https://extraorbital.dev/pricing), environ 20 $ pour une base de données qui travaille jour et nuit, et 0,10 $ les 1 000 e-mails avec Amazon SES, à raison de quatre e-mails par mois et par contact. Sur [votre propre serveur](https://www.digitalocean.com/pricing/droplets), 12 à 24 $ par mois remplacent les deux premiers.
+OpenFunnel est gratuit, et vous l'hébergez où vous voulez. Sa colonne compte [votre propre serveur](https://www.digitalocean.com/pricing/droplets), à partir de 12 $ par mois, et les e-mails avec Amazon SES, à 0,10 $ les 1 000 et quatre par mois et par contact. [ExtraOrbital](https://extraorbital.dev/pricing) est facultatif, c'est juste plus rapide à installer : 20 $ par mois, plus la consommation, jusqu'à environ 20 $ pour la base de données.
 
 Kajabi ne prend aucune part sur vos ventes. Avec son propre service, Kajabi Payments, les frais de carte aux États-Unis vont de 2,7 % à 2,9 % + 0,30 $, plus 0,7 % sur les abonnements. Si vous préférez votre propre compte Stripe là où ce service existe, Kajabi ajoute 2 % avec Basic, 1 % avec Growth et 0,5 % avec Pro.
 

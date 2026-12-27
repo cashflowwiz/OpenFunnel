@@ -1,5 +1,5 @@
 ---
-source: 9c85bddbc7
+source: 8acf7411fb
 title: Kartra 替代品：免费、开源 | OpenFunnel
 h1: OpenFunnel 与 Kartra 对比
 description: OpenFunnel 与 Kartra 逐项对比：联系人超限会怎样、哪些功能要每月 229 美元起、各自强在哪里，以及怎么搬家。
@@ -49,12 +49,12 @@ from: 每月 59 美元起，另抽销售额的 5%
 
 | 联系人 | OpenFunnel | Kartra |
 | --- | --- | --- |
-| 500 | 每月约 40 美元 | 每月 59 美元，另抽销售额的 5% |
-| 2,500 | 每月约 41 美元 | 每月 119 美元 |
-| 12,500 | 每月约 45 美元 | 每月 229 美元 |
-| 25,000 | 每月约 50 美元 | 每月 549 美元 |
+| 500 | 每月12 美元起 | 每月 59 美元，另抽销售额的 5% |
+| 2,500 | 每月13 美元起 | 每月 119 美元 |
+| 12,500 | 每月17 美元起 | 每月 229 美元 |
+| 25,000 | 每月22 美元起 | 每月 549 美元 |
 
-OpenFunnel 这一列是运行它需要的费用：[ExtraOrbital](https://extraorbital.dev/pricing) 账户 20 美元，全天候运行的数据库约 20 美元，用 Amazon SES 发邮件每 1,000 封 0.10 美元，按每个联系人每月四封计算。换成[自己的服务器](https://www.digitalocean.com/pricing/droplets)，前两项就变成每月 12 到 24 美元。
+OpenFunnel 是免费的，想放在哪里就放在哪里。这一列算的是[自己的服务器](https://www.digitalocean.com/pricing/droplets)，每月 12 美元起，加上用 Amazon SES 发邮件，每 1,000 封 0.10 美元，按每个联系人每月四封计算。[ExtraOrbital](https://extraorbital.dev/pricing) 不是必须的，只是上线更快：每月 20 美元，另按用量计费，数据库最多约 20 美元。
 
 Kartra 按年付，折合每月 52、99、189 和 429 美元。联系人不能单独加买：一超限，账户就自动升到下一档，差价当场补收。只要比 12,500 个多出一个，每月就从 229 美元变成 549 美元。
 

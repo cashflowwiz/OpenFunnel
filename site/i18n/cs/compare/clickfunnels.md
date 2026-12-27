@@ -1,5 +1,5 @@
 ---
-source: a541a5d413
+source: 361ff46522
 title: Alternativa ke ClickFunnels, zdarma a open source | OpenFunnel
 h1: OpenFunnel vs. ClickFunnels
 description: Srovnání OpenFunnelu a ClickFunnels: tarify a limity, co začíná až na 197 nebo 297 USD, v čem je kdo lepší a jak si přenést kontakty.
@@ -52,11 +52,11 @@ Tarify se jmenují Launch, Scale a Optimize. Při roční platbě máte dva měs
 
 | Co potřebujete | OpenFunnel | ClickFunnels |
 | --- | --- | --- |
-| 10 000 kontaktů a 3 kurzy | Asi 44 USD měsíčně | 97 USD měsíčně |
-| 25 000 kontaktů, nebo webhooky | Asi 50 USD měsíčně | 197 USD měsíčně |
-| Affiliate program | Asi 44 USD měsíčně | 297 USD měsíčně |
+| 10 000 kontaktů a 3 kurzy | Od 16 USD měsíčně | 97 USD měsíčně |
+| 25 000 kontaktů, nebo webhooky | Od 22 USD měsíčně | 197 USD měsíčně |
+| Affiliate program | Od 16 USD měsíčně | 297 USD měsíčně |
 
-U OpenFunnelu je to cena provozu: 20 USD za účet [ExtraOrbital](https://extraorbital.dev/pricing), asi 20 USD za databázi, která běží ve dne v noci, a 0,10 USD za 1 000 e-mailů přes Amazon SES, při čtyřech e-mailech měsíčně na kontakt. Na [vlastním serveru](https://www.digitalocean.com/pricing/droplets) první dvě položky nahradí 12 až 24 USD měsíčně.
+OpenFunnel je zdarma a hostujete ho, kde chcete. V jeho sloupci počítáme [vlastní server](https://www.digitalocean.com/pricing/droplets) od 12 USD měsíčně a e-maily přes Amazon SES, 0,10 USD za 1 000 a čtyři měsíčně na kontakt. [ExtraOrbital](https://extraorbital.dev/pricing) je volitelný, jen je s ním spuštění rychlejší: 20 USD měsíčně plus spotřeba, u databáze až asi 20 USD.
 
 Podíl z prodejů si nebere ani jeden. Payments AI, vlastní platební služba ClickFunnels, si účtuje 2,9 % + 0,30 USD za platbu, a pokud chcete i správu předplatného, daně a faktury, o 0,5 % víc.
 

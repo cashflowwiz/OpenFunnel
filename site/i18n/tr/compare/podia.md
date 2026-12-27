@@ -1,5 +1,5 @@
 ---
-source: 057e6f2346
+source: f698f13a01
 title: Podia alternatifi: ücretsiz, açık kaynak | OpenFunnel
 h1: OpenFunnel ve Podia karşılaştırması
 description: OpenFunnel ve Podia yan yana: %5 kesinti, büyüyen bir e-posta listesinin maliyeti, quiz, etkinlik ve tek tıkla upsell kimde var, nasıl geçiş yaparsınız.
@@ -54,15 +54,15 @@ Podia; siteyi, mağazayı, kursları, topluluğu ve e-postaları basit bir araç
 
 | E-posta abonesi | OpenFunnel | Podia |
 | --- | --- | --- |
-| 100 | Ayda yaklaşık 40 $ | Ayda 49 $, artı satışlarınızın %5'i |
-| 500 | Ayda yaklaşık 40 $ | Ayda 99 $ |
-| 5.000 | Ayda yaklaşık 42 $ | Ayda 144 $ |
-| 10.000 | Ayda yaklaşık 44 $ | Ayda 169 $ |
-| 25.000 | Ayda yaklaşık 50 $ | Ayda 234 $ |
+| 100 | Ayda 12 $'dan başlıyor | Ayda 49 $, artı satışlarınızın %5'i |
+| 500 | Ayda 12 $'dan başlıyor | Ayda 99 $ |
+| 5.000 | Ayda 14 $'dan başlıyor | Ayda 144 $ |
+| 10.000 | Ayda 16 $'dan başlıyor | Ayda 169 $ |
+| 25.000 | Ayda 22 $'dan başlıyor | Ayda 234 $ |
 
 İkinci satırdan itibaren, kesinti almayan Shaker paketi esas alındı. Mover 50 $ daha ucuz, ama ayda 1.000 $ satışta %5'lik kesinti aradaki farkı kapatıyor.
 
-OpenFunnel sütunu, yazılımı çalıştırmanın maliyetini gösteriyor: [ExtraOrbital](https://extraorbital.dev/pricing) hesabı için 20 $, gece gündüz çalışan bir veritabanı için yaklaşık 20 $ ve kişi başına ayda dört e-posta üzerinden, Amazon SES'te 1.000 e-posta için 0,10 $. [Kendi sunucunuzda](https://www.digitalocean.com/pricing/droplets) ilk ikisinin yerine ayda 12-24 $ ödersiniz.
+OpenFunnel ücretsiz ve onu istediğiniz yerde barındırırsınız. Sütununda, ayda 12 $'dan başlayan [kendi sunucunuz](https://www.digitalocean.com/pricing/droplets) ve Amazon SES ile e-postalar var: 1.000 e-posta için 0,10 $, kişi başına ayda dört e-posta. [ExtraOrbital](https://extraorbital.dev/pricing) isteğe bağlı, yalnızca kurulumu daha hızlı: ayda 20 $ artı kullanım ücreti, veritabanı için en fazla yaklaşık 20 $.
 
 ## Kazanacaklarınız
 

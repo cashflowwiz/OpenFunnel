@@ -1,5 +1,5 @@
 ---
-source: 12e3b165db
+source: 8dc2731e7e
 title: Kajabiの代替ツール、無料のオープンソース | OpenFunnel
 h1: OpenFunnelとKajabiの比較
 description: OpenFunnelとKajabiを並べて比較。コンタクト数ごとの料金、売上にかかる手数料、それぞれの得意なこと、講座の移し方をまとめました。
@@ -50,11 +50,11 @@ Kajabiは、講座、コーチング、メール、ページ、コミュニテ�
 
 | コンタクト | OpenFunnel | Kajabi |
 | --- | --- | --- |
-| 2,500人 | 月約41ドル | 月額179ドル |
-| 12,500人 | 月約45ドル | 月額229ドル |
-| 25,000人 | 月約50ドル | 月額249ドル |
+| 2,500人 | 月13ドルから | 月額179ドル |
+| 12,500人 | 月17ドルから | 月額229ドル |
+| 25,000人 | 月22ドルから | 月額249ドル |
 
-OpenFunnelの金額は、動かすのにかかる費用です。[ExtraOrbital](https://extraorbital.dev/pricing)のアカウントが20ドル、常時稼働のデータベースが約20ドル、Amazon SESのメールが1,000通あたり0.10ドルで、1人に月4通送る計算です。[自分で借りたサーバー](https://www.digitalocean.com/pricing/droplets)で動かす場合は、最初の2つの代わりに月12〜24ドルかかります。
+OpenFunnelは無料で、好きな場所で動かせます。金額は、月12ドルからの[自分で借りたサーバー](https://www.digitalocean.com/pricing/droplets)と、Amazon SESのメール(1,000通あたり0.10ドル、1人に月4通)で計算しています。[ExtraOrbital](https://extraorbital.dev/pricing)は必須ではなく、早く始められるだけです。月20ドルと使った分の料金で、データベースは最大で約20ドルです。
 
 Kajabiは、売上から手数料を取りません。独自の決済サービスKajabi Paymentsでは、米国のカード手数料が2.7〜2.9% + 0.30ドル、サブスクはさらに0.7%です。このサービスがある国で自分のStripeアカウントを使うと、Basicは2%、Growthは1%、Proは0.5%の手数料がKajabiから加算されます。
 

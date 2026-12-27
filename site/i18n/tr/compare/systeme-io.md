@@ -1,5 +1,5 @@
 ---
-source: 890aec1cf5
+source: 71224be583
 title: systeme.io alternatifi: açık kaynak ve ücretsiz | OpenFunnel
 h1: OpenFunnel ve systeme.io karşılaştırması
 description: OpenFunnel ve systeme.io yan yana: ücretsiz paket nerede bitiyor, kişi sayısına göre gerçek maliyet ne, hesabınızı OpenFunnel'a nasıl taşırsınız.
@@ -69,14 +69,14 @@ systeme.io'nun ücretsiz paketi süresiz, kart bilgisi de istemiyor. İçinde ş
 
 | Kişi | OpenFunnel | systeme.io |
 | --- | --- | --- |
-| 2.000 | Ayda yaklaşık 41 $ | Ücretsiz |
-| 5.000 | Ayda yaklaşık 42 $ | Ayda 17 $ |
-| 10.000 | Ayda yaklaşık 44 $ | Ayda 47 $ |
-| 25.000 | Ayda yaklaşık 50 $ | Ayda 97 $ |
+| 2.000 | Ayda 13 $'dan başlıyor | Ücretsiz |
+| 5.000 | Ayda 14 $'dan başlıyor | Ayda 17 $ |
+| 10.000 | Ayda 16 $'dan başlıyor | Ayda 47 $ |
+| 25.000 | Ayda 22 $'dan başlıyor | Ayda 97 $ |
 
-OpenFunnel sütununda, yazılımı çalıştırmak için gereken her şey var: [ExtraOrbital](https://extraorbital.dev/pricing) hesabı için 20 $, gece gündüz çalışan bir veritabanı için yaklaşık 20 $ ve kişi başına ayda dört e-posta üzerinden, Amazon SES'te 1.000 e-posta için 0,10 $. [Kendi sunucunuzda](https://www.digitalocean.com/pricing/droplets) ilk ikisinin yerine ayda 12-24 $ ödersiniz. Kart komisyonu iki tarafta da bunlara ekleniyor.
+OpenFunnel ücretsiz ve onu istediğiniz yerde barındırırsınız. Sütununda, ayda 12 $'dan başlayan [kendi sunucunuz](https://www.digitalocean.com/pricing/droplets) ve Amazon SES ile e-postalar var: 1.000 e-posta için 0,10 $, kişi başına ayda dört e-posta. [ExtraOrbital](https://extraorbital.dev/pricing) isteğe bağlı, yalnızca kurulumu daha hızlı: ayda 20 $ artı kullanım ücreti, veritabanı için en fazla yaklaşık 20 $. Kart komisyonu iki tarafta da bunlara ekleniyor.
 
-Yani 5.000 kişiye kadar systeme.io daha ucuz. 10.000 kişide ikisi birbirine yakın, 25.000 kişide OpenFunnel yaklaşık yarı fiyatına. 12 $'lık bir sunucuda kendiniz barındırırsanız OpenFunnel, systeme.io'nun bütün ücretli paketlerinden ucuza geliyor.
+Yani 2.000 kişiye kadar systeme.io daha ucuz, çünkü ücretsiz. Bunun üzerinde, 12 $'lık bir sunucudaki OpenFunnel onun bütün ücretli paketlerinden ucuza geliyor. ExtraOrbital ile 10.000 kişiden itibaren daha ucuz.
 
 ## Kazanacaklarınız
 

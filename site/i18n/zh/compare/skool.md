@@ -1,5 +1,5 @@
 ---
-source: 7466d41d14
+source: 957098239f
 title: Skool 替代品：免费、开源 | OpenFunnel
 h1: OpenFunnel 与 Skool 对比
 description: OpenFunnel 与 Skool 逐项对比：10% 和 2.9% 的抽成、谁给你带来会员、两边的社群各能做什么，以及怎么搬过来。
@@ -51,12 +51,12 @@ Skool 把社群、课程和日历都放在它自己的网站上。OpenFunnel 在
 
 | 会员人数 | OpenFunnel 加 Stripe | Skool 最便宜的套餐 |
 | --- | --- | --- |
-| 5 | 每月约 50 美元 | 每月 35 美元 |
-| 20 | 每月约 81 美元 | 每月 113 美元 |
-| 100 | 每月约 246 美元 | 每月 271 美元 |
-| 500 | 每月约 1,072 美元 | 每月 960 美元 |
+| 5 | 每月22 美元起 | 每月 35 美元 |
+| 20 | 每月53 美元起 | 每月 113 美元 |
+| 100 | 每月218 美元起 | 每月 271 美元 |
+| 500 | 每月1,044 美元起 | 每月 960 美元 |
 
-OpenFunnel 这一列包括放在 [ExtraOrbital](https://extraorbital.dev/pricing) 上的 40 美元，再加上 Stripe 的 2.9% + 0.30 美元和订阅的 0.7%。所以刚起步、每月销售额大约不到 500 美元时，Skool 更便宜；超过 8,400 美元之后，又是 Skool 更便宜。中间这一段，OpenFunnel 更便宜。差距一直不大，所以别只看价格，要看会员是谁带来的，以后在哪里活动。
+OpenFunnel 这一列包括每月 12 美元的[自己的服务器](https://www.digitalocean.com/pricing/droplets)，再加上 Stripe 的 2.9% + 0.30 美元和订阅的 0.7%。所以只有最初几个会员、每月销售额大约不到 50 美元时，Skool 更便宜；超过 12,400 美元之后，又是 Skool 更便宜。中间这一段，OpenFunnel 更便宜。[ExtraOrbital](https://extraorbital.dev/pricing) 不是必须的，只是上线更快：每月 20 美元，另按用量计费。差距一直不大，所以别只看价格，要看会员是谁带来的，以后在哪里活动。
 
 还有一笔费用容易忽略。由 Skool 替你找来的会员，付的钱它抽走 30%，每次续费都抽。这个选项默认开启，可以关掉。
 

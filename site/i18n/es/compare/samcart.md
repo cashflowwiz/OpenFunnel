@@ -1,5 +1,5 @@
 ---
-source: 4fc7e6f4cd
+source: bbbf116683
 title: Alternativa a SamCart gratis y de código abierto | OpenFunnel
 h1: OpenFunnel vs SamCart
 description: OpenFunnel y SamCart frente a frente: order bumps, upsells y afiliados con o sin el plan de 199 USD, quién envía los emails y cómo migrar.
@@ -50,11 +50,11 @@ Core cuesta 79 USD al mes, o 710 USD al año. Con él vendes tus productos, pero
 
 | Lo que necesitas | OpenFunnel | SamCart |
 | --- | --- | --- |
-| Una página de pago y cursos | Unos 40 USD al mes | 79 USD al mes |
-| Order bumps, upsells y afiliados | Unos 40 USD al mes | 199 USD al mes |
-| Lo mismo, con emails a 10 000 contactos | Unos 44 USD al mes | 199 USD al mes, más una herramienta de email |
+| Una página de pago y cursos | Desde 12 USD al mes | 79 USD al mes |
+| Order bumps, upsells y afiliados | Desde 12 USD al mes | 199 USD al mes |
+| Lo mismo, con emails a 10 000 contactos | Desde 16 USD al mes | 199 USD al mes, más una herramienta de email |
 
-La columna de OpenFunnel es lo que cuesta tenerlo en marcha: 20 USD por una cuenta de [ExtraOrbital](https://extraorbital.dev/pricing), unos 20 USD por una base de datos activa día y noche, y 0,10 USD por cada 1000 emails con Amazon SES, contando cuatro emails al mes por contacto. Con [un servidor propio](https://www.digitalocean.com/pricing/droplets), en vez de esos dos primeros gastos pagas entre 12 y 24 USD al mes. Las comisiones de tarjeta son las mismas en los dos casos: 2,9 % + 0,30 USD con Stripe en Estados Unidos.
+OpenFunnel es gratis y lo alojas donde quieras. Su columna cuenta [un servidor propio](https://www.digitalocean.com/pricing/droplets), desde 12 USD al mes, y los emails con Amazon SES, a 0,10 USD por cada 1000 y cuatro al mes por contacto. [ExtraOrbital](https://extraorbital.dev/pricing) es opcional, solo es más rápido de poner en marcha: 20 USD al mes, más el consumo, hasta unos 20 USD por la base de datos. Las comisiones de tarjeta son las mismas en los dos casos: 2,9 % + 0,30 USD con Stripe en Estados Unidos.
 
 Hoy SamCart no se queda con nada de tus ventas. Sus condiciones le permiten añadir una comisión, en cualquier momento, a cualquier servicio de pagos que no sea el suyo.
 

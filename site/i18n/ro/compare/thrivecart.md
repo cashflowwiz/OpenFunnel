@@ -1,5 +1,5 @@
 ---
-source: e8b2d2474c
+source: 7f6d1df460
 title: Alternativă la ThriveCart, gratuită și open source | OpenFunnel
 h1: OpenFunnel vs ThriveCart
 description: OpenFunnel și ThriveCart, față în față: 495 $ o dată sau 47 $ pe lună, pentru ce îți trebuie Pro+, cine trimite emailurile și cum îți muți clienții.
@@ -11,7 +11,7 @@ from: De la 47 $ pe lună sau 495 $ o singură dată
 ThriveCart este un checkout cu funneluri și cursuri, pe care îl închiriezi cu 47 $ pe lună sau, deocamdată, îl poți cumpăra pe viață cu 495 $. OpenFunnel face aceeași treabă și adaugă ce lasă ThriveCart pe seama altor instrumente: contactele, emailurile și SMS-urile. Prețurile și limitele au fost consultate pe 19 decembrie 2026.
 
 > - **Alege OpenFunnel** dacă vrei checkoutul, lista, emailurile și afiliații într-un singur loc.
-> - **Rămâi la ThriveCart** dacă îți trebuie doar un checkout și ai deja un instrument de email care îți place. Versiunea de 495 $, plătită o singură dată, costă cam cât un an de găzduire pentru OpenFunnel.
+> - **Rămâi la ThriveCart** dacă îți trebuie doar un checkout și ai deja un instrument de email care îți place. Versiunea de 495 $, plătită o singură dată, costă cam cât doi ani de server de 20 $ pentru OpenFunnel.
 
 ## OpenFunnel și ThriveCart, față în față
 
@@ -49,11 +49,11 @@ Ai două variante. Versiunea pe viață costă 495 $, o singură dată. Are chec
 
 | Ce îți trebuie, timp de un an | OpenFunnel | ThriveCart |
 | --- | --- | --- |
-| Un checkout cu un order bump | Circa 480 $ | 495 $, apoi nimic |
-| La fel, cu afiliați | Circa 480 $ | 804 $ pe an |
-| La fel, cu emailuri către 10.000 de contacte | Circa 530 $ | 804 $ pe an, plus un instrument de email |
+| Un checkout cu un order bump | De la 144 $ | 495 $, apoi nimic |
+| La fel, cu afiliați | De la 144 $ | 804 $ pe an |
+| La fel, cu emailuri către 10.000 de contacte | De la 192 $ | 804 $ pe an, plus un instrument de email |
 
-La OpenFunnel am calculat cât costă să-l ții pornit douăsprezece luni: 20 $ pe lună pentru un cont [ExtraOrbital](https://extraorbital.dev/pricing), circa 20 $ pentru o bază de date care merge zi și noapte și 0,10 $ la 1.000 de emailuri cu Amazon SES. Pe [un server al tău](https://www.digitalocean.com/pricing/droplets), în locul primelor două plătești 12-24 $ pe lună, adică 150-290 $ pe an.
+OpenFunnel este gratuit și îl găzduiești unde vrei. În coloana lui am calculat [un server al tău](https://www.digitalocean.com/pricing/droplets), de la 12 $ pe lună, și emailurile cu Amazon SES, la 0,10 $ pentru 1.000 și patru pe lună pentru fiecare contact. [ExtraOrbital](https://extraorbital.dev/pricing) este opțional, doar că pornești mai repede: 20 $ pe lună, plus consumul, până la circa 20 $ pentru baza de date.
 
 ThriveCart nu ia nimic din vânzările tale, dar câteva opțiuni se plătesc: între 0,35% și 0,5% pentru taxa pe vânzări, până la 0,25% la un abonament vândut ca order bump și până la 8% din prima plată a unui client care voia să plece și a rămas datorită unei oferte.
 

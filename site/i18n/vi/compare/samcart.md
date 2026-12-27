@@ -1,5 +1,5 @@
 ---
-source: 4fc7e6f4cd
+source: bbbf116683
 title: Phần mềm thay thế SamCart miễn phí, mã nguồn mở | OpenFunnel
 h1: So sánh OpenFunnel và SamCart
 description: OpenFunnel và SamCart đặt cạnh nhau: order bump, upsell và affiliate khi có hay không có gói 199 USD, bên nào lo gửi email, và cách chuyển sang.
@@ -50,11 +50,11 @@ Gói Core giá 79 USD mỗi tháng, hoặc 710 USD mỗi năm. Gói này bán đ
 
 | Bạn cần | OpenFunnel | SamCart |
 | --- | --- | --- |
-| Trang thanh toán và khóa học | Khoảng 40 USD/tháng | 79 USD/tháng |
-| Order bump, upsell và affiliate | Khoảng 40 USD/tháng | 199 USD/tháng |
-| Như trên, thêm email cho 10.000 liên hệ | Khoảng 44 USD/tháng | 199 USD/tháng, cộng một công cụ email |
+| Trang thanh toán và khóa học | Từ 12 USD/tháng | 79 USD/tháng |
+| Order bump, upsell và affiliate | Từ 12 USD/tháng | 199 USD/tháng |
+| Như trên, thêm email cho 10.000 liên hệ | Từ 16 USD/tháng | 199 USD/tháng, cộng một công cụ email |
 
-Cột OpenFunnel là chi phí để vận hành: 20 USD cho tài khoản [ExtraOrbital](https://extraorbital.dev/pricing), khoảng 20 USD cho cơ sở dữ liệu chạy suốt ngày đêm, và 0,10 USD cho mỗi 1.000 email qua Amazon SES, tính bốn email mỗi tháng cho mỗi liên hệ. Nếu dùng [máy chủ riêng (VPS)](https://www.digitalocean.com/pricing/droplets), 12 đến 24 USD mỗi tháng thay cho hai khoản đầu. Phí thẻ ở hai bên như nhau: 2,9% + 0,30 USD với Stripe tại Mỹ.
+OpenFunnel miễn phí, và bạn đặt nó ở đâu tùy ý. Cột này tính [máy chủ riêng (VPS)](https://www.digitalocean.com/pricing/droplets), từ 12 USD mỗi tháng, và email qua Amazon SES, 0,10 USD cho mỗi 1.000 email, bốn email mỗi tháng cho mỗi liên hệ. [ExtraOrbital](https://extraorbital.dev/pricing) là tùy chọn, chỉ nhanh hơn khi bắt đầu: 20 USD mỗi tháng, cộng phí theo mức sử dụng, tối đa khoảng 20 USD cho cơ sở dữ liệu. Phí thẻ ở hai bên như nhau: 2,9% + 0,30 USD với Stripe tại Mỹ.
 
 Hiện tại SamCart không lấy phần trăm doanh thu của bạn. Nhưng điều khoản cho phép họ thu thêm phí, bất cứ lúc nào, với mọi dịch vụ thanh toán không phải của họ.
 

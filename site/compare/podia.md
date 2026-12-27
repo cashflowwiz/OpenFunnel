@@ -56,15 +56,15 @@ The plans are Mover at $49 a month, Shaker at $99 and Earthquaker at $179. Paid 
 
 | Email subscribers | OpenFunnel | Podia |
 | --- | --- | --- |
-| 100 | About $40 a month | $49 a month, plus 5% of your sales |
-| 500 | About $40 a month | $99 a month |
-| 5,000 | About $42 a month | $144 a month |
-| 10,000 | About $44 a month | $169 a month |
-| 25,000 | About $50 a month | $234 a month |
+| 100 | From $12 a month | $49 a month, plus 5% of your sales |
+| 500 | From $12 a month | $99 a month |
+| 5,000 | From $14 a month | $144 a month |
+| 10,000 | From $16 a month | $169 a month |
+| 25,000 | From $22 a month | $234 a month |
 
 From the second line on, this is the Shaker plan, which takes no fee. Mover costs $50 less, but its 5% catches up at $1,000 of sales a month.
 
-OpenFunnel's side is what it takes to run it: $20 for an [ExtraOrbital](https://extraorbital.dev/pricing) account, about $20 for a database that works day and night, and $0.10 per 1,000 emails with Amazon SES, at four emails a month per contact. On [a server of your own](https://www.digitalocean.com/pricing/droplets), $12 to $24 a month replaces the first two.
+OpenFunnel is free, and you host it where you want. Its column counts [a server of your own](https://www.digitalocean.com/pricing/droplets), from $12 a month, and emails with Amazon SES, at $0.10 per 1,000 and four a month per contact. [ExtraOrbital](https://extraorbital.dev/pricing) is optional, just faster to set up: $20 a month, plus usage, up to about $20 for the database.
 
 ## What you'd gain
 

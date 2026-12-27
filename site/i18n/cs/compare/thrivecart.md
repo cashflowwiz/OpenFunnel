@@ -1,5 +1,5 @@
 ---
-source: e8b2d2474c
+source: 7f6d1df460
 title: Alternativa k ThriveCartu, zdarma a open source | OpenFunnel
 h1: OpenFunnel vs. ThriveCart
 description: Srovnání OpenFunnelu a ThriveCartu: 495 USD jednorázově, nebo 47 USD měsíčně, co vyžaduje Pro+, kdo posílá e-maily a jak přenést zákazníky.
@@ -11,7 +11,7 @@ from: Od 47 USD měsíčně, nebo 495 USD jednorázově
 ThriveCart je pokladna s trychtýři a kurzy, kterou si můžete pronajmout za 47 USD měsíčně, nebo zatím pořád koupit jednou provždy za 495 USD. OpenFunnel umí totéž a přidává to, co ThriveCart nechává jiným nástrojům: kontakty, e-maily a SMS. Ceny a limity platí k 19. prosinci 2026.
 
 > - **Zvolte OpenFunnel**, pokud chcete mít pokladnu, seznam kontaktů, e-maily i affiliate partnery na jednom místě.
-> - **Zůstaňte u ThriveCartu**, pokud potřebujete jen pokladnu a už máte e-mailový nástroj, který vám vyhovuje. Jeho verze za 495 USD se platí jen jednou a stojí zhruba tolik co rok hostingu OpenFunnelu.
+> - **Zůstaňte u ThriveCartu**, pokud potřebujete jen pokladnu a už máte e-mailový nástroj, který vám vyhovuje. Jeho verze za 495 USD se platí jen jednou a stojí zhruba tolik co dva roky serveru za 20 USD pro OpenFunnel.
 
 ## OpenFunnel a ThriveCart v přímém srovnání
 
@@ -49,11 +49,11 @@ Jsou dvě možnosti. Doživotní verze stojí jednorázově 495 USD. Má pokladn
 
 | Co potřebujete na jeden rok | OpenFunnel | ThriveCart |
 | --- | --- | --- |
-| Pokladnu s jedním order bumpem | Asi 480 USD | 495 USD, pak už nic |
-| Totéž a k tomu affiliate program | Asi 480 USD | 804 USD ročně |
-| Totéž a k tomu e-maily pro 10 000 kontaktů | Asi 530 USD | 804 USD ročně a navíc e-mailový nástroj |
+| Pokladnu s jedním order bumpem | Od 144 USD | 495 USD, pak už nic |
+| Totéž a k tomu affiliate program | Od 144 USD | 804 USD ročně |
+| Totéž a k tomu e-maily pro 10 000 kontaktů | Od 192 USD | 804 USD ročně a navíc e-mailový nástroj |
 
-U OpenFunnelu je to cena provozu za dvanáct měsíců: 20 USD měsíčně za účet [ExtraOrbital](https://extraorbital.dev/pricing), asi 20 USD za databázi, která běží ve dne v noci, a 0,10 USD za 1 000 e-mailů přes Amazon SES. Na [vlastním serveru](https://www.digitalocean.com/pricing/droplets) první dvě položky nahradí 12 až 24 USD měsíčně, takže rok vyjde na 150 až 290 USD.
+OpenFunnel je zdarma a hostujete ho, kde chcete. V jeho sloupci počítáme [vlastní server](https://www.digitalocean.com/pricing/droplets) od 12 USD měsíčně a e-maily přes Amazon SES, 0,10 USD za 1 000 a čtyři měsíčně na kontakt. [ExtraOrbital](https://extraorbital.dev/pricing) je volitelný, jen je s ním spuštění rychlejší: 20 USD měsíčně plus spotřeba, u databáze až asi 20 USD.
 
 Podíl z prodejů si ThriveCart nebere, ale několik doplňků něco stojí: 0,35 až 0,5 % za daň z prodeje, až 0,25 % u předplatného prodaného jako order bump a až 8 % z první platby zákazníka, kterého udržela retenční nabídka.
 

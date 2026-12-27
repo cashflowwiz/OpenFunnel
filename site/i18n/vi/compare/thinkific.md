@@ -1,5 +1,5 @@
 ---
-source: 0959cc61ec
+source: 0f8a2f6508
 title: Phần mềm thay thế Thinkific miễn phí, mã nguồn mở | OpenFunnel
 h1: So sánh OpenFunnel và Thinkific
 description: OpenFunnel và Thinkific đặt cạnh nhau: các gói từ 109 USD mỗi tháng, phí khi dùng tài khoản Stripe của bạn, mỗi bên mạnh ở đâu, và cách chuyển sang.
@@ -54,11 +54,11 @@ Gói Start giá 109 USD mỗi tháng, Grow giá 219 USD và Expand giá 499 USD.
 
 | Bạn cần | OpenFunnel | Thinkific |
 | --- | --- | --- |
-| Khóa học và một cộng đồng | Khoảng 41 USD/tháng | 109 USD/tháng |
-| Email cho tất cả học viên, không hiện tên nền tảng | Khoảng 41 USD/tháng | 219 USD/tháng |
+| Khóa học và một cộng đồng | Từ 13 USD/tháng | 109 USD/tháng |
+| Email cho tất cả học viên, không hiện tên nền tảng | Từ 13 USD/tháng | 219 USD/tháng |
 | Hơn ba cộng đồng | Mỗi bản cài đặt một cộng đồng | 499 USD/tháng |
 
-Cột OpenFunnel là chi phí để vận hành: 20 USD cho tài khoản [ExtraOrbital](https://extraorbital.dev/pricing), khoảng 20 USD cho cơ sở dữ liệu chạy suốt ngày đêm, và 1 USD cho 10.000 email qua Amazon SES. Nếu dùng [máy chủ riêng (VPS)](https://www.digitalocean.com/pricing/droplets), 12 đến 24 USD mỗi tháng thay cho hai khoản đầu.
+OpenFunnel miễn phí, và bạn đặt nó ở đâu tùy ý. Cột này tính [máy chủ riêng (VPS)](https://www.digitalocean.com/pricing/droplets), từ 12 USD mỗi tháng, và 1 USD cho 10.000 email qua Amazon SES. [ExtraOrbital](https://extraorbital.dev/pricing) là tùy chọn, chỉ nhanh hơn khi bắt đầu: 20 USD mỗi tháng, cộng phí theo mức sử dụng, tối đa khoảng 20 USD cho cơ sở dữ liệu.
 
 Thinkific không lấy gì trên các đơn hàng đi qua dịch vụ thanh toán của chính họ. Nếu bạn dùng tài khoản Stripe hoặc PayPal của mình, họ thu thêm 2% với gói Start, 1% với gói Grow và 0,5% với gói Expand, ở những nước họ liệt kê. Phần lớn công cụ bán hàng của họ, kể cả order bump, cũng chỉ chạy với dịch vụ đó.
 

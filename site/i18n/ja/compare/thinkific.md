@@ -1,5 +1,5 @@
 ---
-source: 0959cc61ec
+source: 0f8a2f6508
 title: Thinkificの代替、無料のオープンソース | OpenFunnel
 h1: OpenFunnelとThinkificの比較
 description: OpenFunnelとThinkificを並べて比較。月額109ドルからのプラン、自分のStripeアカウントにかかる手数料、それぞれの得意なこと、乗り換えの手順をまとめました。
@@ -54,11 +54,11 @@ Startは月額109ドル、Growは219ドル、Expandは499ドルです。年払�
 
 | 必要なもの | OpenFunnel | Thinkific |
 | --- | --- | --- |
-| 講座とコミュニティ1つ | 月約41ドル | 月額109ドル |
-| 受講生全員へのメール、プラットフォーム名の非表示 | 月約41ドル | 月額219ドル |
+| 講座とコミュニティ1つ | 月13ドルから | 月額109ドル |
+| 受講生全員へのメール、プラットフォーム名の非表示 | 月13ドルから | 月額219ドル |
 | 3つを超えるコミュニティ | 設置1回につき1つ | 月額499ドル |
 
-OpenFunnelの金額は、動かすのにかかる費用です。[ExtraOrbital](https://extraorbital.dev/pricing)のアカウントが20ドル、常時稼働のデータベースが約20ドル、Amazon SESのメールが10,000通で1ドルという計算です。[自分で借りたサーバー](https://www.digitalocean.com/pricing/droplets)で動かす場合は、最初の2つの代わりに月12〜24ドルかかります。
+OpenFunnelは無料で、好きな場所で動かせます。金額は、月12ドルからの[自分で借りたサーバー](https://www.digitalocean.com/pricing/droplets)と、Amazon SESのメール10,000通の1ドルで計算しています。[ExtraOrbital](https://extraorbital.dev/pricing)は必須ではなく、早く始められるだけです。月20ドルと使った分の料金で、データベースは最大で約20ドルです。
 
 Thinkificは、独自の決済サービスで受けた売上からは手数料を取りません。自分のStripeやPayPalアカウントを使うと、対象の国ではStartで2%、Growで1%、Expandで0.5%が加算されます。オーダーバンプを含む販売機能の多くにも、独自の決済サービスが必要です。
 

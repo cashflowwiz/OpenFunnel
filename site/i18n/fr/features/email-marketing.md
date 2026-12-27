@@ -1,5 +1,5 @@
 ---
-source: 471bb9b0ca
+source: 059da25d58
 slug: emailing
 title: Logiciel d'emailing open source, hébergé chez vous | OpenFunnel
 h1: L'emailing sans prix par contact.
@@ -66,4 +66,4 @@ Oui, avec un fichier CSV. Ceux qui s'étaient désinscrits le restent, si le fic
 
 ### Est-ce moins cher qu'une plateforme tout-en-un ?
 
-Tout dépend de votre liste. Avec 1 000 contacts, l'offre gratuite de [systeme.io](/compare/systeme-io) est difficile à battre. Avec 25 000, [ClickFunnels](/compare/clickfunnels) coûte 197 $ par mois, [Kajabi](/compare/kajabi) 249 $ et [Kartra](/compare/kartra) 549 $. OpenFunnel coûte environ 50 $, hébergement et e-mails compris.
+Tout dépend de votre liste. Avec 1 000 contacts, l'offre gratuite de [systeme.io](/compare/systeme-io) est difficile à battre. Avec 25 000, [ClickFunnels](/compare/clickfunnels) coûte 197 $ par mois, [Kajabi](/compare/kajabi) 249 $ et [Kartra](/compare/kartra) 549 $. OpenFunnel coûte à partir de 22 $, hébergement et e-mails compris.

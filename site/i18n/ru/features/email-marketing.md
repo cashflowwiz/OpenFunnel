@@ -1,5 +1,5 @@
 ---
-source: 471bb9b0ca
+source: 059da25d58
 slug: email-rassylki
 title: Email-рассылки на своём сервере, open source | OpenFunnel
 h1: Email-рассылки без платы за каждый контакт.
@@ -66,4 +66,4 @@ Amazon берёт 0,10 $ за 1000 писем. Тариф [Resend](https://resen
 
 ### Выходит ли это дешевле, чем платформа "всё в одном"?
 
-Зависит от размера базы. При 1000 контактов трудно найти что-то выгоднее бесплатного тарифа [systeme.io](/compare/systeme-io). При 25 000 [ClickFunnels](/compare/clickfunnels) стоит 197 $ в месяц, [Kajabi](/compare/kajabi) — 249 $, а [Kartra](/compare/kartra) — 549 $. OpenFunnel обходится примерно в 50 $, вместе с хостингом и письмами.
+Зависит от размера базы. При 1000 контактов трудно найти что-то выгоднее бесплатного тарифа [systeme.io](/compare/systeme-io). При 25 000 [ClickFunnels](/compare/clickfunnels) стоит 197 $ в месяц, [Kajabi](/compare/kajabi) — 249 $, а [Kartra](/compare/kartra) — 549 $. OpenFunnel обходится от 22 $, вместе с хостингом и письмами.

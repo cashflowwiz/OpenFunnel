@@ -1,5 +1,5 @@
 ---
-source: 0959cc61ec
+source: 0f8a2f6508
 title: Thinkific 替代品：免费、开源 | OpenFunnel
 h1: OpenFunnel 与 Thinkific 对比
 description: OpenFunnel 与 Thinkific 逐项对比：每月 109 美元起的套餐、用自己的 Stripe 账户要加收多少、各自的强项，以及怎么搬家。
@@ -54,11 +54,11 @@ Start 每月 109 美元，Grow 219 美元，Expand 499 美元。按年付，折�
 
 | 你需要什么 | OpenFunnel | Thinkific |
 | --- | --- | --- |
-| 课程和一个社群 | 每月约 41 美元 | 每月 109 美元 |
-| 给全体学员发邮件，不显示平台名称 | 每月约 41 美元 | 每月 219 美元 |
+| 课程和一个社群 | 每月13 美元起 | 每月 109 美元 |
+| 给全体学员发邮件，不显示平台名称 | 每月13 美元起 | 每月 219 美元 |
 | 超过三个社群 | 每次安装一个 | 每月 499 美元 |
 
-OpenFunnel 这一列是运行它的成本：[ExtraOrbital](https://extraorbital.dev/pricing) 账户 20 美元，全天候运行的数据库约 20 美元，用 Amazon SES 发 10,000 封邮件 1 美元。换成[自己的服务器](https://www.digitalocean.com/pricing/droplets)，前两项就变成每月 12 到 24 美元。
+OpenFunnel 是免费的，想放在哪里就放在哪里。这一列算的是[自己的服务器](https://www.digitalocean.com/pricing/droplets)，每月 12 美元起，加上用 Amazon SES 发 10,000 封邮件的 1 美元。[ExtraOrbital](https://extraorbital.dev/pricing) 不是必须的，只是上线更快：每月 20 美元，另按用量计费，数据库最多约 20 美元。
 
 走 Thinkific 自己的支付服务，销售不抽成。用你自己的 Stripe 或 PayPal 账户，在它列出的国家会加收费用：Start 2%，Grow 1%，Expand 0.5%。它的大多数销售工具，包括加价购，也要用它自己的支付服务才行。
 

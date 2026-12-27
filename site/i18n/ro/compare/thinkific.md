@@ -1,5 +1,5 @@
 ---
-source: 0959cc61ec
+source: 0f8a2f6508
 title: Alternativă la Thinkific, gratuită și open source | OpenFunnel
 h1: OpenFunnel vs Thinkific
 description: OpenFunnel și Thinkific, față în față: planuri de la 109 $ pe lună, comisionul cu propriul cont Stripe, ce face mai bine fiecare și cum te muți.
@@ -54,11 +54,11 @@ Start costă 109 $ pe lună, Grow 219 $, iar Expand 499 $. Plătite pe un an, aj
 
 | Ce îți trebuie | OpenFunnel | Thinkific |
 | --- | --- | --- |
-| Cursuri și o comunitate | Circa 41 $ pe lună | 109 $ pe lună |
-| Emailuri către toți cursanții, fără numele platformei | Circa 41 $ pe lună | 219 $ pe lună |
+| Cursuri și o comunitate | De la 13 $ pe lună | 109 $ pe lună |
+| Emailuri către toți cursanții, fără numele platformei | De la 13 $ pe lună | 219 $ pe lună |
 | Mai mult de trei comunități | Una per instalare | 499 $ pe lună |
 
-La OpenFunnel am calculat cât costă să-l ții pornit: 20 $ pentru un cont [ExtraOrbital](https://extraorbital.dev/pricing), circa 20 $ pentru o bază de date care merge zi și noapte și 1 $ pentru 10.000 de emailuri cu Amazon SES. Pe [un server al tău](https://www.digitalocean.com/pricing/droplets), în locul primelor două plătești 12-24 $ pe lună.
+OpenFunnel este gratuit și îl găzduiești unde vrei. În coloana lui am calculat [un server al tău](https://www.digitalocean.com/pricing/droplets), de la 12 $ pe lună, și 1 $ pentru 10.000 de emailuri cu Amazon SES. [ExtraOrbital](https://extraorbital.dev/pricing) este opțional, doar că pornești mai repede: 20 $ pe lună, plus consumul, până la circa 20 $ pentru baza de date.
 
 Thinkific nu ia nimic din vânzările făcute prin serviciul lor de plăți. Cu propriul cont Stripe sau PayPal, adaugă 2% la Start, 1% la Grow și 0,5% la Expand, în țările de pe lista lor. Serviciul lor îți trebuie și pentru cele mai multe funcții de vânzare, inclusiv pentru order bump.
 

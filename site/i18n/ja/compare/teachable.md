@@ -1,5 +1,5 @@
 ---
-source: 94cfb465e5
+source: fa9e27ae11
 title: Teachableの代替、無料のオープンソース | OpenFunnel
 h1: OpenFunnelとTeachableの比較
 description: OpenFunnelとTeachableを並べて比較。7.5%の手数料、商品数の上限、売上税は誰が納めるか、それぞれの得意なこと、乗り換えの手順をまとめました。
@@ -51,11 +51,11 @@ Starterは月額39ドル、Builderは89ドル、Growthは189ドルです。年�
 
 | 必要なもの | OpenFunnel | Teachable |
 | --- | --- | --- |
-| 月の売上500ドル、商品5個まで | 月約41ドル | 月77ドル、7.5%の手数料を含む |
-| 商品10個まで | 月約41ドル | 月額89ドル |
-| 商品11〜50個 | 月約41ドル | 月額189ドル |
+| 月の売上500ドル、商品5個まで | 月13ドルから | 月77ドル、7.5%の手数料を含む |
+| 商品10個まで | 月13ドルから | 月額89ドル |
+| 商品11〜50個 | 月13ドルから | 月額189ドル |
 
-OpenFunnelの金額は、動かすのにかかる費用です。[ExtraOrbital](https://extraorbital.dev/pricing)のアカウントが20ドル、常時稼働のデータベースが約20ドル、Amazon SESのメールが10,000通で1ドルという計算です。[自分で借りたサーバー](https://www.digitalocean.com/pricing/droplets)で動かす場合は、最初の2つの代わりに月12〜24ドルかかります。
+OpenFunnelは無料で、好きな場所で動かせます。金額は、月12ドルからの[自分で借りたサーバー](https://www.digitalocean.com/pricing/droplets)と、Amazon SESのメール10,000通の1ドルで計算しています。[ExtraOrbital](https://extraorbital.dev/pricing)は必須ではなく、早く始められるだけです。月20ドルと使った分の料金で、データベースは最大で約20ドルです。
 
 無料の受講生には注意してください。2026年9月3日以降に開いたスクールでは、Teachableで支払っていない受講生が100人を超えると、1人につき月0.50ドルかかります。取り込んだ受講生や、100%オフのクーポンを使った受講生も数に入ります。
 

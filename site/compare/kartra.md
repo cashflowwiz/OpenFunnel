@@ -51,12 +51,12 @@ Kartra and OpenFunnel look alike on paper: pages, funnels, a checkout, emails, c
 
 | Contacts | OpenFunnel | Kartra |
 | --- | --- | --- |
-| 500 | About $40 a month | $59 a month, plus 5% of your sales |
-| 2,500 | About $41 a month | $119 a month |
-| 12,500 | About $45 a month | $229 a month |
-| 25,000 | About $50 a month | $549 a month |
+| 500 | From $12 a month | $59 a month, plus 5% of your sales |
+| 2,500 | From $13 a month | $119 a month |
+| 12,500 | From $17 a month | $229 a month |
+| 25,000 | From $22 a month | $549 a month |
 
-OpenFunnel's side is what it takes to run it: $20 for an [ExtraOrbital](https://extraorbital.dev/pricing) account, about $20 for a database that works day and night, and $0.10 per 1,000 emails with Amazon SES, at four emails a month per contact. On [a server of your own](https://www.digitalocean.com/pricing/droplets), $12 to $24 a month replaces the first two.
+OpenFunnel is free, and you host it where you want. Its column counts [a server of your own](https://www.digitalocean.com/pricing/droplets), from $12 a month, and emails with Amazon SES, at $0.10 per 1,000 and four a month per contact. [ExtraOrbital](https://extraorbital.dev/pricing) is optional, just faster to set up: $20 a month, plus usage, up to about $20 for the database.
 
 Kartra's yearly prices come to $52, $99, $189 and $429 a month. There's no pack of extra contacts: past your limit, your account moves to the next plan by itself, and you pay the difference at once. One contact over 12,500 takes you from $229 to $549 a month.
 

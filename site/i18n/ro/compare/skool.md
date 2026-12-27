@@ -1,5 +1,5 @@
 ---
-source: 7466d41d14
+source: 957098239f
 title: Alternativă la Skool, gratuită și open source | OpenFunnel
 h1: OpenFunnel vs Skool
 description: OpenFunnel și Skool, față în față: comisioanele de 10% și 2,9%, cine îți aduce membrii, ce poate face fiecare comunitate și cum o muți pe a ta.
@@ -51,12 +51,12 @@ Iată totalul pentru membri care plătesc 49 $ pe lună, cu tot cu comisioanele 
 
 | Membri | OpenFunnel cu Stripe | Skool, cel mai ieftin plan |
 | --- | --- | --- |
-| 5 | Circa 50 $ pe lună | 35 $ pe lună |
-| 20 | Circa 81 $ pe lună | 113 $ pe lună |
-| 100 | Circa 246 $ pe lună | 271 $ pe lună |
-| 500 | Circa 1.072 $ pe lună | 960 $ pe lună |
+| 5 | De la 22 $ pe lună | 35 $ pe lună |
+| 20 | De la 53 $ pe lună | 113 $ pe lună |
+| 100 | De la 218 $ pe lună | 271 $ pe lună |
+| 500 | De la 1.044 $ pe lună | 960 $ pe lună |
 
-La OpenFunnel am luat în calcul 40 $ pentru găzduirea pe [ExtraOrbital](https://extraorbital.dev/pricing), apoi cei 2,9% + 0,30 $ de la Stripe și încă 0,7% la abonamente. Deci Skool costă mai puțin la început, sub circa 500 $ din vânzări pe lună, și din nou peste 8.400 $. Între cele două, OpenFunnel este mai ieftin. Diferența rămâne mică, așa că nu alege doar după preț: contează cine aduce membrii și pe al cui site vor sta.
+La OpenFunnel am luat în calcul [un server al tău](https://www.digitalocean.com/pricing/droplets) de 12 $ pe lună, apoi cei 2,9% + 0,30 $ de la Stripe și încă 0,7% la abonamente. Deci Skool costă mai puțin doar la primii tăi membri, sub circa 50 $ din vânzări pe lună, și din nou peste 12.400 $. Între cele două, OpenFunnel este mai ieftin. [ExtraOrbital](https://extraorbital.dev/pricing) este opțional, doar că pornești mai repede: 20 $ pe lună, plus consumul. Diferența rămâne mică, așa că nu alege doar după preț: contează cine aduce membrii și pe al cui site vor sta.
 
 Mai există un comision ușor de trecut cu vederea. Skool păstrează 30% din ce plătesc membrii găsiți de el, la fiecare reînnoire. Opțiunea este activată implicit, dar o poți dezactiva.
 

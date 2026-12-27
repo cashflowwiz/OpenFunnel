@@ -1,5 +1,5 @@
 ---
-source: 471bb9b0ca
+source: 059da25d58
 slug: email-marketing
 title: Email marketing open source, sul tuo server | OpenFunnel
 h1: Email marketing senza pagare per contatto.
@@ -66,4 +66,4 @@ Sì, con un file CSV. Chi si era disiscritto resta disiscritto, se il file lo di
 
 ### Costa meno di una piattaforma all-in-one?
 
-Dipende dalla tua lista. Con 1.000 contatti, il piano gratuito di [systeme.io](/compare/systeme-io) è difficile da battere. Con 25.000, [ClickFunnels](/compare/clickfunnels) costa 197 $ al mese, [Kajabi](/compare/kajabi) 249 $ e [Kartra](/compare/kartra) 549 $. OpenFunnel costa circa 50 $, hosting ed email compresi.
+Dipende dalla tua lista. Con 1.000 contatti, il piano gratuito di [systeme.io](/compare/systeme-io) è difficile da battere. Con 25.000, [ClickFunnels](/compare/clickfunnels) costa 197 $ al mese, [Kajabi](/compare/kajabi) 249 $ e [Kartra](/compare/kartra) 549 $. OpenFunnel costa da 22 $ in su, hosting ed email compresi.

@@ -1,5 +1,5 @@
 ---
-source: 94cfb465e5
+source: fa9e27ae11
 title: Alternativa k Teachable, zdarma a open source | OpenFunnel
 h1: OpenFunnel vs. Teachable
 description: Srovnání OpenFunnelu a Teachable: poplatek 7,5 %, limity produktů, kdo za vás odvádí daně, v čem je kdo lepší a jak přejít.
@@ -51,11 +51,11 @@ Starter stojí 39 USD měsíčně, Builder 89 USD a Growth 189 USD. Při roční
 
 | Co potřebujete | OpenFunnel | Teachable |
 | --- | --- | --- |
-| Prodeje za 500 USD měsíčně, nejvýš 5 produktů | Asi 41 USD měsíčně | 77 USD měsíčně, i s těmi 7,5 % |
-| Až 10 produktů | Asi 41 USD měsíčně | 89 USD měsíčně |
-| 11 až 50 produktů | Asi 41 USD měsíčně | 189 USD měsíčně |
+| Prodeje za 500 USD měsíčně, nejvýš 5 produktů | Od 13 USD měsíčně | 77 USD měsíčně, i s těmi 7,5 % |
+| Až 10 produktů | Od 13 USD měsíčně | 89 USD měsíčně |
+| 11 až 50 produktů | Od 13 USD měsíčně | 189 USD měsíčně |
 
-U OpenFunnelu je to cena provozu: 20 USD za účet [ExtraOrbital](https://extraorbital.dev/pricing), asi 20 USD za databázi, která běží ve dne v noci, a 1 USD za 10 000 e-mailů přes Amazon SES. Na [vlastním serveru](https://www.digitalocean.com/pricing/droplets) první dvě položky nahradí 12 až 24 USD měsíčně.
+OpenFunnel je zdarma a hostujete ho, kde chcete. V jeho sloupci počítáme [vlastní server](https://www.digitalocean.com/pricing/droplets) od 12 USD měsíčně a 1 USD za 10 000 e-mailů přes Amazon SES. [ExtraOrbital](https://extraorbital.dev/pricing) je volitelný, jen je s ním spuštění rychlejší: 20 USD měsíčně plus spotřeba, u databáze až asi 20 USD.
 
 Pozor na studenty, kteří mají kurz zdarma. Školy založené od 3. září 2026 platí 0,50 USD měsíčně za každého studenta nad 100, který nezaplatil přes Teachable. Počítají se i ti, které naimportujete, a ti, kdo použili kupón na 100 %.
 

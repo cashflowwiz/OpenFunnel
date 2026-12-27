@@ -1,5 +1,5 @@
 ---
-source: 4fc7e6f4cd
+source: bbbf116683
 title: Alternativa a SamCart, gratis e open source | OpenFunnel
 h1: OpenFunnel vs SamCart
 description: OpenFunnel e SamCart a confronto: order bump, upsell e affiliati con o senza il piano da 199 $, chi manda le email e come passare dall'uno all'altro.
@@ -50,11 +50,11 @@ Core costa 79 $ al mese, o 710 $ all'anno. Vende i tuoi prodotti, ma senza order
 
 | Cosa ti serve | OpenFunnel | SamCart |
 | --- | --- | --- |
-| Un checkout e dei corsi | Circa 40 $ al mese | 79 $ al mese |
-| Order bump, upsell e affiliati | Circa 40 $ al mese | 199 $ al mese |
-| Lo stesso, con le email a 10.000 contatti | Circa 44 $ al mese | 199 $ al mese, più uno strumento per le email |
+| Un checkout e dei corsi | Da 12 $ al mese | 79 $ al mese |
+| Order bump, upsell e affiliati | Da 12 $ al mese | 199 $ al mese |
+| Lo stesso, con le email a 10.000 contatti | Da 16 $ al mese | 199 $ al mese, più uno strumento per le email |
 
-La colonna di OpenFunnel comprende quello che serve per farlo girare: 20 $ per un account [ExtraOrbital](https://extraorbital.dev/pricing), circa 20 $ per un database attivo giorno e notte e 0,10 $ ogni 1.000 email con Amazon SES, con quattro email al mese per contatto. Con [un server tuo](https://www.digitalocean.com/pricing/droplets), al posto delle prime due voci spendi da 12 a 24 $ al mese. Le commissioni sulle carte sono le stesse da entrambe le parti: 2,9% + 0,30 $ con Stripe negli Stati Uniti.
+OpenFunnel è gratis, e lo ospiti dove vuoi. La sua colonna conta [un server tuo](https://www.digitalocean.com/pricing/droplets), da 12 $ al mese, e le email con Amazon SES, a 0,10 $ ogni 1.000 e quattro al mese per contatto. [ExtraOrbital](https://extraorbital.dev/pricing) è facoltativo, è solo più veloce da avviare: 20 $ al mese, più i consumi, fino a circa 20 $ per il database. Le commissioni sulle carte sono le stesse da entrambe le parti: 2,9% + 0,30 $ con Stripe negli Stati Uniti.
 
 Oggi SamCart non trattiene una quota sulle tue vendite. Le sue condizioni però gli permettono di aggiungere una commissione, in qualsiasi momento, su qualsiasi servizio di pagamento che non sia il suo.
 

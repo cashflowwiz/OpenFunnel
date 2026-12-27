@@ -1,5 +1,5 @@
 ---
-source: e8b2d2474c
+source: 7f6d1df460
 title: ThriveCart 替代品：免费、开源 | OpenFunnel
 h1: OpenFunnel 与 ThriveCart 对比
 description: OpenFunnel 与 ThriveCart 逐项对比：一次付 495 美元还是每月 47 美元、哪些功能要 Pro+、邮件由谁来发，以及怎么把客户搬过来。
@@ -11,7 +11,7 @@ from: 每月 47 美元起，或一次付 495 美元
 ThriveCart 是带漏斗和课程的结账工具，可以每月 47 美元租用，也还能一次付 495 美元买断。OpenFunnel 做同样的事，还补上了 ThriveCart 留给其他工具的部分：联系人、邮件和短信。价格和限制截至 2026 年 12 月 19 日。
 
 > - **适合选 OpenFunnel**：想把结账页、名单、邮件和联盟计划放在一处。
-> - **适合留在 ThriveCart**：只需要一个结账页，而且已经有用得顺手的邮件工具。它一次付清的 495 美元版本，大约等于托管 OpenFunnel 一年的费用。
+> - **适合留在 ThriveCart**：只需要一个结账页，而且已经有用得顺手的邮件工具。它一次付清的 495 美元版本，大约等于给 OpenFunnel 租两年 20 美元服务器的费用。
 
 ## OpenFunnel 与 ThriveCart 逐项对比
 
@@ -49,11 +49,11 @@ ThriveCart 是带漏斗和课程的结账工具，可以每月 47 美元租用�
 
 | 按一年算，你需要什么 | OpenFunnel | ThriveCart |
 | --- | --- | --- |
-| 带一个加价购的结账页 | 约 480 美元 | 495 美元，之后不用再付 |
-| 同上，加上联盟计划 | 约 480 美元 | 每年 804 美元 |
-| 同上，再给 10,000 个联系人发邮件 | 约 530 美元 | 每年 804 美元，另加一个邮件工具 |
+| 带一个加价购的结账页 | 144 美元起 | 495 美元，之后不用再付 |
+| 同上，加上联盟计划 | 144 美元起 | 每年 804 美元 |
+| 同上，再给 10,000 个联系人发邮件 | 192 美元起 | 每年 804 美元，另加一个邮件工具 |
 
-OpenFunnel 这一列是运行十二个月的成本：[ExtraOrbital](https://extraorbital.dev/pricing) 账户每月 20 美元，全天候运行的数据库约 20 美元，用 Amazon SES 发邮件每 1,000 封 0.10 美元。换成[自己的服务器](https://www.digitalocean.com/pricing/droplets)，前两项就变成每月 12 到 24 美元，一年是 150 到 290 美元。
+OpenFunnel 是免费的，想放在哪里就放在哪里。这一列算的是[自己的服务器](https://www.digitalocean.com/pricing/droplets)，每月 12 美元起，加上用 Amazon SES 发邮件，每 1,000 封 0.10 美元，按每个联系人每月四封计算。[ExtraOrbital](https://extraorbital.dev/pricing) 不是必须的，只是上线更快：每月 20 美元，另按用量计费，数据库最多约 20 美元。
 
 ThriveCart 不从销售里抽成，但有几个选项要收费：销售税 0.35% 到 0.5%；作为加价购卖出的订阅，最高 0.25%；靠挽留优惠留下来的客户，首次付款最高 8%。
 
