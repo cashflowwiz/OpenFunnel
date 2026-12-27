@@ -9,6 +9,9 @@ Everything published on GitHub, the latest first.
 - A purchase made on SquidLane, subscriptions included, can open a course.
 - Subscriptions, free trials and payment plans in a funnel still need Stripe or Whop.
 
+### openfunnel.org
+- On openfunnel.org, the screens of the software can be read on a phone, and the feature pages show them too.
+
 ## 2026-12-26
 
 ### Contact files, addresses and amounts from every country
