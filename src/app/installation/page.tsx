@@ -48,7 +48,9 @@ export default async function Installation({ searchParams }: { searchParams: Pro
   }
 
   const m = await marque();
-  const four = FOURNISSEURS.find((f) => f.id === sp.fournisseur) ?? FOURNISSEURS[0];
+  // Un prestataire qui ne sert qu'aux tunnels se branche dans Sales, une fois le site installé.
+  const fournisseurs = FOURNISSEURS.filter((f) => !f.ventesSeules);
+  const four = fournisseurs.find((f) => f.id === sp.fournisseur) ?? fournisseurs[0];
   return (
     <main className="installation">
       <div className="carte boite">
@@ -95,7 +97,7 @@ export default async function Installation({ searchParams }: { searchParams: Pro
           <>
             <h1>Your payment provider</h1>
             <p className="muted" style={{ marginBottom: 18 }}>Each payment creates the buyer's account and sends them their access. You can also set this up later.</p>
-            <Onglets base="/installation" actif={four.id} onglets={FOURNISSEURS.map((f) => ({ id: f.id, label: f.nom }))} param="fournisseur" extra="etape=paiement" />
+            <Onglets base="/installation" actif={four.id} onglets={fournisseurs.map((f) => ({ id: f.id, label: f.nom }))} param="fournisseur" extra="etape=paiement" />
             <div className="admin-liste"><ReglagesPaiements seul={four.id} /></div>
             <form action={finirInstallation} style={{ marginTop: 22 }}>
               <BoutonEnvoi className="btn primaire">Finish setup</BoutonEnvoi>

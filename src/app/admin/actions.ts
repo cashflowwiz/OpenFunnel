@@ -301,10 +301,11 @@ export async function enregistrerFournisseur(_: EtatAdmin, f: FormData): Promise
   if (!four) return { erreur: 'Unknown payment provider.' };
   const valeurs = four.reglages.map((r) => [r, String(f.get(r.nom) ?? '').trim()] as const).filter(([, v]) => v);
   if (!valeurs.length) return { erreur: 'Paste at least one value.' };
+  const saisie = Object.fromEntries(valeurs.map(([r, v]) => [r.nom, v]));
   for (const [r, v] of valeurs) {
     if (!r.motif.test(v)) return { erreur: `${r.label}: invalid format (expected ${r.exemple}).` };
     if (r.verifier) {
-      const refus = await r.verifier(v).catch(() => `${four.nom} isn't responding right now. Try again in a minute.`);
+      const refus = await r.verifier(v, saisie).catch(() => `${four.nom} isn't responding right now. Try again in a minute.`);
       if (refus) return { erreur: refus };
     }
   }

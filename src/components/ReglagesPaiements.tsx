@@ -13,7 +13,7 @@ import { enregistrerFournisseur } from '@/app/admin/actions';
  *  membre, ce qui ne sert qu'aux tunnels ne s'affiche pas. */
 export default async function ReglagesPaiements({ seul, ventes }: { seul?: string; ventes?: boolean }) {
   const studio = await studioOuvert();
-  const liste = FOURNISSEURS.filter((f) => !seul || f.id === seul).map((f) => (studio
+  const liste = FOURNISSEURS.filter((f) => (seul ? f.id === seul : !f.ventesSeules || ventes)).map((f) => (studio
     ? { ...f, evenements: [...f.evenements, ...f.evenementsVentes] }
     : { ...f, permissions: undefined, reglages: f.reglages.filter((r) => !r.ventes) }));
   const etats = await Promise.all(liste.map(async (f) => ({

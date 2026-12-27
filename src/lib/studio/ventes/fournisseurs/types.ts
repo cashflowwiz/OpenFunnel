@@ -1,5 +1,6 @@
 // Ce qu'un moyen d'encaisser doit savoir faire pour les bons de commande et les offres en un clic. Les modules de vente
-// ne connaissent que cette interface ; ./essai.ts simule les cartes, ./stripe.ts passe par Stripe, ./whop.ts par Whop.
+// ne connaissent que cette interface ; ./essai.ts simule les cartes, ./stripe.ts passe par Stripe, ./whop.ts par Whop,
+// ./squidlane.ts par SquidLane.
 //
 // La règle commune : chaque demande porte un identifiant stable (passage ou ligne) et un numéro d'essai. Rejouer la
 // même demande rend le même résultat, sans débiter deux fois.
@@ -117,8 +118,8 @@ export interface AbonnementAOuvrir {
   paiementsRestants: number | null;
 }
 
-export type IdFournisseur = 'test' | 'stripe' | 'whop';
-export const NOMS: Record<IdFournisseur, string> = { test: 'The test card', stripe: 'Stripe', whop: 'Whop' };
+export type IdFournisseur = 'test' | 'stripe' | 'whop' | 'squidlane';
+export const NOMS: Record<IdFournisseur, string> = { test: 'The test card', stripe: 'Stripe', whop: 'Whop', squidlane: 'SquidLane' };
 
 export interface FournisseurVentes {
   id: IdFournisseur;

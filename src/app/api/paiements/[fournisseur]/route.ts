@@ -1,9 +1,9 @@
-// L'adresse des événements de chaque moyen de paiement (/api/paiements/whop, /api/paiements/stripe). Les fournisseurs
+// L'adresse des événements de chaque moyen de paiement (/api/paiements/whop, /stripe, /squidlane). Les fournisseurs
 // renvoient un événement pendant plusieurs jours tant qu'ils n'ont pas de réponse 2xx : une erreur interne répond 500
 // pour qu'ils réessaient.
 import { fournisseur } from '@/lib/paiements';
 import { limiter, ipDe } from '@/lib/securite';
-import { recevoirStripeVentes, recevoirWhopVentes } from '@/lib/studio/ventes/webhook';
+import { recevoirSquidlaneVentes, recevoirStripeVentes, recevoirWhopVentes } from '@/lib/studio/ventes/webhook';
 
 export const dynamic = 'force-dynamic';
 export const maxDuration = 60;
@@ -15,7 +15,8 @@ export async function POST(req: Request, { params }: { params: Promise<{ fournis
   try {
     // Les ventes du studio d'abord ; ce qui n'est pas à elles suit le chemin de l'espace membre, avec le même corps.
     const corps = await req.text();
-    const vente = f.id === 'stripe' ? await recevoirStripeVentes(corps, req.headers.get('stripe-signature')) : await recevoirWhopVentes(corps, req.headers);
+    const vente = f.id === 'stripe' ? await recevoirStripeVentes(corps, req.headers.get('stripe-signature'))
+      : f.id === 'squidlane' ? await recevoirSquidlaneVentes(corps, req.headers.get('x-signature-256')) : await recevoirWhopVentes(corps, req.headers);
     if (vente) return Response.json(vente.corps, { status: vente.statut });
     const r = await f.recevoir(new Request(req.url, { method: 'POST', headers: req.headers, body: corps }));
     return Response.json(r.corps, { status: r.statut });

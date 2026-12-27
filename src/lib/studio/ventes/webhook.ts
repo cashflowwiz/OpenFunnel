@@ -1,4 +1,4 @@
-// Les événements de Stripe et de Whop qui concernent les ventes du studio. Leurs adresses (/api/paiements/stripe et
+// Les événements de Stripe, de Whop et de SquidLane qui concernent les ventes du studio. Leurs adresses (/api/paiements/stripe et
 // /api/paiements/whop) sont aussi celles de l'espace membre : ce module ne prend que ce qu'il reconnaît, et rend null
 // pour tout le reste, qui suit le chemin d'avant, inchangé.
 //
@@ -9,12 +9,14 @@ import { createHash } from 'node:crypto';
 import { q, one } from '../../db';
 import { lireReglage } from '../../reglages';
 import { verifierStripe } from '../../paiements/stripe';
+import { signatureSquidlane } from '../../paiements/squidlane';
 import { verifierWhop } from '../../paiements/whop';
-import { libererEvenement, noterEvenement, reserverEvenement } from '../../paiements/commandes';
+import { libererEvenement, noterDernier, noterEvenement, reserverEvenement } from '../../paiements/commandes';
 import { renouveler, synchroniserAbonnement } from './abonnements';
 import { finaliserSession } from './caisse';
 import { estObj, idDe, txt, type Obj } from './fournisseurs/stripe-api';
 import type { IdFournisseur } from './fournisseurs/types';
+import { estPageSquidlane } from './fournisseurs/squidlane';
 import { estPageWhop, rattacherPaiement } from './fournisseurs/whop';
 import { lireWhop } from './fournisseurs/whop-api';
 import { estUuid } from './lecture';
@@ -136,4 +138,29 @@ export async function recevoirWhopVentes(corps: string, entetes: Headers): Promi
   if (!type || !idEv) return null;
   const affaire = await trouverWhop(type, j.data);
   return affaire ? traiter('whop', idEv, type, affaire) : null;
+}
+
+// ── SquidLane ───────────────────────────────────────────────────────────────────────────────────────────────
+
+/**
+ * SquidLane envoie la commande entière à chaque changement, sans numéro d'événement et sans renvoi en cas d'échec : chaque
+ * envoi relit donc tout, et la tâche de fin de réservation rattrape un envoi perdu.
+ */
+export async function recevoirSquidlaneVentes(corps: string, signature: string | null): Promise<{ statut: number; corps: Obj } | null> {
+  const secret = await lireReglage('SQUIDLANE_WEBHOOK_SECRET');
+  if (!secret || corps.length > 500_000 || !signatureSquidlane(corps, signature, secret)) return null;
+  let j: unknown;
+  try { j = JSON.parse(corps); } catch { return { statut: 400, corps: { erreur: 'invalid body' } }; }
+  const o = estObj(j) ? sousObjet(j, 'order') : {}, id = txt(o.uuid), m = sousObjet(o, 'metadata');
+  // Une commande passée ailleurs avec le même compte SquidLane : rien à faire ici.
+  if (!id || !estPageSquidlane(m.page) || !estUuid(m.sale) || !(await one(`select 1 from sales where id = $1 and provider = 'squidlane'`, [m.sale]))) return { statut: 200, corps: { recu: true, ignore: true } };
+  await finaliserSession(m.page);
+  const c = await one<{ dispute_status: string | null }>(`select dispute_status from charges where provider_ref = $1 and status <> 'failed'`, [id]);
+  if (c) {
+    const conteste = Array.isArray(o.payments) && o.payments.some((p) => estObj(p) && p.status === 'chargeback');
+    if (conteste !== (c.dispute_status === 'open')) await synchroniserLitige(id, 'squidlane');
+    await synchroniserRemboursements(id);
+  }
+  await noterDernier('squidlane', null, true);
+  return { statut: 200, corps: { recu: true } };
 }

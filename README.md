@@ -199,6 +199,23 @@ Nothing to create in Whop: prices live here. Renewals and payment plans are char
 scheduled tasks of step 5 must run. A key from [sandbox.whop.com](https://sandbox.whop.com) is a test key: only a logged-in
 administrator can order with it. The sandbox does not offer Apple Pay or Google Pay.
 
+#### SquidLane (funnels, one-time payments)
+
+[SquidLane](https://www.squidlane.com) can take the one-time payments of your funnels: order form with bumps, one-click
+offers and refunds. Buyers pay on SquidLane's page, then come back to your funnel. A one-click offer charges the card they
+just used, once their bank confirms. Subscriptions, payment plans and free trials need Stripe or Whop.
+
+1. In SquidLane, create a **flexible** offer, with installments off, and copy its ID (`offr_…`).
+2. Account settings › API Tokens: create a token with **full access**. Paste it with the offer ID in *Sales › Payments ›
+   SquidLane*.
+3. Account settings › Webhooks: the address shown there (`https://your-site/api/paiements/squidlane`), with
+   `order.updated` and `order.paid`. Paste its secret.
+4. *Sales › Payments › Settings*: choose SquidLane.
+
+Prices live here, in EUR, USD or GBP, tax included. There is no test mode: the first order is a real payment, which you can
+refund from its page in *Sales*. SquidLane can't close a payment page: if a buyer pays an old page after paying a new one,
+the second payment shows on the order, for you to refund in SquidLane.
+
 #### Email
 
 | Service | Variables |
@@ -324,7 +341,7 @@ npm run build        # production build
 | `site/` | The public site, online at https://openfunnel.org: the home page, a page per feature (`features/`), a comparison per platform (`compare/`), and `build.mjs`, which puts them together with the updates of `CHANGELOG.md`, in twenty languages (`i18n/`). To add or fix a translation, write in `i18n/<language>/`, then run `node site/traductions.mjs <language>`: it lists what is missing, and what does not say the same as the English page |
 
 Another payment provider: write the object described in `src/lib/studio/ventes/fournisseurs/types.ts`, with `essai.ts`,
-`stripe.ts` and `whop.ts` as models.
+`stripe.ts`, `whop.ts` and `squidlane.ts` as models.
 
 ### 10. Roadmap
 
@@ -348,7 +365,7 @@ What is there, and what is not yet: **done**, **partly** or **to do**.
 
 **Selling**
 - Order bumps, one-click upsells and downsells, coupons, trials, subscriptions, payment plans: *Done.*
-- Stripe and Whop: *Done.* PayPal: *To do.*
+- Stripe and Whop: *Done.* SquidLane: *Partly: one-time payments.* PayPal: *To do.*
 - Refunds, disputes, failed payments, a page where buyers change their card: *Done.*
 - Sales tax and VAT, invoices in your company's name: *To do.*
 - A box to accept your terms at checkout: *To do.*
@@ -627,6 +644,25 @@ application sur la carte gardée : les tâches programmées de l'étape 5 doiven
 [sandbox.whop.com](https://sandbox.whop.com) est une clé de test : seul un administrateur connecté peut commander avec elle.
 Cet environnement de test ne propose ni Apple Pay ni Google Pay.
 
+#### SquidLane (tunnels, paiements uniques)
+
+[SquidLane](https://www.squidlane.com) peut encaisser les paiements uniques de vos tunnels : bon de commande et ses bumps,
+offres en un clic et remboursements. L'acheteur paie sur la page de SquidLane, puis revient dans votre tunnel. Une offre en
+un clic débite la carte qu'il vient d'utiliser, une fois que sa banque a confirmé. Les abonnements, les paiements en
+plusieurs fois et les essais gratuits demandent Stripe ou Whop.
+
+1. Dans SquidLane, créez une offre **flexible**, sans paiement en plusieurs fois, et copiez son identifiant (`offr_…`).
+2. Account settings › API Tokens : créez un jeton avec **full access**. Collez-le avec l'identifiant de l'offre dans
+   *Sales › Payments › SquidLane*.
+3. Account settings › Webhooks : l'adresse affichée là (`https://votre-site/api/paiements/squidlane`), avec
+   `order.updated` et `order.paid`. Collez son secret.
+4. *Sales › Payments › Settings* : choisissez SquidLane.
+
+Les prix vivent ici, en EUR, USD ou GBP, taxes comprises. Il n'y a pas de mode d'essai : la première commande est un vrai
+paiement, que vous pouvez rembourser depuis sa fiche dans *Sales*. SquidLane ne sait pas fermer une page de paiement : si un
+acheteur paie une ancienne page après en avoir payé une nouvelle, le second paiement s'affiche sur la commande, à
+rembourser dans SquidLane.
+
 #### E-mail
 
 | Service | Variables |
@@ -781,7 +817,7 @@ Ce qui est là, et ce qui n'y est pas encore : **fait**, **en partie** ou **à f
 
 **Vente**
 - Order bumps, upsells et downsells en un clic, codes de réduction, essais, abonnements, paiements en plusieurs fois : *Fait.*
-- Stripe et Whop : *Fait.* PayPal : *À faire.*
+- Stripe et Whop : *Fait.* SquidLane : *En partie : paiements uniques.* PayPal : *À faire.*
 - Remboursements, litiges, paiements refusés, une page où l'acheteur change sa carte : *Fait.*
 - TVA, factures au nom de votre société : *À faire.*
 - Une case pour accepter vos conditions au bon de commande : *À faire.*

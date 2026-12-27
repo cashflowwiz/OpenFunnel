@@ -11,22 +11,27 @@ import { siteUrl } from '../config';
 import type { NomReglage } from '../reglages';
 import { recevoirWhop, EVENEMENTS_WHOP, EVENEMENTS_WHOP_VENTES } from './whop';
 import { recevoirStripe, EVENEMENTS_STRIPE, EVENEMENTS_VENTES, compteDeLaCle } from './stripe';
+import { recevoirSquidlane, EVENEMENTS_SQUIDLANE } from './squidlane';
 import { PERMISSIONS_WHOP, verifierCleWhop } from '../studio/ventes/fournisseurs/whop-api';
+import { verifierCleSquidlane, verifierOffreSquidlane } from '../studio/ventes/fournisseurs/squidlane-api';
 
 export interface ChampReglage {
   nom: NomReglage;
   label: string;
   motif: RegExp;
   exemple: string;
-  /** Vérifie la valeur chez le fournisseur avant de la garder : un message d'erreur, ou null si elle est bonne. */
-  verifier?: (valeur: string) => Promise<string | null>;
+  /** Vérifie la valeur chez le fournisseur avant de la garder : un message d'erreur, ou null si elle est bonne. `saisie` :
+   *  les autres valeurs collées dans le même formulaire. */
+  verifier?: (valeur: string, saisie: Partial<Record<NomReglage, string>>) => Promise<string | null>;
   /** Ne sert qu'aux tunnels du studio : l'espace membre s'en passe. */
   ventes?: boolean;
 }
 
 export interface Fournisseur {
-  id: 'whop' | 'stripe';
+  id: 'whop' | 'stripe' | 'squidlane';
   nom: string;
+  /** Ne sert qu'aux tunnels du studio : l'espace membre n'ouvre pas de formation depuis lui. */
+  ventesSeules?: boolean;
   /** Où, chez le fournisseur, se règle l'adresse des événements. */
   ou: string;
   evenements: string[];
@@ -60,6 +65,16 @@ export const FOURNISSEURS: Fournisseur[] = [
       { nom: 'WHOP_WEBHOOK_SECRET', label: 'Webhook secret', motif: /^(ws_|whsec_)[\x21-\x7e]{10,300}$/, exemple: 'ws_…' },
     ],
     recevoir: recevoirWhop,
+  },
+  {
+    id: 'squidlane', nom: 'SquidLane', ventesSeules: true, ou: 'SquidLane: Account settings, Webhooks', evenements: [], evenementsVentes: EVENEMENTS_SQUIDLANE,
+    refs: '', lienAchat: '',
+    reglages: [
+      { nom: 'SQUIDLANE_API_KEY', label: 'API token, with full access', motif: /^(\d+\|)?[A-Za-z0-9_-]{20,300}$/, exemple: '123|…', verifier: verifierCleSquidlane, ventes: true },
+      { nom: 'SQUIDLANE_OFFER', label: 'ID of a flexible offer', motif: /^offr_[A-Za-z0-9_]{4,60}$/, exemple: 'offr_…', verifier: (v, s) => verifierOffreSquidlane(v, s.SQUIDLANE_API_KEY), ventes: true },
+      { nom: 'SQUIDLANE_WEBHOOK_SECRET', label: 'Webhook secret', motif: /^[\x21-\x7e]{10,300}$/, exemple: 'Copied from SquidLane', ventes: true },
+    ],
+    recevoir: recevoirSquidlane,
   },
 ];
 
