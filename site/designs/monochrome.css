@@ -139,6 +139,7 @@ button.etiquette:disabled{color:var(--texte-desactive);border-color:var(--texte-
 .titre-xl{letter-spacing:-.045em}
 .titre-l{letter-spacing:-.03em}
 .surtitre{font-style:italic;letter-spacing:0;text-transform:none;color:var(--texte-discret)}
+.code{font-family:ui-monospace,'SF Mono',Menlo,monospace}
 .bouton{border:1px solid var(--action);font:600 15px/1 var(--police-texte);letter-spacing:-.01em;padding:0 22px;gap:8px}
 .bouton.taille-s{height:34px;font-size:13px;padding:0 14px}
 .bouton.taille-l{height:52px;font-size:16px;padding:0 28px}

@@ -134,6 +134,7 @@ button.etiquette:disabled{color:var(--texte-desactive);border-color:var(--texte-
 .choix-carte:has(:checked),.choix-carte.est-choisie{transform:none}
 .e{-webkit-font-smoothing:antialiased}
 .chiffre{font-weight:600}
+.code{font-family:'IBM Plex Mono',ui-monospace,monospace}
 .surtitre,.tuile-libelle{font-family:var(--police-chiffres);font-weight:500;letter-spacing:.02em}
 :host{--photo:#E6E6E6;--photo-encre:#757575;--ss-orange-texte:#CC4A0A}
 :host([data-theme=sombre]){--photo:#2E3031;--photo-encre:#9B9B9C;--ss-orange-texte:#FF8A4C}

@@ -66,6 +66,11 @@ test('chaque page est fabriquée, lisible sans JavaScript, et dans le plan du si
 });
 
 test('les écrans du produit sont du HTML, et chaque design proposé a sa feuille', { skip }, () => {
+  // Une page de fonction montre son écran, jamais une photo.
+  for (const f of readdirSync(join(lieu, 'site/features')).filter((x) => x.endsWith('.md'))) {
+    const html = sortie(`features/${f.replace('.md', '.html')}`);
+    assert.ok(/<div class="vivant" data-ecran="\w+" role="img"/.test(html) && !/<img[^>]*\.webp/.test(html), f);
+  }
   for (const f of ['presentation.html', 'ar.html']) {
     const html = sortie(f), ecrans = [...html.matchAll(/<div class="vivant" data-ecran="(\w+)"/g)].map((m) => m[1]);
     assert.equal(ecrans.length, 13, f);
@@ -169,7 +174,7 @@ test('une page mal remplie arrête la fabrication, et dit laquelle', { skip }, (
   abimer(p, /$/, '\n\n<b>Bold</b>\n', /HTML dans le texte/);
   abimer(p, /^title: .*$/m, 'title: Skool', /titre de 5 signes/);
   abimer(p, /^updated: .*$/m, 'updated: yesterday', /date illisible/);
-  abimer('site/features/contacts.md', /^image: .*$/m, 'image: nowhere.webp', /image introuvable/);
+  abimer('site/features/contacts.md', /^image: .*$/m, 'image: nowhere.webp', /écran inconnu/);
   abimer('site/index.html', 'href="/features/contacts"', 'href="/features/community"', /aucune carte ne mène à \/features\/contacts/);
   abimer('CHANGELOG.md', /^## 2026-12-18$/m, '## 2026-12-30', /du plus récent au plus ancien/);
   assert.equal(fabriquer().code, 0, 'les pages remises en état se fabriquent');

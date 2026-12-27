@@ -12,6 +12,12 @@
 .e .avatar{flex:none}
 .corps{flex:1;min-height:0;padding:24px 28px 0;display:flex;flex-direction:column;gap:18px}
 .corps>*{flex:none}
+/* The last card of a screen can take the height that is left. */
+.corps>.remplit{flex:1;min-height:0;margin-bottom:24px;display:flex;flex-direction:column}
+.remplit>.carte-corps{flex:1;display:flex;flex-direction:column}
+.remplit .barres{flex:1;height:auto}
+.menu{display:none}
+.droite{justify-content:flex-end}
 .haut{display:flex;align-items:center;justify-content:space-between;gap:20px}
 .haut>div:not(.rang-x,.onglets,.segment,.pile,.vignette-cours){display:grid;gap:4px;min-width:0}
 .rang-x{display:flex;align-items:center;gap:10px;flex-wrap:nowrap;white-space:nowrap}
@@ -42,7 +48,7 @@
 .e .tableau td{padding:9px 16px;height:50px}
 .e .tableau th{padding:11px 16px}
 .e .tableau th.nombre{text-align:right;font-size:inherit}
-.e .tableau thead th{font-size:12px}
+.e .tableau thead th,.e .tableau thead th.nombre{font-size:12px}
 .e .tableau .nombre{font-size:14px}
 .e .progression{height:10px;margin-top:5px;width:180px}
 .e .plein{width:100%}
@@ -53,7 +59,9 @@
 .e textarea.saisie{min-height:64px;height:64px;resize:none}
 .e .saisie{font-size:14px}
 .e .saisie.moyen{height:42px}
-.caisse{width:500px;margin:0 auto}
+.caisse{width:500px;margin:auto}
+.corps:has(>.caisse){padding-bottom:24px}
+.deux .champ,.deux .saisie{min-width:0;overflow:hidden}
 .caisse .carte-corps{gap:14px;padding:22px 26px}
 .e .choix-carte{padding:11px 16px}
 .e .choix-carte-texte{font-size:15px;line-height:1.35}
@@ -115,3 +123,58 @@
 .e .tableau td.nombre,.e .classement .rang,.e .classement-valeur,.e .etape-num,.e .lecon-etat{font-size:var(--mini,14px)}
 .e .recap-ligne:not(.recap-total) .chiffre,.e .choix-carte-prix{font-size:var(--mini,15px)}
 .e .msg-meta{font-size:calc(var(--mini,14px) - 3px)}
+.e .connexion{width:430px}
+.connexion .carte-corps{gap:16px;padding:26px 30px}
+.mot{background:var(--surface-2);color:var(--texte);border-radius:var(--rayon-m);padding:13px 16px;font-size:14.5px;line-height:1.45}
+.e .code{display:grid;place-items:center;height:54px;font:600 25px/1 ui-monospace,Menlo,monospace;letter-spacing:.32em;padding-left:.32em}
+/* On a phone, a screen shows the phone version of the product: one column, at a size that can be read. */
+@container (max-width:440px){
+.e{--k:tan(atan2(var(--largeur,390px),390px));width:390px;height:500px}
+.e .entete{height:54px;padding:0 16px;gap:10px;justify-content:space-between}
+.e .nav,.optionnel,.e .entete-actions>.bouton{display:none}
+.menu{display:grid}.menu .ico{width:22px;height:22px}
+.corps{padding:18px 16px 0;gap:14px}
+.haut{flex-wrap:wrap;gap:10px}
+.corps>.haut>.onglets{width:100%}
+.e .onglets{overflow:hidden}
+.e .titre-l{font-size:min(var(--titre-l-taille),27px)}
+.quatre{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.e .tuile{padding:12px 14px;gap:4px}
+.e .tuile-valeur{font-size:min(var(--chiffre-l-taille),24px)}
+.trois,.cote,.fil-c,.sms,.editeur,.accroche{grid-template-columns:minmax(0,1fr)}
+.corps>.remplit{margin-bottom:16px}
+.barres{gap:4px}
+.e .carte-corps{padding:14px 16px}
+.e .tableau td,.e .tableau th{padding-left:14px;padding-right:14px}
+.e .tableau tr>:nth-child(3):not(:last-child),.e .tableau tr>:nth-child(4):not(:last-child),.e .tableau tr>:nth-child(5):not(:last-child){display:none}
+.e .progression{width:100%;max-width:150px}
+.e .plein{max-width:none}
+.e .liste>li{padding:11px 14px}
+.e .liste .rang-x.meta{gap:8px;font-size:12px}
+.e .liste>li:has(.etape-num)>.bouton,.e .liste .rang-x.meta>:last-child{display:none}
+.caisse,.e .connexion{width:100%}
+.caisse .carte-corps{padding:18px;gap:12px}
+.flux,.e .noeud{width:100%}
+.flux>.noeud{width:240px}
+.branches{gap:12px}.branches::before{left:25%;right:25%}
+.branche{width:100%}
+.sms{height:368px}.sms>.liste{display:none}
+.conversation-tete .bouton{display:none}
+.e .msg-bulle{font-size:14px}
+.vignette-cours{display:none}
+.haut>.pile{width:100%}
+.pastilles{overflow:hidden}.e button.etiquette{flex:none}
+.vote{width:100%}
+.affiche{width:78px;height:74px;font-size:15px}
+.niveaux{grid-template-columns:1fr 1fr;gap:12px}
+.niveaux>.moi{grid-column:1/-1;grid-row:auto}
+.editeur{height:auto}
+.accroche{padding:20px;gap:18px}
+.e .accroche .titre-xl{font-size:min(var(--titre-xl-taille),30px)}
+.toile{overflow:visible}
+.haut .rang-x{flex-wrap:wrap;white-space:normal}
+.e .tuile .meta,.recap-ligne:not(.recap-total):is(.caisse *),.caisse .est-choisie .meta{display:none}
+.remplit .barres{min-height:44px}
+.deux{grid-template-columns:.6fr 1fr}
+.corps:has(>.caisse){padding-bottom:16px}
+}

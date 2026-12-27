@@ -136,6 +136,7 @@ button.etiquette:disabled{color:var(--texte-desactive);border-color:var(--texte-
 :host([data-theme=sombre]){--aplat:#2A2F38;--aplat-encre:#A3A7AD}
 @media (prefers-color-scheme:dark){:host(:not([data-theme=clair])){--aplat:#2A2F38;--aplat-encre:#A3A7AD}}
 .e{-webkit-font-smoothing:antialiased}
+.code{font-family:'IBM Plex Mono',ui-monospace,monospace}
 .surtitre,.tuile-libelle{font-family:var(--police-chiffres);font-weight:400;letter-spacing:0;text-transform:none;color:var(--texte-discret)}
 .bouton{--b-encre:var(--sur-action);border-color:transparent;font:500 15px/1 var(--police-texte);padding:0 22px;gap:8px}
 .bouton.taille-s{height:36px;font-size:14px;padding:0 16px}

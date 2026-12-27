@@ -143,7 +143,7 @@ button.etiquette:disabled{color:var(--texte-desactive);border-color:var(--texte-
 .bouton.taille-s{height:36px;font-size:14px;padding:0 16px}
 .bouton.taille-l{height:54px;font-size:16px;padding:0 30px}
 .bouton--secondaire{--b-fond:transparent;--b-encre:var(--texte);border-color:var(--trait-encre)}
-code{font-family:ui-monospace,'SF Mono',Menlo,Consolas,monospace}
+pre.code,code{font-family:ui-monospace,'SF Mono',Menlo,Consolas,monospace}
 .saisie{border-width:1.5px;padding-left:20px;padding-right:20px;font-size:15px}
 textarea.saisie{border-radius:var(--rayon-l);padding-top:12px}
 .champ-libelle{font:400 18px/1.2 var(--police-chiffres);letter-spacing:.02em}

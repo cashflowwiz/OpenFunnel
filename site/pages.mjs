@@ -15,7 +15,7 @@ import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { Marked } from 'marked';
-import { choixDesign, ecran } from './ecrans.mjs';
+import { choixDesign, ECRANS, ecran } from './ecrans.mjs';
 import { ANGLAIS, LANGUES } from './langues.mjs';
 
 export const ICI = dirname(fileURLToPath(import.meta.url));
@@ -263,7 +263,7 @@ const barreDe = (L, cle, genre) => poser(poserPhrases(L, barre), '<!-- langue --
 
 function monter(p) {
   const L = p.langue;
-  const image = p.image ? `<div class="ecran"><img src="/img/${p.image}" width="2560" height="1600" alt="${ech(p.alt)}"></div>` : '';
+  const image = p.image ? `<div class="ecran" data-pose="${p.image.replace('.webp', '')}" aria-label="${ech(p.alt)}"></div>` : '';
   const nom = p.genre === 'features' ? dire(L, p.name) : p.name;
   const donnees = { '@context': 'https://schema.org', '@graph': [
     { '@type': 'Article', headline: p.h1, description: p.description, inLanguage: L.tag, dateModified: p.updated, mainEntityOfPage: SITE + p.chemin, image: `${SITE}/img/partage.jpg`, author: { '@type': 'Organization', name: 'OpenFunnel', url: SITE }, publisher: { '@type': 'Organization', name: 'OpenFunnel', url: SITE } },
@@ -362,7 +362,7 @@ function controler() {
         if (n && (n < min || n > max)) faute(p.ou, `${c === 'title' ? 'titre' : 'description'} de ${n} signes (${min} à ${max})`);
       }
       if (p.updated && !estDate(p.updated)) faute(p.ou, `date illisible : ${p.updated}`);
-      if (p.image && !existsSync(join(ICI, 'img', p.image))) faute(p.ou, `image introuvable : ${p.image}`);
+      if (p.image && !ECRANS[p.image.replace('.webp', '')]) faute(p.ou, `écran inconnu : ${p.image}`);
       if (!L.tiret && /[—–]/.test([...A_TRADUIRE[p.genre].map((c) => p[c]), p.corps].join(' '))) faute(p.ou, 'tiret long dans le texte');
     }
     for (const c of ['title', 'description', 'h1', 'chemin', ...(L === ANGLAIS ? ['name', 'order'] : [])]) {

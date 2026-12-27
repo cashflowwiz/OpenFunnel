@@ -136,7 +136,7 @@ button.etiquette:disabled{color:var(--texte-desactive);border-color:var(--texte-
 :host([data-theme=sombre]){--vue:#121110;--tm-plein-survol:#D6D0C7;--tm-accent-texte:var(--orange-500);--tm-code-cle:#EFEAE3;--tm-code-valeur:#B5B1AB;--tm-code-note:#6A6A6A;--tm-code-chaine:#E8903C}
 @media (prefers-color-scheme:dark){:host(:not([data-theme=clair])){--vue:#121110;--tm-plein-survol:#D6D0C7;--tm-accent-texte:var(--orange-500);--tm-code-cle:#EFEAE3;--tm-code-valeur:#B5B1AB;--tm-code-note:#6A6A6A;--tm-code-chaine:#E8903C}}
 .e{-webkit-font-smoothing:antialiased}
-code{font-family:var(--police-chiffres)}
+.code,code{font-family:var(--police-chiffres)}
 .surtitre{font-family:var(--police-chiffres);font-weight:400;letter-spacing:.08em;text-transform:uppercase;color:var(--tm-accent-texte)}
 .titre-xl em,.titre-l em,h1 em,h2 em{font-style:italic;color:var(--tm-accent-texte)}
 .tuile-libelle{font-family:var(--police-chiffres);font-weight:400;letter-spacing:.07em;text-transform:uppercase;color:var(--texte-discret)}
@@ -184,6 +184,7 @@ button.etiquette[aria-pressed=true]{border-color:var(--action);background:var(--
 .msg--moi .msg-bulle{background:var(--surface-2);color:var(--texte)}
 .lecon[aria-current=true]{background:var(--surface-2);box-shadow:inset 2px 0 0 var(--action)}
 .lecon-etat{border-width:1px}
+:host pre.code,:host .code{background:var(--surface);color:var(--tm-code-valeur);border:1px solid var(--bordure);border-radius:10px}
 :host{--tm-trame:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='7' height='7'%3E%3Ccircle cx='1.5' cy='1.5' r='1' fill='%23C9C2B6'/%3E%3C/svg%3E")}
 :host([data-theme=sombre]){--tm-trame:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='7' height='7'%3E%3Ccircle cx='1.5' cy='1.5' r='1' fill='%232E2A26'/%3E%3C/svg%3E")}
 @media (prefers-color-scheme:dark){:host(:not([data-theme=clair])){--tm-trame:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='7' height='7'%3E%3Ccircle cx='1.5' cy='1.5' r='1' fill='%232E2A26'/%3E%3C/svg%3E")}}
