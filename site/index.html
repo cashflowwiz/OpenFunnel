@@ -56,6 +56,20 @@ a { color: inherit; text-decoration: none; }
 .btn.grand { height: 54px; padding: 0 30px; font-size: 17px; }
 .btn.second { background: var(--fill); color: var(--label); }
 .duo { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+/* « Open with Claude Code » : le bouton copie la demande et ouvre l'outil ; le chevron en propose d'autres. */
+button.btn { border: 0; cursor: pointer; }
+.outils { position: relative; display: inline-flex; gap: 2px; }
+.outils .ouvrir { padding-inline: 26px 18px; border-start-end-radius: 0; border-end-end-radius: 0; }
+.outils .autres { padding-inline: 14px 18px; border-start-start-radius: 0; border-end-start-radius: 0; }
+.outils .btn:hover { transform: none; background: color-mix(in srgb, var(--label) 16%, transparent); }
+.outils .logo { display: inline-flex; }
+.outils .autres svg { transition: transform .15s; }
+.outils .autres[aria-expanded="true"] svg { transform: rotate(180deg); }
+.outils ul { position: absolute; z-index: 5; top: calc(100% + 8px); inset-inline-end: 0; min-width: 224px; padding: 8px; list-style: none; border-radius: 18px; background: var(--surface); box-shadow: 0 0 0 .5px var(--sep), 0 20px 60px -16px rgba(0,0,0,.35); }
+.outils li button { width: 100%; display: flex; align-items: center; gap: 12px; padding: 10px 12px; border: 0; border-radius: 10px; background: none; color: var(--label); font: 500 15.5px/1.4 var(--font); text-align: start; cursor: pointer; }
+.outils li button:hover, .outils li button:focus-visible { background: var(--fill); }
+.tete .actions small[role="status"]:not(:has(> span:not([hidden]))) { display: none; }
+[hidden] { display: none !important; }
 .tete { padding: 88px 0 56px; text-align: center; }
 .tete h1 { max-width: 900px; }
 .tete h1 { font: 700 clamp(40px, 6.4vw, 72px)/1.04 var(--display); letter-spacing: -.035em; max-width: 900px; margin: 0 auto; }
@@ -271,7 +285,11 @@ code { overflow-wrap: anywhere; font: 500 14px/1.5 ui-monospace, SFMono-Regular,
     <h1>{{Your funnels, your emails and your courses, on your own site.}} <span class="gere">{{Managed by <span class="agents" role="img" aria-label="Claude, Gemini, GPT, GrokBot, Mistral"></span>}}</span></h1>
     <p>{{OpenFunnel is an open-source platform to market and sell online: funnels with one-click upsells, emails, texts, automations, affiliates and a members area. No monthly plan, no fee added on your sales.}}</p>
     <div class="actions">
-      <div class="duo"><a class="btn grand" data-eo href="/launch">{{Launch with EO}}</a><a class="btn grand second" href="https://github.com/cashflowwiz/OpenFunnel" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>{{View on GitHub}}</a></div>
+      <div class="duo"><a class="btn grand" data-eo href="/launch">{{Launch with EO}}</a><div class="outils" id="outils">
+        <button type="button" class="btn grand second ouvrir"><span class="logo"><img src="img/outils/claude.svg" width="20" height="20" alt=""></span><span>{{Open with <span class="nom">Claude Code</span>}}</span></button><button type="button" class="btn grand second autres" aria-label="{{Choose another tool}}" aria-expanded="false" aria-controls="autres-outils"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <ul id="autres-outils" hidden><li><button type="button" data-outil="Claude Code" data-lien="claude://code/new?q="><img src="img/outils/claude.svg" width="20" height="20" alt="">Claude Code</button></li><li><button type="button" data-outil="Claude Code CLI" data-lien="claude-cli://open?repo=cashflowwiz/OpenFunnel&amp;q="><img src="img/outils/claude.svg" width="20" height="20" alt="">Claude Code CLI</button></li><li><button type="button" data-outil="Codex" data-lien="codex://new?prompt="><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd" aria-hidden="true"><path d="M9.205 8.658v-2.26c0-.19.072-.333.238-.428l4.543-2.616c.619-.357 1.356-.523 2.117-.523 2.854 0 4.662 2.212 4.662 4.566 0 .167 0 .357-.024.547l-4.71-2.759a.797.797 0 00-.856 0l-5.97 3.473zm10.609 8.8V12.06c0-.333-.143-.57-.429-.737l-5.97-3.473 1.95-1.118a.433.433 0 01.476 0l4.543 2.617c1.309.76 2.189 2.378 2.189 3.948 0 1.808-1.07 3.473-2.76 4.163zM7.802 12.703l-1.95-1.142c-.167-.095-.239-.238-.239-.428V5.899c0-2.545 1.95-4.472 4.591-4.472 1 0 1.927.333 2.712.928L8.23 5.067c-.285.166-.428.404-.428.737v6.898zM12 15.128l-2.795-1.57v-3.33L12 8.658l2.795 1.57v3.33L12 15.128zm1.796 7.23c-1 0-1.927-.332-2.712-.927l4.686-2.712c.285-.166.428-.404.428-.737v-6.898l1.974 1.142c.167.095.238.238.238.428v5.233c0 2.545-1.974 4.472-4.614 4.472zm-5.637-5.303l-4.544-2.617c-1.308-.761-2.188-2.378-2.188-3.948A4.482 4.482 0 014.21 6.327v5.423c0 .333.143.571.428.738l5.947 3.449-1.95 1.118a.432.432 0 01-.476 0zm-.262 3.9c-2.688 0-4.662-2.021-4.662-4.519 0-.19.024-.38.047-.57l4.686 2.71c.286.167.571.167.856 0l5.97-3.448v2.26c0 .19-.07.333-.237.428l-4.543 2.616c-.619.357-1.356.523-2.117.523zm5.899 2.83a5.947 5.947 0 005.827-4.756C22.287 18.339 24 15.84 24 13.296c0-1.665-.713-3.282-1.998-4.448.119-.5.19-.999.19-1.498 0-3.401-2.759-5.947-5.946-5.947-.642 0-1.26.095-1.88.31A5.962 5.962 0 0010.205 0a5.947 5.947 0 00-5.827 4.757C1.713 5.447 0 7.945 0 10.49c0 1.666.713 3.283 1.998 4.448-.119.5-.19 1-.19 1.499 0 3.401 2.759 5.946 5.946 5.946.642 0 1.26-.095 1.88-.309a5.96 5.96 0 004.162 1.713z"></path></svg>Codex</button></li><li><button type="button" data-outil="Grok Build" data-lien="cursor://anysphere.cursor-deeplink/prompt?text="><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd" aria-hidden="true"><path d="M9.27 15.29l7.978-5.897c.391-.29.95-.177 1.137.272.98 2.369.542 5.215-1.41 7.169-1.951 1.954-4.667 2.382-7.149 1.406l-2.711 1.257c3.889 2.661 8.611 2.003 11.562-.953 2.341-2.344 3.066-5.539 2.388-8.42l.006.007c-.983-4.232.242-5.924 2.75-9.383.06-.082.12-.164.179-.248l-3.301 3.305v-.01L9.267 15.292M7.623 16.723c-2.792-2.67-2.31-6.801.071-9.184 1.761-1.763 4.647-2.483 7.166-1.425l2.705-1.25a7.808 7.808 0 00-1.829-1A8.975 8.975 0 005.984 5.83c-2.533 2.536-3.33 6.436-1.962 9.764 1.022 2.487-.653 4.246-2.34 6.022-.599.63-1.199 1.259-1.682 1.925l7.62-6.815"></path></svg>Grok Build</button></li><li><button type="button" data-outil="Antigravity" data-lien=""><img src="img/outils/antigravity.svg" width="20" height="20" alt="">Antigravity</button></li><li><button type="button" data-outil="Mistral Vibe" data-lien=""><img src="img/outils/mistral.svg" width="20" height="20" alt="">Mistral Vibe</button></li></ul>
+      </div><a class="btn grand second" href="https://github.com/cashflowwiz/OpenFunnel" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>{{View on GitHub}}</a></div>
+      <small role="status"><span id="dit-ouvert" hidden>{{Prompt copied. If <span class="nom">Claude Code</span> doesn't open, paste it there.}}</span><span id="dit-colle" hidden>{{Prompt copied. Paste it in <span class="nom">Claude Code</span>.}}</span></small>
       <small>{{Or <a href="https://openfunnel.org/f/launch-workshop">buy something in the demo funnel</a>, with a test card.}}</small>
     </div>
 </div>
@@ -438,6 +456,45 @@ code { overflow-wrap: anywhere; font: 500 14px/1.5 ui-monospace, SFMono-Regular,
     montrer(id);
     scrollTo({ top: 0 });
   });
+  // Ouvrir OpenFunnel dans un outil d'IA : la demande est copiée, puis l'outil s'ouvre avec elle quand il a un lien pour ça.
+  // Sur un téléphone, ces liens ne mènent nulle part : la demande est seulement copiée.
+  var outils = document.getElementById('outils'), autres = outils.querySelector('.autres'), menu = document.getElementById('autres-outils');
+  var choisi = menu.querySelector('button');
+  function demande() {
+    var langue = new Intl.DisplayNames(['en'], { type: 'language' }).of(document.documentElement.lang);
+    return ['Set up OpenFunnel with me. It is an open-source platform for sales funnels, emails and online courses: https://github.com/cashflowwiz/OpenFunnel', '',
+      '1. If it is not on this computer yet, clone it into a new folder named OpenFunnel. Read README.md.',
+      '2. Follow "Try it on your computer" in the README, demo data included. Then give me the address to open and the email to log in with.',
+      '3. Ask me what I sell and what I would like to change. When I am ready, help me put it online by following the README.', '',
+      'Talk to me in ' + langue + ', in plain words. Ask me before anything that costs money, goes online or deletes something.'].join('\n');
+  }
+  function copier(texte) {
+    function ancienne() {
+      var t = document.createElement('textarea'); t.value = texte; t.style.cssText = 'position:fixed;opacity:0'; document.body.append(t); t.select();
+      try { return document.execCommand('copy'); } finally { t.remove(); }
+    }
+    return navigator.clipboard ? navigator.clipboard.writeText(texte).catch(ancienne) : Promise.resolve(ancienne());
+  }
+  function deplier(oui) { menu.hidden = !oui; autres.setAttribute('aria-expanded', oui ? 'true' : 'false'); }
+  function ouvrir() {
+    var texte = demande(), lien = matchMedia('(pointer: coarse)').matches ? '' : choisi.dataset.lien;
+    copier(texte).then(function () {
+      document.getElementById('dit-ouvert').hidden = !lien; document.getElementById('dit-colle').hidden = !!lien;
+      if (lien) location.href = lien + encodeURIComponent(texte);
+    });
+  }
+  outils.querySelector('.ouvrir').addEventListener('click', ouvrir);
+  autres.addEventListener('click', function () { deplier(menu.hidden); });
+  menu.addEventListener('click', function (e) {
+    var b = e.target.closest('button');
+    if (!b) return;
+    choisi = b;
+    document.querySelectorAll('.actions .nom').forEach(function (n) { n.textContent = b.dataset.outil; });
+    outils.querySelector('.logo').replaceChildren(b.firstElementChild.cloneNode(true));
+    deplier(false); autres.focus(); ouvrir();
+  });
+  document.addEventListener('click', function (e) { if (!outils.contains(e.target)) deplier(false); });
+  outils.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !menu.hidden) { deplier(false); autres.focus(); } });
   // Un design s'applique à tous les écrans d'un coup, une fois sa feuille et ses polices arrivées. Le dernier choisi l'emporte.
   var feuilles = {}, voulu = 'openfunnel', vivants = document.querySelectorAll('.vivant');
   function feuilleDe(b) {

@@ -6,6 +6,7 @@ Everything published on GitHub, the latest first.
 
 ### openfunnel.org
 - The title of the home page now ends with “Managed by”, then the logos of Claude, Gemini, GPT, GrokBot and Mistral, one after the other.
+- The home page has an “Open with Claude Code” button: it hands your AI tool what it needs to set up OpenFunnel with you. The arrow offers Codex, Grok Build, Antigravity and Mistral Vibe.
 
 ## 2026-12-27
 
