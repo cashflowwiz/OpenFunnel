@@ -2,6 +2,11 @@
 
 Everything published on GitHub, the latest first.
 
+## 2026-12-28
+
+### openfunnel.org
+- The title of the home page now ends with “Managed by”, then the logos of Claude, Gemini, GPT, GrokBot and Mistral, one after the other.
+
 ## 2026-12-27
 
 ### One-time payments with SquidLane
