@@ -10,5 +10,7 @@ export default async function Logo({ href }: { href?: string }) {
       <span>{m.nom}</span>
     </>
   );
+  // La racine peut être la page de vente : elle se charge en entier, avec les réglages de sécurité qui ouvrent son paiement.
+  if (href === '/') return <a href="/" className="logo">{contenu}</a>;
   return href ? <Link href={href} className="logo">{contenu}</Link> : <span className="logo">{contenu}</span>;
 }

@@ -12,6 +12,10 @@ Everything published on GitHub, the latest first.
 ### Clicking before the page is ready
 - On the login, unsubscribe and invitation pages, clicking the button before the page had finished loading showed an error. It now works.
 
+### Apple Pay and Google Pay with Whop
+- On the members' sales page, the Apple Pay and Google Pay buttons showed but didn't work. They now open the payment.
+- On the payment page of your funnels, Apple Pay now works on a computer outside Safari: it shows a code to scan with an iPhone.
+
 ### The bar at the top
 - In the members area, the page no longer shows through the bar at the top when you scroll.
 

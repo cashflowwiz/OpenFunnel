@@ -12,6 +12,9 @@ import { cheminSur, normaliserEmail, urlSure } from '../src/lib/securite';
 import { chiffres } from '../src/lib/metriques';
 import { creerJetonConnexion, creerUtilisateur, essayerCode } from '../src/lib/comptes';
 import { commande } from './fabrique';
+import { NextRequest } from 'next/server';
+import config from '../next.config';
+import { proxy } from '../src/proxy';
 
 const JOUR = 86400e3;
 
@@ -237,4 +240,19 @@ test('une vidéo dans le texte : seule une adresse de lecteur rebâtie entre dan
   for (const p of ['@video https://evil.example/x', '@video javascript:alert(1)', '@video "><script>alert(1)</script>']) {
     assert.doesNotMatch(markdownVersHtml(p), /<iframe|<script/);
   }
+});
+
+// Des boutons affichés mais sans effet (30/12/2026) : la page interdisait le paiement par portefeuille, coupait la fenêtre de Google Pay et bloquait le cadre d'Apple.
+test('Apple Pay et Google Pay peuvent s\'ouvrir sur les pages qui encaissent, et nulle part ailleurs', async () => {
+  const regles = await config.headers!();
+  const lire = (chemin: string, cle: string) => regles.filter((r) => r.source === '/:path*' || r.source === chemin).flatMap((r) => r.headers).filter((h) => h.key === cle).at(-1)?.value ?? '';
+  const cadres = (chemin: string) => proxy(new NextRequest(`https://example.com${chemin}`)).headers.get('content-security-policy')!.split('; ').find((d) => d.startsWith('frame-src'))!;
+  for (const chemin of ['/', '/paiement/whop']) {
+    assert.match(lire(chemin, 'Permissions-Policy'), /payment=\(self "https:\/\/cdn\.whop\.com"/);
+    assert.equal(lire(chemin, 'Cross-Origin-Opener-Policy'), 'same-origin-allow-popups');
+    assert.match(cadres(chemin), /https:\/\/applepay\.cdn-apple\.com/);
+  }
+  assert.match(lire('/connexion', 'Permissions-Policy'), /payment=\(\)/);
+  assert.equal(lire('/connexion', 'Cross-Origin-Opener-Policy'), 'same-origin');
+  assert.doesNotMatch(cadres('/connexion'), /apple/);
 });

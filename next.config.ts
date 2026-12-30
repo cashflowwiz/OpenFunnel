@@ -1,13 +1,21 @@
 import type { NextConfig } from 'next';
 import { ORIGINES_LECTEURS } from './src/lib/video';
 
+const PERMISSIONS = `camera=(), microphone=(), geolocation=(), payment=(), fullscreen=(self ${ORIGINES_LECTEURS.map((o) => `"${o}"`).join(' ')})`;
 const securite = [
   { key: 'Strict-Transport-Security', value: 'max-age=63072000; includeSubDomains; preload' },
   { key: 'X-Content-Type-Options', value: 'nosniff' },
   { key: 'X-Frame-Options', value: 'DENY' },
   { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
-  { key: 'Permissions-Policy', value: `camera=(), microphone=(), geolocation=(), payment=(), fullscreen=(self ${ORIGINES_LECTEURS.map((o) => `"${o}"`).join(' ')})` },
+  { key: 'Permissions-Policy', value: PERMISSIONS },
   { key: 'Cross-Origin-Opener-Policy', value: 'same-origin' },
+];
+
+// Apple Pay et Google Pay s'ouvrent depuis le cadre de Whop, dans une fenêtre qui doit pouvoir répondre à la page. Fermés,
+// leurs boutons s'affichent sans marcher.
+const encaisse = [
+  { key: 'Permissions-Policy', value: PERMISSIONS.replace('payment=()', 'payment=(self "https://cdn.whop.com" "https://pay.google.com")') },
+  { key: 'Cross-Origin-Opener-Policy', value: 'same-origin-allow-popups' },
 ];
 
 const config: NextConfig = {
@@ -28,11 +36,8 @@ const config: NextConfig = {
   async headers() {
     return [
       { source: '/:path*', headers: securite },
-      // Apple Pay et Google Pay s'ouvrent depuis le formulaire de Whop, en fenêtre pour certains.
-      { source: '/paiement/whop', headers: [
-        { key: 'Permissions-Policy', value: 'camera=(), microphone=(), geolocation=(), payment=(self "https://cdn.whop.com" "https://pay.google.com")' },
-        { key: 'Cross-Origin-Opener-Policy', value: 'same-origin-allow-popups' },
-      ] },
+      // Les pages qui portent un paiement Whop : la vente de l'espace, à la racine, et celle des tunnels.
+      ...['/', '/paiement/whop'].map((source) => ({ source, headers: encaisse })),
       // Les pages de l'espace sont propres à chaque membre : jamais en cache partagé.
       { source: '/((?!_next/static|.*\\.(?:avif|webp|jpg|png|svg)$).*)', headers: [{ key: 'Cache-Control', value: 'private, no-store' }] },
       // Les images du site restent en mémoire du navigateur : elles ne se rechargent pas à chaque page.

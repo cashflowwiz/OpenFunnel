@@ -6,15 +6,16 @@ import { NextResponse, type NextRequest } from 'next/server';
 import { contentSecurityPolicy } from '@whop/elements';
 import { ORIGINES_LECTEURS } from '@/lib/video';
 
-// Ce que le formulaire de carte de Whop charge, sur la page de paiement et elle seule.
+// Ce que le formulaire de Whop charge, sur les deux pages qui encaissent (next.config.ts) et elles seules. Hors de Safari, Apple Pay
+// affiche son code à scanner dans un cadre d'Apple, que la liste de Whop oublie.
 const whop = (directive: string): string => [...new Set([contentSecurityPolicy(), contentSecurityPolicy({ environment: 'sandbox' })].flatMap((p) => (p.directives as Record<string, readonly string[]>)[directive] ?? []))].join(' ');
-const WHOP = { connect: whop('connect-src'), frame: whop('frame-src') };
+const WHOP = { connect: whop('connect-src'), frame: `${whop('frame-src')} https://applepay.cdn-apple.com` };
 
 export function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl;
   const nonce = Buffer.from(crypto.randomUUID()).toString('base64');
   const dev = process.env.NODE_ENV === 'development';
-  const paiement = pathname === '/paiement/whop';
+  const paiement = pathname === '/' || pathname === '/paiement/whop';
   // « Allow » et « Cancel » renvoient à l'application du membre. Avant que la page soit prête, c'est le formulaire lui-même qui y mène.
   const retours = pathname === '/brancher' ? ' https://claude.ai https://claude.com https://chatgpt.com https://www.cursor.com http://localhost:* http://127.0.0.1:* cursor:' : '';
   const csp = [
