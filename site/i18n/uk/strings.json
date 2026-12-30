@@ -177,6 +177,8 @@
   "Set it up": "Налаштуйте",
   "Choose your brand, plug in Stripe or Whop, and create your first funnel.": "Оформіть сайт під свій бренд, підключіть Stripe або Whop і створіть першу воронку.",
   "Languages": "Мови",
+  "The bar at the top": "Верхня панель",
+  "In the members area, the page no longer shows through the bar at the top when you scroll.": "У кабінеті учасника вміст сторінки більше не просвічує крізь верхню панель під час прокручування.",
   "One-time payments with SquidLane": "Разові платежі через SquidLane",
   "Your funnels can now take one-time payments through SquidLane, order bumps and one-click offers included. Set it up in *Sales*, then *Payments*.": "Ваші воронки тепер можуть приймати разові платежі через SquidLane, разом з order bump і пропозиціями в один клік. Налаштування в *Sales*, далі *Payments*.",
   "A purchase made on SquidLane, subscriptions included, can open a course.": "Покупка в SquidLane, зокрема підписка, може відкрити курс.",

@@ -177,6 +177,8 @@
   "Set it up": "完成设置",
   "Choose your brand, plug in Stripe or Whop, and create your first funnel.": "设好品牌，接入 Stripe 或 Whop，再搭建第一个漏斗。",
   "Languages": "语言",
+  "The bar at the top": "顶栏",
+  "In the members area, the page no longer shows through the bar at the top when you scroll.": "在会员区滚动页面时，页面内容不会再透过顶栏显示出来。",
   "One-time payments with SquidLane": "用 SquidLane 收一次性付款",
   "Your funnels can now take one-time payments through SquidLane, order bumps and one-click offers included. Set it up in *Sales*, then *Payments*.": "你的漏斗现在可以通过 SquidLane 收一次性付款，加价购和一键追加销售也包括在内。在 *Sales* 里的 *Payments* 设置。",
   "A purchase made on SquidLane, subscriptions included, can open a course.": "在 SquidLane 上的购买，包括订阅，都可以开通课程。",

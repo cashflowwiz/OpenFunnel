@@ -2,6 +2,11 @@
 
 Everything published on GitHub, the latest first.
 
+## 2026-12-30
+
+### The bar at the top
+- In the members area, the page no longer shows through the bar at the top when you scroll.
+
 ## 2026-12-28
 
 ### openfunnel.org

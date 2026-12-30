@@ -177,6 +177,8 @@
   "Set it up": "初期設定をする",
   "Choose your brand, plug in Stripe or Whop, and create your first funnel.": "ブランドを設定し、StripeかWhopを接続して、最初のファネルを作ります。",
   "Languages": "言語",
+  "The bar at the top": "上部のバー",
+  "In the members area, the page no longer shows through the bar at the top when you scroll.": "会員サイトで、スクロールしたときにページの内容が上部のバーに透けて見えなくなりました。",
   "One-time payments with SquidLane": "SquidLaneでの1回払い",
   "Your funnels can now take one-time payments through SquidLane, order bumps and one-click offers included. Set it up in *Sales*, then *Payments*.": "ファネルで、SquidLaneを使った1回払いを受け付けられるようになりました。オーダーバンプとワンクリックアップセルも使えます。設定は*Sales*の*Payments*にあります。",
   "A purchase made on SquidLane, subscriptions included, can open a course.": "SquidLaneでの購入で、サブスクも含めて、講座へのアクセス権を付けられます。",

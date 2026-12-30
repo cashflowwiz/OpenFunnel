@@ -66,7 +66,7 @@ img { max-width: 100%; display: block; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
 /* ---------- Barre du haut ---------- */
-.nav { position: sticky; top: 0; z-index: 20; background: var(--glass); backdrop-filter: blur(24px) saturate(185%); -webkit-backdrop-filter: blur(24px) saturate(185%); border-bottom: .5px solid var(--sep); }
+.nav { position: sticky; top: 0; z-index: 20; background: var(--glass); backdrop-filter: blur(24px) saturate(185%); border-bottom: .5px solid var(--sep); }
 .nav-in { max-width: 1200px; margin: 0 auto; height: 52px; padding: 0 20px; display: flex; align-items: center; gap: 20px; }
 .logo { display: inline-flex; align-items: center; gap: 9px; font: 700 17px/1 var(--font-display); letter-spacing: -.025em; white-space: nowrap; }
 .logo i { width: 22px; height: 22px; border-radius: 7px; background: var(--tint); flex: none; }
