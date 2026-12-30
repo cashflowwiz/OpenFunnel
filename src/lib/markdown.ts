@@ -81,7 +81,7 @@ export function parties(source: string): Partie[] {
   let code = false;
   for (const ligne of (source ?? '').split(/\r?\n/)) {
     if (/^```/.test(ligne)) code = !code;
-    const titre = code ? null : /^# +(.+?)\s*$/.exec(ligne);
+    const titre = code ? null : /^# +(\S.*)$/.exec(ligne.trimEnd());
     if (titre) {
       const cle = enLettresSimples(titre[1]).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
       sortie.push({ cle: cle && cle !== 'commentaires' && !sortie.some((x) => x.cle === cle) ? cle : `partie-${sortie.length + 1}`, titre: titre[1], texte: '' });

@@ -4,6 +4,10 @@ import { q, one } from '@/lib/db';
 import { dateCourte, ilYa, initiales } from '@/lib/format';
 import { lireVideo, SUIVIS } from '@/lib/video';
 import Retour from '@/components/Retour';
+import Confirmer from '@/components/Confirmer';
+import BoutonEnvoi from '@/components/BoutonEnvoi';
+import { lireMcpOuvert, usageMembre } from '@/lib/connecteur';
+import { reglerMcpMembre } from '../../actions';
 
 export const metadata = { title: 'Member' };
 
@@ -23,6 +27,7 @@ export default async function AdminMembre({ params }: { params: Promise<{ id: st
        greatest(u.last_seen_at, (select max(s.last_used_at) from sessions s where s.user_id = u.id), (select max(v.last_viewed_at) from lesson_views v where v.user_id = u.id)) as last_seen_at
      from users u where u.id = $1`, [id]);
   if (!m) notFound();
+  const [c, mcp] = await Promise.all([usageMembre(id), lireMcpOuvert()]);
   const lignes = await q<Ligne>(
     `select l.id, l.title, s.title as section, p.title as produit, p.id as pid, l.video_url,
        v.last_viewed_at as ouverte, g.completed_at as faite, w.tranches, w.duree, w.updated_at as vue_maj
@@ -56,6 +61,22 @@ export default async function AdminMembre({ params }: { params: Promise<{ id: st
           <div className="carte tuile"><small>Video watched</small><b>{duree}</b></div>
           <div className="carte tuile"><small>Member since</small><b>{dateCourte(m.created_at)}</b></div>
         </div>
+        {mcp || c.premier || c.suspendu ? (
+          <div className="carte admin-item">
+            <div className="t">
+              <b>MCP</b>
+              <small>{[
+                c.suspendu ? `Suspended on ${dateCourte(c.suspendu)}` : c.branche ? 'Connected' : c.premier ? 'Disconnected' : 'Never connected',
+                c.premier ? `first time on ${dateCourte(c.premier)}` : '',
+                c.dernier ? `last question ${ilYa(c.dernier)}` : '',
+                c.questions || c.lectures ? `${c.questions} search${c.questions === 1 ? '' : 'es'} and ${c.lectures} lesson page${c.lectures === 1 ? '' : 's'} in all, ${c.questions30j} in 30 days` : '',
+              ].filter(Boolean).join(' · ')}</small>
+            </div>
+            {c.suspendu
+              ? <form action={reglerMcpMembre}><input type="hidden" name="membre" value={id} /><input type="hidden" name="geste" value="retablir" /><BoutonEnvoi className="btn sm">Restore</BoutonEnvoi></form>
+              : <Confirmer action={reglerMcpMembre} champs={{ membre: id, geste: 'suspendre' }} label="Suspend" question="Cut the MCP for this member?" classe="btn sm" />}
+          </div>
+        ) : null}
         {produits.length === 0 ? <div className="carte vide" style={{ marginTop: 20 }}><b>No lesson opened yet</b></div> : produits.map(([pid, titre]) => (
           <section key={pid} style={{ marginTop: 24 }}>
             <h2 className="titre-membre">{titre}</h2>

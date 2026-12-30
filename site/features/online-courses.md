@@ -4,7 +4,7 @@ order: 12
 title: Open source online course platform, free | OpenFunnel
 h1: An online course platform you host yourself.
 description: Sell and host online courses for free: lessons, progress, comments and a members area, on your own site. Open source, unlimited courses and students.
-updated: 2026-12-24
+updated: 2026-12-30
 image: formation.webp
 alt: A course in OpenFunnel, with its sections, lessons and progress
 ---
@@ -39,6 +39,16 @@ Lessons are grouped in sections. You can open one as a free preview, or show it 
 | An invitation link | Given away, with a number of places and an end date if you want |
 | An [automation](/features/marketing-automation) | After a tag, a form or a lesson |
 | A subscription you already have in Stripe | Enter its product ID in the course, and those customers get in from their next payment |
+
+## Let students ask their AI app
+
+Turn on MCP, and your students can connect Claude, ChatGPT, Cursor or another AI app to your courses. They ask a question, and the app answers from your lessons, with a link to each one.
+
+- **Only the courses they can open.** When their access ends, the app's ends too.
+- **Read only.** The app never sees comments, messages, payments or other members.
+- **With daily limits**, so that nobody copies a whole course in one go.
+
+It works on the text of your lessons, not on what is said in the videos.
 
 ## Tell people what's new
 

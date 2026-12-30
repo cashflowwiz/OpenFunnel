@@ -31,7 +31,9 @@ export function estAdmin(email: string): boolean {
 // affichée quand aucun paiement n'en donne (CURRENCY, par défaut USD).
 export function fuseau(): string {
   const t = process.env.TIMEZONE?.trim();
-  return t && /^[A-Za-z_]+(\/[A-Za-z_+-]+){0,2}$/.test(t) ? t : 'UTC';
+  if (!t || !/^[A-Za-z_]+(\/[A-Za-z_+-]+){0,2}$/.test(t)) return 'UTC';
+  // Un fuseau qui n'existe pas (« Paris ») ferait échouer chaque requête qui s'en sert.
+  try { new Intl.DateTimeFormat('en', { timeZone: t }); return t; } catch { return 'UTC'; }
 }
 export function deviseParDefaut(): string {
   const d = process.env.CURRENCY?.trim().toUpperCase();

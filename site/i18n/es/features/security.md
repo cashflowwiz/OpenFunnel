@@ -1,5 +1,5 @@
 ---
-source: 514c49fc1e
+source: 85ae5f8ea6
 slug: seguridad-de-tu-sitio
 title: Seguridad: lo que protege a tu sitio y a tus clientes | OpenFunnel
 h1: Seis niveles de seguridad, de la tarjeta al servidor.
@@ -38,6 +38,7 @@ En cada página y en cada acción, tu servidor comprueba quién lo pide.
 - **Cursos.** Una lección bloqueada solo envía su título. No hay ningún video ni texto escondido que alguien pueda sacar de la página.
 - **Administración.** Sus páginas solo se abren para los administradores. A un miembro le responden "página no encontrada".
 - **Miembros.** Nunca ven el email de los demás. Una publicación con un enlace, un video o un archivo espera tu aprobación, y los comentarios no pueden llevar enlaces.
+- **Apps de IA.** Si activas MCP, un miembro puede dejar que una app lea sus cursos, y nada más. La app pierde el acceso cuando él lo pierde, y puedes cortarla para un miembro o para todos.
 - **Afiliados.** Ven sus ventas y sus comisiones, no quién compró.
 
 ## Nivel 4: tus claves

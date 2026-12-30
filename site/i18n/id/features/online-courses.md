@@ -1,5 +1,5 @@
 ---
-source: 055110a302
+source: a74ef5d7e4
 slug: platform-kursus-online
 title: Platform kursus online open source, gratis | OpenFunnel
 h1: Platform kursus online di server Anda sendiri.
@@ -37,6 +37,16 @@ Materi dikelompokkan dalam modul. Salah satunya bisa Anda buka sebagai pratinjau
 | Link undangan | Dibagikan gratis, dengan batas jumlah peserta dan tanggal berakhir kalau Anda mau |
 | [Otomatisasi](/features/marketing-automation) | Setelah tag, formulir, atau materi tertentu |
 | Langganan yang sudah Anda punya di Stripe | Masukkan ID produknya di kursus, dan pelanggan itu mendapat akses mulai pembayaran berikutnya |
+
+## Biarkan peserta bertanya ke aplikasi AI mereka
+
+Nyalakan MCP, dan peserta bisa menghubungkan Claude, ChatGPT, Cursor, atau aplikasi AI lain ke kursus Anda. Mereka bertanya, lalu aplikasi menjawab dari materi Anda, disertai tautan ke setiap materi.
+
+- **Hanya kursus yang bisa mereka buka.** Saat akses mereka berakhir, akses aplikasi juga berakhir.
+- **Hanya membaca.** Aplikasi tidak pernah melihat komentar, pesan, pembayaran, atau member lain.
+- **Dengan batas harian**, supaya tidak ada yang menyalin seluruh kursus sekaligus.
+
+Yang dibaca adalah teks materi Anda, bukan yang diucapkan di dalam video.
 
 ## Kabari peserta saat ada yang baru
 

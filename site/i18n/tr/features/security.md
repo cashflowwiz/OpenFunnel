@@ -1,5 +1,5 @@
 ---
-source: 514c49fc1e
+source: 85ae5f8ea6
 slug: site-guvenligi
 title: Güvenlik: sitenizi ve müşterilerinizi neler koruyor | OpenFunnel
 h1: Karttan sunucuya altı katmanlı güvenlik.
@@ -38,6 +38,7 @@ Sunucunuz her sayfada ve her işlemde isteğin kimden geldiğini kontrol eder.
 - **Kurslar.** Kilitli bir ders yalnızca başlığını gönderir. Sayfanın içinden çıkarılabilecek gizli bir video ya da metin yoktur.
 - **Yönetim paneli.** Sayfaları yalnızca yöneticilere açılır. Bir üye açmaya çalışırsa "bulunamadı" yanıtını alır.
 - **Üyeler.** Birbirlerinin e-posta adresini asla görmezler. Bağlantı, video ya da dosya içeren gönderiler onayınızı bekler, yorumlara bağlantı konamaz.
+- **Yapay zekâ uygulamaları.** MCP'yi açarsanız bir üye, bir uygulamanın kendi kurslarını okumasına izin verebilir, başka hiçbir şeyi değil. Üye erişimini kaybedince uygulama da kaybeder; tek bir üye için ya da herkes için kapatabilirsiniz.
 - **Satış ortakları.** Kendi satışlarını ve komisyonlarını görürler, kimin satın aldığını görmezler.
 
 ## 4. katman: anahtarlarınız

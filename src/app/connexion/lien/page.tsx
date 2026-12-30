@@ -7,7 +7,7 @@ import BoutonEnvoi from '@/components/BoutonEnvoi';
 import { connecterParLien } from '../actions';
 import Pied from '@/components/Pied';
 
-export const metadata = { title: 'Log in', referrer: 'no-referrer' };
+export const metadata = { title: 'Log in', referrer: 'strict-origin' };
 
 export default async function Lien({ searchParams }: { searchParams: Promise<Record<string, string | undefined>> }) {
   const sp = await searchParams;

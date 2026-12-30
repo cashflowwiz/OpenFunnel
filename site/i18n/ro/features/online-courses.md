@@ -1,5 +1,5 @@
 ---
-source: 055110a302
+source: a74ef5d7e4
 slug: platforma-cursuri-online
 title: Platformă de cursuri online gratuită, open source | OpenFunnel
 h1: O platformă de cursuri online găzduită de tine.
@@ -37,6 +37,16 @@ Lecțiile sunt grupate în module. Poți lăsa una deschisă ca previzualizare g
 | Un link de invitație | Oferit gratuit, cu un număr de locuri și o dată-limită, dacă vrei |
 | O [automatizare](/features/marketing-automation) | După o etichetă, un formular sau o lecție |
 | Un abonament pe care îl ai deja în Stripe | Introduci ID-ul produsului în curs, iar clienții aceia intră de la următoarea plată |
+
+## Cursanții își întreabă aplicația de AI
+
+Activează MCP, iar cursanții pot conecta Claude, ChatGPT, Cursor sau altă aplicație de AI la cursurile tale. Pun o întrebare, iar aplicația răspunde pe baza lecțiilor tale, cu un link către fiecare.
+
+- **Doar cursurile pe care le pot deschide.** Când li se termină accesul, se termină și cel al aplicației.
+- **Doar citire.** Aplicația nu vede niciodată comentariile, mesajele, plățile sau ceilalți membri.
+- **Cu limite zilnice**, ca nimeni să nu copieze un curs întreg dintr-odată.
+
+Lucrează cu textul lecțiilor, nu cu ce se spune în videoclipuri.
 
 ## Anunță ce e nou
 

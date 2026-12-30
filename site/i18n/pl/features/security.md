@@ -1,5 +1,5 @@
 ---
-source: 514c49fc1e
+source: 85ae5f8ea6
 slug: bezpieczenstwo-strony
 title: Bezpieczeństwo strony i danych klientów | OpenFunnel
 h1: Sześć poziomów zabezpieczeń, od karty po serwer.
@@ -38,6 +38,7 @@ Na każdej podstronie i przy każdej czynności twój serwer sprawdza, z kim ma 
 - **Kursy.** Zablokowana lekcja wysyła tylko swój tytuł. Na stronie nie ma ukrytego filmu ani tekstu, który dałoby się z niej wyciągnąć.
 - **Panel administratora.** Otworzy go tylko administrator, a członek zobaczy w tym miejscu "nie znaleziono strony".
 - **Członkowie.** Nigdy nie widzą nawzajem swoich adresów e-mail. Post z linkiem, filmem lub plikiem czeka na twoją zgodę, a komentarze nie mogą zawierać linków.
+- **Aplikacje AI.** Jeśli włączysz MCP, członek może pozwolić aplikacji czytać swoje kursy i nic więcej. Aplikacja traci dostęp razem z nim, a ty możesz ją odciąć jednej osobie albo wszystkim.
 - **Partnerzy.** Widzą swoją sprzedaż i swoje prowizje, ale nie to, kto kupił.
 
 ## Poziom 4: twoje klucze

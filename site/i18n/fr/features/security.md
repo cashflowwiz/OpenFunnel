@@ -1,5 +1,5 @@
 ---
-source: 514c49fc1e
+source: 85ae5f8ea6
 slug: securite
 title: Sécurité : ce qui protège votre site et vos clients | OpenFunnel
 h1: Six niveaux de sécurité, de la carte au serveur.
@@ -38,6 +38,7 @@ Pour chaque page et chaque action, votre serveur vérifie qui demande.
 - **Les formations.** Une leçon fermée n'envoie que son titre. Aucune vidéo ni aucun texte n'est caché dans la page.
 - **L'administration.** Ses pages ne s'ouvrent que pour un administrateur. À un membre, elles répondent "introuvable".
 - **Les membres.** Ils ne voient jamais l'adresse e-mail des autres. Une publication avec un lien, une vidéo ou un fichier attend votre accord, et les commentaires n'acceptent pas de lien.
+- **Les applications d'IA.** Si vous ouvrez le MCP, un membre peut laisser une application lire ses formations, et rien d'autre. Elle perd l'accès en même temps que lui, et vous pouvez la couper pour un membre ou pour tous.
 - **Les affiliés.** Ils voient leurs ventes et leurs commissions, pas qui a acheté.
 
 ## Niveau 4 : vos clés

@@ -3,7 +3,7 @@ import Logo from '@/components/Logo';
 import BoutonEnvoi from '@/components/BoutonEnvoi';
 import { ouvrir } from '../actions';
 
-export const metadata = { title: 'Affiliate space', referrer: 'no-referrer' };
+export const metadata = { title: 'Affiliate space', referrer: 'strict-origin' };
 
 export default async function Entrer({ searchParams }: { searchParams: Promise<{ t?: string }> }) {
   const { t } = await searchParams;

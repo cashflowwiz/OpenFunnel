@@ -17,9 +17,9 @@ import { q, one } from './db';
 import { cheminSur, empreinte, jeton, limiter, normaliserEmail, ipDe } from './securite';
 import { EN_PROD, estAdmin, definirAdminsBase } from './config';
 import { envoyerConnexion } from './mails';
-import { creerJetonConnexion, creerUtilisateur, essayerCode } from './comptes';
+import { creerJetonConnexion, creerUtilisateur, essayerCode, rafraichirAdmins, toutDebrancher } from './comptes';
 import { noterVisite } from './visites';
-export { creerJetonConnexion, creerUtilisateur, VALIDITE_BIENVENUE_MS } from './comptes';
+export { creerJetonConnexion, creerUtilisateur, rafraichirAdmins, VALIDITE_BIENVENUE_MS } from './comptes';
 
 export const COOKIE = EN_PROD ? '__Host-session' : 'em_session';
 const JOUR_MS = 86400e3;
@@ -44,11 +44,6 @@ export interface Utilisateur {
 }
 
 export const COOKIE_VUE_CLIENT = 'vue_client';
-
-// Les formateurs enregistrés en base (users.is_admin), pour estAdmin().
-export async function rafraichirAdmins(): Promise<void> {
-  definirAdminsBase((await q<{ email: string }>(`select email from users where is_admin`)).map((r) => r.email));
-}
 
 // --- Les jetons de connexion -------------------------------------------------------------------
 
@@ -175,5 +170,7 @@ export async function fermerSession(): Promise<void> {
 
 export async function fermerToutesLesSessions(userId: string): Promise<void> {
   await q(`delete from sessions where user_id = $1`, [userId]);
+  // Les applications connectées par le MCP se déconnectent aussi (src/lib/connecteur.ts).
+  await toutDebrancher(userId);
   (await cookies()).delete(COOKIE);
 }

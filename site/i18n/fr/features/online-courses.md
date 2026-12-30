@@ -1,5 +1,5 @@
 ---
-source: 055110a302
+source: a74ef5d7e4
 slug: formations-en-ligne
 title: Plateforme de formation en ligne open source | OpenFunnel
 h1: Une plateforme de formation en ligne, hébergée chez vous.
@@ -37,6 +37,16 @@ Les leçons se rangent par sections. Vous pouvez en ouvrir une en aperçu gratui
 | Un lien d'invitation | Offert, avec un nombre de places et une date de fin si vous voulez |
 | Une [automatisation](/features/marketing-automation) | Après un tag, un formulaire ou une leçon |
 | Un abonnement que vous avez déjà dans Stripe | Entrez l'identifiant de son produit dans la formation, et ces clients entrent dès leur prochain paiement |
+
+## Vos élèves interrogent leur application d'IA
+
+Ouvrez le MCP, et vos élèves peuvent connecter Claude, ChatGPT, Cursor ou une autre application d'IA à vos formations. Ils posent une question, et l'application répond à partir de vos leçons, avec un lien vers chacune.
+
+- **Seulement les formations qu'ils peuvent ouvrir.** Quand leur accès prend fin, celui de l'application aussi.
+- **En lecture seule.** L'application ne voit jamais les commentaires, les messages, les paiements ni les autres membres.
+- **Avec des limites par jour**, pour que personne ne copie toute une formation d'un coup.
+
+Elle lit le texte de vos leçons, pas ce qui se dit dans les vidéos.
 
 ## Dire ce qu'il y a de nouveau
 

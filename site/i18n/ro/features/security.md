@@ -1,5 +1,5 @@
 ---
-source: 514c49fc1e
+source: 85ae5f8ea6
 slug: securitate-site
 title: Securitate: ce îți protejează site-ul și clienții | OpenFunnel
 h1: Șase niveluri de securitate, de la card la server.
@@ -38,6 +38,7 @@ La fiecare pagină și la fiecare acțiune, serverul tău verifică cine o cere.
 - **Cursurile.** O lecție blocată trimite doar titlul. În pagină nu stă ascuns niciun videoclip și niciun text pe care cineva să-l scoată de acolo.
 - **Administrarea.** Paginile ei se deschid doar pentru administratori. Unui membru îi răspund "pagina nu a fost găsită".
 - **Membrii.** Nu își văd niciodată unii altora adresa de email. O postare cu un link, un videoclip sau un fișier așteaptă aprobarea ta, iar comentariile nu pot conține linkuri.
+- **Aplicațiile de AI.** Dacă activezi MCP, un membru poate lăsa o aplicație să-i citească cursurile, și nimic altceva. Aplicația pierde accesul odată cu el, iar tu o poți opri pentru un membru sau pentru toți.
 - **Afiliații.** Își văd vânzările și comisioanele, nu și cine a cumpărat.
 
 ## Nivelul 4: cheile tale

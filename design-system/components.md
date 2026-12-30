@@ -92,6 +92,18 @@ Class `prose`, written in Markdown by the admin (`src/lib/markdown.ts`).
 - A question that unfolds (`derouler`): a `fill-3` block with 12px corners, the question in 600, a chevron on the
   right that flips when open, 8px between two questions. In Markdown: `+++ The question`, the answer, `+++`.
 
+## Copy block
+
+A line or a block to paste elsewhere: an address, a command, a configuration (`src/components/BlocCode.tsx`, class `bloc-code`).
+
+- Monospace 13.5px on `fill-2`, 12px corners, a small Copy button on the right that says Copied. What is too long scrolls
+  inside the block, never the page. One command per block, nothing after it on the line.
+
+## Steps
+
+What to do, in order (class `marche`, an `<ol>`): a number in a 26px `fill` circle, the step in bold, what helps below it in
+`label-2`. The step says what to click or type, with the words of the screen.
+
 ## Top bar
 
 The bar at the top of every page: logo and school name, Courses, Community (and Admin for the admin), then on the

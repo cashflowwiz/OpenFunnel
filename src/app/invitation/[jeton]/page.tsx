@@ -11,7 +11,7 @@ import { marque } from '@/lib/marque';
 import { invitationDuJeton, etat } from '@/lib/invitations';
 import { rejoindre } from './actions';
 
-export const metadata: Metadata = { title: 'Invite', robots: { index: false, follow: false }, referrer: 'no-referrer' };
+export const metadata: Metadata = { title: 'Invite', robots: { index: false, follow: false }, referrer: 'strict-origin' };
 
 export default async function PageInvitation({ params }: { params: Promise<{ jeton: string }> }) {
   const { jeton } = await params;

@@ -12,9 +12,10 @@ import Avatar from './Avatar';
 import BoutonTheme from './BoutonTheme';
 import { basculerVueClient } from '@/app/actions';
 import { studioOuvert } from '@/lib/outils';
+import { mcpOuvert } from '@/lib/connecteur';
 
-export default async function Nav({ u, actif }: { u: Utilisateur; actif?: 'formations' | 'communaute' | 'classement' | 'messages' | 'notifications' | 'compte' | 'admin' }) {
-  const [n, notifs, m, studio] = await Promise.all([nonLues(u.id), dernieres(u.id), messagesNonLus(u.id), u.admin && studioOuvert()]);
+export default async function Nav({ u, actif }: { u: Utilisateur; actif?: 'formations' | 'communaute' | 'classement' | 'mcp' | 'messages' | 'notifications' | 'compte' | 'admin' }) {
+  const [n, notifs, m, studio, mcp] = await Promise.all([nonLues(u.id), dernieres(u.id), messagesNonLus(u.id), u.admin && studioOuvert(), mcpOuvert()]);
   return (
     <header className="nav">
       <div className="nav-in">
@@ -23,6 +24,7 @@ export default async function Nav({ u, actif }: { u: Utilisateur; actif?: 'forma
           <Link href="/accueil" aria-current={actif === 'formations' ? 'page' : undefined}>Courses</Link>
           <Link href="/communaute" aria-current={actif === 'communaute' ? 'page' : undefined}>Community</Link>
           <Link href="/classement" aria-current={actif === 'classement' ? 'page' : undefined}>Leaderboard</Link>
+          {mcp ? <Link href="/mcp" aria-current={actif === 'mcp' ? 'page' : undefined}>MCP</Link> : null}
           {!u.admin ? null : studio ? <Link href="/studio">Studio</Link> : <Link href="/admin" aria-current={actif === 'admin' ? 'page' : undefined}>Admin</Link>}
         </NavLiens>
         <div className="nav-droite">

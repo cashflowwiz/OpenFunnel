@@ -1,5 +1,5 @@
 ---
-source: 514c49fc1e
+source: 85ae5f8ea6
 slug: keamanan-website
 title: Keamanan website dan data pembeli Anda | OpenFunnel
 h1: Enam lapis keamanan, dari kartu pembeli sampai server Anda.
@@ -38,6 +38,7 @@ Di setiap halaman dan untuk setiap tindakan, server Anda memeriksa siapa yang me
 - **Kursus.** Materi yang terkunci hanya mengirim judulnya. Tidak ada video atau teks tersembunyi yang bisa dikorek dari halamannya.
 - **Halaman admin.** Hanya admin yang bisa membukanya. Kalau member mencobanya, yang muncul hanya "tidak ditemukan".
 - **Member.** Alamat email mereka tidak pernah terlihat oleh member lain. Postingan yang berisi link, video, atau file menunggu persetujuan Anda, dan komentar tidak bisa berisi link.
+- **Aplikasi AI.** Kalau MCP dinyalakan, member bisa mengizinkan sebuah aplikasi membaca kursusnya, dan tidak ada yang lain. Aplikasi kehilangan akses bersamaan dengan member, dan Anda bisa memutusnya untuk satu member atau untuk semua.
 - **Afiliator.** Yang mereka lihat adalah penjualan dan komisinya, bukan siapa pembelinya.
 
 ## Lapis 4: kunci API Anda

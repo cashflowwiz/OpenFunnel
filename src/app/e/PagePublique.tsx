@@ -18,4 +18,4 @@ export default function PagePublique({ titre, texte, children }: { titre: string
     </>
   );
 }
-export const META = { robots: { index: false, follow: false }, referrer: 'no-referrer' as const };
+export const META = { robots: { index: false, follow: false }, referrer: 'strict-origin' as const };

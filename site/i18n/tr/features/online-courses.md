@@ -1,5 +1,5 @@
 ---
-source: 055110a302
+source: a74ef5d7e4
 slug: online-kurs-platformu
 title: Açık kaynak online kurs platformu, ücretsiz | OpenFunnel
 h1: Kendi sunucunuzda bir online kurs platformu.
@@ -37,6 +37,16 @@ Dersler bölümlere ayrılır. Birini ücretsiz önizleme olarak açabilir ya da
 | Davet bağlantısı | Ücretsiz verirken, isterseniz kontenjan ve bitiş tarihiyle |
 | Bir [otomasyon](/features/marketing-automation) | Bir etiketten, formdan ya da dersten sonra |
 | Stripe'ta zaten süren bir abonelik | Ürün kimliğini (ID) kursa girin, o müşteriler bir sonraki ödemelerinden itibaren içeri girer |
+
+## Öğrenciler yapay zekâ uygulamalarına sorsun
+
+MCP'yi açın; öğrencileriniz Claude, ChatGPT, Cursor ya da başka bir yapay zekâ uygulamasını kurslarınıza bağlayabilsin. Bir soru sorarlar, uygulama derslerinizden yanıt verir ve her dersin bağlantısını ekler.
+
+- **Yalnızca açabildikleri kurslar.** Erişimleri bitince uygulamanınki de biter.
+- **Yalnızca okuma.** Uygulama yorumları, mesajları, ödemeleri ve diğer üyeleri asla görmez.
+- **Günlük sınırlarla**; böylece kimse bütün bir kursu bir seferde kopyalayamaz.
+
+Derslerinizin metniyle çalışır, videolarda söylenenlerle değil.
 
 ## Yenilikleri duyurun
 

@@ -15,6 +15,8 @@ export function proxy(request: NextRequest) {
   const nonce = Buffer.from(crypto.randomUUID()).toString('base64');
   const dev = process.env.NODE_ENV === 'development';
   const paiement = pathname === '/paiement/whop';
+  // « Allow » et « Cancel » renvoient à l'application du membre. Avant que la page soit prête, c'est le formulaire lui-même qui y mène.
+  const retours = pathname === '/brancher' ? ' https://claude.ai https://claude.com https://chatgpt.com https://www.cursor.com http://localhost:* http://127.0.0.1:* cursor:' : '';
   const csp = [
     `default-src 'self'`,
     `script-src 'self' 'nonce-${nonce}' 'strict-dynamic'${dev ? ` 'unsafe-eval'` : ''}`,
@@ -26,7 +28,7 @@ export function proxy(request: NextRequest) {
     `media-src 'self' https: blob:`,
     `object-src 'none'`,
     `base-uri 'self'`,
-    `form-action 'self'`,
+    `form-action 'self'${retours}`,
     `frame-ancestors 'none'`,
     ...(process.env.SITE_URL?.startsWith('https://') ? ['upgrade-insecure-requests'] : []),
   ].join('; ');

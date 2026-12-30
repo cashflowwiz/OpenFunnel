@@ -11,14 +11,15 @@ export interface Produit {
   buy_url: string | null; published: boolean; acces: boolean; total: number; faites: number;
 }
 
-export async function produitsAccessibles(u: Utilisateur): Promise<Set<string>> {
+// Un accès dont la date de fin est passée ne compte plus, même avant que fermerAccesEchus() ne le ferme.
+export async function produitsAccessibles(u: Pick<Utilisateur, 'id' | 'admin' | 'vueClient'>): Promise<Set<string>> {
   if (u.admin) return new Set((await q<{ id: string }>(`select id from products`)).map((r) => r.id));
   // En vue client, l'administrateur voit ce que voit un abonné à tout l'espace : toutes les formations publiées ouvertes.
   if (u.vueClient) return new Set((await q<{ id: string }>(`select id from products where published`)).map((r) => r.id));
   const rows = await q<{ id: string }>(
     `select distinct p.id from products p
      join order_items i on ${ligneOuvre('i', 'p')} and i.is_fulfillable
-     join orders o on o.uuid = i.order_uuid and o.user_id = $1 and o.deleted_at is null`,
+     join orders o on o.uuid = i.order_uuid and o.user_id = $1 and o.deleted_at is null and (o.expires_at is null or o.expires_at > now())`,
     [u.id],
   );
   return new Set(rows.map((r) => r.id));

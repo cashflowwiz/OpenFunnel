@@ -458,3 +458,45 @@ update orders o set amount_excl_tax = o.amount_excl_tax * m.fois
   from (values ('{BIF,CLP,DJF,GNF,JPY,KMF,KRW,MGA,PYG,RWF,VND,VUV,XAF,XOF,XPF}'::text[], 100.0), ('{BHD,JOD,KWD,OMR,TND}', 0.1)) m(monnaies, fois)
  where o.provider = 'stripe' and o.currency = any(m.monnaies) and not exists (select 1 from meta where cle = 'montants_stripe');
 insert into meta (cle, valeur) values ('montants_stripe', '1') on conflict (cle) do nothing;
+
+-- Le MCP (30/12/2026) : les applications (Claude, ChatGPT…) qu'un membre autorise à lire ses cours (src/lib/connecteur.ts). Un
+-- branchement est une application autorisée ; ses jetons partent avec lui. Un code, un jeton d'accès ou de renouvellement par ligne,
+-- gardé par empreinte seulement. Un jeton déjà servi reste noté : c'est ce qui trahit une copie.
+create table if not exists mcp_branchements (
+  id uuid primary key default gen_random_uuid(),
+  user_id uuid not null references users(id) on delete cascade,
+  application text not null,
+  regles text not null,
+  created_at timestamptz not null default now(),
+  vu_le timestamptz
+);
+create index if not exists mcp_branchements_user on mcp_branchements(user_id, created_at);
+create table if not exists mcp_jetons (
+  empreinte text primary key,
+  type text not null check (type in ('code', 'acces', 'renouvellement')),
+  user_id uuid not null references users(id) on delete cascade,
+  branchement_id uuid references mcp_branchements(id) on delete cascade,
+  application text,
+  redirect_uri text,
+  defi text,
+  utilise_le timestamptz,
+  expires_at timestamptz not null,
+  created_at timestamptz not null default now(),
+  check (type = 'code' or branchement_id is not null)
+);
+create index if not exists mcp_jetons_user on mcp_jetons(user_id);
+create index if not exists mcp_jetons_branchement on mcp_jetons(branchement_id);
+create index if not exists mcp_jetons_fin on mcp_jetons(expires_at);
+-- L'usage : combien de recherches et de lectures par jour, jamais les questions elles-mêmes.
+create table if not exists mcp_usages (
+  user_id uuid not null references users(id) on delete cascade,
+  jour date not null,
+  recherches int not null default 0,
+  lectures int not null default 0,
+  signes int not null default 0,
+  primary key (user_id, jour)
+);
+create index if not exists mcp_usages_jour on mcp_usages(jour);
+alter table users add column if not exists mcp_premier_le timestamptz;
+alter table users add column if not exists mcp_vu_le timestamptz;
+alter table users add column if not exists mcp_suspendu_le timestamptz;

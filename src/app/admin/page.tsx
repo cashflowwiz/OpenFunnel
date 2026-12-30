@@ -9,7 +9,7 @@ import Onglets from '@/components/Onglets';
 import FormAdmin from '@/components/FormAdmin';
 import BoutonEnvoi from '@/components/BoutonEnvoi';
 import FormCommentaire from '@/components/FormCommentaire';
-import { creerInvitationAdmin, arreterInvitationAdmin, reprendreInvitationAdmin, creerProduit, envoyerAnnonce, enregistrerEncart, supprimerEncart, deplacerEncart, masquerCommentaire, enregistrerGiphy, enregistrerPixels, ajouterAccesGlobal, retirerAccesGlobal, offrirAccesAdmin, enregistrerMarque, enregistrerVente, enregistrerNiveaux } from './actions';
+import { creerInvitationAdmin, arreterInvitationAdmin, reprendreInvitationAdmin, creerProduit, envoyerAnnonce, enregistrerEncart, supprimerEncart, deplacerEncart, masquerCommentaire, enregistrerGiphy, enregistrerPixels, ajouterAccesGlobal, retirerAccesGlobal, offrirAccesAdmin, enregistrerMarque, enregistrerVente, enregistrerNiveaux, basculerMcp } from './actions';
 import { nomsNiveaux, SEUILS } from '@/lib/points';
 import { PIXELS, lirePixels } from '@/lib/pixels';
 import { lireReglage } from '@/lib/reglages';
@@ -25,6 +25,7 @@ import Ajout from '@/components/Ajout';
 import { listeInvitations, etat as etatInvitation, type EtatInvitation } from '@/lib/invitations';
 import { activite, serieActivite, type Serie } from '@/lib/activite';
 import Confirmer from '@/components/Confirmer';
+import { lireMcpOuvert, usageGlobal } from '@/lib/connecteur';
 
 export const generateMetadata = async () => ({ title: (await studioOuvert()) ? 'Courses' : 'Admin' });
 export const maxDuration = 300;
@@ -32,7 +33,7 @@ export const maxDuration = 300;
 const ONGLETS = ['contenu', 'abonnes', 'partis', 'commentaires', 'activite', 'annonces', 'encarts', 'invitations', 'chiffres', 'reglages', 'integrations'] as const;
 // Les réglages de l'espace d'un côté, les services branchés de l'autre, chacun avec ses sous-onglets.
 const REGLAGES = ['marque', 'seo', 'vente', 'niveaux', 'outils'] as const;
-const INTEGRATIONS = ['paiements', 'communaute', 'pixels', 'reprise'] as const;
+const INTEGRATIONS = ['paiements', 'communaute', 'pixels', 'mcp', 'reprise'] as const;
 type Reglage = (typeof REGLAGES)[number] | (typeof INTEGRATIONS)[number];
 type Onglet = (typeof ONGLETS)[number];
 const LIBELLES: Record<Onglet, string> = {
@@ -80,7 +81,7 @@ export default async function Admin({ searchParams }: { searchParams: Promise<{ 
         ) : null}
         {onglet === 'integrations' ? (
           <Onglets base="/admin" extra="onglet=integrations" param="r" actif={reglage} onglets={[
-            { id: 'paiements', label: 'Payments' }, { id: 'communaute', label: 'Giphy' }, { id: 'pixels', label: 'Pixels' }, ...(studio ? [] : [{ id: 'reprise', label: 'systeme.io' }]),
+            { id: 'paiements', label: 'Payments' }, { id: 'communaute', label: 'Giphy' }, { id: 'pixels', label: 'Pixels' }, { id: 'mcp', label: 'MCP' }, ...(studio ? [] : [{ id: 'reprise', label: 'systeme.io' }]),
           ]} />
         ) : null}
         {onglet === 'chiffres' ? <Chiffres periode={sp.periode === 'semaine' || sp.periode === 'mois' ? sp.periode : 'jour'} /> : null}
@@ -100,6 +101,7 @@ export default async function Admin({ searchParams }: { searchParams: Promise<{ 
         {onglet === 'reglages' && reglage === 'outils' ? <ReglagesOutils /> : null}
         {onglet === 'integrations' && reglage === 'communaute' ? <CommunauteReglages /> : null}
         {onglet === 'integrations' && reglage === 'pixels' ? <PixelsReglages /> : null}
+        {onglet === 'integrations' && reglage === 'mcp' ? <McpReglages /> : null}
         {onglet === 'integrations' && reglage === 'reprise' ? <div className="carte admin-item" style={{ maxWidth: 620 }}><div className="t"><b>Move from systeme.io</b><small>Bring over your courses and the people who have access.</small></div><Link className="btn sm" href="/admin/reprise">Open</Link></div> : null}
       </main>
     </>
@@ -622,6 +624,29 @@ async function CommunauteReglages() {
   );
 }
 
+
+// Le MCP : ouvert ou non aux membres, et qui s'en sert. Le détail par membre est sur sa fiche.
+async function McpReglages() {
+  const [c, ouvert] = await Promise.all([usageGlobal(), lireMcpOuvert()]);
+  const nb = (n: number) => n.toLocaleString('en-US');
+  return (
+    <div className="admin-liste">
+      {ouvert ? (
+        <div className="tuiles trois">
+          <div className="carte tuile"><small>Connected members</small><b className="tnum">{nb(c.branches)}</b><span>of {nb(c.abonnes)} with an open course</span></div>
+          <div className="carte tuile"><small>Using it</small><b className="tnum">{nb(c.actifs30j)}</b><span>at least one question in 30 days</span></div>
+          <div className="carte tuile"><small>Questions</small><b className="tnum">{nb(c.questions30j)}</b><span>over 30 days</span></div>
+        </div>
+      ) : null}
+      <div className="carte admin-item">
+        <div className="t"><b>{ouvert ? 'Open to your members' : 'Turned off'}</b><small>{ouvert ? 'They connect Claude, ChatGPT or another AI from the MCP page of the members area. It only reads the published lessons open to each of them.' : 'Turned on, it lets your members connect their AI (Claude, ChatGPT…) to the published lessons they have access to. Read-only.'}</small></div>
+        {ouvert
+          ? <Confirmer action={basculerMcp} champs={{ ouvert: '0' }} label="Turn off" question="Turn it off for everyone?" classe="btn sm" />
+          : <form action={basculerMcp}><input type="hidden" name="ouvert" value="1" /><BoutonEnvoi className="btn primaire sm">Turn on</BoutonEnvoi></form>}
+      </div>
+    </div>
+  );
+}
 
 async function PixelsReglages() {
   const p = await lirePixels();

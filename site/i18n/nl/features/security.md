@@ -1,5 +1,5 @@
 ---
-source: 514c49fc1e
+source: 85ae5f8ea6
 slug: website-beveiliging
 title: Beveiliging: wat je site en je klanten beschermt | OpenFunnel
 h1: Zes lagen beveiliging, van de kaart tot de server.
@@ -38,6 +38,7 @@ Bij elke pagina en elke actie controleert je server wie erom vraagt.
 - **Cursussen.** Van een vergrendelde les wordt alleen de titel verstuurd. In de pagina zit geen verborgen video of tekst die iemand eruit kan vissen.
 - **Beheer.** De beheerpagina's gaan alleen open voor beheerders. Een lid krijgt "niet gevonden" te zien.
 - **Leden.** Ze zien nooit elkaars e-mailadres. Een post met een link, een video of een bestand wacht op jouw goedkeuring, en in reacties kunnen geen links staan.
+- **AI-apps.** Zet je MCP aan, dan kan een lid een app zijn cursussen laten lezen, en verder niets. De app verliest de toegang samen met het lid, en je kunt die afsluiten voor één lid of voor iedereen.
 - **Affiliates.** Ze zien hun verkopen en hun commissies, niet wie er heeft gekocht.
 
 ## Laag 4: je API-sleutels

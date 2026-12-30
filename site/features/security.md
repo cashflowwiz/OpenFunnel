@@ -4,7 +4,7 @@ order: 14
 title: Security: what protects your site and buyers | OpenFunnel
 h1: Six levels of security, from the card to the server.
 description: How OpenFunnel protects your business: cards that never reach your site, login without a password, encrypted keys, and a database that belongs to you alone.
-updated: 2026-12-22
+updated: 2026-12-30
 image: connexion.webp
 alt: The login page of an OpenFunnel site, asking for the six-digit code sent by email
 ---
@@ -40,6 +40,7 @@ On every page and for every action, your server checks who is asking.
 - **Courses.** A locked lesson sends only its title. There's no hidden video or text to dig out of the page.
 - **Administration.** Its pages open for administrators only. To a member, they answer "not found".
 - **Members.** They never see each other's email address. A post with a link, a video or a file waits for your approval, and comments can't contain links.
+- **AI apps.** If you turn on MCP, a member can let an app read their courses, and nothing else. It loses access when they do, and you can cut it for one member or for everyone.
 - **Affiliates.** They see their sales and their commissions, not who bought.
 
 ## Level 4: your keys

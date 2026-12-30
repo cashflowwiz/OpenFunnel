@@ -1,5 +1,5 @@
 ---
-source: 514c49fc1e
+source: 85ae5f8ea6
 slug: website-sicherheit
 title: Website-Sicherheit: was dich und deine Käufer schützt | OpenFunnel
 h1: Sicherheit auf sechs Ebenen, von der Karte bis zum Server.
@@ -38,6 +38,7 @@ Auf jeder Seite und bei jeder Aktion prüft dein Server, wer da anfragt.
 - **Kurse.** Eine gesperrte Lektion schickt nur ihren Titel. Video und Text sind nicht irgendwo in der Seite versteckt, wo man sie herausholen könnte.
 - **Adminbereich.** Seine Seiten öffnen sich nur für Administratoren. Mitglieder bekommen dort "nicht gefunden" zu sehen.
 - **Mitglieder.** Die E-Mail-Adressen der anderen sehen sie nie. Ein Beitrag mit einem Link, einem Video oder einer Datei wartet auf deine Freigabe, und in Kommentaren sind Links nicht erlaubt.
+- **KI-Apps.** Wenn du MCP einschaltest, kann ein Mitglied eine App seine Kurse lesen lassen, und sonst nichts. Sie verliert den Zugang zusammen mit ihm, und du kannst sie für ein Mitglied oder für alle sperren.
 - **Affiliates.** Sie sehen ihre Verkäufe und Provisionen, aber nicht, wer gekauft hat.
 
 ## Ebene 4: deine API-Schlüssel

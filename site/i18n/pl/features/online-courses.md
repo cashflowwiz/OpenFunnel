@@ -1,5 +1,5 @@
 ---
-source: 055110a302
+source: a74ef5d7e4
 slug: platforma-kursow-online
 title: Platforma do kursów online, open source i za darmo | OpenFunnel
 h1: Platforma do kursów online na twoim własnym hostingu.
@@ -37,6 +37,16 @@ Lekcje są pogrupowane w moduły. Każdą możesz udostępnić jako darmową pr�
 | Link z zaproszeniem | Kurs za darmo, z limitem miejsc i datą końcową, jeśli chcesz |
 | [Automatyzacja](/features/marketing-automation) | Po tagu, formularzu albo lekcji |
 | Subskrypcja, którą masz już w Stripe | Wpisujesz w kursie identyfikator jej produktu, a ci klienci wchodzą od następnej płatności |
+
+## Kursanci pytają swoją aplikację AI
+
+Włącz MCP, a kursanci połączą z twoimi kursami Claude, ChatGPT, Cursor lub inną aplikację AI. Zadają pytanie, a aplikacja odpowiada na podstawie twoich lekcji, z linkiem do każdej z nich.
+
+- **Tylko kursy, które mogą otworzyć.** Gdy kończy się ich dostęp, kończy się też dostęp aplikacji.
+- **Tylko odczyt.** Aplikacja nigdy nie widzi komentarzy, wiadomości, płatności ani innych członków.
+- **Z dziennymi limitami**, żeby nikt nie skopiował całego kursu naraz.
+
+Korzysta z tekstu lekcji, a nie z tego, co mówisz w filmach.
 
 ## Daj znać, co nowego
 

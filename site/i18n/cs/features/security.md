@@ -1,5 +1,5 @@
 ---
-source: 514c49fc1e
+source: 85ae5f8ea6
 slug: zabezpeceni-webu
 title: Zabezpečení webu: co chrání vás a vaše zákazníky | OpenFunnel
 h1: Šest úrovní zabezpečení, od platební karty po server.
@@ -38,6 +38,7 @@ Na každé stránce a při každé akci váš server ověří, kdo o ni žádá.
 - **Kurzy.** Zamčená lekce posílá jen svůj název. Ve stránce se neskrývá žádné video ani text, které by se daly vytáhnout.
 - **Administrace.** Její stránky se otevřou jen administrátorům. Členovi odpoví "nenalezeno".
 - **Členové.** E-mailové adresy ostatních nikdy nevidí. Příspěvek s odkazem, videem nebo souborem čeká na vaše schválení a v komentářích odkazy být nemůžou.
+- **AI aplikace.** Když zapnete MCP, může člen dovolit aplikaci číst jeho kurzy a nic jiného. O přístup přijde zároveň s ním a vypnout ji můžete jednomu členovi i všem.
 - **Affiliate partneři.** Vidí své prodeje a provize, ale ne to, kdo nakoupil.
 
 ## Úroveň 4: vaše klíče

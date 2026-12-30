@@ -1,5 +1,5 @@
 ---
-source: 055110a302
+source: a74ef5d7e4
 slug: ban-khoa-hoc-online
 title: Nền tảng bán khóa học online miễn phí, mã nguồn mở | OpenFunnel
 h1: Nền tảng khóa học online, trên hosting của chính bạn.
@@ -37,6 +37,16 @@ Bài học được nhóm thành chương. Bạn có thể mở một bài cho h
 | Link mời | Tặng miễn phí, giới hạn số chỗ và ngày kết thúc nếu bạn muốn |
 | Một [kịch bản tự động](/features/marketing-automation) | Sau một tag, một form hoặc một bài học |
 | Thuê bao bạn đang có trong Stripe | Nhập ID sản phẩm vào khóa học, và những khách đó vào được từ lần thanh toán kế tiếp |
+
+## Để học viên hỏi ứng dụng AI của họ
+
+Bật MCP, và học viên có thể kết nối Claude, ChatGPT, Cursor hoặc một ứng dụng AI khác với khóa học của bạn. Họ đặt câu hỏi, ứng dụng trả lời từ các bài học của bạn, kèm đường dẫn đến từng bài.
+
+- **Chỉ những khóa học họ mở được.** Khi quyền của họ hết, quyền của ứng dụng cũng hết.
+- **Chỉ đọc.** Ứng dụng không bao giờ thấy bình luận, tin nhắn, thanh toán hay thành viên khác.
+- **Có giới hạn mỗi ngày**, để không ai chép cả khóa học trong một lần.
+
+Ứng dụng đọc phần chữ của bài học, không đọc lời nói trong video.
 
 ## Báo cho học viên khi có gì mới
 

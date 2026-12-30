@@ -1,7 +1,23 @@
 // Les comptes et les jetons de connexion, sans rien de propre aux pages (utilisable par les scripts).
 import 'server-only';
-import { one, q } from './db';
+import { one, q, tx } from './db';
 import { code6, egaux, empreinte, jeton, limiter } from './securite';
+import { definirAdminsBase } from './config';
+
+// Les formateurs enregistrés en base (users.is_admin), pour estAdmin().
+export async function rafraichirAdmins(): Promise<void> {
+  definirAdminsBase((await q<{ email: string }>(`select email from users where is_admin`)).map((r) => r.email));
+}
+
+// Déconnecte toutes les applications d'un membre, d'un coup : une autorisation en cours passe avant ou après, jamais au milieu
+// (echangerCode, src/lib/connecteur.ts).
+export async function toutDebrancher(userId: string): Promise<void> {
+  await tx(async (t) => {
+    await t(`select 1 from users where id = $1 for no key update`, [userId]);
+    await t(`delete from mcp_branchements where user_id = $1`, [userId]);
+    await t(`delete from mcp_jetons where user_id = $1`, [userId]);
+  });
+}
 
 export const VALIDITE_LIEN_MS = 15 * 60e3;
 export const VALIDITE_BIENVENUE_MS = 72 * 3600e3;

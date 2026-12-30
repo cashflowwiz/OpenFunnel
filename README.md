@@ -37,7 +37,7 @@ I owe this industry a huge amount. Making OpenFunnel, and giving it away free to
 | **SMS** (Twilio) | Broadcasts, messages in sequences and automations, a two-way inbox, STOP and START handled, sending hours by country |
 | **Automations** | A trigger, then emails, texts, tags, waits, conditions, goals, course access, calls to other tools; four templates to start from |
 | **Affiliates** | A link for each affiliate, commission by percentage or amount, on renewals too, held for a set number of days, lowered when you refund; a space where affiliates follow their sales |
-| **Courses** | Courses, sections, lessons, progress, comments, announcements, community with polls and attachments, points and leaderboard, private messages, invitation links |
+| **Courses** | Courses, sections, lessons, progress, comments, announcements, community with polls and attachments, points and leaderboard, private messages, invitation links, MCP for the members' AI apps |
 | **Members' sales page** | The home page for visitors: title, video, images, member count, the creator, price and button, set in *Courses › Settings › Sales page* |
 | **Webhooks** | Any event sent to another tool, signed, retried for 15 hours |
 | **Move from systeme.io** | Paste your account's key: contacts with their tags and fields, courses with their students, communities with their members, products, prices and coupon codes, funnels with their pages, emails and rules come over, after a preview. Nothing changes in systeme.io |
@@ -343,6 +343,9 @@ The same in plain words, with what stays up to you: [six levels of security](htt
 - **Payments**: prices, discounts and rights are read again in the database at every order; every webhook is signed and
   checked on its raw body; a double click or a replayed event never charges twice. Cards never touch your server.
 - **Secrets pasted in the admin** are encrypted (AES-256-GCM) with `REGLAGES_CLE`. Keep that key safe and never change it.
+- **The MCP is off** until you turn it on in *Courses › Integrations › MCP*. It then reads the published lessons a member can
+  open, and nothing else. Members approve each app on your site (OAuth, PKCE); tokens are stored as hashes, last an hour and
+  can't be renewed after 60 days without use; access is read again in the database at every question, within daily limits.
 - Parameterised SQL, Markdown without raw HTML, a nonce-based Content Security Policy, pages that cannot be framed.
 
 ### 9. Development
@@ -417,6 +420,7 @@ What is there, and what is not yet: **done**, **partly** or **to do**.
 - Courses and community alone, everything else turned on later: *Done.*
 - Quizzes, assignments and certificates: *To do.*
 - Lessons released over time: *To do.*
+- Courses read by the members' AI apps, through MCP: *Done; the text of the lessons, not what is said in the videos.*
 - Videos sent straight to your site: *To do; you paste a link from your video host.*
 - Files to download in a lesson: *Partly: a link in its text.*
 - A lesson editor like a document: *To do; today, you write with formatting signs.*
@@ -500,7 +504,7 @@ d'[ExtraOrbital](https://extraorbital.dev) et d'[IDEAS](https://ideas.xyz).
 | **SMS** (Twilio) | Envois groupés, messages dans les séquences et les automatisations, boîte de réception, STOP et START gérés, heures d'envoi par pays |
 | **Automations** | Un déclencheur, puis e-mails, SMS, tags, attentes, conditions, objectifs, accès aux formations, appels à d'autres outils ; quatre modèles pour commencer |
 | **Affiliates** | Un lien par affilié, commission en pourcentage ou en montant, aussi sur les renouvellements, gardée un nombre de jours choisi, baissée en cas de remboursement ; un espace où l'affilié suit ses ventes |
-| **Courses** | Formations, sections, leçons, progression, commentaires, annonces, communauté avec sondages et pièces jointes, points et classement, messages privés, liens d'invitation |
+| **Courses** | Formations, sections, leçons, progression, commentaires, annonces, communauté avec sondages et pièces jointes, points et classement, messages privés, liens d'invitation, MCP pour les applications d'IA des membres |
 | **Page de vente de l'espace** | L'accueil des visiteurs : titre, vidéo, images, nombre de membres, créateur, prix et bouton, réglée dans *Courses › Settings › Sales page* |
 | **Webhooks** | N'importe quel événement envoyé à un autre outil, signé, réessayé pendant 15 heures |
 | **Move from systeme.io** | Collez la clé de votre compte : contacts avec leurs tags et leurs champs, formations avec leurs élèves, communautés avec leurs membres, produits, prix et codes de réduction, tunnels avec leurs pages, e-mails et règles arrivent ici, après un aperçu. Rien ne change chez systeme.io |
@@ -824,6 +828,10 @@ La même chose en mots simples, avec ce qui reste entre vos mains : [six niveaux
 - **Paiements** : prix, remises et droits sont relus en base à chaque commande ; chaque webhook est signé et vérifié sur son
   corps brut ; un double clic ou un événement rejoué ne débite jamais deux fois. Les cartes ne passent jamais par votre serveur.
 - **Les secrets collés dans l'admin** sont chiffrés (AES-256-GCM) avec `REGLAGES_CLE`. Gardez cette clé et ne la changez jamais.
+- **Le MCP est fermé** tant que vous ne l'ouvrez pas dans *Courses › Integrations › MCP*. Il lit alors les leçons publiées que le
+  membre peut ouvrir, et rien d'autre. Le membre autorise chaque application sur votre site (OAuth, PKCE) ; les jetons sont
+  gardés par empreinte, durent une heure et ne se renouvellent plus après 60 jours sans servir ; le droit de lire est relu en base à
+  chaque question, dans des limites par jour.
 - Requêtes SQL paramétrées, Markdown sans HTML brut, politique de sécurité du contenu à nonce, pages non encadrables.
 
 ### 9. Développement
@@ -899,6 +907,7 @@ Ce qui est là, et ce qui n'y est pas encore : **fait**, **en partie** ou **à f
 - Les formations et la communauté seules, le reste ouvert plus tard : *Fait.*
 - Quiz, devoirs et certificats : *À faire.*
 - Leçons ouvertes au fil du temps : *À faire.*
+- Les cours lus par les applications d'IA des membres, par le MCP : *Fait ; le texte des leçons, pas ce qui se dit dans les vidéos.*
 - Vidéos envoyées directement sur votre site : *À faire ; vous collez un lien de votre hébergeur vidéo.*
 - Fichiers à télécharger dans une leçon : *En partie : un lien dans son texte.*
 - Un éditeur de leçon comme un document : *À faire ; aujourd'hui, le texte s'écrit avec des signes de mise en forme.*

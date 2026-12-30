@@ -5,7 +5,7 @@ import BoutonEnvoi from '@/components/BoutonEnvoi';
 import { redirect } from 'next/navigation';
 import Pied from '@/components/Pied';
 
-export const metadata = { title: 'Unsubscribe', referrer: 'no-referrer' };
+export const metadata = { title: 'Unsubscribe', referrer: 'strict-origin' };
 
 async function desinscrire(f: FormData) {
   'use server';

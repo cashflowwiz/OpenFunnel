@@ -43,7 +43,7 @@ export async function limiter(cle: string, max: number, fenetreS: number): Promi
 // Une redirection après connexion ne mène qu'à une page de l'espace : jamais vers un autre site.
 export function cheminSur(v: unknown, defaut = '/'): string {
   if (typeof v !== 'string' || !v.startsWith('/') || v.startsWith('//') || v.startsWith('/\\')) return defaut;
-  if (/[\r\n\t]/.test(v) || v.length > 300) return defaut;
+  if (/[\r\n\t]/.test(v) || v.length > 2000) return defaut;
   return v;
 }
 

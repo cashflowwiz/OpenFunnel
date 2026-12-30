@@ -167,6 +167,19 @@ html:has(a[role="tab"]) { scrollbar-gutter: stable; }
 .connexion h1 { font: 700 24px/1.2 var(--font-display); letter-spacing: -.025em; margin: 18px 0 6px; }
 .code-input { text-align: center; font: 600 26px/1 ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: 10px; height: 56px; }
 
+/* Le MCP : l'adresse et les commandes à copier, les étapes, l'accord donné à une application. */
+.bloc-code { display: flex; align-items: flex-start; gap: 10px; width: 100%; min-width: 0; background: var(--fill-2); border-radius: 12px; padding: 8px 8px 8px 14px; }
+.bloc-code pre { flex: 1; min-width: 0; margin: 0; padding: 5px 0; overflow-x: auto; scrollbar-width: none; font: 13.5px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; }
+.bloc-code code { font: inherit; }
+.mcp-adresse { display: grid; gap: 8px; margin-bottom: 22px; }
+.mcp-adresse > span { font-size: 13.5px; font-weight: 600; color: var(--label-2); }
+.marche { list-style: none; counter-reset: etape; display: grid; gap: 22px; padding: 0; margin: 0; }
+.marche > li { counter-increment: etape; position: relative; padding-left: 40px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; justify-items: start; }
+.marche > li::before { content: counter(etape); position: absolute; left: 0; top: -2px; width: 26px; height: 26px; border-radius: 999px; background: var(--fill); display: grid; place-items: center; font: 600 13px/1 var(--font); }
+.marche p code { font: 13px ui-monospace, SFMono-Regular, Menlo, monospace; }
+.marche p { color: var(--label-2); font-size: 14.5px; line-height: 1.5; }
+.accord { margin: 14px 0 22px; padding-left: 18px; display: grid; gap: 6px; font-size: 14px; line-height: 1.45; color: var(--label-2); }
+
 /* ---------- Accueil ---------- */
 .reprendre { display: flex; align-items: center; gap: 16px; padding: 16px 18px; margin-bottom: 28px; }
 .reprendre .icone { width: 44px; height: 44px; border-radius: 12px; background: var(--tint-soft); color: var(--tint-ink); display: grid; place-items: center; flex: none; }
@@ -356,6 +369,8 @@ table.tableau { width: 100%; border-collapse: collapse; font-size: 14px; }
 
 /* ---------- Chiffres ---------- */
 .tuiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 18px; }
+.tuiles.trois { grid-template-columns: repeat(3, 1fr); margin-bottom: 6px; }
+@media (max-width: 760px) { .tuiles.trois { grid-template-columns: 1fr; } }
 @media (max-width: 960px) { .tuiles { grid-template-columns: repeat(2, 1fr); } }
 .tuile { padding: 16px 18px; }
 .tuile small { display: block; font-size: 12.5px; font-weight: 600; color: var(--label-3); }

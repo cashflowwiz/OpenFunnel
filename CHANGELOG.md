@@ -4,6 +4,14 @@ Everything published on GitHub, the latest first.
 
 ## 2026-12-30
 
+### Your courses in Claude, ChatGPT and other AI apps
+- Your members can connect their AI app to the courses they have access to: it searches the lessons and answers with their links. It uses MCP, the way these apps connect to other services.
+- It's off until you turn it on, in *Courses*, then *Integrations*, then *MCP*. You can cut it for one member, on their page.
+- An app can only read. When a member loses access to a course, their app loses it too.
+
+### Clicking before the page is ready
+- On the login, unsubscribe and invitation pages, clicking the button before the page had finished loading showed an error. It now works.
+
 ### The bar at the top
 - In the members area, the page no longer shows through the bar at the top when you scroll.
 

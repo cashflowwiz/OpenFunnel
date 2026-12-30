@@ -1,5 +1,5 @@
 ---
-source: 514c49fc1e
+source: 85ae5f8ea6
 slug: bao-mat-website
 title: Bảo mật website bán hàng và bảo vệ người mua | OpenFunnel
 h1: Sáu lớp bảo mật, từ thẻ thanh toán đến máy chủ.
@@ -38,6 +38,7 @@ Không có mật khẩu nào để bị đoán ra, bị dùng lại hay bị m�
 - **Khóa học.** Với bài học bị khóa, website chỉ gửi đi tiêu đề. Không có video hay bài viết nào ẩn trong trang để ai đó lục ra.
 - **Trang quản trị.** Chỉ quản trị viên mới mở được. Thành viên vào đó thì chỉ thấy "không tìm thấy trang".
 - **Thành viên.** Họ không bao giờ thấy địa chỉ email của nhau. Bài đăng có link, video hoặc file phải chờ bạn duyệt, còn bình luận thì không chèn link được.
+- **Ứng dụng AI.** Nếu bạn bật MCP, thành viên có thể cho một ứng dụng đọc khóa học của mình, và chỉ thế thôi. Ứng dụng mất quyền cùng lúc với họ, và bạn có thể ngắt với một thành viên hoặc với tất cả.
 - **Cộng tác viên.** Họ thấy đơn hàng và hoa hồng của mình, nhưng không thấy ai đã mua.
 
 ## Lớp bảo mật 4: khóa API của bạn

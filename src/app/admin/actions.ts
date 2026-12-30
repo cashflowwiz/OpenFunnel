@@ -24,6 +24,7 @@ import { lireChampImage, lireChampImages } from '@/lib/images';
 import { creerInvitation, arreterInvitation, reprendreInvitation } from '@/lib/invitations';
 import { PIXELS, ecrirePixel } from '@/lib/pixels';
 import { lireVideo } from '@/lib/video';
+import { ouvrirMcp, suspendre } from '@/lib/connecteur';
 import { enregistrerNomsNiveaux, NIVEAU_MAX } from '@/lib/points';
 
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
@@ -514,6 +515,24 @@ export async function enregistrerGiphy(_: EtatAdmin, f: FormData): Promise<EtatA
   return { ok: 'Key saved. The GIF button is now live in the Community.' };
 }
 
+
+// Le MCP : ouvert ou fermé pour tous les membres, puis la suspension d'un seul.
+export async function basculerMcp(f: FormData): Promise<void> {
+  const a = await exigerAdmin();
+  const ouvert = f.get('ouvert') === '1';
+  await ouvrirMcp(ouvert);
+  await journal(a.id, ouvert ? 'mcp.ouvrir' : 'mcp.fermer', null);
+  revalidatePath('/', 'layout');
+}
+
+export async function reglerMcpMembre(f: FormData): Promise<void> {
+  const a = await exigerAdmin();
+  const membre = id(f, 'membre'), geste = f.get('geste');
+  if (!membre || (geste !== 'suspendre' && geste !== 'retablir')) return;
+  await suspendre(membre, geste === 'suspendre');
+  await journal(a.id, `mcp.${geste}`, membre);
+  revalidatePath(`/admin/membres/${membre}`);
+}
 
 // Les identifiants des pixels de mesure (onglet Pixels). Un champ vide retire le pixel.
 export async function enregistrerPixels(_: EtatAdmin, f: FormData): Promise<EtatAdmin> {

@@ -1,5 +1,5 @@
 ---
-source: 055110a302
+source: a74ef5d7e4
 slug: platforma-pro-online-kurzy
 title: Platforma pro online kurzy zdarma, open source | OpenFunnel
 h1: Platforma pro online kurzy na vašem vlastním hostingu.
@@ -37,6 +37,16 @@ Lekce se řadí do kapitol. Některou můžete otevřít jako ukázku zdarma, ne
 | Odkaz s pozvánkou | Kurz, který rozdáváte, s omezeným počtem míst a datem konce, pokud chcete |
 | [Automatizace](/features/marketing-automation) | Po přidání štítku, odeslání formuláře nebo dokončení lekce |
 | Předplatné, které už máte ve Stripe | Zadejte ke kurzu ID jeho produktu a tito zákazníci se do něj dostanou od příští platby |
+
+## Studenti se ptají své AI aplikace
+
+Zapněte MCP a vaši studenti si můžou s kurzy propojit Claude, ChatGPT, Cursor nebo jinou AI aplikaci. Položí otázku a aplikace odpoví podle vašich lekcí, s odkazem na každou z nich.
+
+- **Jen kurzy, které můžou otevřít.** Když skončí jejich přístup, skončí i přístup aplikace.
+- **Jen pro čtení.** Aplikace nikdy nevidí komentáře, zprávy, platby ani ostatní členy.
+- **S denními limity**, aby nikdo nezkopíroval celý kurz najednou.
+
+Pracuje s textem lekcí, ne s tím, co se říká ve videích.
 
 ## Dejte vědět, co je nového
 

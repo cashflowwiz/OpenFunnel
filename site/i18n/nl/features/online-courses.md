@@ -1,5 +1,5 @@
 ---
-source: 055110a302
+source: a74ef5d7e4
 slug: online-cursus-platform
 title: Online cursusplatform, gratis en open source | OpenFunnel
 h1: Een platform voor online cursussen dat je zelf host.
@@ -37,6 +37,16 @@ Lessen zijn gegroepeerd in modules. Je kunt een les gratis laten bekijken als vo
 | Een uitnodigingslink | Gratis weggegeven, met een aantal plaatsen en een einddatum als je dat wilt |
 | Een [automatisering](/features/marketing-automation) | Na een tag, een formulier of een les |
 | Een abonnement dat je al in Stripe hebt | Vul het product-ID in bij de cursus, en die klanten komen binnen vanaf hun volgende betaling |
+
+## Laat cursisten hun AI-app vragen stellen
+
+Zet MCP aan, en je cursisten kunnen Claude, ChatGPT, Cursor of een andere AI-app aan je cursussen koppelen. Ze stellen een vraag, en de app antwoordt vanuit je lessen, met een link naar elke les.
+
+- **Alleen de cursussen die ze kunnen openen.** Stopt hun toegang, dan stopt die van de app ook.
+- **Alleen lezen.** De app ziet nooit reacties, berichten, betalingen of andere leden.
+- **Met limieten per dag**, zodat niemand een hele cursus in één keer kopieert.
+
+De app werkt met de tekst van je lessen, niet met wat er in de video's wordt gezegd.
 
 ## Laat weten wat er nieuw is
 
