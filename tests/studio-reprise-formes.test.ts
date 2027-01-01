@@ -93,7 +93,7 @@ test('une API qui ne dit plus qui s\'est désinscrit ne fait écrire à personne
   assert.deepEqual(b.ecarts, ['Contacts (unsubscribed)']);
   // Une adresse en erreur, une autre jamais confirmée, une troisième illisible : les autres ne sont que « pas confirmées ».
   assert.equal(dits(b).contact_accord, c.listes['/contacts'].length - 3);
-  assert.deepEqual(await q(`select email_status, count(*)::int as n from contacts group by 1 order by 1`), [{ email_status: 'bounced', n: 1 }, { email_status: 'unconfirmed', n: 124 }]);
+  assert.deepEqual([...(await q(`select email_status, count(*)::int as n from contacts group by 1 order by 1`))], [{ email_status: 'bounced', n: 1 }, { email_status: 'unconfirmed', n: 124 }]);
   assert.equal((await one<{ n: number }>(`select count(*)::int as n from consents`))!.n, 1, 'aucun accord n\'est inventé');
 });
 
@@ -118,5 +118,5 @@ test('une newsletter à qui il manque un tag, un e-mail au rythme inconnu : c\'e
   (c.fiches['/mailing/campaign-steps/102'].content as Obj).subject = '';
   const b = await reprendre(c, ['emails']), d = dits(b);
   assert.deepEqual([d.mail_public, d.mail_moment, d.mail_objet, b.ecarts], [1, 1, 1, ['Campaigns (unit)']]);
-  assert.deepEqual(await q(`select active from sequence_steps`), [{ active: false }, { active: false }]);
+  assert.deepEqual([...(await q(`select active from sequence_steps`))], [{ active: false }, { active: false }]);
 });
