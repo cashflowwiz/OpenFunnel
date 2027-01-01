@@ -1,5 +1,5 @@
 ---
-source: f3e0f7d899
+source: 990dc7c93f
 slug: online-komunita
 title: Open source platforma pro komunitu ke kurzům | OpenFunnel
 h1: Komunita hned vedle vašich kurzů.
@@ -10,6 +10,7 @@ alt: Příspěvky v komunitě OpenFunnelu s anketou, obrázky a lajky
 Vaši členové se ptají, chlubí se úspěchy a pomáhají si, hned vedle vašich lekcí. Komunita je součástí OpenFunnelu: zdarma, open source, na vašem vlastním webu a bez limitu členů.
 
 > - **Příspěvky** s obrázky, anketami, videi a GIFy, roztříděné do kategorií.
+> - **Živý chat** s odpověďmi a emoji.
 > - **Body, devět úrovní a žebříčky** za 7 dní, za 30 dní a za celou dobu.
 > - **Soukromé zprávy** mezi členy.
 > - **Co potřebuje schválit, schválíte vy**, než to kdokoli uvidí.
@@ -18,6 +19,7 @@ Vaši členové se ptají, chlubí se úspěchy a pomáhají si, hned vedle vaš
 
 - Psát příspěvky, s obrázky, videem, anketou, přílohou nebo GIFem.
 - Dávat lajky a komentovat. Každý lajk od jiného člena je jeden bod.
+- Psát si v chatu, odpovědět na zprávu nebo k ní přidat emoji.
 - Psát si mezi sebou soukromě.
 - Vyplnit si členský profil s fotkou, městem, zemí a odkazy. Jejich e-mailová adresa se nikdy nezobrazí.
 
@@ -26,7 +28,7 @@ Vaši členové se ptají, chlubí se úspěchy a pomáhají si, hned vedle vaš
 - Vytvářet kategorie a připnout příspěvek nahoru.
 - Pojmenovat všech devět úrovní po svém.
 - Vidět, kdo je online a kolik máte členů.
-- Smazat kterýkoli příspěvek nebo komentář. Členové můžou mazat jen ty svoje.
+- Smazat kterýkoli příspěvek, komentář nebo zprávu v chatu. Členové můžou mazat jen ty svoje.
 
 Příspěvek člena, ve kterém je odkaz, video nebo příloha, počká na vaše schválení a autor se dozví, jak jste rozhodli.
 

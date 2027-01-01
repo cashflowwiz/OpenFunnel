@@ -1,5 +1,5 @@
 ---
-source: f3e0f7d899
+source: 990dc7c93f
 slug: topluluk-platformu
 title: Kurslar için açık kaynak topluluk platformu | OpenFunnel
 h1: Kurslarınızın yanında bir topluluk.
@@ -10,6 +10,7 @@ alt: OpenFunnel'da bir anket, görseller ve beğenilerle topluluk akışı
 Üyeleriniz soru sorar, başarılarını paylaşır ve birbirine yardım eder, hem de derslerinizin hemen yanında. Topluluk OpenFunnel ile birlikte gelir: ücretsiz, açık kaynak, kendi sitenizde ve üye sınırı olmadan.
 
 > - Görsel, anket, video ve GIF içeren, kategorilere ayrılmış **bir akış**.
+> - Yanıtlar ve emojilerle **canlı sohbet**.
 > - **Puanlar, dokuz seviye ve liderlik tabloları**: son 7 gün, son 30 gün ve tüm zamanlar.
 > - Üyeler arasında **özel mesajlar**.
 > - **Onay gerektiren gönderiler önce size gelir**, siz onaylamadan kimse görmez.
@@ -18,6 +19,7 @@ alt: OpenFunnel'da bir anket, görseller ve beğenilerle topluluk akışı
 
 - Görsel, video, anket, ek dosya ya da GIF ile gönderi paylaşmak.
 - Beğenmek ve yorum yapmak. Başka bir üyeden gelen her beğeni bir puan kazandırır.
+- Sohbette konuşmak, bir mesajı yanıtlamak ya da ona emoji bırakmak.
 - Birbirine özelden yazmak.
 - Fotoğraf, şehir, ülke ve bağlantılarla profilini doldurmak. E-posta adresi asla gösterilmez.
 
@@ -26,7 +28,7 @@ alt: OpenFunnel'da bir anket, görseller ve beğenilerle topluluk akışı
 - Kategoriler oluşturmak, bir gönderiyi en üste sabitlemek.
 - Dokuz seviyeye kendi istediğiniz adları vermek.
 - Kimin çevrimiçi olduğunu ve kaç üyeniz olduğunu görmek.
-- Herhangi bir gönderiyi ya da yorumu silmek. Üyeler yalnızca kendilerininkini silebilir.
+- Herhangi bir gönderiyi, yorumu ya da sohbet mesajını silmek. Üyeler yalnızca kendilerininkini silebilir.
 
 Bağlantı, video ya da ek dosya içeren bir üye gönderisi onayınızı bekler, kararınız da gönderiyi yazana bildirilir.
 

@@ -1,5 +1,5 @@
 ---
-source: f3e0f7d899
+source: 990dc7c93f
 slug: plataforma-de-comunidade
 title: Plataforma de comunidade open source para cursos | OpenFunnel
 h1: Uma comunidade ao lado dos seus cursos.
@@ -10,6 +10,7 @@ alt: O feed da comunidade no OpenFunnel, com uma enquete, imagens e curtidas
 Seus membros tiram dúvidas, contam suas conquistas e se ajudam, bem ao lado das aulas. A comunidade já vem com o OpenFunnel: gratuita, open source, no seu próprio site e sem limite de membros.
 
 > - **Um feed** com imagens, enquetes, vídeos e GIFs, organizado por categoria.
+> - **Um chat ao vivo**, com respostas e emojis.
 > - **Pontos, nove níveis e rankings** de 7 dias, de 30 dias e de todos os tempos.
 > - **Mensagens privadas** entre os membros.
 > - **Você aprova o que precisa de aprovação** antes que alguém veja.
@@ -18,6 +19,7 @@ Seus membros tiram dúvidas, contam suas conquistas e se ajudam, bem ao lado das
 
 - Publicar, com imagens, vídeo, enquete, anexo ou GIF.
 - Curtir e comentar. Cada curtida que um membro recebe de outro vale um ponto.
+- Conversar no chat, responder a uma mensagem ou colocar um emoji nela.
 - Conversar entre si em particular.
 - Preencher um perfil, com foto, cidade, país e links. O e-mail nunca aparece.
 
@@ -26,7 +28,7 @@ Seus membros tiram dúvidas, contam suas conquistas e se ajudam, bem ao lado das
 - Criar categorias e fixar um post no topo.
 - Dar nome aos nove níveis.
 - Ver quem está online e quantos membros você tem.
-- Excluir qualquer post ou comentário. Os membros só podem excluir os próprios.
+- Excluir qualquer post, comentário ou mensagem do chat. Os membros só podem excluir os próprios.
 
 Quando o post de um membro tem link, vídeo ou anexo, ele espera a sua aprovação, e o autor fica sabendo o que você decidiu.
 

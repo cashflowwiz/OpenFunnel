@@ -1,5 +1,5 @@
 ---
-source: f3e0f7d899
+source: 990dc7c93f
 slug: comunidad-para-cursos
 title: Plataforma de comunidad y cursos, de código abierto | OpenFunnel
 h1: Una comunidad junto a tus cursos.
@@ -10,6 +10,7 @@ alt: El feed de la comunidad en OpenFunnel, con una encuesta, imágenes y likes
 Tus miembros preguntan, comparten sus logros y se ayudan entre sí, justo al lado de tus lecciones. La comunidad viene con OpenFunnel: gratis, de código abierto, en tu propio sitio y sin límite de miembros.
 
 > - **Un feed** con imágenes, encuestas, videos y GIF, ordenado por categorías.
+> - **Un chat en vivo**, con respuestas y emojis.
 > - **Puntos, nueve niveles y rankings** de los últimos 7 días, de los últimos 30 y de siempre.
 > - **Mensajes privados** entre miembros.
 > - **Tú apruebas lo que haga falta** antes de que lo vea nadie.
@@ -18,6 +19,7 @@ Tus miembros preguntan, comparten sus logros y se ayudan entre sí, justo al lad
 
 - Publicar, con imágenes, un video, una encuesta, un archivo adjunto o un GIF.
 - Dar likes y comentar. Cada like que reciben de otro miembro vale un punto.
+- Conversar en el chat, responder a un mensaje o ponerle un emoji.
 - Escribirse en privado.
 - Completar su perfil, con una foto, una ciudad, un país y enlaces. Su email nunca se muestra.
 
@@ -26,7 +28,7 @@ Tus miembros preguntan, comparten sus logros y se ayudan entre sí, justo al lad
 - Crear categorías, y fijar una publicación arriba del feed.
 - Ponerles nombre a los nueve niveles.
 - Ver quién está conectado, y cuántos miembros tienes.
-- Borrar cualquier publicación o comentario. Los miembros solo pueden borrar los suyos.
+- Borrar cualquier publicación, comentario o mensaje del chat. Los miembros solo pueden borrar los suyos.
 
 Si un miembro publica algo con un enlace, un video o un archivo adjunto, la publicación espera tu aprobación, y su autor se entera de lo que decides.
 

@@ -1,5 +1,5 @@
 ---
-source: f3e0f7d899
+source: 990dc7c93f
 slug: community-online
 title: Piattaforma community open source per i tuoi corsi | OpenFunnel
 h1: Una community accanto ai tuoi corsi.
@@ -10,6 +10,7 @@ alt: Il feed della community in OpenFunnel, con un sondaggio, immagini e like
 I tuoi membri fanno domande, raccontano i loro risultati e si aiutano a vicenda, proprio accanto alle tue lezioni. La community è compresa in OpenFunnel: gratuita, open source, sul tuo sito, senza limiti di membri.
 
 > - **Un feed** con immagini, sondaggi, video e GIF, diviso per categorie.
+> - **Una chat dal vivo**, con risposte ed emoji.
 > - **Punti, nove livelli e classifiche** degli ultimi 7 giorni, degli ultimi 30 e di sempre.
 > - **Messaggi privati** tra i membri.
 > - **Approvi tu quello che va approvato**, prima che qualcuno lo veda.
@@ -18,6 +19,7 @@ I tuoi membri fanno domande, raccontano i loro risultati e si aiutano a vicenda,
 
 - Pubblicare un post, con immagini, un video, un sondaggio, un allegato o una GIF.
 - Mettere like e commentare. Ogni like ricevuto da un altro membro vale un punto.
+- Parlare nella chat, rispondere a un messaggio o aggiungerci un'emoji.
 - Scriversi in privato.
 - Compilare un profilo, con foto, città, paese e link. Il loro indirizzo email non viene mai mostrato.
 
@@ -26,7 +28,7 @@ I tuoi membri fanno domande, raccontano i loro risultati e si aiutano a vicenda,
 - Creare categorie, e fissare un post in alto.
 - Dare il nome che vuoi ai nove livelli.
 - Vedere chi è online, e quanti membri hai.
-- Eliminare qualsiasi post o commento. I membri possono eliminare solo i propri.
+- Eliminare qualsiasi post, commento o messaggio della chat. I membri possono eliminare solo i propri.
 
 Il post di un membro che contiene un link, un video o un allegato aspetta la tua approvazione, e chi l'ha scritto viene avvisato della tua decisione.
 

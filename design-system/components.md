@@ -166,6 +166,20 @@ Delete).
 - "Reply" opens the reply field on its own line; "Delete" opens the confirmation (`Confirmer`).
 - Replies are indented under the comment, with a smaller avatar.
 
+## Chat
+
+The live chat of the Community (`src/components/Chat.tsx`, class `chat`): one card that keeps the screen's height, the
+pinned post on top, the messages that scroll inside, the field at the bottom.
+
+- It is the first pill of the row above the feed (class `pastilles`), with the number of unread messages (`compte`).
+- A message is a bubble (`com-bulle`); messages from the same person within five minutes stick together, and the day is
+  written in the middle.
+- Right-click, a long press or Enter on a bubble opens the menu (`src/components/MenuMessage.tsx`) where the finger or the
+  mouse is, never outside the screen: six emojis, "+" for all of them, then "Reply".
+- A reply shows the name and one line of the message it answers; a click goes to it. Emojis are counted under the bubble,
+  yours outlined.
+- What arrives never moves what is being read: a "New messages" button shows under the list instead.
+
 ## Avatar
 
 A member's round chip: their photo, else their initials on `tint-soft-2` (32px; `sm` 28px). `admin`: `tint`

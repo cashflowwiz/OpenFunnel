@@ -500,3 +500,28 @@ create index if not exists mcp_usages_jour on mcp_usages(jour);
 alter table users add column if not exists mcp_premier_le timestamptz;
 alter table users add column if not exists mcp_vu_le timestamptz;
 alter table users add column if not exists mcp_suspendu_le timestamptz;
+
+-- Le chat en direct de la Communauté : à côté des publications, jamais à leur place. maj_at bouge à chaque changement
+-- (suppression, emoji) : c'est lui qui dit aux écrans ouverts qu'il y a du nouveau.
+create table if not exists chat_messages (
+  id uuid primary key default gen_random_uuid(),
+  user_id uuid not null references users(id) on delete cascade,
+  corps text not null check (char_length(corps) between 1 and 1000),
+  reponse_a uuid references chat_messages(id) on delete set null,
+  created_at timestamptz not null default now(),
+  maj_at timestamptz not null default now(),
+  deleted_at timestamptz
+);
+create index if not exists chat_messages_fil on chat_messages(created_at desc);
+create index if not exists chat_messages_maj on chat_messages(maj_at desc);
+create index if not exists chat_messages_reponse on chat_messages(reponse_a);
+-- Un emoji par membre et par message : en choisir un autre le remplace.
+create table if not exists chat_reactions (
+  message_id uuid not null references chat_messages(id) on delete cascade,
+  user_id uuid not null references users(id) on delete cascade,
+  emoji text not null check (char_length(emoji) between 1 and 8),
+  created_at timestamptz not null default now(),
+  primary key (message_id, user_id)
+);
+-- Jusqu'où le membre a lu le chat, pour le nombre de messages non lus sur l'onglet.
+alter table users add column if not exists chat_lu_at timestamptz;

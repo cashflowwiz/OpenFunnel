@@ -1,5 +1,5 @@
 ---
-source: f3e0f7d899
+source: 990dc7c93f
 slug: nen-tang-cong-dong
 title: Nền tảng cộng đồng mã nguồn mở cho khóa học | OpenFunnel
 h1: Cộng đồng ngay bên cạnh khóa học của bạn.
@@ -10,6 +10,7 @@ alt: Bảng tin cộng đồng trong OpenFunnel, với bình chọn, hình ảnh
 Thành viên đặt câu hỏi, khoe kết quả và giúp đỡ nhau, ngay bên cạnh các bài học của bạn. Cộng đồng có sẵn trong OpenFunnel: miễn phí, mã nguồn mở, trên website của chính bạn, không giới hạn thành viên.
 
 > - **Bảng tin** có hình ảnh, bình chọn, video và GIF, xếp theo chuyên mục.
+> - **Trò chuyện trực tiếp**, có trả lời và emoji.
 > - **Điểm, chín cấp độ và bảng xếp hạng** trong 7 ngày, 30 ngày và từ trước đến nay.
 > - **Tin nhắn riêng** giữa các thành viên.
 > - **Bạn duyệt những gì cần duyệt** trước khi người khác thấy.
@@ -18,6 +19,7 @@ Thành viên đặt câu hỏi, khoe kết quả và giúp đỡ nhau, ngay bên
 
 - Đăng bài, kèm hình ảnh, video, bình chọn, file đính kèm hoặc GIF.
 - Thích và bình luận. Mỗi lượt thích từ thành viên khác được tính một điểm.
+- Trò chuyện trong khung chat, trả lời một tin nhắn hoặc thả emoji vào đó.
 - Nhắn tin riêng cho nhau.
 - Điền trang cá nhân, với ảnh, thành phố, quốc gia và các link. Địa chỉ email không bao giờ hiện ra.
 
@@ -26,7 +28,7 @@ Thành viên đặt câu hỏi, khoe kết quả và giúp đỡ nhau, ngay bên
 - Tạo chuyên mục, và ghim một bài lên đầu.
 - Tự đặt tên cho chín cấp độ.
 - Xem ai đang online, và bạn có bao nhiêu thành viên.
-- Xóa bất kỳ bài đăng hay bình luận nào. Thành viên chỉ xóa được bài và bình luận của chính mình.
+- Xóa bất kỳ bài đăng, bình luận hay tin nhắn nào trong khung chat. Thành viên chỉ xóa được những gì của chính mình.
 
 Bài của thành viên có link, video hoặc file đính kèm sẽ chờ bạn duyệt, và người đăng được báo quyết định của bạn.
 

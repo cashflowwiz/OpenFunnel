@@ -60,6 +60,12 @@ export async function discussions(u: Utilisateur, categorie: string | null = nul
     [u.id, u.admin, categorie]);
 }
 
+// La publication épinglée, montrée en haut du chat : la première du fil s'il y en a plusieurs.
+export async function publicationEpinglee(): Promise<{ id: string; titre: string; corps: string } | null> {
+  return one(`select id, titre, left(corps, 200) as corps from discussions
+              where epinglee and statut = 'publiee' and deleted_at is null and hidden_at is null order by activite_at desc limit 1`);
+}
+
 export async function discussion(u: Utilisateur, id: string): Promise<{ d: Discussion; reponses: Reponse[]; pieces: Piece[]; sondage: OptionSondage[] } | null> {
   const d = await one<Discussion>(
     `select d.id, d.titre, d.corps, d.epinglee, d.created_at, d.activite_at, d.user_id, ${AUTEUR}, ${EXTRA}, 0 as reponses, null as derniere_reponse, null as participants, ${VOTES('d.id')}

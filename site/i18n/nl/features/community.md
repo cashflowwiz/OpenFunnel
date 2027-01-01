@@ -1,5 +1,5 @@
 ---
-source: f3e0f7d899
+source: 990dc7c93f
 slug: online-community-platform
 title: Communityplatform voor je cursus, open source | OpenFunnel
 h1: Een community naast je cursussen.
@@ -10,6 +10,7 @@ alt: De feed van de community in OpenFunnel, met een poll, afbeeldingen en likes
 Je leden stellen vragen, delen hun successen en helpen elkaar, direct naast je lessen. De community hoort bij OpenFunnel: gratis, open source, op je eigen site en zonder limiet op het aantal leden.
 
 > - **Een feed** met afbeeldingen, polls, video's en gifs, gesorteerd per categorie.
+> - **Een livechat**, met antwoorden en emoji's.
 > - **Punten, negen niveaus en ranglijsten** over 7 dagen, 30 dagen en de hele periode.
 > - **Privéberichten** tussen leden.
 > - **Jij keurt goed wat goedkeuring nodig heeft** voordat iemand het ziet.
@@ -18,6 +19,7 @@ Je leden stellen vragen, delen hun successen en helpen elkaar, direct naast je l
 
 - Posten, met afbeeldingen, een video, een poll, een bijlage of een gif.
 - Liken en reageren. Elke like die ze van een ander lid krijgen, is één punt waard.
+- Praten in de chat, op een bericht antwoorden of er een emoji op zetten.
 - Elkaar privéberichten sturen.
 - Een profiel invullen, met een foto, een stad, een land en links. Hun e-mailadres is nooit te zien.
 
@@ -26,7 +28,7 @@ Je leden stellen vragen, delen hun successen en helpen elkaar, direct naast je l
 - Categorieën maken, en een post bovenaan vastzetten.
 - De negen niveaus zelf een naam geven.
 - Zien wie er online is, en hoeveel leden je hebt.
-- Elke post of reactie verwijderen. Leden kunnen alleen die van zichzelf verwijderen.
+- Elke post, elke reactie en elk chatbericht verwijderen. Leden kunnen alleen die van zichzelf verwijderen.
 
 Een post van een lid met een link, een video of een bijlage wacht op jouw goedkeuring, en de schrijver krijgt te horen wat je hebt besloten.
 

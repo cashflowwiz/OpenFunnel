@@ -1,5 +1,5 @@
 ---
-source: f3e0f7d899
+source: 990dc7c93f
 slug: platforma-dla-spolecznosci
 title: Platforma dla społeczności i kursów, open source | OpenFunnel
 h1: Społeczność tuż obok twoich kursów.
@@ -10,6 +10,7 @@ alt: Posty w społeczności OpenFunnela z ankietą, zdjęciami i polubieniami
 Ludzie pytają, chwalą się sukcesami i pomagają sobie nawzajem, tuż obok twoich lekcji. Społeczność jest częścią OpenFunnela: za darmo, open source, na twojej własnej stronie i bez limitu członków.
 
 > - **Posty** ze zdjęciami, ankietami, filmami i GIF-ami, podzielone na kategorie.
+> - **Czat na żywo**, z odpowiedziami i emoji.
 > - **Punkty, dziewięć poziomów i rankingi** z 7 dni, z 30 dni i z całego czasu.
 > - **Wiadomości prywatne** między członkami.
 > - **Ty zatwierdzasz to, co wymaga zgody**, zanim ktokolwiek to zobaczy.
@@ -18,6 +19,7 @@ Ludzie pytają, chwalą się sukcesami i pomagają sobie nawzajem, tuż obok two
 
 - Pisać posty ze zdjęciami, filmem, ankietą, załącznikiem albo GIF-em.
 - Dawać polubienia i komentować. Każde polubienie od innej osoby to jeden punkt.
+- Rozmawiać na czacie, odpowiadać na wiadomości i dodawać do nich emoji.
 - Pisać do siebie prywatnie.
 - Uzupełnić profil: zdjęcie, miasto, kraj i linki. Ich adres e-mail nigdy nie jest widoczny.
 
@@ -26,7 +28,7 @@ Ludzie pytają, chwalą się sukcesami i pomagają sobie nawzajem, tuż obok two
 - Tworzyć kategorie i przypinać post na samej górze.
 - Nadać dziewięciu poziomom własne nazwy.
 - Sprawdzić, kto jest online i ile osób liczy społeczność.
-- Usunąć każdy post i komentarz. Członkowie mogą usuwać tylko własne.
+- Usunąć każdy post, komentarz i wiadomość z czatu. Członkowie mogą usuwać tylko własne.
 
 Gdy ktoś ze społeczności doda post z linkiem, filmem lub załącznikiem, post czeka na twoją zgodę, a autor dowiaduje się, jaka była decyzja.
 

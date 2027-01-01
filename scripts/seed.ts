@@ -129,6 +129,18 @@ async function main() {
                a_lu_at = case when a = $2 then now() else now() - interval '10 minutes' end,
                b_lu_at = case when b = $2 then now() else now() - interval '10 minutes' end where id = $1`, [c.id, hugo.id]);
   }
+  // Le chat de démonstration : une conversation du jour, avec une réponse et des emojis.
+  if (!(await q(`select 1 from chat_messages`)).length) {
+    const [emma] = await q<{ id: string }>(`select id from users where email = 'emma@example.com'`);
+    const dire = async (qui: string, corps: string, minutes: number, a: string | null = null) => (await q<{ id: string }>(
+      `insert into chat_messages (user_id, corps, reponse_a, created_at, maj_at) values ($1, $2, $3, now() - make_interval(mins => $4), now() - make_interval(mins => $4)) returning id`, [qui, corps, a, minutes]))[0].id;
+    await dire(emma.id, 'Hi everyone! Who’s coming to the live on Thursday?', 42);
+    const prix = await dire(hugo.id, 'Me. I raised my price this morning, and the first customer said yes.', 38);
+    const merci = await dire(camille.id, 'Congrats! What did you tell them?', 35, prix);
+    await dire(hugo.id, 'Just the new price, then I stopped talking.', 33, merci);
+    await dire(u.id, 'That’s the whole lesson. Tell us about it on Thursday.', 30);
+    for (const [qui, emoji] of [[emma.id, '🔥'], [camille.id, '🔥'], [u.id, '👏']]) await q(`insert into chat_reactions (message_id, user_id, emoji) values ($1, $2, $3) on conflict do nothing`, [prix, qui, emoji]);
+  }
   await demoStudio();
   console.log(`Demo ready: ${prenoms.length} fake customers, creator ${admin}.`);
   process.exit(0);

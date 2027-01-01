@@ -1,5 +1,5 @@
 ---
-source: f3e0f7d899
+source: 990dc7c93f
 slug: communaute-en-ligne
 title: Communauté open source à côté de vos formations | OpenFunnel
 h1: Une communauté à côté de vos formations.
@@ -10,6 +10,7 @@ alt: Le fil de la communauté dans OpenFunnel, avec un sondage, des images et de
 Vos membres posent leurs questions, partagent leurs réussites et s'entraident, juste à côté de vos leçons. La communauté vient avec OpenFunnel : gratuite, open source, sur votre propre site, sans limite de membres.
 
 > - **Un fil** avec images, sondages, vidéos et GIF, rangé par catégorie.
+> - **Un chat en direct**, avec réponses et emojis.
 > - **Des points, neuf niveaux et un classement** sur 7 jours, 30 jours et depuis le début.
 > - **Des messages privés** entre membres.
 > - **Vous validez ce qui doit l'être** avant que quiconque le voie.
@@ -18,6 +19,7 @@ Vos membres posent leurs questions, partagent leurs réussites et s'entraident, 
 
 - Publier, avec des images, une vidéo, un sondage, une pièce jointe ou un GIF.
 - Aimer et commenter. Chaque like reçu d'un autre membre vaut un point.
+- Discuter dans le chat, répondre à un message ou y mettre un emoji.
 - S'écrire en privé.
 - Remplir un profil, avec une photo, une ville, un pays et des liens. Leur adresse e-mail n'est jamais affichée.
 
@@ -26,7 +28,7 @@ Vos membres posent leurs questions, partagent leurs réussites et s'entraident, 
 - Créer des catégories, et épingler une publication en haut.
 - Donner leur nom aux neuf niveaux.
 - Voir qui est en ligne, et combien de membres vous avez.
-- Supprimer n'importe quelle publication ou commentaire. Un membre ne peut supprimer que les siens.
+- Supprimer n'importe quelle publication, n'importe quel commentaire ou message du chat. Un membre ne peut supprimer que les siens.
 
 Une publication de membre avec un lien, une vidéo ou une pièce jointe attend votre accord, et son auteur est prévenu de votre décision.
 

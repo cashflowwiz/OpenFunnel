@@ -1,15 +1,18 @@
 // La Communauté, sur le modèle du fil de Skool : champ « Écrire quelque chose », questions en cartes, carte de la
-// communauté à droite.
+// communauté à droite. Une seule rangée en haut : le chat en direct, puis toutes les publications, puis chaque catégorie.
 import Couverture from '@/components/Couverture';
 import Link from 'next/link';
 import { exigerUtilisateur } from '@/lib/auth';
-import { accesCommunaute, carteCommunaute, categories, discussions, type Discussion } from '@/lib/communaute';
+import { accesCommunaute, carteCommunaute, categories, discussions, publicationEpinglee, type Discussion } from '@/lib/communaute';
 import { estAdmin } from '@/lib/config';
 import { ilYa } from '@/lib/format';
 import Nav from '@/components/Nav';
 import Pied from '@/components/Pied';
 import Avatar from '@/components/Avatar';
 import Composer from '@/components/Composer';
+import NavLiens from '@/components/NavLiens';
+import Chat from '@/components/Chat';
+import { lireChat, nonLusChat } from '@/lib/chat';
 import { lireReglage } from '@/lib/reglages';
 import { niveauxDe } from '@/lib/points';
 import { lireVideo } from '@/lib/video';
@@ -42,12 +45,17 @@ function vignette(d: Discussion): string | null {
   return yt ? `https://i.ytimg.com/vi/${yt}/hqdefault.jpg` : null;
 }
 
-export default async function Communaute({ searchParams }: { searchParams: Promise<{ categorie?: string }> }) {
+export default async function Communaute({ searchParams }: { searchParams: Promise<{ categorie?: string; onglet?: string }> }) {
   const u = await exigerUtilisateur('/communaute');
-  const { categorie: brute } = await searchParams;
+  const { categorie: brute, onglet } = await searchParams;
   const categorie = brute && UUID.test(brute) ? brute : null;
   const acces = await accesCommunaute(u);
-  const [liste, carte, cats] = acces ? await Promise.all([discussions(u, categorie), carteCommunaute(), categories()]) : [[], null, []];
+  const surChat = acces && onglet === 'chat';
+  const surPublications = acces && !surChat;
+  const [liste, carte, cats, chat, nonLus, epinglee] = await Promise.all([
+    surPublications ? discussions(u, categorie) : [], acces ? carteCommunaute() : null, acces ? categories() : [],
+    surChat ? lireChat(u) : null, surPublications ? nonLusChat(u) : 0, surChat ? publicationEpinglee() : null]);
+  const ici = surChat ? 'chat' : categorie ?? 'tout';
   const niveaux = await niveauxDe(liste.map((d) => d.user_id));
 
   return (
@@ -59,6 +67,12 @@ export default async function Communaute({ searchParams }: { searchParams: Promi
         ) : (
           <div className="skool">
             <div className="fil">
+              <NavLiens actif={ici} classe="pastilles" label="Community">
+                <Link href="/communaute?onglet=chat" aria-current={surChat ? 'page' : undefined}>Chat{nonLus > 0 ? <span className="compte">{nonLus}</span> : null}</Link>
+                <Link href="/communaute" aria-current={ici === 'tout' ? 'page' : undefined}>All</Link>
+                {cats.map((c) => <Link key={c.id} href={`/communaute?categorie=${c.id}`} aria-current={ici === c.id ? 'page' : undefined}>{c.nom}</Link>)}
+              </NavLiens>
+              {chat ? <Chat initial={chat} epinglee={epinglee} peutEcrire={Boolean(u.prenom)} /> : (<>
               {u.prenom ? (
                 <Composer avatar={<Avatar id={u.id} name={u.name} email={u.email} photo_maj={u.photo_maj} admin={u.admin} />}
                   nom={u.name || u.prenom || ''} communaute={carte?.titre ?? 'the Community'} categories={cats} gifDispo={Boolean(await lireReglage('GIPHY_API_KEY'))} />
@@ -68,13 +82,6 @@ export default async function Communaute({ searchParams }: { searchParams: Promi
                   <span>Add your first name to your profile to post</span>
                 </Link>
               )}
-
-              {cats.length ? (
-                <nav className="pastilles" aria-label="Categories">
-                  <Link href="/communaute" aria-current={!categorie ? 'page' : undefined}>All</Link>
-                  {cats.map((c) => <Link key={c.id} href={`/communaute?categorie=${c.id}`} aria-current={categorie === c.id ? 'page' : undefined}>{c.nom}</Link>)}
-                </nav>
-              ) : null}
 
               {liste.map((d) => { const img = vignette(d); return (
                 <article key={d.id} className={`carte post${d.epinglee ? ' epinglee' : ''}${d.statut === 'en_attente' ? ' en-attente' : ''}`}>
@@ -119,6 +126,7 @@ export default async function Communaute({ searchParams }: { searchParams: Promi
                 </article>
               ); })}
               {liste.length === 0 ? <div className="carte vide"><b>No posts yet</b>Be the first to write one.</div> : null}
+              </>)}
             </div>
 
             {carte ? (

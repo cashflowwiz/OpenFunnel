@@ -37,7 +37,7 @@ I owe this industry a huge amount. Making OpenFunnel, and giving it away free to
 | **SMS** (Twilio) | Broadcasts, messages in sequences and automations, a two-way inbox, STOP and START handled, sending hours by country |
 | **Automations** | A trigger, then emails, texts, tags, waits, conditions, goals, course access, calls to other tools; four templates to start from |
 | **Affiliates** | A link for each affiliate, commission by percentage or amount, on renewals too, held for a set number of days, lowered when you refund; a space where affiliates follow their sales |
-| **Courses** | Courses, sections, lessons, progress, comments, announcements, community with polls and attachments, points and leaderboard, private messages, invitation links, MCP for the members' AI apps |
+| **Courses** | Courses, sections, lessons, progress, comments, announcements, community with polls, attachments and a live chat, points and leaderboard, private messages, invitation links, MCP for the members' AI apps |
 | **Members' sales page** | The home page for visitors: title, video, images, member count, the creator, price and button, set in *Courses › Settings › Sales page* |
 | **Webhooks** | Any event sent to another tool, signed, retried for 15 hours |
 | **Move from systeme.io** | Paste your account's key: contacts with their tags and fields, courses with their students, communities with their members, products, prices and coupon codes, funnels with their pages, emails and rules come over, after a preview. Nothing changes in systeme.io |
@@ -431,6 +431,7 @@ What is there, and what is not yet: **done**, **partly** or **to do**.
 
 **Community**
 - Categories, polls, GIFs, attachments, private messages, points, levels and leaderboards: *Done.*
+- A live chat, with replies and emojis: *Done.*
 - Events with sign-up, a calendar, live calls: *To do.*
 - Questions asked on joining, a welcome video, an automatic private message to new members: *To do.*
 - Posting unlocked from a given level: *To do.*
@@ -504,7 +505,7 @@ d'[ExtraOrbital](https://extraorbital.dev) et d'[IDEAS](https://ideas.xyz).
 | **SMS** (Twilio) | Envois groupés, messages dans les séquences et les automatisations, boîte de réception, STOP et START gérés, heures d'envoi par pays |
 | **Automations** | Un déclencheur, puis e-mails, SMS, tags, attentes, conditions, objectifs, accès aux formations, appels à d'autres outils ; quatre modèles pour commencer |
 | **Affiliates** | Un lien par affilié, commission en pourcentage ou en montant, aussi sur les renouvellements, gardée un nombre de jours choisi, baissée en cas de remboursement ; un espace où l'affilié suit ses ventes |
-| **Courses** | Formations, sections, leçons, progression, commentaires, annonces, communauté avec sondages et pièces jointes, points et classement, messages privés, liens d'invitation, MCP pour les applications d'IA des membres |
+| **Courses** | Formations, sections, leçons, progression, commentaires, annonces, communauté avec sondages, pièces jointes et chat en direct, points et classement, messages privés, liens d'invitation, MCP pour les applications d'IA des membres |
 | **Page de vente de l'espace** | L'accueil des visiteurs : titre, vidéo, images, nombre de membres, créateur, prix et bouton, réglée dans *Courses › Settings › Sales page* |
 | **Webhooks** | N'importe quel événement envoyé à un autre outil, signé, réessayé pendant 15 heures |
 | **Move from systeme.io** | Collez la clé de votre compte : contacts avec leurs tags et leurs champs, formations avec leurs élèves, communautés avec leurs membres, produits, prix et codes de réduction, tunnels avec leurs pages, e-mails et règles arrivent ici, après un aperçu. Rien ne change chez systeme.io |
@@ -918,6 +919,7 @@ Ce qui est là, et ce qui n'y est pas encore : **fait**, **en partie** ou **à f
 
 **Communauté**
 - Catégories, sondages, GIF, pièces jointes, messages privés, points, niveaux et classement : *Fait.*
+- Un chat en direct, avec réponses et emojis : *Fait.*
 - Événements avec inscription, calendrier, appels en direct : *À faire.*
 - Questions posées à l'entrée, vidéo d'accueil, message privé automatique aux nouveaux membres : *À faire.*
 - Le droit de publier ouvert à partir d'un niveau : *À faire.*

@@ -6,9 +6,8 @@ import BoutonEnvoi from './BoutonEnvoi';
 import { garderSaisie } from '@/components/garderSaisie';
 import { Croix, Fichier, Maillon, Sondage, Sourire, Trombone, VideoIcone } from './icones';
 import { publierDiscussion, type EtatCommunaute } from '@/app/(membre)/communaute/actions';
+import { EMOJIS } from '@/lib/emojis';
 
-const EMOJIS = ['😀', '😂', '🤣', '😊', '😍', '🥳', '😎', '🤔', '😅', '😭', '🤯', '😴', '🙄', '😬', '🫡', '😇', '👍', '👎', '👏', '🙏', '💪', '🙌', '🤝', '👀',
-  '🔥', '🚀', '💯', '✅', '❌', '⭐', '🎉', '🏆', '🎯', '💡', '⚡', '🧠', '💰', '📈', '📉', '📌', '✍️', '☕', '❤️', '💀'];
 const OCTETS_MAX = 4_000_000;
 
 type Outil = null | 'lien' | 'video' | 'emoji' | 'gif';

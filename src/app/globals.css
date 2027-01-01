@@ -676,6 +676,7 @@ span.post-action { cursor: inherit; }
 .composer-sondage { display: grid; gap: 8px; padding: 14px; border-radius: 12px; box-shadow: inset 0 0 0 1px var(--sep); }
 .pastilles { display: flex; gap: 8px; flex-wrap: wrap; }
 .pastilles a { height: 34px; padding: 0 14px; border-radius: 999px; display: inline-flex; align-items: center; font-size: 14px; font-weight: 500; background: var(--surface); color: var(--label-2); box-shadow: var(--shadow-card); }
+.pastilles .compte { margin-left: 6px; font-weight: 650; color: var(--label); }
 .pastilles a:hover { color: var(--label); }
 .pastilles a[aria-current="page"] { background: var(--tint); color: var(--on-tint); }
 .post-milieu.avec-image { display: grid; grid-template-columns: minmax(0, 1fr) 96px; gap: 16px; align-items: center; }
@@ -825,3 +826,67 @@ span.post-action { cursor: inherit; }
 .lien-retour { display: inline-flex; align-items: center; gap: 4px; max-width: 100%; margin: -6px 0 10px -4px; font-size: 13.5px; font-weight: 500; color: var(--label-2); }
 .lien-retour:hover { color: var(--label); }
 .lien-retour svg { flex: none; }
+
+/* Le chat en direct de la Communauté : l'onglet voisin des publications. La liste défile dans sa carte, ancrée
+   en bas, et le champ reste à l'écran. */
+.chat { display: flex; flex-direction: column; height: clamp(360px, calc(100dvh - 174px), 760px); overflow: hidden; }
+/* La publication épinglée, avec le même contour que dans le fil. */
+.chat-epingle { flex: none; display: flex; align-items: center; gap: 12px; margin: 12px 12px 8px; padding: 10px 14px; border-radius: 12px; box-shadow: inset 0 0 0 1px var(--label-3); }
+.chat-epingle:hover { background: var(--fill-3); }
+.chat-epingle svg { flex: none; }
+.chat-epingle > span { display: grid; min-width: 0; }
+.chat-epingle b { font-size: 15px; font-weight: 650; }
+.chat-epingle b, .chat-epingle .small { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.chat-liste { flex: 1; min-height: 0; overflow-y: auto; overflow-anchor: none; overscroll-behavior: contain; display: flex; flex-direction: column-reverse; padding: 16px 18px; }
+.chat-liste:focus-visible { outline-offset: -3px; border-radius: var(--r); }
+.chat-fil { display: grid; gap: 14px; grid-template-columns: minmax(0, 1fr); margin-bottom: auto; }
+.chat-fil > div:has(> .com.colle) { margin-top: -9px; }
+.chat .com-tete { margin-bottom: 4px; }
+.chat-jour { text-align: center; margin: 4px 0 14px; }
+.chat-ancien { justify-self: center; }
+.chat-ligne { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; }
+.chat-ligne .com-bulle { max-width: 100%; min-width: 0; padding: 8px 13px; }
+/* « Delete » reste à droite du message, même long ; la question ouverte passe dessous s'il le faut. */
+.chat-ligne:not(:has(> .confirmer)) { flex-wrap: nowrap; }
+.chat-nouveaux { align-self: center; margin: 8px 0 0; flex: none; }
+.chat-ecrire { flex: none; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px; align-items: end; padding: 12px 18px 16px; }
+.chat-ecrire .textarea { min-height: 42px; max-height: 40vh; resize: none; }
+.chat-ecrire [role="alert"] { grid-column: 1 / -1; }
+.chat-ecrire .btn { margin-bottom: 4px; }
+/* Répondre et poser un emoji : clic droit ou pression longue sur la bulle. Au doigt, la pression n'y sélectionne pas le texte. */
+.chat-liste .com-bulle:focus-visible { border-radius: 14px; }
+@media (pointer: coarse) { .chat-liste .com-bulle { -webkit-touch-callout: none; -webkit-user-select: none; user-select: none; } }
+.chat-ligne .com-bulle { grid-template-columns: minmax(0, 1fr); }
+.chat-cite { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1px; width: 100%; min-width: 0; margin: 2px 0 4px; padding: 1px 0 1px 10px; border: 0; border-left: 2px solid var(--label-3); background: none; text-align: left; font-size: 13px; line-height: 1.4; color: var(--label-2); }
+button.chat-cite { cursor: pointer; }
+button.chat-cite:hover { border-left-color: var(--label); }
+.chat-cite b { font-weight: 600; color: var(--label); }
+.chat-cite b, .chat-cite span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.chat-reponse { grid-column: 1 / -1; display: flex; align-items: center; gap: 10px; min-width: 0; }
+.chat-reponse .chat-cite { flex: 1; margin: 0; }
+.chat-reponse .btn { flex: none; margin: 0; width: 30px; padding: 0; }
+.chat-reactions { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 4px; }
+.chat-reactions button { display: inline-flex; align-items: center; gap: 5px; height: 26px; padding: 0 9px; border: 0; border-radius: 999px; background: var(--fill-2); color: var(--label-2); font: 500 13px/1 var(--font); font-variant-numeric: tabular-nums; cursor: pointer; }
+.chat-reactions button:hover { background: var(--fill); }
+.chat-reactions button:disabled { cursor: default; }
+.chat-reactions button[aria-pressed="true"] { background: var(--fill); color: var(--label); box-shadow: inset 0 0 0 1px var(--label-3); }
+.chat-reactions span { font-size: 15px; }
+.menu-message { position: fixed; inset: auto; margin: 0; padding: 6px; border: 0; width: min(308px, calc(100vw - 16px)); background: var(--surface); color: var(--label); border-radius: 14px; box-shadow: var(--shadow-card), 0 16px 40px rgba(0,0,0,.3); }
+.menu-message::backdrop { background: transparent; }
+.menu-message .emojis { display: grid; grid-template-columns: repeat(7, 1fr); gap: 2px; }
+.menu-message .emojis.tous { max-height: min(306px, calc(100dvh - 90px)); overflow-y: auto; overscroll-behavior: contain; }
+.menu-message .emojis button { display: inline-flex; align-items: center; justify-content: center; height: 42px; padding: 0; border: 0; border-radius: 10px; background: none; color: var(--label-2); font-size: 23px; line-height: 1; cursor: pointer; }
+.menu-message .emojis button:hover, .menu-message .emojis button[aria-pressed="true"] { background: var(--fill); }
+.menu-message .repondre { display: block; width: 100%; height: 42px; margin-top: 4px; padding: 0 12px; border: 0; border-radius: 10px; background: none; text-align: left; font: 500 15px/1 var(--font); cursor: pointer; }
+.menu-message .repondre:hover { background: var(--fill); }
+@keyframes vise { from { background: var(--fill); } to { background: transparent; } }
+.chat-fil > .vise { border-radius: 14px; animation: vise 1.6s var(--ease); }
+/* Avec une souris, « Delete » n'apparaît que sur le message survolé ; au doigt, il reste visible. */
+@media (hover: hover) { .chat-ligne > .post-lien-texte { opacity: 0; } .com:hover .chat-ligne > .post-lien-texte, .chat-ligne > .post-lien-texte:focus-visible { opacity: 1; } }
+@media (max-width: 640px) { .chat { height: clamp(340px, calc(100dvh - 150px), 760px); } .chat-liste { padding: 14px; } .chat-ecrire { padding: 10px 14px 14px; } }
+/* Sur téléphone, les pastilles de la Communauté restent sur une ligne et défilent, comme la barre du haut. La marge garde leur ombre. */
+@media (max-width: 640px) {
+  .pastilles { flex-wrap: nowrap; overflow-x: auto; overflow-y: hidden; overscroll-behavior-x: contain; scrollbar-width: none; margin: -6px -16px; padding: 6px 16px; }
+  .pastilles::-webkit-scrollbar { display: none; }
+  .pastilles a { flex: none; }
+}

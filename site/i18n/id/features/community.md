@@ -1,5 +1,5 @@
 ---
-source: f3e0f7d899
+source: 990dc7c93f
 slug: platform-komunitas-online
 title: Platform komunitas open source untuk kursus | OpenFunnel
 h1: Komunitas, satu tempat dengan kursus Anda.
@@ -10,6 +10,7 @@ alt: Feed komunitas di OpenFunnel, dengan polling, gambar, dan like
 Member Anda bertanya, berbagi pencapaian, dan saling membantu, di tempat yang sama dengan materi kursusnya. Platform komunitas ini sudah termasuk di OpenFunnel: gratis, open source, di website Anda sendiri, tanpa batas jumlah member.
 
 > - **Feed** dengan gambar, polling, video, dan GIF, dikelompokkan per kategori.
+> - **Live chat**, dengan balasan dan emoji.
 > - **Poin, sembilan level, dan papan peringkat** untuk 7 hari, 30 hari, dan sepanjang waktu.
 > - **Pesan pribadi** antarmember.
 > - **Moderasi di tangan Anda**: yang perlu disetujui tidak tampil sebelum Anda setujui.
@@ -18,6 +19,7 @@ Member Anda bertanya, berbagi pencapaian, dan saling membantu, di tempat yang sa
 
 - Membuat postingan, dengan gambar, video, polling, lampiran, atau GIF.
 - Memberi like dan komentar. Setiap like dari member lain bernilai satu poin.
+- Mengobrol di chat, membalas pesan, atau memberinya emoji.
 - Saling berkirim pesan pribadi.
 - Mengisi profil, dengan foto, kota, negara, dan link. Alamat emailnya tidak pernah ditampilkan.
 
@@ -26,7 +28,7 @@ Member Anda bertanya, berbagi pencapaian, dan saling membantu, di tempat yang sa
 - Membuat kategori, dan menyematkan postingan di paling atas.
 - Memberi nama sendiri untuk kesembilan level.
 - Melihat siapa yang sedang online, dan berapa jumlah member Anda.
-- Menghapus postingan atau komentar apa pun. Member hanya bisa menghapus miliknya sendiri.
+- Menghapus postingan, komentar, atau pesan chat apa pun. Member hanya bisa menghapus miliknya sendiri.
 
 Postingan member yang berisi link, video, atau lampiran menunggu persetujuan Anda, dan penulisnya dikabari apa pun keputusan Anda.
 

@@ -1,5 +1,5 @@
 ---
-source: f3e0f7d899
+source: 990dc7c93f
 slug: comunitate-online
 title: Platformă de comunitate online, open source | OpenFunnel
 h1: O comunitate lângă cursurile tale.
@@ -10,6 +10,7 @@ alt: Feedul comunității în OpenFunnel, cu un sondaj, imagini și like-uri
 Membrii tăi pun întrebări, își povestesc reușitele și se ajută între ei, chiar lângă lecțiile tale. Comunitatea vine odată cu OpenFunnel: gratuită, open source, pe site-ul tău, fără limită de membri.
 
 > - **Un feed** cu imagini, sondaje, videoclipuri și GIF-uri, pe categorii.
+> - **Un chat live**, cu răspunsuri și emoji.
 > - **Puncte, nouă niveluri și clasamente** pe 7 zile, pe 30 de zile și din toate timpurile.
 > - **Mesaje private** între membri.
 > - **Tu aprobi ce trebuie aprobat**, înainte să vadă și ceilalți.
@@ -18,6 +19,7 @@ Membrii tăi pun întrebări, își povestesc reușitele și se ajută între ei
 
 - Să posteze, cu imagini, un videoclip, un sondaj, un fișier atașat sau un GIF.
 - Să dea like și să comenteze. Fiecare like primit de la alt membru valorează un punct.
+- Să discute în chat, să răspundă la un mesaj sau să pună un emoji pe el.
 - Să-și scrie între ei în privat.
 - Să-și completeze profilul, cu o poză, un oraș, o țară și linkuri. Adresa lor de email nu apare niciodată.
 
@@ -26,7 +28,7 @@ Membrii tăi pun întrebări, își povestesc reușitele și se ajută între ei
 - Să creezi categorii și să fixezi o postare sus.
 - Să alegi numele celor nouă niveluri.
 - Să vezi cine este online și câți membri ai.
-- Să ștergi orice postare sau comentariu. Membrii le pot șterge doar pe ale lor.
+- Să ștergi orice postare, comentariu sau mesaj din chat. Membrii le pot șterge doar pe ale lor.
 
 Când un membru postează un link, un videoclip sau un fișier atașat, postarea așteaptă aprobarea ta, iar autorul află ce ai hotărât.
 

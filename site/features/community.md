@@ -4,7 +4,7 @@ order: 13
 title: Open source community platform for courses | OpenFunnel
 h1: A community next to your courses.
 description: Give your members a feed, polls, private messages, points and leaderboards on your own site. A free, open source community platform with no member limit.
-updated: 2026-12-26
+updated: 2027-01-01
 image: communaute.webp
 alt: The community feed in OpenFunnel, with a poll, images and likes
 ---
@@ -12,6 +12,7 @@ alt: The community feed in OpenFunnel, with a poll, images and likes
 Your members ask questions, share their wins and help each other, right next to your lessons. The community comes with OpenFunnel: free, open source, on your own site, with no limit on members.
 
 > - **A feed** with images, polls, videos and GIFs, sorted by category.
+> - **A live chat**, with replies and emojis.
 > - **Points, nine levels and leaderboards** over 7 days, 30 days and all time.
 > - **Private messages** between members.
 > - **You approve what needs approving** before anyone sees it.
@@ -20,6 +21,7 @@ Your members ask questions, share their wins and help each other, right next to 
 
 - Post, with images, a video, a poll, an attachment or a GIF.
 - Like and comment. Each like they receive from another member is worth one point.
+- Talk in the chat, reply to a message, or put an emoji on it.
 - Write to each other in private.
 - Fill in a profile, with a photo, a city, a country and links. Their email address is never shown.
 
@@ -28,7 +30,7 @@ Your members ask questions, share their wins and help each other, right next to 
 - Create categories, and pin a post at the top.
 - Name the nine levels yourself.
 - See who is online, and how many members you have.
-- Delete any post or comment. Members can only delete their own.
+- Delete any post, comment or chat message. Members can only delete their own.
 
 A member's post that holds a link, a video or an attachment waits for your approval, and the author is told what you decided.
 
