@@ -9,6 +9,10 @@ Everything published on GitHub, the latest first.
 - Right-click a message, or hold your finger on it on a phone, to reply to it or put an emoji on it.
 - Members can't send links in the chat, and you can delete any message.
 
+### A new address on GitHub
+- The code is now at github.com/goulagglobal/OpenFunnel, and every link leads there.
+- If you cloned OpenFunnel, point your copy to this new address.
+
 ## 2026-12-30
 
 ### Your courses in Claude, ChatGPT and other AI apps

@@ -1,5 +1,5 @@
 ---
-source: 85ae5f8ea6
+source: f6f61f04f1
 slug: bao-mat-website
 title: Bảo mật website bán hàng và bảo vệ người mua | OpenFunnel
 h1: Sáu lớp bảo mật, từ thẻ thanh toán đến máy chủ.
@@ -47,7 +47,7 @@ Khóa API bạn dán vào, từ Stripe, Whop, SquidLane, Twilio hay systeme.io, 
 
 - **Chìa khóa giải mã không nằm trong cơ sở dữ liệu.** Chìa khóa này được giữ trong phần cài đặt của máy chủ, nên dù ai đó lấy trộm được một bản sao cơ sở dữ liệu, họ cũng không đọc được khóa API của bạn.
 - **Khóa API không bao giờ hiện lại**, kể cả với bạn. Màn hình chỉ cho biết là đã có khóa.
-- **Một khóa giới hạn quyền là đủ.** Stripe cho bạn tạo khóa chỉ có đúng những quyền cần thiết. [Hướng dẫn thiết lập](https://github.com/cashflowwiz/OpenFunnel#6-connect-your-services) liệt kê các quyền đó.
+- **Một khóa giới hạn quyền là đủ.** Stripe cho bạn tạo khóa chỉ có đúng những quyền cần thiết. [Hướng dẫn thiết lập](https://github.com/goulagglobal/OpenFunnel#6-connect-your-services) liệt kê các quyền đó.
 
 ## Lớp bảo mật 5: chống tấn công vào trang của bạn
 
@@ -65,7 +65,7 @@ OpenFunnel không phải là dịch vụ dùng chung. Website của bạn chạy
 
 - **Không có doanh nghiệp nào khác ở chung.** Nơi khác bị đột nhập thì khách hàng của bạn cũng không bị ảnh hưởng.
 - **Chúng tôi không vào được.** Không có tài khoản OpenFunnel nào cả, và website của bạn không gửi gì cho chúng tôi.
-- **Ai cũng kiểm tra được.** [Mã nguồn được công khai](https://github.com/cashflowwiz/OpenFunnel), cùng với các bài test tự động cho phần thanh toán và quyền truy cập.
+- **Ai cũng kiểm tra được.** [Mã nguồn được công khai](https://github.com/goulagglobal/OpenFunnel), cùng với các bài test tự động cho phần thanh toán và quyền truy cập.
 
 ## Những phần bạn phải tự lo
 

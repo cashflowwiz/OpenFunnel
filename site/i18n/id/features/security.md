@@ -1,5 +1,5 @@
 ---
-source: 85ae5f8ea6
+source: f6f61f04f1
 slug: keamanan-website
 title: Keamanan website dan data pembeli Anda | OpenFunnel
 h1: Enam lapis keamanan, dari kartu pembeli sampai server Anda.
@@ -47,7 +47,7 @@ Kunci API yang Anda tempel, dari Stripe, Whop, SquidLane, Twilio, atau systeme.i
 
 - **Kode pembukanya tidak ada di database.** Kode itu disimpan di pengaturan server Anda, jadi orang yang mencuri salinan database tidak bisa membaca kunci API Anda.
 - **Kunci API tidak pernah ditampilkan lagi**, bahkan kepada Anda. Di layar hanya tertulis bahwa kuncinya sudah terpasang.
-- **Kunci dengan hak terbatas sudah cukup.** Di Stripe, Anda bisa membuat kunci yang hanya punya hak yang diperlukan. Daftar haknya ada di [panduan setup](https://github.com/cashflowwiz/OpenFunnel#6-connect-your-services).
+- **Kunci dengan hak terbatas sudah cukup.** Di Stripe, Anda bisa membuat kunci yang hanya punya hak yang diperlukan. Daftar haknya ada di [panduan setup](https://github.com/goulagglobal/OpenFunnel#6-connect-your-services).
 
 ## Lapis 5: serangan ke halaman Anda
 
@@ -65,7 +65,7 @@ OpenFunnel bukan layanan yang dipakai bersama. Website Anda berjalan di akun And
 
 - **Tidak ada bisnis lain di dalamnya.** Kalau ada pembobolan di tempat lain, pelanggan Anda tidak ikut terdampak.
 - **Kami tidak bisa masuk.** Tidak ada akun OpenFunnel, dan website Anda tidak mengirim apa pun kepada kami.
-- **Siapa pun bisa memeriksanya.** [Kodenya terbuka untuk umum](https://github.com/cashflowwiz/OpenFunnel), begitu juga tes otomatis untuk pembayaran dan akses.
+- **Siapa pun bisa memeriksanya.** [Kodenya terbuka untuk umum](https://github.com/goulagglobal/OpenFunnel), begitu juga tes otomatis untuk pembayaran dan akses.
 
 ## Yang tetap Anda urus sendiri
 

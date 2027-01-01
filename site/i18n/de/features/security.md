@@ -1,5 +1,5 @@
 ---
-source: 85ae5f8ea6
+source: f6f61f04f1
 slug: website-sicherheit
 title: Website-Sicherheit: was dich und deine Käufer schützt | OpenFunnel
 h1: Sicherheit auf sechs Ebenen, von der Karte bis zum Server.
@@ -47,7 +47,7 @@ Die API-Schlüssel, die du einfügst, ob von Stripe, Whop, SquidLane, Twilio ode
 
 - **Womit man sie entschlüsselt, steht nicht in der Datenbank**, sondern in den Einstellungen deines Servers. Wer eine Kopie der Datenbank stiehlt, kann deine API-Schlüssel also nicht lesen.
 - **Sie werden nie wieder angezeigt**, auch dir nicht. Du siehst nur, dass ein Schlüssel hinterlegt ist.
-- **Ein eingeschränkter API-Schlüssel reicht.** Bei Stripe kannst du einen anlegen, der nur die nötigen Rechte hat. Welche das sind, steht in der [Anleitung zur Einrichtung](https://github.com/cashflowwiz/OpenFunnel#6-connect-your-services).
+- **Ein eingeschränkter API-Schlüssel reicht.** Bei Stripe kannst du einen anlegen, der nur die nötigen Rechte hat. Welche das sind, steht in der [Anleitung zur Einrichtung](https://github.com/goulagglobal/OpenFunnel#6-connect-your-services).
 
 ## Ebene 5: Angriffe auf deine Seiten
 
@@ -65,7 +65,7 @@ OpenFunnel ist kein Dienst, den sich viele teilen. Deine Website läuft in deine
 
 - **Du teilst sie mit keinem anderen Unternehmen.** Wird anderswo jemand gehackt, betrifft das deine Kunden nicht.
 - **Wir kommen nicht hinein.** Ein Konto bei OpenFunnel gibt es nicht, und deine Website schickt uns nichts.
-- **Jeder kann das nachprüfen.** Der [Code ist öffentlich](https://github.com/cashflowwiz/OpenFunnel), samt den automatischen Tests für Zahlungen und Zugänge.
+- **Jeder kann das nachprüfen.** Der [Code ist öffentlich](https://github.com/goulagglobal/OpenFunnel), samt den automatischen Tests für Zahlungen und Zugänge.
 
 ## Worum du dich selbst kümmerst
 

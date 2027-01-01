@@ -1,5 +1,5 @@
 ---
-source: 85ae5f8ea6
+source: f6f61f04f1
 slug: sicurezza-del-sito
 title: Sicurezza: cosa protegge il tuo sito e i clienti | OpenFunnel
 h1: Sei livelli di sicurezza, dalla carta al server.
@@ -47,7 +47,7 @@ Le chiavi che incolli, di Stripe, Whop, SquidLane, Twilio o systeme.io, vengono 
 
 - **Quello che le apre non è nel database.** Resta nelle impostazioni del tuo server, quindi in una copia rubata del database le tue chiavi restano illeggibili.
 - **Non vengono più mostrate**, nemmeno a te. Lo schermo dice solo che la chiave c'è.
-- **Basta una chiave limitata.** Stripe ti permette di crearne una con i soli permessi necessari. La [guida alla configurazione](https://github.com/cashflowwiz/OpenFunnel#6-connect-your-services) li elenca.
+- **Basta una chiave limitata.** Stripe ti permette di crearne una con i soli permessi necessari. La [guida alla configurazione](https://github.com/goulagglobal/OpenFunnel#6-connect-your-services) li elenca.
 
 ## Livello 5: gli attacchi alle tue pagine
 
@@ -65,7 +65,7 @@ OpenFunnel non è un servizio condiviso. Il tuo sito gira sul tuo account, con u
 
 - **Dentro c'è solo la tua attività.** Un'intrusione altrove non tocca i tuoi clienti.
 - **Noi non possiamo entrare.** Non esiste un account OpenFunnel, e il tuo sito non ci invia niente.
-- **Chiunque può controllare.** Il [codice è pubblico](https://github.com/cashflowwiz/OpenFunnel), come i test automatici su pagamenti e accessi.
+- **Chiunque può controllare.** Il [codice è pubblico](https://github.com/goulagglobal/OpenFunnel), come i test automatici su pagamenti e accessi.
 
 ## Cosa dipende da te
 

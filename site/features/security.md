@@ -49,7 +49,7 @@ The keys you paste, from Stripe, Whop, SquidLane, Twilio or systeme.io, are encr
 
 - **What opens them isn't in the database.** It stays in your server's settings, so a stolen copy of the database can't read your keys.
 - **They're never shown again**, not even to you. The screen only says that a key is in place.
-- **A limited key is enough.** Stripe lets you create one with only the rights it needs. The [setup guide](https://github.com/cashflowwiz/OpenFunnel#6-connect-your-services) lists them.
+- **A limited key is enough.** Stripe lets you create one with only the rights it needs. The [setup guide](https://github.com/goulagglobal/OpenFunnel#6-connect-your-services) lists them.
 
 ## Level 5: attacks on your pages
 
@@ -67,7 +67,7 @@ OpenFunnel isn't a shared service. Your site runs on your own account, with its 
 
 - **No other business is in it.** A break-in somewhere else doesn't touch your customers.
 - **We can't get in.** There's no OpenFunnel account, and your site sends us nothing.
-- **Anyone can check.** The [code is public](https://github.com/cashflowwiz/OpenFunnel), along with the automatic tests for payments and access.
+- **Anyone can check.** The [code is public](https://github.com/goulagglobal/OpenFunnel), along with the automatic tests for payments and access.
 
 ## What stays up to you
 

@@ -1,5 +1,5 @@
 ---
-source: 85ae5f8ea6
+source: f6f61f04f1
 slug: zabezpeceni-webu
 title: Zabezpečení webu: co chrání vás a vaše zákazníky | OpenFunnel
 h1: Šest úrovní zabezpečení, od platební karty po server.
@@ -47,7 +47,7 @@ Klíče, které vložíte ze Stripe, Whopu, SquidLane, Twilia nebo systeme.io, s
 
 - **To, co je odemyká, v databázi není.** Zůstává to v nastavení vašeho serveru, takže z ukradené kopie databáze vaše klíče nikdo nepřečte.
 - **Znovu se nikdy neukážou**, ani vám. Na obrazovce uvidíte jen to, že je klíč uložený.
-- **Stačí omezený klíč.** Ve Stripe si můžete vytvořit klíč jen s těmi právy, která jsou potřeba. Jejich seznam je v [návodu k nastavení](https://github.com/cashflowwiz/OpenFunnel#6-connect-your-services).
+- **Stačí omezený klíč.** Ve Stripe si můžete vytvořit klíč jen s těmi právy, která jsou potřeba. Jejich seznam je v [návodu k nastavení](https://github.com/goulagglobal/OpenFunnel#6-connect-your-services).
 
 ## Úroveň 5: útoky na vaše stránky
 
@@ -65,7 +65,7 @@ OpenFunnel není sdílená služba. Váš web běží na vašem vlastním účtu
 
 - **Žádná jiná firma v ní není.** Když se někdo nabourá jinam, vašich zákazníků se to nedotkne.
 - **My se dovnitř nedostaneme.** Žádný účet u OpenFunnelu neexistuje a váš web nám nic neposílá.
-- **Ověřit si to může každý.** [Kód je veřejný](https://github.com/cashflowwiz/OpenFunnel), stejně jako automatické testy plateb a přístupů.
+- **Ověřit si to může každý.** [Kód je veřejný](https://github.com/goulagglobal/OpenFunnel), stejně jako automatické testy plateb a přístupů.
 
 ## Co zůstává na vás
 

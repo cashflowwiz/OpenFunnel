@@ -1,5 +1,5 @@
 ---
-source: 85ae5f8ea6
+source: f6f61f04f1
 slug: site-guvenligi
 title: Güvenlik: sitenizi ve müşterilerinizi neler koruyor | OpenFunnel
 h1: Karttan sunucuya altı katmanlı güvenlik.
@@ -47,7 +47,7 @@ Stripe, Whop, SquidLane, Twilio ya da systeme.io'dan alıp yapıştırdığını
 
 - **Onları açan bilgi veritabanında değil.** Sunucunuzun ayarlarında durur, bu yüzden veritabanınızın çalınan bir kopyasıyla anahtarlarınız okunamaz.
 - **Bir daha hiç gösterilmez**, size bile. Ekranda yalnızca bir anahtarın kayıtlı olduğu yazar.
-- **Kısıtlı bir anahtar yeter.** Stripe, yalnızca gereken yetkileri olan bir anahtar oluşturmanıza izin veriyor. Bu yetkilerin listesi [kurulum rehberinde](https://github.com/cashflowwiz/OpenFunnel#6-connect-your-services).
+- **Kısıtlı bir anahtar yeter.** Stripe, yalnızca gereken yetkileri olan bir anahtar oluşturmanıza izin veriyor. Bu yetkilerin listesi [kurulum rehberinde](https://github.com/goulagglobal/OpenFunnel#6-connect-your-services).
 
 ## 5. katman: sayfalarınıza yönelik saldırılar
 
@@ -65,7 +65,7 @@ OpenFunnel ortak kullanılan bir servis değil. Siteniz kendi hesabınızda, ken
 
 - **İçinde başka bir işletme yok.** Başka bir siteye sızılması sizin müşterilerinize dokunmaz.
 - **Biz de giremeyiz.** OpenFunnel hesabı diye bir şey yok, siteniz de bize hiçbir şey göndermez.
-- **İsteyen herkes kontrol edebilir.** [Kod herkese açık](https://github.com/cashflowwiz/OpenFunnel), ödemeler ve erişim için yazılan otomatik testler de öyle.
+- **İsteyen herkes kontrol edebilir.** [Kod herkese açık](https://github.com/goulagglobal/OpenFunnel), ödemeler ve erişim için yazılan otomatik testler de öyle.
 
 ## Size düşenler
 

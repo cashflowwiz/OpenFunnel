@@ -1,5 +1,5 @@
 ---
-source: 85ae5f8ea6
+source: f6f61f04f1
 title: 내 사이트와 구매자를 지키는 6단계 보안 | OpenFunnel
 h1: 카드부터 서버까지, 6단계 보안
 description: 카드 번호는 내 사이트에 닿지 않고, 비밀번호 없이 로그인합니다. 키는 암호화되고, 데이터베이스는 오직 내 것입니다. OpenFunnel이 내 사업을 지키는 방법입니다.
@@ -46,7 +46,7 @@ Stripe, Whop, SquidLane, Twilio, systeme.io에서 받아 붙여 넣은 키는 �
 
 - **암호를 푸는 열쇠는 데이터베이스에 없습니다.** 내 서버의 설정에 있으므로, 훔친 데이터베이스 사본으로는 키를 읽을 수 없습니다.
 - **저장한 키는 다시 보여 주지 않습니다.** 나에게도 마찬가지입니다. 화면에는 키가 등록되어 있다는 표시만 나옵니다.
-- **권한을 제한한 키로 충분합니다.** Stripe에서는 필요한 권한만 준 키를 만들 수 있습니다. 어떤 권한이 필요한지는 [설정 안내](https://github.com/cashflowwiz/OpenFunnel#6-connect-your-services)에 있습니다.
+- **권한을 제한한 키로 충분합니다.** Stripe에서는 필요한 권한만 준 키를 만들 수 있습니다. 어떤 권한이 필요한지는 [설정 안내](https://github.com/goulagglobal/OpenFunnel#6-connect-your-services)에 있습니다.
 
 ## 5단계: 페이지를 노리는 공격
 
@@ -64,7 +64,7 @@ OpenFunnel은 여럿이 나눠 쓰는 서비스가 아닙니다. 사이트는 �
 
 - **다른 사업자와 섞이지 않습니다.** 다른 곳이 뚫려도 내 고객에게는 영향이 없습니다.
 - **OpenFunnel을 만든 사람도 들어올 수 없습니다.** OpenFunnel 계정 같은 것은 없고, 내 사이트는 만든 쪽에 아무것도 보내지 않습니다.
-- **누구나 확인할 수 있습니다.** [코드가 공개되어 있고](https://github.com/cashflowwiz/OpenFunnel), 결제와 이용 권한을 검사하는 자동 테스트도 함께 볼 수 있습니다.
+- **누구나 확인할 수 있습니다.** [코드가 공개되어 있고](https://github.com/goulagglobal/OpenFunnel), 결제와 이용 권한을 검사하는 자동 테스트도 함께 볼 수 있습니다.
 
 ## 직접 챙길 것
 

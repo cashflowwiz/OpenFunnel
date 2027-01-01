@@ -20,7 +20,7 @@ import { ANGLAIS, LANGUES } from './langues.mjs';
 
 export const ICI = dirname(fileURLToPath(import.meta.url));
 export const SITE = 'https://openfunnel.org';
-const DEPOT = 'https://github.com/cashflowwiz/OpenFunnel';
+const DEPOT = 'https://github.com/goulagglobal/OpenFunnel';
 const LANCER = '/launch';
 const DEMO = '/f/launch-workshop';
 // ExtraOrbital pose son badge de lui-même sur ses adresses en eo.live, pas sur un domaine à soi : ici, c'est la page qui le porte.

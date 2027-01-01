@@ -127,7 +127,7 @@ test('une mise à jour ne touche qu’un site lancé d’ici, garde son code, et
   const l = await jusquauBout(maj(), un.o);
   assert.equal(l.etape, 'pret'); assert.equal(l.projet, 'mine-school', 'un site lancé sous le nom d’OpenSkool se met à jour comme les autres');
   assert.ok(!un.noms().includes('env_set') && !un.noms().includes('create_project')); assert.equal(L.vue(l).code, undefined);
-  assert.match(un.appels.filter(([n]) => n === 'Bash').at(-1)![1].command, /codeload\.github\.com\/cashflowwiz\/OpenFunnel\//);
+  assert.match(un.appels.filter(([n]) => n === 'Bash').at(-1)![1].command, /codeload\.github\.com\/goulagglobal\/OpenFunnel\//);
   assert.equal(un.appels.find(([n]) => n === 'deploy')![1].message, 'OpenFunnel, from openfunnel.org/launch', 'et la mise à jour suivante le reconnaît encore');
 
   const deux = faux({ ...normal, ...projets('mine-a', 'mine-b', 'shop') }), choix = await jusquauBout(maj(), deux.o);

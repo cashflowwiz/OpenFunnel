@@ -1,5 +1,5 @@
 ---
-source: 85ae5f8ea6
+source: f6f61f04f1
 slug: website-beveiliging
 title: Beveiliging: wat je site en je klanten beschermt | OpenFunnel
 h1: Zes lagen beveiliging, van de kaart tot de server.
@@ -47,7 +47,7 @@ De sleutels die je plakt, van Stripe, Whop, SquidLane, Twilio of systeme.io, wor
 
 - **Wat ze weer leesbaar maakt, staat niet in de database.** Dat blijft in de instellingen van je server. Wie een kopie van de database steelt, kan je sleutels dus niet lezen.
 - **Ze worden nooit meer getoond**, ook niet aan jou. Op het scherm staat alleen dat er een sleutel is ingevuld.
-- **Een beperkte sleutel is genoeg.** Bij Stripe kun je er een maken met alleen de rechten die nodig zijn. In de [installatiegids](https://github.com/cashflowwiz/OpenFunnel#6-connect-your-services) staan ze op een rij.
+- **Een beperkte sleutel is genoeg.** Bij Stripe kun je er een maken met alleen de rechten die nodig zijn. In de [installatiegids](https://github.com/goulagglobal/OpenFunnel#6-connect-your-services) staan ze op een rij.
 
 ## Laag 5: aanvallen op je pagina's
 
@@ -65,7 +65,7 @@ OpenFunnel is geen gedeelde dienst. Je site draait op je eigen account, met een 
 
 - **Er staan geen andere bedrijven in.** Een inbraak ergens anders raakt jouw klanten niet.
 - **Wij kunnen er niet bij.** Er bestaat geen OpenFunnel-account, en je site stuurt ons niets.
-- **Iedereen kan het nakijken.** De [code is openbaar](https://github.com/cashflowwiz/OpenFunnel), net als de automatische tests voor betalingen en toegang.
+- **Iedereen kan het nakijken.** De [code is openbaar](https://github.com/goulagglobal/OpenFunnel), net als de automatische tests voor betalingen en toegang.
 
 ## Waar je zelf voor zorgt
 

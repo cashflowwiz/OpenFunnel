@@ -6,7 +6,7 @@ import { envoiPossible } from './mail';
 
 export async function emailsManquants(): Promise<{ texte: string; bouton: string; href: string } | null> {
   if (envoiPossible()) return null;
-  const notice = { bouton: 'See how', href: 'https://github.com/cashflowwiz/OpenFunnel#readme' };
+  const notice = { bouton: 'See how', href: 'https://github.com/goulagglobal/OpenFunnel#readme' };
   const projet = process.env.EO_PROJECT?.trim();
   if (!projet || projet.includes('{')) return { texte: 'Set an email service on your host: until then, no login code or receipt leaves your site.', ...notice };
   // ExtraOrbital mène les visiteurs au domaine principal dès qu'il répond. Le site, lui, n'apprend sa nouvelle adresse et

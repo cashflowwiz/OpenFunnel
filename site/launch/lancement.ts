@@ -13,7 +13,7 @@ import { enLettresSimples } from '@/lib/lettres';
 export const EO = 'https://extraorbital.dev';
 const OUTILS = `${EO}/mcp`, AUTORISATION = `${EO}/api/auth`;
 
-const NOM = 'OpenFunnel', DEPOT = 'cashflowwiz/OpenFunnel';
+const NOM = 'OpenFunnel', DEPOT = 'goulagglobal/OpenFunnel';
 /** La page de lancement, dans sa langue : /launch, /fr/launch. */
 export const pageDe = (langue?: string) => (langue ? `/${langue}/launch` : '/launch');
 export const estLangue = (v: unknown): v is string => typeof v === 'string' && /^[a-z]{2}$/.test(v);

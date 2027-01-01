@@ -1,5 +1,5 @@
 ---
-source: 85ae5f8ea6
+source: f6f61f04f1
 slug: securitate-site
 title: Securitate: ce îți protejează site-ul și clienții | OpenFunnel
 h1: Șase niveluri de securitate, de la card la server.
@@ -47,7 +47,7 @@ Cheile pe care le introduci, de la Stripe, Whop, SquidLane, Twilio sau systeme.i
 
 - **Ce le deschide nu se află în baza de date.** Stă în setările serverului tău, așa că cine fură o copie a bazei de date nu îți poate citi cheile.
 - **Nu mai sunt afișate niciodată**, nici măcar ție. Pe ecran scrie doar că există o cheie.
-- **Ajunge o cheie cu drepturi limitate.** Stripe te lasă să creezi una care are doar drepturile necesare. Lista lor este în [ghidul de configurare](https://github.com/cashflowwiz/OpenFunnel#6-connect-your-services).
+- **Ajunge o cheie cu drepturi limitate.** Stripe te lasă să creezi una care are doar drepturile necesare. Lista lor este în [ghidul de configurare](https://github.com/goulagglobal/OpenFunnel#6-connect-your-services).
 
 ## Nivelul 5: atacurile asupra paginilor tale
 
@@ -65,7 +65,7 @@ OpenFunnel nu este un serviciu folosit la comun. Site-ul tău merge în contul t
 
 - **Nu împarți locul cu nicio altă afacere.** O spargere în altă parte nu îți afectează clienții.
 - **Noi nu avem cum să intrăm.** Nu există niciun cont OpenFunnel, iar site-ul tău nu ne trimite nimic.
-- **Oricine poate verifica.** [Codul este public](https://github.com/cashflowwiz/OpenFunnel), la fel și testele automate pentru plăți și acces.
+- **Oricine poate verifica.** [Codul este public](https://github.com/goulagglobal/OpenFunnel), la fel și testele automate pentru plăți și acces.
 
 ## Ce rămâne în seama ta
 

@@ -1,5 +1,5 @@
 ---
-source: 85ae5f8ea6
+source: f6f61f04f1
 slug: bezpieczenstwo-strony
 title: Bezpieczeństwo strony i danych klientów | OpenFunnel
 h1: Sześć poziomów zabezpieczeń, od karty po serwer.
@@ -47,7 +47,7 @@ Klucze ze Stripe, Whop, SquidLane, Twilio lub systeme.io, które wklejasz, są s
 
 - **Tego, co je otwiera, nie ma w bazie danych.** Zostaje w ustawieniach twojego serwera, więc ze skradzionej kopii bazy nie da się odczytać twoich kluczy.
 - **Już nigdy się nie wyświetlają**, nawet tobie. Na ekranie widać tylko, że klucz jest zapisany.
-- **Wystarczy klucz z ograniczonymi uprawnieniami.** W Stripe utworzysz taki, który ma tylko te potrzebne. Ich listę znajdziesz w [instrukcji konfiguracji](https://github.com/cashflowwiz/OpenFunnel#6-connect-your-services).
+- **Wystarczy klucz z ograniczonymi uprawnieniami.** W Stripe utworzysz taki, który ma tylko te potrzebne. Ich listę znajdziesz w [instrukcji konfiguracji](https://github.com/goulagglobal/OpenFunnel#6-connect-your-services).
 
 ## Poziom 5: ataki na twoje strony
 
@@ -65,7 +65,7 @@ OpenFunnel nie jest wspólnym serwisem dla wielu firm. Twoja strona działa na t
 
 - **Nie dzielisz jej z żadną inną firmą.** Włamanie do kogoś innego nie dotknie twoich klientów.
 - **My też nie mamy do niej dostępu.** Nie zakładasz u nas konta, a twoja strona nic nam nie wysyła.
-- **Każdy może to sprawdzić.** [Kod jest publiczny](https://github.com/cashflowwiz/OpenFunnel), razem z automatycznymi testami płatności i dostępów.
+- **Każdy może to sprawdzić.** [Kod jest publiczny](https://github.com/goulagglobal/OpenFunnel), razem z automatycznymi testami płatności i dostępów.
 
 ## Co zależy od ciebie
 

@@ -1,5 +1,5 @@
 ---
-source: 85ae5f8ea6
+source: f6f61f04f1
 title: 网站安全：你的网站和买家受到哪些保护 | OpenFunnel
 h1: 六层安全防护，从银行卡到服务器。
 description: OpenFunnel 怎么保护你的生意：卡号从不经过你的网站，登录不用密码，密钥加密保存，数据库只属于你。
@@ -46,7 +46,7 @@ alt: OpenFunnel 网站的登录页，要求填写邮箱收到的六位验证码
 
 - **解开它们的那把钥匙不在数据库里**，而是放在你服务器的设置里。就算有人偷走数据库的副本，也读不出你的密钥。
 - **保存之后就不再显示**，连你自己也看不到。屏幕上只会提示密钥已经填好。
-- **用受限密钥就够了**。在 Stripe 可以创建只带必要权限的密钥，需要哪些权限，[设置指南](https://github.com/cashflowwiz/OpenFunnel#6-connect-your-services)里都列出来了。
+- **用受限密钥就够了**。在 Stripe 可以创建只带必要权限的密钥，需要哪些权限，[设置指南](https://github.com/goulagglobal/OpenFunnel#6-connect-your-services)里都列出来了。
 
 ## 第 5 层：针对页面的攻击
 
@@ -64,7 +64,7 @@ OpenFunnel 不是大家共用的平台。你的网站运行在你自己的账户
 
 - **里面没有别的商家**。就算别处被人攻破，也碰不到你的客户。
 - **我们进不去**。没有 OpenFunnel 账户这回事，你的网站也不会给我们发送任何数据。
-- **谁都可以核实**。[代码是公开的](https://github.com/cashflowwiz/OpenFunnel)，针对付款和权限的自动测试也是公开的。
+- **谁都可以核实**。[代码是公开的](https://github.com/goulagglobal/OpenFunnel)，针对付款和权限的自动测试也是公开的。
 
 ## 这些要靠你自己
 
